@@ -154,4 +154,8 @@ window.HI_FILES = [
   'hi/kings/shatakarni.js',
   'hi/kings/kharavela.js',
   'hi/kings/samudragupta.js',
+  'hi/kings/vikramaditya.js',
+  'hi/kings/skandagupta.js',
+  'hi/kings/harsha.js',
+  'hi/kings/pulakeshin.js',
 ];
