@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Śvetaketu (shvetaketu) — Āruṇi's proud son who came home “full of himself”, learnt “That thou art”, was humbled before King Pravāhaṇa, and in the Mahābhārata laid down the rule of marriage (Chāndogya and Bṛhadāraṇyaka Upaniṣads; MBh Ādi).
 - [ ] Nāciketas (naciketas) — the boy given to Death by his angry father, three nights at Yama's door, three boons and the secret of the Self (Taittirīya Brāhmaṇa; Kaṭha Upaniṣad; MBh Anuśāsana).
 - [ ] Ekata, Dvita and Trita (trita) — the three Āptya brothers, Trita left in the well by his brothers, his soma-sacrifice from the pit, and Trita in the Ṛgveda (Ṛgveda 1.105; MBh Śalya).
 - [ ] Satyakāma Jābāla (satyakama) — the boy who told the truth about not knowing his father, Gautama Hāridrumata's acceptance, four hundred cows that became a thousand, lessons from the bull, fire, swan and diver-bird, and his own pupil Upakosala (Chāndogya Upaniṣad 4; Bṛhadāraṇyaka 4).
@@ -112,3 +111,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Jaratkāru (jaratkaru) — 10 chapters — 2026-11-26
 - [x] Kaṇḍu (kandu) — 10 chapters — 2026-11-27
 - [x] Jaḍabharata (jadabharata) — 12 chapters — 2026-11-28
+- [x] Śvetaketu (shvetaketu) — 10 chapters — 2026-11-29
