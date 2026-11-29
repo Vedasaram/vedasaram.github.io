@@ -158,11 +158,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Śatrughna and the Demon Lavaṇa (Rāmāyaṇa) — shatrughna-and-the-demon-lavana
 - [x] Aśvatthāmā and the Cup of Rice-Milk (Mahābhārata) — ashvatthama-and-the-cup-of-rice-milk
 - [x] Lava and Kuśa Catch the Royal Horse (Rāmāyaṇa) — lava-and-kusha-catch-the-royal-horse
+- [x] Nahuṣa the Serpent Questions Yudhiṣṭhira (Mahābhārata) — nahusha-the-serpent
+- [x] Bharata's Bad Dream (Rāmāyaṇa) — bharatas-bad-dream
+- [x] King Śibi and the Dove (Mahābhārata) — king-shibi-and-the-dove
 
 ## Next
-- [ ] Nahuṣa the Serpent Questions Yudhiṣṭhira (Mahābhārata) — Nahuṣa, Yudhiṣṭhira, Bhīma
-- [ ] Bharata's Bad Dream (Rāmāyaṇa) — Bharata, Śatrughna
-- [ ] King Śibi and the Dove (Mahābhārata) — Śibi, Agni, Indra
 - [ ] Rāma Promises to Protect the Sages of Daṇḍaka (Rāmāyaṇa) — Rāma, Sītā, Lakṣmaṇa
 - [ ] Agastya Drinks the Ocean (Mahābhārata) — Agastya, Indra
 - [ ] Virādha, the Forest Giant (Rāmāyaṇa) — Virādha, Rāma, Lakṣmaṇa

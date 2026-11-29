@@ -3913,4 +3913,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'nahusha-the-serpent',
+    added: '2026-11-29',
+    epic: 'Mahabharata',
+    chars: ['Nahuṣa', 'Yudhiṣṭhira', 'Bhīma', 'Agastya'],
+    title: { en: 'Nahuṣa the Serpent Questions Yudhiṣṭhira', te: 'ధర్మరాజును ప్రశ్నించిన నహుష సర్పం' },
+    moral: { en: 'Pride makes us fall; goodness and wisdom set us free.', te: 'గర్వం మనల్ని పడగొడుతుంది; మంచితనం, వివేకం మనల్ని విడిపిస్తాయి.' },
+    cover: { bg: 'mountain', props: [['cave', 80, 198, 1], ['snake', 215, 202, 1.6], ['person', 300, 198, 1.4, { cloth: '#a8392a', raise: true }], ['mace', 345, 198, 1], ['cloud', 330, 40, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'mountain', props: [['cave', 80, 198, 1.1], ['snake', 190, 204, 1.5], ['person', 250, 198, 1.4, { cloth: '#a8392a', raise: true }], ['mace', 320, 198, 1], ['cloud', 340, 40, 0.8]] },
+        en: 'During their years in the forest, the Pāṇḍavas once stayed near the snowy Himālaya mountains. One day mighty Bhīma went off alone to hunt, swinging his mace and roaring happily. Suddenly, from a dark cave, a gigantic python shot out and wrapped itself around him! Bhīma, who could lift elephants, pushed and pulled with all his strength — but he could not move even a finger. "How can this be?" he gasped. "I am Bhīma, as strong as ten thousand elephants!" The python spoke in a deep, slow voice. "Your strength is useless here, child. I have a boon: whoever I catch loses all his power. And I have waited a very long time for you."',
+        te: 'అరణ్యవాసం చేస్తున్న రోజుల్లో పాండవులు ఒకసారి మంచు కప్పిన హిమాలయ పర్వతాల దగ్గర ఉన్నారు. ఒక రోజు మహాబలుడైన భీముడు గద తిప్పుతూ, ఉత్సాహంగా గర్జిస్తూ ఒంటరిగా వేటకు వెళ్ళాడు. అకస్మాత్తుగా ఒక చీకటి గుహలో నుంచి పెద్ద కొండచిలువ దూసుకువచ్చి అతన్ని చుట్టేసింది! ఏనుగులనే ఎత్తగల భీముడు తన బలమంతా ఉపయోగించి లాగాడు, తోశాడు — కానీ ఒక్క వేలు కూడా కదపలేకపోయాడు. "ఇదెలా సాధ్యం?" అని ఆయాసపడ్డాడు. "నేను పదివేల ఏనుగుల బలం ఉన్న భీముడిని!" ఆ సర్పం గంభీరమైన గొంతుతో నెమ్మదిగా అంది, "నాయనా, ఇక్కడ నీ బలం పనిచేయదు. నాకు ఒక వరం ఉంది: నేను పట్టుకున్నవారు తమ బలమంతా కోల్పోతారు. నీ కోసం నేను చాలా కాలంగా ఎదురుచూస్తున్నాను."',
+      },
+      {
+        scene: { bg: 'court', props: [['throne', 130, 192, 1], ['person', 130, 198, 1.35, { crown: true, cloth: '#f0c040' }], ['person', 270, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true, flip: true }], ['snake', 360, 204, 0.8, { flip: true }]] },
+        en: '"Who are you?" asked Bhīma. "Once I was a great king — Nahuṣa, your own ancestor," said the python sadly. "I was so good that the gods made me king of heaven for a while, in Indra\'s place. But power filled my head with pride. I made the great sages carry my palanquin on their shoulders. \'Faster! Faster!\' I shouted, and I even kicked the sage Agastya. \'Fall, proud one!\' cried Agastya. \'Become a serpent on the earth!\' I begged for mercy, and the sage softened. \'One day a wise man will answer your questions,\' he said. \'Then you will be free.\'" Meanwhile, far away, Yudhiṣṭhira saw strange signs, and set out to look for his brother.',
+        te: '"నువ్వు ఎవరు?" అని అడిగాడు భీముడు. "ఒకప్పుడు నేను గొప్ప రాజును — నీ పూర్వీకుడైన నహుషుడిని," అని బాధగా చెప్పింది సర్పం. "నా మంచితనం చూసి దేవతలు కొంతకాలం ఇంద్రుడి స్థానంలో నన్ను స్వర్గానికి రాజును చేశారు. కానీ అధికారం నాలో గర్వాన్ని నింపింది. గొప్ప మహర్షుల చేత నా పల్లకీని మోయించాను. \'త్వరగా! త్వరగా!\' అని అరిచాను. అగస్త్య మహర్షిని కాలితో కూడా తన్నాను. \'గర్విష్ఠుడా, కింద పడు! భూమి మీద సర్పంగా మారు!\' అని అగస్త్యుడు శపించాడు. నేను క్షమించమని వేడుకున్నాను. మహర్షి మనసు కరిగింది. \'ఒక రోజు ఒక జ్ఞాని నీ ప్రశ్నలకు జవాబు చెబుతాడు. అప్పుడు నీకు విముక్తి కలుగుతుంది\' అన్నాడు." ఇంతలో దూరాన ఉన్న ధర్మరాజుకు ఏవో అపశకునాలు కనిపించాయి. ఆయన తమ్ముడిని వెతుక్కుంటూ బయలుదేరాడు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['person', 90, 198, 1.4, { cloth: '#f4ead2' }], ['person', 160, 198, 1.35, { cloth: '#a8392a' }], ['glow', 270, 196, 1.2], ['person', 270, 198, 1.45, { crown: true, cloth: '#f0c040', flip: true }], ['cloud', 340, 40, 0.8], ['cloud', 60, 50, 0.7]] },
+        en: 'Following Bhīma\'s footprints, Yudhiṣṭhira found his brother trapped in the python\'s coils. "Please let my brother go," he said calmly. "I will," said the serpent, "if you answer my questions. Tell me — who is truly noble?" Yudhiṣṭhira thought, then said, "One who is truthful, generous, forgiving, gentle and kind. Being born in a great family is not enough. Good actions make a person noble." The serpent asked more, and Yudhiṣṭhira answered each question with wisdom. At last the python loosened its coils, and Bhīma stepped free! Then the serpent vanished. In its place stood King Nahuṣa, shining and happy. He blessed the brothers and rose up to heaven.',
+        te: 'భీముడి అడుగుజాడలను అనుసరిస్తూ వెళ్ళిన ధర్మరాజు, సర్పం చుట్టల్లో చిక్కుకున్న తమ్ముడిని చూశాడు. "దయచేసి నా తమ్ముడిని వదిలిపెట్టు," అని ప్రశాంతంగా అన్నాడు. "వదిలిపెడతాను, నా ప్రశ్నలకు జవాబు చెబితే," అంది సర్పం. "చెప్పు — నిజంగా గొప్పవాడు ఎవరు?" ధర్మరాజు కొంచెం ఆలోచించి చెప్పాడు, "సత్యం పలికేవాడు, దానం చేసేవాడు, క్షమించేవాడు, మృదువుగా మాట్లాడేవాడు, దయ గలవాడు. గొప్ప వంశంలో పుట్టినంత మాత్రాన సరిపోదు. మంచి పనులే మనిషిని గొప్పవాడిని చేస్తాయి." సర్పం ఇంకా ఎన్నో ప్రశ్నలు అడిగింది. ధర్మరాజు ప్రతి దానికీ తెలివిగా జవాబు చెప్పాడు. చివరకు కొండచిలువ తన చుట్టలు వదులు చేసింది, భీముడు బయటికి వచ్చాడు! ఆ సర్పం మాయమైంది. దాని స్థానంలో నహుష మహారాజు వెలుగులు చిమ్ముతూ సంతోషంగా నిలబడ్డాడు. ఆయన సోదరులను దీవించి స్వర్గానికి వెళ్ళిపోయాడు.',
+      },
+    ],
+  },
+  {
+    id: 'bharatas-bad-dream',
+    added: '2026-11-29',
+    epic: 'Ramayana',
+    chars: ['Bharata', 'Śatrughna', 'Daśaratha', 'Vasiṣṭha'],
+    title: { en: 'Bharata\'s Bad Dream', te: 'భరతుడికి వచ్చిన పీడకల' },
+    moral: { en: 'However far apart we are, love keeps a family\'s hearts close.', te: 'ఎంత దూరంలో ఉన్నా, ప్రేమ కుటుంబంలోని మనసులను దగ్గరగా ఉంచుతుంది.' },
+    cover: { bg: 'night', props: [['glow', 300, 110, 0.7], ['lying', 180, 198, 1.3, { cloth: '#3a6ab0', crown: true }], ['cloud', 90, 60, 0.7]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['drum', 80, 200, 1], ['person', 135, 198, 1.2, { cloth: '#4f9d4f', raise: true }], ['person', 215, 198, 1.4, { cloth: '#3a6ab0', crown: true }], ['person', 285, 198, 1.25, { cloth: '#7a5ab0', crown: true, flip: true }], ['person', 350, 198, 1.1, { female: true, cloth: '#d9577a', pallu: '#f0c040', raise: true, flip: true }]] },
+        en: 'While sad things were happening in Ayodhyā, Bharata knew nothing about them. He and his younger brother Śatrughna were far away in the kingdom of Kekaya, staying with their grandfather, King Aśvapati. They were happy there. But one night Bharata woke up trembling. In the morning he did not smile, and he hardly ate. His friends tried everything to cheer him up. They played music, told funny stories and danced for him. Still Bharata sat quietly, his face heavy and pale. "What is wrong, dear friend?" they asked at last. "Why are you so sad today?"',
+        te: 'అయోధ్యలో బాధాకరమైన సంఘటనలు జరుగుతున్నప్పుడు భరతుడికి వాటి గురించి ఏమీ తెలియదు. అతను, అతని తమ్ముడు శత్రుఘ్నుడు చాలా దూరంలో ఉన్న కేకయ రాజ్యంలో తమ తాతగారైన అశ్వపతి మహారాజు దగ్గర ఉన్నారు. అక్కడ వాళ్ళు సంతోషంగా ఉన్నారు. కానీ ఒక రాత్రి భరతుడు వణుకుతూ నిద్ర లేచాడు. పొద్దున అతను నవ్వలేదు, సరిగ్గా తినలేదు. అతని స్నేహితులు అతన్ని సంతోషపెట్టడానికి ఎన్నో ప్రయత్నాలు చేశారు. పాటలు పాడారు, నవ్వు తెప్పించే కథలు చెప్పారు, నాట్యం చేశారు. అయినా భరతుడు దిగులుగా, మౌనంగా కూర్చున్నాడు. "మిత్రమా, ఏమైంది?" అని చివరకు అడిగారు. "ఈ రోజు ఎందుకు ఇంత బాధగా ఉన్నావు?"',
+      },
+      {
+        scene: { bg: 'night', props: [['glow', 110, 150, 0.8], ['person', 230, 198, 1.4, { cloth: '#3a6ab0', crown: true }], ['person', 300, 198, 1.3, { cloth: '#7a5ab0', crown: true, flip: true }], ['cloud', 330, 50, 0.7]] },
+        en: '"I had a terrible dream," Bharata said softly. "I saw my father, King Daśaratha, with his hair loose and untidy, wearing dark clothes. He was sliding down from a high mountain. I saw the great ocean dry up, and the moon fall from the sky onto the earth. The whole world turned dark. Then I saw my father riding away to the south in a chariot pulled by donkeys." Bharata\'s eyes filled with tears. "Such dreams are bad signs. I feel something has happened to my father, or to Rāma, or to Lakṣmaṇa. My heart is very heavy." Śatrughna held his brother\'s hand. Nobody knew what to say.',
+        te: '"నాకు ఒక భయంకరమైన కల వచ్చింది," అని మెల్లగా చెప్పాడు భరతుడు. "మా నాన్నగారు దశరథ మహారాజు జుట్టు విరబోసుకుని, నల్లని బట్టలు కట్టుకుని కనిపించారు. ఆయన ఒక ఎత్తైన కొండ మీద నుంచి జారి కిందికి పడుతున్నారు. మహాసముద్రం ఎండిపోవడం, చంద్రుడు ఆకాశం నుంచి భూమి మీద పడిపోవడం చూశాను. లోకమంతా చీకటైపోయింది. తరువాత మా నాన్నగారు గాడిదలు లాగుతున్న రథంలో దక్షిణ దిక్కుకు వెళ్ళిపోవడం చూశాను." భరతుడి కళ్ళలో నీళ్ళు నిండాయి. "ఇలాంటి కలలు అపశకునాలు. మా నాన్నగారికో, అన్న రాముడికో, లక్ష్మణుడికో ఏదో కీడు జరిగిందని అనిపిస్తోంది. నా మనసు చాలా బరువుగా ఉంది." శత్రుఘ్నుడు అన్న చేయి పట్టుకున్నాడు. ఎవరికీ ఏం చెప్పాలో తోచలేదు.',
+      },
+      {
+        scene: { bg: 'palace', props: [['horse', 80, 200, 1.1], ['person', 140, 198, 1.15, { cloth: '#8a8a8a' }], ['person', 240, 198, 1.4, { cloth: '#3a6ab0', crown: true, flip: true }], ['person', 305, 198, 1.3, { cloth: '#7a5ab0', crown: true, flip: true }]] },
+        en: 'That very day, tired messengers rode in from Ayodhyā. "The sage Vasiṣṭha and the ministers send you their blessings," they said. "They ask you to come home at once. There is important work." "Is my father well? Are Rāma and my mothers well?" Bharata asked anxiously. The messengers only bowed. "Those you ask about are as they should be," they said. Bharata quickly said goodbye to his grandfather, who gave him many gifts. Then he and Śatrughna hurried home day and night. When at last they reached Ayodhyā, the city was strangely silent. No music played, and no children laughed in the streets. Bharata\'s heart sank. His dream had warned him: sad news was waiting.',
+        te: 'అదే రోజు, అలసిపోయిన దూతలు అయోధ్య నుంచి గుర్రాల మీద వచ్చారు. "వసిష్ఠ మహర్షి, మంత్రులు మీకు ఆశీస్సులు పంపారు," అన్నారు వాళ్ళు. "మిమ్మల్ని వెంటనే ఇంటికి రమ్మన్నారు. ముఖ్యమైన పని ఉంది." "మా నాన్నగారు క్షేమంగా ఉన్నారా? అన్న రాముడు, మా అమ్మలు బాగున్నారా?" అని ఆత్రంగా అడిగాడు భరతుడు. దూతలు తల వంచి, "మీరు అడుగుతున్నవారు ఎలా ఉండాలో అలాగే ఉన్నారు," అని మాత్రమే చెప్పారు. భరతుడు త్వరగా తాతగారి దగ్గర సెలవు తీసుకున్నాడు. తాతగారు ఎన్నో కానుకలు ఇచ్చారు. తరువాత భరతుడు, శత్రుఘ్నుడు రాత్రింబవళ్ళు ప్రయాణం చేశారు. చివరకు అయోధ్య చేరేసరికి నగరమంతా వింతగా నిశ్శబ్దంగా ఉంది. ఎక్కడా సంగీతం లేదు, వీధుల్లో పిల్లల నవ్వులు లేవు. భరతుడి గుండె జారిపోయింది. విచారకరమైన వార్త ఎదురుచూస్తోందని అతని కల ముందే హెచ్చరించింది.',
+      },
+    ],
+  },
+  {
+    id: 'king-shibi-and-the-dove',
+    added: '2026-11-29',
+    epic: 'Mahabharata',
+    chars: ['Śibi', 'Agni', 'Indra'],
+    title: { en: 'King Śibi and the Dove', te: 'శిబి చక్రవర్తి, పావురం' },
+    moral: { en: 'True kindness protects the weak, even when it costs us dearly.', te: 'ఎంత కష్టమైనా బలహీనులను కాపాడటమే నిజమైన దయ.' },
+    cover: { bg: 'court', props: [['scales', 200, 196, 1.2], ['bird', 145, 137, 0.9, { color: '#c8c8d0', wing: '#e8e8f0' }], ['person', 305, 198, 1.4, { crown: true, cloth: '#f0c040' }], ['eagle', 80, 100, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['throne', 200, 192, 1.1], ['person', 200, 198, 1.4, { crown: true, cloth: '#f0c040' }], ['bird', 230, 172, 0.9, { color: '#c8c8d0', wing: '#e8e8f0' }], ['eagle', 330, 90, 0.7]] },
+        en: 'Long ago there lived a king named Śibi, famous everywhere for his kindness. Even the gods talked about him. "Is he really so good?" wondered Indra, the king of the gods. "Let us test him," said Agni, the god of fire. So Agni turned himself into a little grey dove, and Indra became a fierce hawk. One day, as King Śibi sat in his court, a frightened dove flew in and dropped into his lap, its tiny heart beating fast. "Save me, O king!" it cried. "A hawk is chasing me!" Śibi gently covered the bird with his hands. "Do not fear, little one. You are safe with me."',
+        te: 'చాలా కాలం క్రితం శిబి అనే రాజు ఉండేవాడు. ఆయన దయాగుణానికి అన్ని చోట్లా గొప్ప పేరు ఉంది. దేవతలు కూడా ఆయన గురించి మాట్లాడుకునేవారు. "ఆయన నిజంగా అంత మంచివాడా?" అని దేవతల రాజు ఇంద్రుడు ఆలోచించాడు. "పరీక్షిద్దాం," అన్నాడు అగ్నిదేవుడు. అగ్ని ఒక చిన్న బూడిద రంగు పావురంగా మారాడు, ఇంద్రుడు ఒక భయంకరమైన డేగగా మారాడు. ఒక రోజు శిబి సభలో కూర్చుని ఉండగా, భయపడిపోయిన ఒక పావురం ఎగిరి వచ్చి ఆయన ఒళ్ళో వాలింది. దాని చిన్న గుండె వేగంగా కొట్టుకుంటోంది. "రాజా, నన్ను కాపాడు! ఒక డేగ నన్ను తరుముకుంటూ వస్తోంది!" అని అరిచింది. శిబి ఆ పక్షిని చేతులతో మెల్లగా కప్పాడు. "భయపడకు చిట్టి పావురమా. నా దగ్గర నువ్వు క్షేమంగా ఉంటావు."',
+      },
+      {
+        scene: { bg: 'court', props: [['person', 140, 198, 1.4, { crown: true, cloth: '#f0c040' }], ['bird', 170, 172, 0.8, { color: '#c8c8d0', wing: '#e8e8f0' }], ['eagle', 275, 110, 1], ['person', 350, 198, 1.1, { cloth: '#7a5ab0', flip: true }]] },
+        en: 'The next moment the hawk swooped down. "King, that dove is my food!" it screeched. "I am hungry. If you take away my meal, I will starve. Is that kindness?" Śibi thought hard. He could not let the dove be eaten — but he did not want the hawk to go hungry either. "I will give you any other food you want," he said. "Anything at all from my kitchen." "No," said the hawk. "If you truly wish to save the dove, give me your own flesh — exactly as much as the dove weighs." The whole court gasped. But Śibi said calmly, "So be it. Bring the scales."',
+        te: 'మరుక్షణమే డేగ కిందికి దూసుకొచ్చింది. "రాజా, ఆ పావురం నా ఆహారం!" అని అరిచింది. "నాకు ఆకలిగా ఉంది. నా ఆహారాన్ని లాగేసుకుంటే నేను ఆకలితో అలమటిస్తాను. అదేనా దయ?" శిబి బాగా ఆలోచించాడు. పావురాన్ని డేగకు ఆహారంగా ఇవ్వలేడు — అలాగని డేగ ఆకలితో ఉండటమూ ఆయనకు ఇష్టం లేదు. "నీకు ఏ ఆహారం కావాలన్నా ఇస్తాను," అన్నాడు ఆయన. "నా వంటశాలలో ఉన్నది ఏదైనా సరే." "వద్దు," అంది డేగ. "నువ్వు నిజంగా పావురాన్ని కాపాడాలనుకుంటే, సరిగ్గా దాని బరువుకు సమానమైన నీ సొంత మాంసాన్ని నాకు ఇవ్వు." సభ అంతా నిర్ఘాంతపోయింది. కానీ శిబి ప్రశాంతంగా అన్నాడు, "అలాగే కానివ్వండి. త్రాసు తీసుకురండి."',
+      },
+      {
+        scene: { bg: 'court', props: [['glow', 70, 196, 1], ['person', 70, 198, 1.25, { skin: 'fair', crown: true, cloth: '#3a6ab0' }], ['scales', 195, 196, 1.2], ['bird', 140, 137, 0.9, { color: '#c8c8d0', wing: '#e8e8f0' }], ['person', 295, 198, 1.4, { crown: true, cloth: '#f0c040', raise: true, flip: true }], ['glow', 360, 196, 0.9], ['person', 360, 198, 1.15, { cloth: '#f2a33a', flip: true }]] },
+        en: 'The dove was placed on one side of the scales. Bravely, Śibi cut a piece from his own leg and placed it on the other side. But the dove was heavier! He added more, and more — still the dove\'s side stayed down. It was a magic test. At last Śibi smiled and stepped onto the scales himself. "Take all of me," he said, "but let the dove live." At that very moment, flowers rained from the sky. The hawk became Indra and the dove became Agni, both shining with light. "You have passed the test, great king!" they said. Śibi\'s body became whole and strong again, and his kindness is remembered to this day.',
+        te: 'పావురాన్ని త్రాసులో ఒక వైపు ఉంచారు. శిబి ధైర్యంగా తన తొడ నుంచి కొంత మాంసాన్ని కోసి రెండో వైపు ఉంచాడు. కానీ పావురమే బరువుగా ఉంది! ఆయన ఇంకా ఇంకా ఉంచాడు — అయినా పావురం ఉన్న పళ్ళెం కిందికే ఉంది. అది ఒక మాయా పరీక్ష. చివరకు శిబి చిరునవ్వుతో తానే త్రాసులోకి ఎక్కాడు. "నన్ను పూర్తిగా తీసుకో," అన్నాడు ఆయన, "కానీ పావురాన్ని బతకనివ్వు." ఆ క్షణంలోనే ఆకాశం నుంచి పూలవాన కురిసింది. డేగ ఇంద్రుడిగా, పావురం అగ్నిదేవుడిగా మారి వెలుగులతో నిలబడ్డారు. "మహారాజా, నువ్వు పరీక్షలో నెగ్గావు!" అన్నారు వాళ్ళు. శిబి శరీరం మళ్ళీ మునుపటిలా సంపూర్ణంగా, బలంగా మారింది. ఆయన దయాగుణాన్ని ఈనాటికీ అందరూ గుర్తు చేసుకుంటారు.',
+      },
+    ],
+  },
 ];
