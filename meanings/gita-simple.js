@@ -2470,6 +2470,315 @@ window.SIMPLE = Object.assign(window.SIMPLE || {}, {
   en: "Kṛṣṇa ends with encouragement: you don't have to be perfect already. Those who sincerely try to live these qualities, with faith and with God as their goal, are 'exceedingly dear' to Him.",
   te: "శ్రీకృష్ణుడు ప్రోత్సాహంతో ముగిస్తున్నాడు: మీరు ఇప్పటికే పరిపూర్ణులు కానక్కరలేదు. శ్రద్ధతో, దేవుణ్ణే లక్ష్యంగా పెట్టుకుని, ఈ గుణాలను నిజాయితీగా ఆచరించడానికి ప్రయత్నించేవారు ఆయనకు ‘అత్యంత ప్రియులు’.",
   hi: "श्रीकृष्ण प्रोत्साहन से समाप्त करते हैं: तुम्हें पहले से पूर्ण होने की ज़रूरत नहीं। जो श्रद्धा से, भगवान को लक्ष्य बनाकर, इन गुणों को ईमानदारी से जीने का प्रयास करते हैं, वे उन्हें 'अत्यंत प्रिय' हैं।"
+},
+
+// ── Chapter 13 · Kṣetra Kṣetrajña Vibhāga Yoga ──
+"gita_ch13_v1": {
+  en: "Arjuna asks the big question: what is me, and what is just the stuff I live in? Kṛṣṇa uses a lovely picture — the body is a 'field', like farmland where things grow and change. And the one who knows the field, who is aware of it, is not the field itself.",
+  te: "అర్జునుడు ఒక పెద్ద ప్రశ్న అడుగుతున్నాడు: అసలు 'నేను' ఎవరు, నేను నివసించే ఈ దేహం ఏమిటి? శ్రీకృష్ణుడు ఒక చక్కని ఉపమానం ఇస్తాడు — శరీరం ఒక 'పొలం' లాంటిది, అందులో ఎన్నో పెరుగుతాయి, మారుతాయి. ఆ పొలాన్ని గమనించి తెలుసుకునేవాడు మాత్రం పొలం కాదు.",
+  hi: "अर्जुन बड़ा प्रश्न पूछते हैं: असली 'मैं' कौन हूँ, और जिसमें मैं रहता हूँ वह क्या है? श्रीकृष्ण सुंदर उदाहरण देते हैं — शरीर एक 'खेत' जैसा है, जिसमें बहुत कुछ उगता और बदलता है। पर जो उस खेत को जानता और देखता है, वह खेत नहीं है।"
+},
+"gita_ch13_v2": {
+  en: "Kṛṣṇa says the awareness inside every body is ultimately Him. The light by which you know your own thoughts is the same light in everyone. Real knowledge, He says, is learning to tell the difference between the body-mind and that awareness.",
+  te: "ప్రతి శరీరంలో ఉన్న చైతన్యం చివరికి తానే అని శ్రీకృష్ణుడు చెబుతున్నాడు. మన ఆలోచనలను మనం తెలుసుకునే ఆ వెలుగే అందరిలోనూ ఉంది. శరీరం-మనసు వేరు, ఆ చైతన్యం వేరు అని గుర్తించడమే నిజమైన జ్ఞానం.",
+  hi: "श्रीकृष्ण कहते हैं कि हर शरीर के भीतर की चेतना अंततः वही हैं। जिस प्रकाश से आप अपने विचारों को जानते हैं, वही प्रकाश सबमें है। सच्चा ज्ञान यही है — शरीर-मन और उस चेतना का अंतर पहचानना।"
+},
+"gita_ch13_v3": {
+  en: "Like a good teacher, Kṛṣṇa first tells Arjuna what He is going to cover: what the body-mind is made of, how it changes, and who the real knower is. A clear outline makes a hard subject easier to follow.",
+  te: "మంచి గురువులాగా శ్రీకృష్ణుడు ముందే ఏమి చెప్పబోతున్నాడో చెబుతాడు: శరీరం-మనసు దేనితో ఏర్పడింది, అది ఎలా మారుతుంది, అసలు తెలుసుకునేవాడు ఎవరు. ముందే స్పష్టమైన రూపురేఖ ఇస్తే కష్టమైన విషయం కూడా సులువుగా అర్థమవుతుంది.",
+  hi: "एक अच्छे शिक्षक की तरह श्रीकृष्ण पहले बताते हैं कि वे क्या समझाने वाले हैं: शरीर-मन किससे बना है, कैसे बदलता है, और असली जानने वाला कौन है। साफ़ रूपरेखा से कठिन विषय भी आसान हो जाता है।"
+},
+"gita_ch13_v4": {
+  en: "Kṛṣṇa reminds us this is not a new idea He has just made up. Sages have sung it in the Vedas and reasoned it out carefully in the Brahma Sūtras. Truth that many wise people have reached in many ways deserves our trust.",
+  te: "ఇది తాను ఇప్పుడే కొత్తగా చెబుతున్న ఆలోచన కాదని శ్రీకృష్ణుడు గుర్తు చేస్తున్నాడు. ఋషులు వేదాలలో దీనిని గానం చేశారు, బ్రహ్మసూత్రాలలో జాగ్రత్తగా తర్కంతో నిరూపించారు. ఎందరో జ్ఞానులు ఎన్నో దారుల్లో చేరుకున్న సత్యం నమ్మదగినది.",
+  hi: "श्रीकृष्ण याद दिलाते हैं कि यह कोई नई गढ़ी हुई बात नहीं है। ऋषियों ने इसे वेदों में गाया है और ब्रह्मसूत्रों में सोच-समझकर सिद्ध किया है। जिस सत्य तक अनेक ज्ञानी अनेक रास्तों से पहुँचे, वह भरोसे लायक है।"
+},
+"gita_ch13_v5": {
+  en: "Here starts the list of what makes up the 'field': the elements of the physical world, our sense of 'I', the intellect, the senses and the mind, and everything they take in. Notice that even our mind and ego are on the 'field' side — things we can observe, not who we truly are.",
+  te: "ఇక్కడ 'క్షేత్రం' దేనితో ఏర్పడిందో జాబితా మొదలవుతుంది: భౌతిక ప్రపంచపు మూలకాలు, 'నేను' అనే భావం, బుద్ధి, ఇంద్రియాలు, మనసు, అవి గ్రహించే విషయాలు. గమనించండి — మన మనసూ అహంకారం కూడా 'క్షేత్రం' వైపే ఉన్నాయి; అవి మనం గమనించగలిగేవి, మనం నిజంగా ఎవరమో అవి కావు.",
+  hi: "यहाँ 'क्षेत्र' किन चीज़ों से बना है, उसकी सूची शुरू होती है: भौतिक जगत के तत्त्व, 'मैं' का भाव, बुद्धि, इंद्रियाँ, मन, और वे जो कुछ ग्रहण करते हैं। ध्यान दें — हमारा मन और अहंकार भी 'क्षेत्र' की ओर ही हैं; वे देखे जा सकते हैं, वे हमारा असली स्वरूप नहीं।"
+},
+"gita_ch13_v6": {
+  en: "Even our likes and dislikes, our joys and sorrows, belong to the 'field'. They come and go like weather over a farm. You can notice them, and that very noticing shows you are something more than them.",
+  te: "మన ఇష్టాయిష్టాలు, సుఖదుఃఖాలు కూడా 'క్షేత్రం'లో భాగమే. పొలంపై వాతావరణంలా అవి వస్తుంటాయి, పోతుంటాయి. వాటిని మనం గమనించగలం — ఆ గమనించడమే మనం వాటికంటే వేరని చూపిస్తుంది.",
+  hi: "हमारी पसंद-नापसंद, सुख-दुःख भी 'क्षेत्र' का हिस्सा हैं। वे खेत पर मौसम की तरह आते-जाते रहते हैं। आप उन्हें देख सकते हैं — और यह देखना ही बताता है कि आप उनसे कुछ अधिक हैं।"
+},
+"gita_ch13_v7": {
+  en: "Interesting: when Kṛṣṇa defines 'knowledge', He does not list facts — He lists qualities of character. Being humble, not showing off, not hurting others, being patient and honest, respecting teachers, keeping clean and steady. Real wisdom shows up in how we live.",
+  te: "ఆసక్తికరమైన విషయం: శ్రీకృష్ణుడు 'జ్ఞానం' అంటే ఏమిటో చెప్పేటప్పుడు సమాచారాన్ని కాదు, సద్గుణాలను చెబుతున్నాడు. వినయం, గొప్పలు చెప్పుకోకపోవడం, ఎవరినీ బాధించకపోవడం, ఓర్పు, నిజాయితీ, గురువులను గౌరవించడం, శుభ్రత, స్థిరత్వం. నిజమైన జ్ఞానం మనం ఎలా జీవిస్తామో అందులోనే కనిపిస్తుంది.",
+  hi: "दिलचस्प बात: 'ज्ञान' की परिभाषा देते समय श्रीकृष्ण तथ्य नहीं, चरित्र के गुण गिनाते हैं। विनम्रता, दिखावा न करना, किसी को दुःख न देना, धैर्य, सच्चाई, गुरुओं का आदर, स्वच्छता और स्थिरता। सच्चा ज्ञान हमारे जीने के ढंग में दिखता है।"
+},
+"gita_ch13_v8": {
+  en: "A wise person does not chase every pleasure and does not puff up with ego. They also look honestly at life: we are born, we get old, we fall sick, we die. Seeing this clearly is not gloomy — it helps us stop wasting life on things that do not last.",
+  te: "జ్ఞాని ప్రతి సుఖం వెనకా పరుగెత్తడు, అహంకారంతో ఉబ్బిపోడు. జీవితాన్ని నిజాయితీగా చూస్తాడు: పుడతాం, ముసలివాళ్ళమవుతాం, రోగాలు వస్తాయి, చనిపోతాం. దీనిని స్పష్టంగా చూడడం నిరాశ కాదు — నిలవని వాటిపై జీవితాన్ని వృథా చేయకుండా ఇది కాపాడుతుంది.",
+  hi: "ज्ञानी हर सुख के पीछे नहीं भागता और अहंकार से फूलता नहीं। वह जीवन को ईमानदारी से देखता है: हम जन्म लेते हैं, बूढ़े होते हैं, बीमार पड़ते हैं, मरते हैं। इसे साफ़ देखना निराशा नहीं — यह हमें टिकने वाली चीज़ों पर ध्यान देना सिखाता है।"
+},
+"gita_ch13_v9": {
+  en: "This does not mean we stop loving our family. It means we love without clutching — without making our peace depend on everything at home going our way. Whether life brings what we wanted or what we feared, the wise heart stays balanced.",
+  te: "అంటే కుటుంబాన్ని ప్రేమించడం మానేయమని కాదు. గట్టిగా పట్టుకోకుండా ప్రేమించమని — ఇంట్లో అన్నీ మనకు నచ్చినట్టే జరగాలని మన శాంతిని వాటిపై ఆధారపడనివ్వకుండా ఉండమని. జీవితం మనం కోరింది ఇచ్చినా, భయపడింది ఇచ్చినా జ్ఞాని మనసు సమతుల్యంగా ఉంటుంది.",
+  hi: "इसका अर्थ परिवार से प्रेम छोड़ना नहीं है। इसका अर्थ है — बिना जकड़े प्रेम करना, अपनी शांति इस पर निर्भर न रखना कि घर में सब हमारे मन के अनुसार हो। जीवन मनचाहा दे या अनचाहा, ज्ञानी का मन संतुलित रहता है।"
+},
+"gita_ch13_v10": {
+  en: "Steady love for God, and a liking for some quiet time — these are also part of wisdom. It is not that people are bad; it is that constant noise and crowds leave no room to hear our own heart. A little daily quiet goes a long way.",
+  te: "దేవునిపై చెదరని ప్రేమ, కాస్త నిశ్శబ్ద సమయాన్ని ఇష్టపడడం — ఇవి కూడా జ్ఞానంలో భాగమే. మనుషులు చెడ్డవారని కాదు; ఎప్పుడూ గోల, గుంపులలో ఉంటే మన హృదయం మాట వినడానికి చోటు ఉండదు. రోజూ కొంచెం నిశ్శబ్దం చాలా మేలు చేస్తుంది.",
+  hi: "भगवान से अटल प्रेम और थोड़ा शांत समय पसंद करना — यह भी ज्ञान का हिस्सा है। लोग बुरे नहीं हैं; बात यह है कि लगातार शोर और भीड़ में अपने दिल की आवाज़ सुनने की जगह नहीं बचती। रोज़ थोड़ी-सी शांति बहुत काम आती है।"
+},
+"gita_ch13_v11": {
+  en: "The list ends with keeping our eyes on the real goal — knowing who we truly are. Kṛṣṇa sums up boldly: all these qualities together are 'knowledge'; anything that pulls the other way is ignorance, however clever it looks.",
+  te: "జాబితా చివర — మనం నిజంగా ఎవరమో తెలుసుకోవడం అనే అసలు లక్ష్యంపై దృష్టి పెట్టడం. శ్రీకృష్ణుడు ధైర్యంగా ముగిస్తాడు: ఈ గుణాలన్నీ కలిపి 'జ్ఞానం'; దీనికి వ్యతిరేకంగా లాగేది ఎంత తెలివిగా కనిపించినా అజ్ఞానమే.",
+  hi: "सूची का अंत असली लक्ष्य पर नज़र रखने से होता है — यह जानना कि हम सच में कौन हैं। श्रीकृष्ण साहस से निष्कर्ष देते हैं: ये सब गुण मिलकर 'ज्ञान' हैं; जो इनके उलट खींचे, वह कितना भी चतुर दिखे, अज्ञान है।"
+},
+"gita_ch13_v12": {
+  en: "Now Kṛṣṇa speaks of the one thing most worth knowing: the beginningless Reality, Brahman. It is so beyond our ordinary categories that we cannot even neatly say 'it exists' or 'it does not' the way we say it of a chair. Knowing it frees us from the fear of death.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు తెలుసుకోవలసిన అతి ముఖ్యమైన దాని గురించి చెబుతున్నాడు: ఆది లేని పరమ సత్యం, బ్రహ్మం. అది మన సాధారణ ఆలోచనలకు ఎంత అతీతమంటే, ఒక కుర్చీ గురించి చెప్పినట్టు 'ఉంది' అనీ 'లేదు' అనీ కూడా చెప్పలేం. దానిని తెలుసుకుంటే మరణ భయం పోతుంది.",
+  hi: "अब श्रीकृष्ण उस एक चीज़ की बात करते हैं जो जानने में सबसे मूल्यवान है: अनादि परम सत्य, ब्रह्म। वह हमारी सामान्य सोच से इतना परे है कि जैसे कुर्सी के बारे में कहते हैं, वैसे 'है' या 'नहीं है' भी नहीं कह सकते। उसे जानकर मृत्यु का भय मिट जाता है।"
+},
+"gita_ch13_v13": {
+  en: "A beautiful image: every hand that works, every eye that sees, every ear that listens anywhere in the world is, in a sense, that one Reality working, seeing and hearing. It is not far off in the sky — it wraps around and runs through everything.",
+  te: "ఎంత అందమైన భావన: లోకంలో ఎక్కడ పనిచేసే చేయి అయినా, చూసే కన్ను అయినా, వినే చెవి అయినా — ఒక విధంగా ఆ ఒక్క సత్యమే పనిచేస్తోంది, చూస్తోంది, వింటోంది. అది ఆకాశంలో ఎక్కడో దూరంగా లేదు — అన్నిటినీ ఆవరించి, అన్నిటిలోనూ ఉంది.",
+  hi: "कितनी सुंदर छवि: दुनिया में कहीं भी काम करता हर हाथ, देखती हर आँख, सुनता हर कान — एक तरह से वही एक सत्य काम कर रहा है, देख रहा है, सुन रहा है। वह आकाश में कहीं दूर नहीं — सबको घेरे हुए, सबमें समाया है।"
+},
+"gita_ch13_v14": {
+  en: "This Reality is what makes our senses work — like electricity behind every appliance — yet it is not itself any one appliance. It holds everything up without getting stuck to anything. The more we sense this, the less we get stuck too.",
+  te: "మన ఇంద్రియాలు పనిచేయడానికి కారణం ఈ సత్యమే — ప్రతి యంత్రం వెనుక ఉన్న విద్యుత్తులాగా — కానీ అది ఏ ఒక్క యంత్రమూ కాదు. అది దేనికీ అంటుకోకుండానే అన్నిటినీ నిలబెడుతుంది. దీనిని మనం ఎంత అనుభవిస్తే, మనం కూడా అంత తక్కువగా అంటుకుంటాం.",
+  hi: "यही सत्य हमारी इंद्रियों को चलाता है — जैसे हर उपकरण के पीछे बिजली — फिर भी वह स्वयं कोई एक उपकरण नहीं। वह किसी से चिपके बिना सबको सँभाले रहता है। जितना हम इसे महसूस करते हैं, उतना ही हम भी कम चिपकते हैं।"
+},
+"gita_ch13_v15": {
+  en: "God is both outside us and inside us, in what moves and what stays still. So subtle that the mind cannot grab it, so far that we feel lost, and yet nearer than our own breath. That is why seeking God is really a turning inward.",
+  te: "దేవుడు మన బయటా ఉన్నాడు, లోపలా ఉన్నాడు; కదిలేవాటిలోనూ, కదలనివాటిలోనూ ఉన్నాడు. మనసుకు అందనంత సూక్ష్మం, దూరంగా ఉన్నట్టు అనిపిస్తాడు — అయినా మన శ్వాస కంటే దగ్గరగా ఉన్నాడు. అందుకే దేవుణ్ణి వెతకడం అంటే నిజానికి లోపలికి తిరగడమే.",
+  hi: "भगवान हमारे बाहर भी हैं और भीतर भी, चलने वाले में भी और स्थिर में भी। इतने सूक्ष्म कि मन पकड़ न पाए, इतने दूर कि हम खोए-से लगें — फिर भी अपनी साँस से भी निकट। इसीलिए भगवान को खोजना असल में भीतर की ओर मुड़ना है।"
+},
+"gita_ch13_v16": {
+  en: "Think of the one sky reflected in a hundred pots of water — it looks like a hundred skies, but it is one. In the same way, the one Reality appears divided into many beings. It is what brings everything into being, keeps it going, and takes it back.",
+  te: "వంద కుండలలో నీటిలో ఒకే ఆకాశం ప్రతిఫలిస్తే వంద ఆకాశాలలా కనిపిస్తుంది, కానీ ఉన్నది ఒక్కటే. అలాగే ఆ ఒక్క సత్యం ఎన్నో ప్రాణులుగా విడిపోయినట్టు కనిపిస్తుంది. అన్నిటినీ పుట్టించేదీ, నడిపించేదీ, మళ్ళీ తనలో కలుపుకునేదీ అదే.",
+  hi: "सोचिए, सौ घड़ों के पानी में एक ही आकाश झलके तो सौ आकाश लगते हैं, पर है एक ही। वैसे ही एक सत्य अनेक प्राणियों में बँटा-सा दिखता है। वही सबको जन्म देता है, चलाता है और फिर अपने में समेट लेता है।"
+},
+"gita_ch13_v17": {
+  en: "Even the sun and stars shine only because of this deeper Light. It lives in every heart — not just the hearts of saints, but yours and mine. When things feel dark, this verse reminds us there is a light within that darkness cannot touch.",
+  te: "సూర్యచంద్ర నక్షత్రాలు కూడా ఈ లోపలి వెలుగు వల్లే ప్రకాశిస్తాయి. అది ప్రతి హృదయంలోనూ ఉంది — మహాత్ముల హృదయాలలోనే కాదు, మీలో నాలో కూడా. అంతా చీకటిగా అనిపించినప్పుడు, చీకటి తాకలేని వెలుగు మనలోనే ఉందని ఈ శ్లోకం గుర్తు చేస్తుంది.",
+  hi: "सूरज और तारे भी इसी गहरे प्रकाश से चमकते हैं। वह हर हृदय में रहता है — केवल संतों में नहीं, आपमें और मुझमें भी। जब सब अंधेरा लगे, यह श्लोक याद दिलाता है कि हमारे भीतर एक ऐसा प्रकाश है जिसे अंधेरा छू नहीं सकता।"
+},
+"gita_ch13_v18": {
+  en: "Kṛṣṇa pauses to sum up and adds a warm promise: His devotee who understands this does not stay a mere student of ideas — they grow into His own nature. Knowledge joined with love transforms us.",
+  te: "శ్రీకృష్ణుడు ఆగి సారాంశం చెప్పి, ఒక ఆప్యాయమైన వాగ్దానం చేస్తాడు: దీనిని అర్థం చేసుకున్న తన భక్తుడు కేవలం ఆలోచనలు చదివేవాడిగా ఉండిపోడు — తన స్వభావాన్నే పొందుతాడు. ప్రేమతో కలిసిన జ్ఞానం మనల్ని మార్చేస్తుంది.",
+  hi: "श्रीकृष्ण रुककर सार बताते हैं और एक स्नेहभरा वचन देते हैं: जो भक्त इसे समझ लेता है, वह केवल विचारों का विद्यार्थी नहीं रहता — वह उनके ही स्वभाव को पा लेता है। प्रेम से जुड़ा ज्ञान हमें बदल देता है।"
+},
+"gita_ch13_v19": {
+  en: "Two things have always been there: nature (everything that changes) and spirit (the aware one). All our moods, tendencies and changes come from the nature side. Knowing this helps us not take every passing mood as 'the real me'.",
+  te: "రెండు ఎప్పటినుండో ఉన్నాయి: ప్రకృతి (మారేదంతా), పురుషుడు (చైతన్యం). మన మూడ్‌లు, స్వభావాలు, మార్పులు అన్నీ ప్రకృతి వైపు నుండే వస్తాయి. ఇది తెలిస్తే వచ్చి పోయే ప్రతి భావాన్నీ 'అసలు నేను' అనుకోము.",
+  hi: "दो चीज़ें सदा से हैं: प्रकृति (जो कुछ बदलता है) और पुरुष (जो जानता है)। हमारे सब मूड, स्वभाव और बदलाव प्रकृति की ओर से आते हैं। यह समझ हमें हर आते-जाते भाव को 'असली मैं' मानने से बचाती है।"
+},
+"gita_ch13_v20": {
+  en: "Nature does the doing — the body moves, the senses work. The spirit is the one who feels it as pleasure or pain. It is like a movie: the projector runs the film, but someone has to be there watching for it to be happy or sad.",
+  te: "పనులు చేసేది ప్రకృతి — శరీరం కదులుతుంది, ఇంద్రియాలు పనిచేస్తాయి. వాటిని సుఖంగానో దుఃఖంగానో అనుభవించేది పురుషుడు. సినిమా లాంటిది: ప్రొజెక్టర్ సినిమాను నడిపిస్తుంది, కానీ అది సంతోషంగానో బాధగానో అనిపించాలంటే చూసేవారు ఉండాలి.",
+  hi: "करने का काम प्रकृति करती है — शरीर चलता है, इंद्रियाँ काम करती हैं। उसे सुख या दुःख के रूप में अनुभव करने वाला पुरुष है। जैसे फ़िल्म: प्रोजेक्टर फ़िल्म चलाता है, पर उसे सुखद या दुखद महसूस करने के लिए किसी देखने वाले का होना ज़रूरी है।"
+},
+"gita_ch13_v21": {
+  en: "The soul sits inside nature and gets caught up in its moods and qualities. That attachment is what keeps us coming back, birth after birth, in better or worse situations. Loosen the attachment, and the cycle loosens too.",
+  te: "ఆత్మ ప్రకృతిలో ఉండి దాని గుణాలలో, భావాలలో చిక్కుకుపోతుంది. ఆ ఆసక్తే మనల్ని మళ్ళీ మళ్ళీ మంచి, చెడ్డ పరిస్థితుల్లో జన్మలు తీసుకునేలా చేస్తుంది. ఆసక్తి సడలితే ఆ చక్రం కూడా సడలుతుంది.",
+  hi: "आत्मा प्रकृति के भीतर रहकर उसके गुणों और भावों में उलझ जाती है। यही आसक्ति हमें जन्म-जन्म अच्छी-बुरी परिस्थितियों में वापस लाती है। आसक्ति ढीली हो, तो चक्र भी ढीला हो जाता है।"
+},
+"gita_ch13_v22": {
+  en: "Inside this very body lives the Supreme — quietly watching, allowing, supporting, experiencing. Many names, one presence. We are never truly alone; there is a loving Witness within us at every moment.",
+  te: "ఇదే శరీరంలో పరమాత్మ నివసిస్తున్నాడు — నిశ్శబ్దంగా చూస్తూ, అనుమతిస్తూ, భరిస్తూ, అనుభవిస్తూ. పేర్లు ఎన్నో, ఉనికి ఒక్కటే. మనం ఎప్పుడూ నిజంగా ఒంటరి కాదు; ప్రతి క్షణం మనలో ప్రేమగల సాక్షి ఉన్నాడు.",
+  hi: "इसी शरीर में परमात्मा रहते हैं — चुपचाप देखते, अनुमति देते, सँभालते, अनुभव करते। नाम अनेक, उपस्थिति एक। हम कभी सच में अकेले नहीं; हर पल हमारे भीतर एक प्रेममय साक्षी है।"
+},
+"gita_ch13_v23": {
+  en: "When someone truly understands the difference between the changing body-mind and the unchanging spirit, they are free — whatever their outer life looks like. Freedom is not about where you live or what job you do; it is about what you know yourself to be.",
+  te: "మారే శరీరం-మనసుకూ, మారని ఆత్మకూ ఉన్న తేడాను నిజంగా అర్థం చేసుకున్నవారు — బయటి జీవితం ఎలా ఉన్నా — స్వేచ్ఛ పొందుతారు. స్వేచ్ఛ మనం ఎక్కడ ఉంటాం, ఏ పని చేస్తాం అన్నదానిలో లేదు; మనల్ని మనం ఏమని తెలుసుకున్నాం అన్నదానిలో ఉంది.",
+  hi: "जो सच में बदलने वाले शरीर-मन और न बदलने वाली आत्मा का अंतर समझ लेता है, वह मुक्त है — बाहरी जीवन कैसा भी हो। मुक्ति इसमें नहीं कि आप कहाँ रहते हैं या क्या काम करते हैं; इसमें है कि आप स्वयं को क्या जानते हैं।"
+},
+"gita_ch13_v24": {
+  en: "Kṛṣṇa is generous: there are different paths for different people. Some go inward through meditation, some through deep study and reflection, some through selfless work. Pick the door that fits you — they all open into the same house.",
+  te: "శ్రీకృష్ణుడు ఉదారంగా చెబుతున్నాడు: వేర్వేరు మనుషులకు వేర్వేరు దారులు. కొందరు ధ్యానంతో లోపలికి వెళతారు, కొందరు లోతైన అధ్యయనం, ఆలోచనతో, కొందరు నిస్వార్థ సేవతో. మీకు సరిపోయే తలుపు ఎంచుకోండి — అన్నీ ఒకే ఇంట్లోకే తెరుచుకుంటాయి.",
+  hi: "श्रीकृष्ण उदार हैं: अलग-अलग लोगों के लिए अलग-अलग रास्ते। कुछ ध्यान से भीतर जाते हैं, कुछ गहरे अध्ययन और चिंतन से, कुछ निःस्वार्थ कर्म से। अपने अनुकूल दरवाज़ा चुनिए — सब एक ही घर में खुलते हैं।"
+},
+"gita_ch13_v25": {
+  en: "And what about ordinary people who have not studied or meditated much? Kṛṣṇa says: if you simply hear the truth from those who know and follow it with faith, that is enough to carry you across. Sincere faith is a path too.",
+  te: "మరి ఎక్కువ చదవని, ధ్యానం చేయని సామాన్యుల సంగతేమిటి? శ్రీకృష్ణుడు అంటాడు: తెలిసినవారి నుండి సత్యాన్ని విని శ్రద్ధతో అనుసరిస్తే, అది కూడా దాటించడానికి సరిపోతుంది. నిష్కపటమైన నమ్మకం కూడా ఒక మార్గమే.",
+  hi: "और उन साधारण लोगों का क्या जिन्होंने ज़्यादा पढ़ाई या ध्यान नहीं किया? श्रीकृष्ण कहते हैं: जानकारों से सत्य सुनकर श्रद्धा से उस पर चलो, तो वह भी पार ले जाने के लिए काफ़ी है। सच्ची श्रद्धा भी एक मार्ग है।"
+},
+"gita_ch13_v26": {
+  en: "Every living thing — a person, an ant, a tree — is a meeting of matter and spirit. Nothing is 'just stuff'. Seeing this, we start treating all life with more respect.",
+  te: "ప్రతి ప్రాణీ — మనిషి, చీమ, చెట్టు — పదార్థం, చైతన్యం కలిసిన రూపమే. ఏదీ 'కేవలం వస్తువు' కాదు. ఇది గ్రహిస్తే అన్ని ప్రాణులనూ మరింత గౌరవంతో చూడడం మొదలుపెడతాం.",
+  hi: "हर जीव — मनुष्य, चींटी, पेड़ — पदार्थ और चेतना का मिलन है। कुछ भी 'सिर्फ़ वस्तु' नहीं। यह देखकर हम हर जीवन का अधिक आदर करने लगते हैं।"
+},
+"gita_ch13_v27": {
+  en: "Bodies are born and die, but the same God lives equally in all of them. Kṛṣṇa says only the one who sees this really 'sees' — everyone else is just looking. True vision looks past the outer form to the One inside.",
+  te: "శరీరాలు పుడతాయి, చనిపోతాయి — కానీ అందరిలోనూ ఒకే దేవుడు సమానంగా ఉన్నాడు. దీనిని చూసేవాడే నిజంగా 'చూస్తున్నాడు', మిగతావారు కేవలం కళ్ళు తెరిచి ఉన్నారంతే అంటాడు శ్రీకృష్ణుడు. నిజమైన దృష్టి బయటి రూపం దాటి లోపలి ఒక్కడిని చూస్తుంది.",
+  hi: "शरीर जन्म लेते और मरते हैं, पर सबमें एक ही भगवान समान रूप से रहते हैं। श्रीकृष्ण कहते हैं — जो यह देखता है वही सच में 'देखता' है, बाकी बस आँखें खोले हैं। सच्ची दृष्टि बाहरी रूप के पार भीतर के एक को देखती है।"
+},
+"gita_ch13_v28": {
+  en: "When you see the same God in everyone, hurting another becomes hurting yourself — so you stop. And when you stop harming others, you stop harming your own soul too. That is how this vision lifts us to the highest goal.",
+  te: "అందరిలోనూ ఒకే దేవుణ్ణి చూసినప్పుడు, ఇంకొకరిని బాధించడం అంటే మనల్ని మనం బాధించుకోవడమే — కాబట్టి ఆపేస్తాం. ఇతరులకు హాని చేయడం ఆపితే మన ఆత్మకు హాని చేసుకోవడమూ ఆగిపోతుంది. ఈ దృష్టే మనల్ని అత్యున్నత గమ్యానికి చేరుస్తుంది.",
+  hi: "जब हर किसी में एक ही भगवान दिखें, तो दूसरे को चोट पहुँचाना खुद को चोट पहुँचाना बन जाता है — इसलिए हम रुक जाते हैं। और दूसरों का अहित छोड़ने से हम अपनी आत्मा का अहित भी छोड़ देते हैं। यही दृष्टि हमें परम लक्ष्य तक उठाती है।"
+},
+"gita_ch13_v29": {
+  en: "Our bodies and minds do things by their own nature — walking, thinking, reacting. The wise see that the deepest Self is not the one pulling these strings. This takes a huge weight off: less ego when things go well, less guilt-spiral when they do not.",
+  te: "మన శరీరం, మనసు తమ స్వభావం వల్లే పనులు చేస్తాయి — నడవడం, ఆలోచించడం, స్పందించడం. లోతైన ఆత్మ ఈ తీగలు లాగేది కాదని జ్ఞాని చూస్తాడు. దీనివల్ల పెద్ద భారం దిగిపోతుంది: విజయంలో అహంకారం తగ్గుతుంది, పొరపాట్లలో అపరాధభావంలో కూరుకుపోవడం తగ్గుతుంది.",
+  hi: "हमारा शरीर और मन अपने स्वभाव से काम करते हैं — चलना, सोचना, प्रतिक्रिया करना। ज्ञानी देखता है कि गहरी आत्मा ये डोरियाँ खींचने वाली नहीं है। इससे बड़ा बोझ उतरता है: सफलता में अहंकार कम, गलती में अपराध-बोध के भँवर में फँसना कम।"
+},
+"gita_ch13_v30": {
+  en: "Like waves rising from one ocean, all the different beings come from and rest in the One. When we really see the many as one family sprung from one source, we touch the Infinite itself.",
+  te: "ఒకే సముద్రం నుండి అలలు లేచినట్టు, వేర్వేరు ప్రాణులన్నీ ఆ ఒక్కదాని నుండే వచ్చి అందులోనే ఉన్నాయి. అనేకులను ఒకే మూలం నుండి పుట్టిన ఒకే కుటుంబంగా నిజంగా చూసినప్పుడు, మనం అనంతాన్నే తాకుతాం.",
+  hi: "जैसे एक सागर से लहरें उठती हैं, वैसे ही सब अलग-अलग प्राणी एक से निकलकर उसी में टिके हैं। जब हम अनेक को एक स्रोत से जन्मे एक परिवार के रूप में सच में देखते हैं, तब हम अनंत को छू लेते हैं।"
+},
+"gita_ch13_v31": {
+  en: "The Self that lives in us was never born and has no qualities that can get dirty. So even while living in a body, it is not really the doer and is not stained by what happens. Our deepest core is always clean.",
+  te: "మనలో ఉన్న ఆత్మ ఎప్పుడూ పుట్టలేదు, మలినమయ్యే గుణాలు దానికి లేవు. కాబట్టి శరీరంలో ఉన్నా అది నిజంగా కర్త కాదు, జరిగేవాటితో మలినం కాదు. మనలోని అత్యంత లోతైన కేంద్రం ఎప్పుడూ నిర్మలమే.",
+  hi: "हमारे भीतर रहने वाला आत्मा कभी जन्मा नहीं और उसमें कोई ऐसा गुण नहीं जो मैला हो सके। इसलिए शरीर में रहते हुए भी वह वास्तव में कर्ता नहीं, और जो होता है उससे दागदार नहीं होता। हमारा सबसे गहरा केंद्र सदा निर्मल है।"
+},
+"gita_ch13_v32": {
+  en: "Think of space: it is inside a clean room and a dusty one, yet space itself never gets dusty. The Self is like that — present in every part of the body and every experience, yet never soiled. No mistake can stain who we truly are.",
+  te: "ఆకాశాన్ని ఆలోచించండి: అది శుభ్రమైన గదిలోనూ ఉంది, దుమ్ము గదిలోనూ ఉంది — కానీ ఆకాశానికి ఎప్పుడూ దుమ్ము అంటదు. ఆత్మ కూడా అంతే — శరీరంలోని ప్రతి భాగంలో, ప్రతి అనుభవంలో ఉన్నా ఎప్పుడూ మలినం కాదు. ఏ పొరపాటూ మనం నిజంగా ఎవరమో దానిని మలినం చేయలేదు.",
+  hi: "आकाश को सोचिए: वह साफ़ कमरे में भी है और धूल भरे में भी, पर आकाश पर कभी धूल नहीं जमती। आत्मा भी ऐसा ही है — शरीर के हर भाग और हर अनुभव में होते हुए भी कभी मैला नहीं होता। कोई गलती हमारे असली स्वरूप पर दाग नहीं लगा सकती।"
+},
+"gita_ch13_v33": {
+  en: "One sun lights up the whole world, and one Self lights up the whole body and mind. Every thought you are aware of, every feeling you notice, is lit by that inner sun. You are the light, not the things it shines on.",
+  te: "ఒక్క సూర్యుడు లోకమంతటికీ వెలుగునిస్తాడు; ఒక్క ఆత్మ శరీరమంతటికీ, మనసంతటికీ వెలుగునిస్తుంది. మీకు తెలిసే ప్రతి ఆలోచన, మీరు గమనించే ప్రతి భావం ఆ లోపలి సూర్యుడి వెలుగులోనే కనిపిస్తాయి. మీరు ఆ వెలుగు — అది ప్రకాశింపజేసే వస్తువులు కాదు.",
+  hi: "एक सूरज पूरे संसार को रोशन करता है, और एक आत्मा पूरे शरीर और मन को। आप जिस हर विचार को जानते हैं, जिस हर भाव को देखते हैं, वह उसी भीतर के सूरज से प्रकाशित है। आप वह प्रकाश हैं, न कि वे चीज़ें जिन पर वह पड़ता है।"
+},
+"gita_ch13_v34": {
+  en: "The chapter ends with the key: learn to see, with the eye of wisdom, the difference between the body-mind and the true Self. That simple but deep seeing is what sets us free and brings us home to the Supreme.",
+  te: "అధ్యాయం ముఖ్యమైన తాళంచెవితో ముగుస్తుంది: శరీరం-మనసుకూ, నిజమైన ఆత్మకూ ఉన్న తేడాను జ్ఞాన నేత్రంతో చూడడం నేర్చుకోండి. సులభంగా అనిపించే ఈ లోతైన దృష్టే మనల్ని విముక్తి చేసి పరమాత్మ దగ్గరకు చేరుస్తుంది.",
+  hi: "अध्याय एक कुंजी के साथ समाप्त होता है: ज्ञान की आँख से शरीर-मन और सच्ची आत्मा का अंतर देखना सीखो। यही सरल पर गहरी दृष्टि हमें मुक्त करती है और परमात्मा के घर पहुँचाती है।"
+},
+
+// ── Chapter 14 · Guṇatraya Vibhāga Yoga ──
+"gita_ch14_v1": {
+  en: "Kṛṣṇa opens with excitement: 'I will tell you the best knowledge of all.' This chapter explains the three forces that shape every mood and habit we have. The sages who understood this found complete freedom.",
+  te: "శ్రీకృష్ణుడు ఉత్సాహంగా మొదలుపెడతాడు: 'జ్ఞానాలన్నిటిలో ఉత్తమమైనదాన్ని చెబుతాను.' మన ప్రతి మనోభావాన్నీ, అలవాటునీ తీర్చిదిద్దే మూడు శక్తుల గురించి ఈ అధ్యాయం వివరిస్తుంది. దీనిని అర్థం చేసుకున్న మునులు పూర్తి స్వేచ్ఛను పొందారు.",
+  hi: "श्रीकृष्ण उत्साह से शुरू करते हैं: 'मैं सब ज्ञानों में श्रेष्ठ ज्ञान बताऊँगा।' यह अध्याय उन तीन शक्तियों को समझाता है जो हमारे हर मूड और आदत को गढ़ती हैं। जिन मुनियों ने इसे समझा, वे पूर्ण रूप से मुक्त हो गए।"
+},
+"gita_ch14_v2": {
+  en: "Those who live by this knowledge become like God in nature — calm and unshaken. Whether worlds are being created or coming to an end, nothing can throw them off. Imagine a peace that deep.",
+  te: "ఈ జ్ఞానంతో జీవించేవారు స్వభావంలో దేవునిలా అవుతారు — ప్రశాంతంగా, చలించకుండా. లోకాలు పుడుతున్నా, అంతమవుతున్నా వారిని ఏదీ కదిలించలేదు. అంత లోతైన శాంతిని ఊహించుకోండి.",
+  hi: "जो इस ज्ञान से जीते हैं, वे स्वभाव में भगवान जैसे हो जाते हैं — शांत और अडिग। संसार बन रहे हों या मिट रहे हों, उन्हें कुछ नहीं डिगा सकता। इतनी गहरी शांति की कल्पना कीजिए।"
+},
+"gita_ch14_v3": {
+  en: "Kṛṣṇa describes creation like a family: nature is the mother's womb, and He places the seed of life in it. Every being comes from this union. In a real sense, God is everyone's parent.",
+  te: "శ్రీకృష్ణుడు సృష్టిని ఒక కుటుంబంలా వర్ణిస్తాడు: ప్రకృతి తల్లి గర్భం, అందులో ఆయన జీవ బీజాన్ని ఉంచుతాడు. ప్రతి ప్రాణీ ఈ కలయిక నుండే పుడుతుంది. నిజంగా దేవుడు అందరికీ తల్లిదండ్రి.",
+  hi: "श्रीकृष्ण सृष्टि को एक परिवार की तरह बताते हैं: प्रकृति माता का गर्भ है, और वे उसमें जीवन का बीज रखते हैं। हर प्राणी इसी मिलन से जन्म लेता है। सच में, भगवान सबके माता-पिता हैं।"
+},
+"gita_ch14_v4": {
+  en: "Every creature — human, bird, fish or tiny insect — has nature as its mother and God as its father. That makes all living things brothers and sisters. It is a simple, powerful reason to be kind to all life.",
+  te: "ప్రతి జీవికీ — మనిషి, పక్షి, చేప, చిన్న పురుగు — ప్రకృతి తల్లి, దేవుడు తండ్రి. అంటే ప్రాణులన్నీ అన్నదమ్ములూ అక్కచెల్లెళ్ళే. అన్ని ప్రాణుల పట్ల దయతో ఉండడానికి ఇది సరళమైన, బలమైన కారణం.",
+  hi: "हर जीव — मनुष्य, पक्षी, मछली या छोटा कीड़ा — प्रकृति उसकी माँ है और भगवान पिता। यानी सब प्राणी भाई-बहन हैं। सब जीवों पर दया करने का यह सरल और गहरा कारण है।"
+},
+"gita_ch14_v5": {
+  en: "Now the main teaching: three forces run through all of nature — sattva (clarity and goodness), rajas (restless drive), and tamas (dullness and inertia). Like three ropes, they tie the free soul to the body and its moods. Knowing them is the first step to getting free.",
+  te: "ఇప్పుడు ముఖ్యమైన బోధ: ప్రకృతి అంతటా మూడు శక్తులు పనిచేస్తాయి — సత్త్వం (స్పష్టత, మంచితనం), రజస్సు (అశాంతి నిండిన ఉత్సాహం), తమస్సు (మందకొడితనం, బద్ధకం). మూడు తాళ్ళలాగా ఇవి స్వేచ్ఛగా ఉన్న ఆత్మను శరీరానికీ, భావాలకూ కట్టేస్తాయి. వీటిని తెలుసుకోవడమే విముక్తికి మొదటి అడుగు.",
+  hi: "अब मुख्य शिक्षा: पूरी प्रकृति में तीन शक्तियाँ चलती हैं — सत्त्व (स्पष्टता और अच्छाई), रज (बेचैन दौड़-धूप), और तम (सुस्ती और जड़ता)। तीन रस्सियों की तरह ये मुक्त आत्मा को शरीर और भावों से बाँधती हैं। इन्हें पहचानना मुक्ति की पहली सीढ़ी है।"
+},
+"gita_ch14_v6": {
+  en: "Sattva is the best of the three — it brings clarity, calm and health. But here is the surprise: even goodness can become a chain if we cling to feeling good or being 'the one who knows'. A golden chain is still a chain.",
+  te: "మూడింటిలో సత్త్వం ఉత్తమమైనది — స్పష్టత, ప్రశాంతత, ఆరోగ్యం తెస్తుంది. కానీ ఆశ్చర్యం ఏమిటంటే: మంచి అనుభూతినీ, 'నాకు అన్నీ తెలుసు' అనే భావాన్నీ గట్టిగా పట్టుకుంటే మంచితనం కూడా సంకెల అవుతుంది. బంగారు సంకెల అయినా సంకెలే.",
+  hi: "तीनों में सत्त्व सबसे अच्छा है — यह स्पष्टता, शांति और स्वास्थ्य लाता है। पर आश्चर्य यह है: अगर हम अच्छा महसूस करने या 'मैं जानता हूँ' के भाव से चिपक जाएँ, तो अच्छाई भी ज़ंजीर बन जाती है। सोने की ज़ंजीर भी ज़ंजीर ही है।"
+},
+"gita_ch14_v7": {
+  en: "Rajas is the restless, wanting energy — always craving more, always busy. It keeps us running on a treadmill of action and desire. Think of scrolling for 'one more' video, or never being able to sit still.",
+  te: "రజస్సు అంటే అశాంతి నిండిన, ఎప్పుడూ ఏదో కోరే శక్తి — ఇంకా ఇంకా కావాలనిపిస్తుంది, ఎప్పుడూ హడావుడి. ఇది మనల్ని పనులు, కోరికల చక్రంలో పరుగెత్తిస్తూనే ఉంటుంది. 'ఇంకొక్క వీడియో' అని స్క్రోల్ చేస్తూ ఉండడం, ఒక్క క్షణం కూడా స్థిరంగా కూర్చోలేకపోవడం గుర్తు తెచ్చుకోండి.",
+  hi: "रज बेचैन, चाहने वाली ऊर्जा है — हमेशा और चाहिए, हमेशा व्यस्त। यह हमें कर्म और इच्छा के चक्र में दौड़ाती रहती है। सोचिए, 'बस एक और' वीडियो के लिए स्क्रॉल करते रहना, या एक पल भी चैन से न बैठ पाना।"
+},
+"gita_ch14_v8": {
+  en: "Tamas is the heavy, foggy energy — born of not knowing. It shows up as laziness, carelessness, oversleeping and 'I'll do it later'. We all know this feeling; recognising it is the first step out of it.",
+  te: "తమస్సు అంటే బరువైన, మబ్బుగా ఉండే శక్తి — అజ్ఞానం నుండి పుడుతుంది. ఇది సోమరితనం, అజాగ్రత్త, అతిగా నిద్ర, 'తర్వాత చేద్దాంలే' అనే భావంగా కనిపిస్తుంది. ఈ అనుభవం మనందరికీ తెలుసు; దానిని గుర్తించడమే దాని నుండి బయటపడే మొదటి అడుగు.",
+  hi: "तम भारी, धुँधली ऊर्जा है — न जानने से पैदा होती है। यह आलस, लापरवाही, ज़्यादा सोना और 'बाद में कर लूँगा' के रूप में दिखती है। यह एहसास हम सब जानते हैं; इसे पहचानना ही इससे निकलने का पहला कदम है।"
+},
+"gita_ch14_v9": {
+  en: "A quick summary: sattva hooks us with pleasant contentment, rajas hooks us with busyness, and tamas hooks us by fogging our judgement. Each has its own kind of hook.",
+  te: "చిన్న సారాంశం: సత్త్వం హాయిగా ఉండే తృప్తితో, రజస్సు హడావుడితో, తమస్సు మన విచక్షణను మసకబార్చి మనల్ని పట్టుకుంటాయి. ఒక్కొక్కదానికీ ఒక్కో రకం గాలం.",
+  hi: "संक्षेप में: सत्त्व हमें सुखद संतोष से पकड़ता है, रज व्यस्तता से, और तम हमारी समझ पर धुंध डालकर। हर एक का अपना काँटा है।"
+},
+"gita_ch14_v10": {
+  en: "These three are always competing inside us, like players on a field. Sometimes clarity wins, sometimes restlessness, sometimes dullness. That is why our moods change through the day — and why we can choose to feed the better one.",
+  te: "ఈ మూడూ మనలో ఎప్పుడూ ఆటగాళ్ళలా పోటీ పడుతుంటాయి. ఒకసారి స్పష్టత గెలుస్తుంది, ఒకసారి అశాంతి, ఒకసారి మందకొడితనం. అందుకే రోజులో మన మనోభావాలు మారుతుంటాయి — అందుకే మంచిదాన్ని పెంచుకునే ఎంపిక మన చేతుల్లో ఉంది.",
+  hi: "ये तीनों हमारे भीतर खिलाड़ियों की तरह हमेशा मुक़ाबला करते हैं। कभी स्पष्टता जीतती है, कभी बेचैनी, कभी सुस्ती। इसीलिए दिन भर हमारे मूड बदलते हैं — और इसीलिए हम अच्छे वाले को बढ़ाना चुन सकते हैं।"
+},
+"gita_ch14_v11": {
+  en: "How do you know sattva is strong? You feel clear-headed and awake; you see, hear and understand things well; the mind is bright and calm. Those are the moments to study, pray or make big decisions.",
+  te: "సత్త్వం బలంగా ఉందని ఎలా తెలుస్తుంది? తల స్పష్టంగా, మెలకువగా అనిపిస్తుంది; చూసేది, వినేది బాగా అర్థమవుతుంది; మనసు ప్రకాశవంతంగా, ప్రశాంతంగా ఉంటుంది. చదువుకోవడానికి, ప్రార్థనకు, పెద్ద నిర్ణయాలకు అవే సరైన సమయాలు.",
+  hi: "कैसे जानें कि सत्त्व प्रबल है? सिर साफ़ और जागा हुआ लगता है; जो देखते-सुनते हैं वह अच्छी तरह समझ आता है; मन उजला और शांत होता है। पढ़ने, प्रार्थना करने या बड़े फ़ैसले लेने के यही सही पल हैं।"
+},
+"gita_ch14_v12": {
+  en: "When rajas takes over, you notice greed, endless busyness, starting ten new projects, restlessness and a constant 'I want'. A little drive is good, but too much of it leaves us exhausted and never satisfied.",
+  te: "రజస్సు పైచేయి సాధించినప్పుడు లోభం, అంతులేని హడావుడి, పది కొత్త పనులు మొదలుపెట్టడం, అశాంతి, ఎప్పుడూ 'నాకు కావాలి' అనే భావం కనిపిస్తాయి. కొంత ఉత్సాహం మంచిదే, కానీ అతిగా ఉంటే అలసిపోతాం, ఎప్పటికీ తృప్తి ఉండదు.",
+  hi: "जब रज हावी होता है, तो लोभ, अंतहीन व्यस्तता, दस नए काम शुरू करना, बेचैनी और लगातार 'मुझे चाहिए' दिखता है। थोड़ा जोश अच्छा है, पर ज़्यादा हो तो हम थक जाते हैं और कभी संतुष्ट नहीं होते।"
+},
+"gita_ch14_v13": {
+  en: "When tamas takes over, the mind feels dark and heavy; we do not want to do anything, we get careless and confused. If you feel this way, small steps help — a walk, fresh air, a simple task done well.",
+  te: "తమస్సు పైచేయి సాధించినప్పుడు మనసు చీకటిగా, బరువుగా అనిపిస్తుంది; ఏమీ చేయాలనిపించదు, అజాగ్రత్తగా, గందరగోళంగా ఉంటాం. ఇలా అనిపిస్తే చిన్న చిన్న అడుగులు సహాయపడతాయి — కాసేపు నడక, తాజా గాలి, ఒక చిన్న పనిని బాగా పూర్తి చేయడం.",
+  hi: "जब तम हावी होता है, मन अँधेरा और भारी लगता है; कुछ करने का मन नहीं करता, हम लापरवाह और उलझे रहते हैं। ऐसा लगे तो छोटे कदम मदद करते हैं — थोड़ी सैर, ताज़ी हवा, एक छोटा काम अच्छे से पूरा करना।"
+},
+"gita_ch14_v14": {
+  en: "Kṛṣṇa says the state of mind we cultivate shapes even what comes after this life. One who leaves the body with a clear, good mind goes to pure, bright worlds. How we live each day prepares that last moment.",
+  te: "మనం పెంచుకునే మనఃస్థితే ఈ జీవితం తర్వాత ఏమి జరుగుతుందో కూడా నిర్ణయిస్తుందని శ్రీకృష్ణుడు చెబుతున్నాడు. స్పష్టమైన, మంచి మనసుతో శరీరం విడిచేవారు నిర్మలమైన, ప్రకాశవంతమైన లోకాలకు వెళతారు. మనం రోజూ ఎలా జీవిస్తామో అదే ఆ చివరి క్షణాన్ని సిద్ధం చేస్తుంది.",
+  hi: "श्रीकृष्ण कहते हैं कि जो मन की अवस्था हम बनाते हैं, वह इस जीवन के बाद क्या होगा उसे भी तय करती है। जो स्पष्ट, अच्छे मन से शरीर छोड़ता है, वह निर्मल, उज्ज्वल लोकों में जाता है। हम हर दिन कैसे जीते हैं, वही उस अंतिम पल की तैयारी है।"
+},
+"gita_ch14_v15": {
+  en: "If restlessness rules us at the end, we come back among busy, driven people; if dullness rules, we come back in a lower, foggier life. Our habits are not small things — they carry us forward.",
+  te: "చివరిలో అశాంతి మనల్ని పాలిస్తే, హడావుడిగా పరుగెత్తే మనుషుల మధ్య మళ్ళీ పుడతాం; మందకొడితనం పాలిస్తే, తక్కువ స్థాయి, మబ్బుగా ఉండే జన్మలో పుడతాం. మన అలవాట్లు చిన్న విషయాలు కావు — అవే మనల్ని ముందుకు తీసుకువెళతాయి.",
+  hi: "अगर अंत में बेचैनी हम पर राज करे, तो हम व्यस्त, दौड़ते लोगों के बीच लौटते हैं; अगर सुस्ती राज करे, तो निचले, धुँधले जीवन में। हमारी आदतें छोटी बात नहीं — वही हमें आगे ले जाती हैं।"
+},
+"gita_ch14_v16": {
+  en: "Good, clear actions bring pure results; restless, grabbing actions bring stress and pain; careless actions bring more confusion. You can see this even in a single day — it is cause and effect in our own lives.",
+  te: "మంచి, స్పష్టమైన పనులు నిర్మలమైన ఫలితాలు ఇస్తాయి; అశాంతితో, ఆత్రంగా చేసే పనులు ఒత్తిడినీ బాధనీ ఇస్తాయి; అజాగ్రత్త పనులు ఇంకా గందరగోళాన్ని పెంచుతాయి. ఒక్క రోజులోనే ఇది చూడవచ్చు — మన జీవితంలోనే కారణం-ఫలితం.",
+  hi: "अच्छे, स्पष्ट कर्म निर्मल फल देते हैं; बेचैनी और झपटने वाले कर्म तनाव और दुःख देते हैं; लापरवाह कर्म और उलझन लाते हैं। यह एक ही दिन में भी दिखता है — हमारे अपने जीवन में कारण और परिणाम।"
+},
+"gita_ch14_v17": {
+  en: "Clarity grows into understanding; restlessness grows into greed; dullness grows into confusion and ignorance. Whatever we feed today is what we harvest tomorrow.",
+  te: "స్పష్టత అవగాహనగా పెరుగుతుంది; అశాంతి లోభంగా పెరుగుతుంది; మందకొడితనం గందరగోళంగా, అజ్ఞానంగా పెరుగుతుంది. ఈరోజు దేనికి పోషణ ఇస్తామో, రేపు అదే పంట కోస్తాం.",
+  hi: "स्पष्टता समझ में बढ़ती है; बेचैनी लोभ में; और सुस्ती उलझन और अज्ञान में। आज हम जिसे पोषण देते हैं, कल वही फ़सल काटते हैं।"
+},
+"gita_ch14_v18": {
+  en: "Picture a staircase. Those living mostly in clarity and goodness climb upward; the restless and busy stay stuck in the middle; those sunk in dullness slide down. Every day we choose which way to step.",
+  te: "ఒక మెట్ల వరుసను ఊహించుకోండి. ఎక్కువగా స్పష్టత, మంచితనంలో జీవించేవారు పైకి ఎక్కుతారు; అశాంతితో హడావుడిగా ఉండేవారు మధ్యలోనే ఆగిపోతారు; మందకొడితనంలో మునిగినవారు కిందికి జారుతారు. ప్రతిరోజూ ఏ వైపు అడుగు వేయాలో మనమే ఎంచుకుంటాం.",
+  hi: "एक सीढ़ी की कल्पना कीजिए। जो ज़्यादातर स्पष्टता और अच्छाई में जीते हैं, वे ऊपर चढ़ते हैं; बेचैन और व्यस्त बीच में अटके रहते हैं; और सुस्ती में डूबे नीचे फिसलते हैं। हर दिन हम चुनते हैं कि कदम किधर रखें।"
+},
+"gita_ch14_v19": {
+  en: "Here is the real freedom: to see that it is these three forces doing everything — and that you are the witness, beyond all three. When you can watch your moods instead of being them, you come close to God's own nature.",
+  te: "అసలైన స్వేచ్ఛ ఇదే: అన్నీ ఈ మూడు శక్తులే చేస్తున్నాయనీ, మీరు ఈ మూడింటికీ అతీతమైన సాక్షి అనీ చూడడం. మీ భావాలుగా మారిపోకుండా వాటిని గమనించగలిగినప్పుడు, మీరు దేవుని స్వభావానికి దగ్గరవుతారు.",
+  hi: "असली मुक्ति यही है: यह देखना कि सब कुछ ये तीन शक्तियाँ कर रही हैं — और आप इन तीनों से परे साक्षी हैं। जब आप अपने मूड बन जाने के बजाय उन्हें देख पाते हैं, तब आप भगवान के स्वभाव के निकट आ जाते हैं।"
+},
+"gita_ch14_v20": {
+  en: "Rising above all three forces, a person is freed from the sorrow of birth, old age and death, and tastes something deathless. The goal is not just being 'good' — it is being free.",
+  te: "ఈ మూడు శక్తులనూ దాటినవాడు పుట్టుక, ముసలితనం, చావుల దుఃఖం నుండి విముక్తుడై, మరణం లేనిదాన్ని అనుభవిస్తాడు. లక్ష్యం కేవలం 'మంచివాళ్ళం' కావడం కాదు — స్వేచ్ఛ పొందడం.",
+  hi: "इन तीनों शक्तियों से ऊपर उठकर मनुष्य जन्म, बुढ़ापे और मृत्यु के दुःख से मुक्त होकर अमरता का स्वाद लेता है। लक्ष्य केवल 'अच्छा' बनना नहीं — मुक्त होना है।"
+},
+"gita_ch14_v21": {
+  en: "Arjuna asks a very practical question: what does such a free person actually look like? How do they behave, and how did they get there? He wants a real-life picture, not just theory.",
+  te: "అర్జునుడు చాలా ఆచరణాత్మకమైన ప్రశ్న అడుగుతున్నాడు: అలాంటి స్వేచ్ఛ పొందిన వ్యక్తి నిజంగా ఎలా ఉంటాడు? ఎలా ప్రవర్తిస్తాడు, అక్కడికి ఎలా చేరుకున్నాడు? అతనికి సిద్ధాంతం కాదు, నిజ జీవితపు చిత్రం కావాలి.",
+  hi: "अर्जुन बहुत व्यावहारिक प्रश्न पूछते हैं: ऐसा मुक्त व्यक्ति असल में कैसा दिखता है? वह कैसे व्यवहार करता है, और वहाँ तक कैसे पहुँचा? उन्हें केवल सिद्धांत नहीं, जीवन की असली तस्वीर चाहिए।"
+},
+"gita_ch14_v22": {
+  en: "Kṛṣṇa's first sign: such a person does not fight their moods. When clarity, busyness or dullness comes, they do not hate it; when it goes, they do not chase it back. They let the weather of the mind pass.",
+  te: "శ్రీకృష్ణుడు చెప్పే మొదటి లక్షణం: అలాంటివారు తమ మనోభావాలతో యుద్ధం చేయరు. స్పష్టత, హడావుడి, మందకొడితనం వచ్చినప్పుడు ద్వేషించరు; వెళ్ళిపోయినప్పుడు మళ్ళీ రావాలని వెంటపడరు. మనసులోని వాతావరణాన్ని అలా దాటిపోనిస్తారు.",
+  hi: "श्रीकृष्ण का पहला लक्षण: ऐसा व्यक्ति अपने मूड से लड़ता नहीं। जब स्पष्टता, व्यस्तता या सुस्ती आती है, वह उससे द्वेष नहीं करता; जब जाती है, उसे वापस नहीं बुलाता। वह मन के मौसम को गुज़र जाने देता है।"
+},
+"gita_ch14_v23": {
+  en: "They are like a calm person watching a busy street from a window — involved enough to see, but not swept away. They simply know, 'these are just the forces of nature doing their thing,' and stay steady inside.",
+  te: "కిటికీ దగ్గర కూర్చుని రద్దీగా ఉన్న వీధిని ప్రశాంతంగా చూసే వ్యక్తిలా వారు ఉంటారు — చూసేంత దగ్గరగా, కొట్టుకుపోనంత దూరంగా. 'ఇవి ప్రకృతి శక్తులు తమ పని తాము చేస్తున్నాయంతే' అని తెలుసుకుని లోపల స్థిరంగా ఉంటారు.",
+  hi: "वे उस शांत व्यक्ति जैसे हैं जो खिड़की से भीड़ भरी सड़क देख रहा हो — देखने भर को जुड़ा, बह जाने से दूर। वे बस जानते हैं, 'ये तो प्रकृति की शक्तियाँ अपना काम कर रही हैं,' और भीतर स्थिर रहते हैं।"
+},
+"gita_ch14_v24": {
+  en: "Good days and bad days, praise and criticism, a pile of gold or a pile of mud — none of it shakes them, because their happiness comes from within. This is not coldness; it is a deep, steady inner security.",
+  te: "మంచి రోజులు, చెడ్డ రోజులు, పొగడ్తలు, విమర్శలు, బంగారు కుప్ప గానీ మట్టి కుప్ప గానీ — ఏదీ వారిని కదిలించదు, ఎందుకంటే వారి ఆనందం లోపలి నుండి వస్తుంది. ఇది నిర్లిప్తత కాదు; లోతైన, స్థిరమైన అంతర్గత భద్రత.",
+  hi: "अच्छे दिन हों या बुरे, तारीफ़ हो या आलोचना, सोने का ढेर हो या मिट्टी का — कुछ भी उन्हें नहीं डिगाता, क्योंकि उनकी खुशी भीतर से आती है। यह रूखापन नहीं; यह गहरी, स्थिर आंतरिक सुरक्षा है।"
+},
+"gita_ch14_v25": {
+  en: "Respect or insult, friend or opponent — they treat all with the same fairness. They have stopped launching projects just to feed their ego. Kṛṣṇa says: this is what it looks like to rise above the three forces.",
+  te: "గౌరవం గానీ అవమానం గానీ, మిత్రుడు గానీ ప్రత్యర్థి గానీ — అందరినీ ఒకే న్యాయంతో చూస్తారు. కేవలం అహంకారాన్ని పెంచుకోవడానికి కొత్త పనులు మొదలుపెట్టడం మానేశారు. మూడు గుణాలను దాటడం అంటే ఇలా ఉంటుంది అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  hi: "सम्मान हो या अपमान, मित्र हो या विरोधी — वे सबसे एक-सी न्यायपूर्ण दृष्टि रखते हैं। उन्होंने केवल अहंकार पोसने के लिए नए काम शुरू करना छोड़ दिया है। श्रीकृष्ण कहते हैं: तीनों गुणों से ऊपर उठना ऐसा दिखता है।"
+},
+"gita_ch14_v26": {
+  en: "And here is the easiest way to get there: steady, loving devotion to God. Love lifts us above the pull of moods and habits in a way that willpower alone cannot. Through devotion, we become one with the Divine.",
+  te: "అక్కడికి చేరే సులభమైన మార్గం ఇదే: దేవునిపై చెదరని, ప్రేమపూర్వకమైన భక్తి. ఒట్టి సంకల్ప బలం చేయలేని విధంగా ప్రేమ మనల్ని భావాలు, అలవాట్ల లాగుడు నుండి పైకి లేపుతుంది. భక్తి ద్వారా మనం భగవంతునితో ఒకటవుతాం.",
+  hi: "और वहाँ पहुँचने का सबसे सरल रास्ता यह है: भगवान के प्रति अटल, प्रेमभरी भक्ति। प्रेम हमें मूड और आदतों के खिंचाव से ऐसे ऊपर उठाता है, जैसे अकेली इच्छाशक्ति नहीं कर सकती। भक्ति से हम परमात्मा से एक हो जाते हैं।"
+},
+"gita_ch14_v27": {
+  en: "Kṛṣṇa ends with a profound line: He Himself is the ground of the Infinite, of eternal dharma, and of the deepest joy. So loving Him is not a detour — it leads straight to everything the seeker is looking for.",
+  te: "శ్రీకృష్ణుడు ఒక లోతైన మాటతో ముగిస్తాడు: అనంతమైన బ్రహ్మానికి, శాశ్వత ధర్మానికి, అత్యంత లోతైన ఆనందానికి ఆధారం తానే. కాబట్టి ఆయనను ప్రేమించడం పక్కదారి కాదు — సాధకుడు వెతికేదానికంతటికీ అది నేరుగా తీసుకువెళుతుంది.",
+  hi: "श्रीकृष्ण एक गहरी बात से समाप्त करते हैं: अनंत ब्रह्म का, शाश्वत धर्म का, और सबसे गहरे आनंद का आधार वे स्वयं हैं। इसलिए उनसे प्रेम करना कोई घुमावदार रास्ता नहीं — यह सीधे वहाँ ले जाता है जिसे साधक खोज रहा है।"
 }
 
 });

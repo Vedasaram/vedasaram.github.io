@@ -2469,6 +2469,315 @@ window.MEANINGS = Object.assign(window.MEANINGS || {}, {
   en: "But those who follow this immortal teaching of dharma just as I have given it, with faith, holding Me as their highest goal — those devotees are exceedingly dear to Me.",
   te: "నేను చెప్పిన ఈ ధర్మమయమైన అమృతాన్ని శ్రద్ధతో, నన్నే పరమ గమ్యంగా భావించి, యథాతథంగా ఆచరించే భక్తులు — వారు నాకు అత్యంత ప్రియులు.",
   hi: "परंतु जो श्रद्धा के साथ, मुझे परम लक्ष्य मानकर, मेरे बताए इस धर्ममय अमृत का ठीक वैसे ही पालन करते हैं — वे भक्त मुझे अत्यंत प्रिय हैं।"
+},
+
+// ── Chapter 13 · Kṣetra Kṣetrajña Vibhāga Yoga ──
+"gita_ch13_v1": {
+  en: "Arjuna said: Keśava, I want to understand Prakṛti and Puruṣa, the field and the knower of the field, knowledge and what is to be known. The Lord said: Kaunteya, this body is called the 'field'; those who know the truth call the one who knows it the 'knower of the field'.",
+  te: "అర్జునుడు అన్నాడు: కేశవా, ప్రకృతి-పురుషులను, క్షేత్రాన్ని, క్షేత్రజ్ఞుడిని, జ్ఞానాన్ని, తెలుసుకోవలసినదాన్ని తెలుసుకోవాలని ఉంది. శ్రీ భగవానుడు అన్నాడు: కౌంతేయా, ఈ శరీరాన్ని 'క్షేత్రం' అంటారు; దీనిని ఎరిగినవాడిని తత్త్వం తెలిసినవారు 'క్షేత్రజ్ఞుడు' అంటారు.",
+  hi: "अर्जुन ने कहा: हे केशव, मैं प्रकृति और पुरुष, क्षेत्र और क्षेत्रज्ञ, ज्ञान और जानने योग्य को समझना चाहता हूँ। श्री भगवान ने कहा: हे कौंतेय, यह शरीर 'क्षेत्र' कहलाता है; इसे जानने वाले को तत्त्व के जानकार 'क्षेत्रज्ञ' कहते हैं।"
+},
+"gita_ch13_v2": {
+  en: "Bhārata, know Me as the knower of the field in every field. The knowledge of the field and its knower — that alone I consider true knowledge.",
+  te: "భారతా, అన్ని క్షేత్రాలలోనూ ఉన్న క్షేత్రజ్ఞుడిని నేనే అని తెలుసుకో. క్షేత్రాన్నీ క్షేత్రజ్ఞుడినీ గురించిన జ్ఞానమే నిజమైన జ్ఞానమని నా అభిప్రాయం.",
+  hi: "हे भारत, सब क्षेत्रों में क्षेत्रज्ञ मुझे ही जानो। क्षेत्र और क्षेत्रज्ञ का जो ज्ञान है, वही मेरे मत में सच्चा ज्ञान है।"
+},
+"gita_ch13_v3": {
+  en: "Hear from Me in brief what that field is, what it is like, how it changes and where it comes from; and who the knower is and what his power is.",
+  te: "ఆ క్షేత్రం ఏమిటి, అది ఎలాంటిది, దానిలో ఏ మార్పులు ఉంటాయి, అది దేనినుండి పుడుతుంది; క్షేత్రజ్ఞుడు ఎవరు, అతని మహిమ ఏమిటి — ఇవన్నీ సంక్షిప్తంగా నా నుండి విను.",
+  hi: "वह क्षेत्र क्या है, कैसा है, उसमें क्या विकार होते हैं, वह किससे उत्पन्न होता है; और क्षेत्रज्ञ कौन है, उसका प्रभाव क्या है — यह सब संक्षेप में मुझसे सुनो।"
+},
+"gita_ch13_v4": {
+  en: "This truth has been sung by the sages in many ways, separately in many Vedic hymns, and also in the well-reasoned, conclusive words of the Brahma Sūtras.",
+  te: "ఈ సత్యాన్ని ఋషులు ఎన్నో విధాలుగా, వేర్వేరు వేద మంత్రాలలో గానం చేశారు; హేతుబద్ధమైన, నిశ్చయమైన బ్రహ్మసూత్ర పదాలలో కూడా ఇది చెప్పబడింది.",
+  hi: "इस सत्य को ऋषियों ने अनेक प्रकार से, अलग-अलग वैदिक मंत्रों में गाया है, और युक्तियुक्त, निश्चित ब्रह्मसूत्र के पदों में भी यह कहा गया है।"
+},
+"gita_ch13_v5": {
+  en: "The great elements, the sense of 'I', the intellect, the unmanifest nature, the ten senses and the mind, and the five objects of the senses —",
+  te: "పంచ మహాభూతాలు, అహంకారం, బుద్ధి, అవ్యక్త ప్రకృతి, పది ఇంద్రియాలు, మనస్సు, ఇంద్రియాల ఐదు విషయాలు —",
+  hi: "पाँच महाभूत, अहंकार, बुद्धि, अव्यक्त प्रकृति, दस इंद्रियाँ और मन, तथा इंद्रियों के पाँच विषय —"
+},
+"gita_ch13_v6": {
+  en: "— desire and dislike, pleasure and pain, the body as a whole, awareness and steadiness — this, in brief, is the field along with its changes.",
+  te: "— కోరిక, ద్వేషం, సుఖం, దుఃఖం, శరీర సముదాయం, చైతన్యం, ధైర్యం — ఇదే మార్పులతో కూడిన క్షేత్రం, సంక్షిప్తంగా.",
+  hi: "— इच्छा, द्वेष, सुख, दुःख, शरीर का समूह, चेतना और धैर्य — यही संक्षेप में अपने विकारों सहित क्षेत्र है।"
+},
+"gita_ch13_v7": {
+  en: "Humility, freedom from show, non-violence, patience, honesty, serving the teacher, purity, steadiness and self-control —",
+  te: "గర్వం లేకపోవడం, డాంబికం లేకపోవడం, అహింస, సహనం, నిజాయితీ, గురుసేవ, శుచిత్వం, స్థిరత్వం, ఆత్మనిగ్రహం —",
+  hi: "अभिमान न होना, दिखावा न करना, अहिंसा, क्षमा, सरलता, गुरु की सेवा, पवित्रता, स्थिरता और आत्म-संयम —"
+},
+"gita_ch13_v8": {
+  en: "— lack of craving for sense objects, freedom from ego, and seeing clearly the pain and flaw in birth, death, old age and sickness —",
+  te: "— ఇంద్రియ విషయాలపై వైరాగ్యం, అహంకారం లేకపోవడం, పుట్టుక, చావు, ముసలితనం, రోగం — వీటిలోని దుఃఖాన్నీ దోషాన్నీ స్పష్టంగా గుర్తించడం —",
+  hi: "— इंद्रियों के विषयों से वैराग्य, अहंकार का अभाव, और जन्म, मृत्यु, बुढ़ापा और रोग में छिपे दुःख और दोष को बार-बार देखना —"
+},
+"gita_ch13_v9": {
+  en: "— not being attached, not clinging to children, spouse, home and such, and always keeping an even mind whether what comes is wanted or unwanted —",
+  te: "— ఆసక్తి లేకపోవడం, పిల్లలు, భార్య, ఇల్లు మొదలైనవాటిని గట్టిగా పట్టుకోకపోవడం, ఇష్టమైనది జరిగినా అయిష్టమైనది జరిగినా ఎప్పుడూ సమచిత్తంతో ఉండడం —",
+  hi: "— आसक्ति न होना, पुत्र, पत्नी, घर आदि से चिपके न रहना, और प्रिय या अप्रिय कुछ भी हो, सदा मन को सम रखना —"
+},
+"gita_ch13_v10": {
+  en: "— unwavering devotion to Me with an undivided heart, liking quiet places, and having no taste for crowds and noisy gatherings —",
+  te: "— వేరే దారి లేని ఏకాగ్ర యోగంతో నాపై చెదరని భక్తి, ఏకాంత ప్రదేశాన్ని ఇష్టపడడం, జనసమూహాలపై ఆసక్తి లేకపోవడం —",
+  hi: "— अनन्य योग से मुझमें अटल भक्ति, एकांत स्थान में रहना पसंद करना, और लोगों की भीड़ में रुचि न होना —"
+},
+"gita_ch13_v11": {
+  en: "— steady devotion to knowing the Self, and keeping in sight the goal of knowing the truth. This is called knowledge; whatever is opposed to it is ignorance.",
+  te: "— ఆత్మజ్ఞానంలో నిత్యం నిలిచి ఉండడం, తత్త్వజ్ఞానం యొక్క లక్ష్యాన్ని ఎప్పుడూ దృష్టిలో ఉంచుకోవడం. ఇదే జ్ఞానం అని చెప్పబడింది; దీనికి విరుద్ధమైనదంతా అజ్ఞానం.",
+  hi: "— आत्मज्ञान में सदा स्थित रहना, और तत्त्वज्ञान के लक्ष्य को सदा सामने रखना। इसे ज्ञान कहा गया है; जो इसके विपरीत है, वह अज्ञान है।"
+},
+"gita_ch13_v12": {
+  en: "Now I will tell you what is to be known, by knowing which one gains immortality: the beginningless Supreme Brahman, which is said to be neither 'being' nor 'non-being'.",
+  te: "ఇప్పుడు తెలుసుకోవలసినదేదో చెబుతాను — దానిని తెలుసుకుంటే మనిషి అమృతత్వాన్ని పొందుతాడు. అదే ఆది లేని పరబ్రహ్మం; దానిని 'ఉన్నది' అనీ చెప్పలేము, 'లేనిది' అనీ చెప్పలేము.",
+  hi: "अब मैं वह बताऊँगा जो जानने योग्य है, जिसे जानकर मनुष्य अमृत को पाता है: वह अनादि परम ब्रह्म है, जिसे न 'सत्' कहा जा सकता है, न 'असत्'।"
+},
+"gita_ch13_v13": {
+  en: "Its hands and feet are everywhere; its eyes, heads and faces are everywhere; its ears are everywhere in the world. It exists enveloping everything.",
+  te: "దానికి అంతటా చేతులు, కాళ్ళు; అంతటా కళ్ళు, తలలు, ముఖాలు; లోకంలో అంతటా చెవులు. అది అన్నిటినీ ఆవరించి ఉంది.",
+  hi: "उसके हाथ-पैर सब ओर हैं; आँखें, सिर और मुख सब ओर हैं; संसार में सब ओर उसके कान हैं। वह सबको घेरकर स्थित है।"
+},
+"gita_ch13_v14": {
+  en: "It shines through the workings of all the senses, yet has no senses of its own. It is unattached, yet supports all; free from the guṇas, yet it experiences the guṇas.",
+  te: "అన్ని ఇంద్రియాల పనుల ద్వారా అది ప్రకాశిస్తుంది, కానీ దానికి ఏ ఇంద్రియాలూ లేవు. అది దేనికీ అంటుకోదు, అయినా అన్నిటినీ భరిస్తుంది; గుణాలు లేనిది, అయినా గుణాలను అనుభవిస్తుంది.",
+  hi: "वह सब इंद्रियों के कामों में प्रकाशित होता है, फिर भी उसकी कोई इंद्रिय नहीं। वह असंग है, फिर भी सबका पालन करता है; गुणों से परे है, फिर भी गुणों का भोक्ता है।"
+},
+"gita_ch13_v15": {
+  en: "It is outside and inside all beings; it is both still and moving. Being so subtle, it cannot be grasped; it is far away, and yet very near.",
+  te: "అది అన్ని ప్రాణుల బయటా లోపలా ఉంది; కదలనిదీ అదే, కదిలేదీ అదే. అతి సూక్ష్మమైనది కాబట్టి దానిని తెలుసుకోవడం కష్టం; అది చాలా దూరంలో ఉంది, అయినా చాలా దగ్గరగా ఉంది.",
+  hi: "वह सब प्राणियों के बाहर और भीतर है; अचल भी वही है और चल भी। अत्यंत सूक्ष्म होने से वह जाना नहीं जाता; वह बहुत दूर है और बहुत पास भी।"
+},
+"gita_ch13_v16": {
+  en: "It is undivided, yet seems to be divided among beings. Know it as the one who sustains all beings, who takes them back in, and who brings them forth.",
+  te: "అది విభజన లేనిది, అయినా ప్రాణులలో విడివిడిగా ఉన్నట్టు కనిపిస్తుంది. అదే ప్రాణులను పోషించేది, వాటిని తనలో కలుపుకునేది, మళ్ళీ పుట్టించేది అని తెలుసుకో.",
+  hi: "वह अविभाजित है, फिर भी प्राणियों में बँटा हुआ-सा दिखता है। उसे सब प्राणियों का पालनकर्ता, संहारकर्ता और उत्पन्नकर्ता जानो।"
+},
+"gita_ch13_v17": {
+  en: "It is the light of all lights and is said to be beyond darkness. It is knowledge, what is to be known, and what is reached by knowledge; it dwells in the heart of everyone.",
+  te: "అది వెలుగులన్నిటికీ వెలుగు; చీకటికి అతీతమైనదని చెప్పబడింది. అదే జ్ఞానం, అదే తెలుసుకోవలసినది, జ్ఞానం ద్వారా చేరుకోవలసినదీ అదే; అది అందరి హృదయంలో నెలకొని ఉంది.",
+  hi: "वह सब ज्योतियों की ज्योति है और अंधकार से परे कहा गया है। वही ज्ञान है, वही जानने योग्य है, और ज्ञान से वही पाया जाता है; वह सबके हृदय में स्थित है।"
+},
+"gita_ch13_v18": {
+  en: "Thus the field, knowledge and what is to be known have been briefly described. My devotee who understands this becomes fit to reach My state.",
+  te: "ఈ విధంగా క్షేత్రం, జ్ఞానం, తెలుసుకోవలసినది — సంక్షిప్తంగా చెప్పాను. నా భక్తుడు దీనిని అర్థం చేసుకుని నా స్థితిని పొందడానికి అర్హుడవుతాడు.",
+  hi: "इस प्रकार क्षेत्र, ज्ञान और जानने योग्य संक्षेप में बताया गया। मेरा भक्त इसे जानकर मेरे भाव को प्राप्त होने योग्य बनता है।"
+},
+"gita_ch13_v19": {
+  en: "Know that Prakṛti and Puruṣa are both without beginning; and know that all changes and all the guṇas are born from Prakṛti.",
+  te: "ప్రకృతి, పురుషుడు — ఇద్దరూ ఆది లేనివారే అని తెలుసుకో; మార్పులన్నీ, గుణాలన్నీ ప్రకృతి నుండే పుడతాయని తెలుసుకో.",
+  hi: "जानो कि प्रकृति और पुरुष दोनों अनादि हैं; और सब विकार तथा गुण प्रकृति से ही उत्पन्न होते हैं।"
+},
+"gita_ch13_v20": {
+  en: "Prakṛti is said to be the cause of the body, the senses and of doing; Puruṣa is said to be the cause of the experience of pleasure and pain.",
+  te: "శరీరం, ఇంద్రియాలు, కర్తృత్వం — వీటికి కారణం ప్రకృతి అని చెబుతారు; సుఖదుఃఖాల అనుభవానికి కారణం పురుషుడు అని చెబుతారు.",
+  hi: "शरीर, इंद्रियों और कर्तापन का कारण प्रकृति कही जाती है; सुख-दुःख के अनुभव का कारण पुरुष कहा जाता है।"
+},
+"gita_ch13_v21": {
+  en: "Living within Prakṛti, the Puruṣa experiences the guṇas born of Prakṛti. Its attachment to these guṇas is the cause of its births in good and bad wombs.",
+  te: "ప్రకృతిలో ఉన్న పురుషుడు ప్రకృతి నుండి పుట్టిన గుణాలను అనుభవిస్తాడు. ఆ గుణాలపై ఉన్న ఆసక్తే మంచి, చెడ్డ జన్మలు పొందడానికి కారణం.",
+  hi: "प्रकृति में स्थित पुरुष प्रकृति से उत्पन्न गुणों को भोगता है। इन गुणों में आसक्ति ही अच्छी-बुरी योनियों में उसके जन्म का कारण है।"
+},
+"gita_ch13_v22": {
+  en: "The Supreme Person in this body is also called the Witness, the one who allows, the Supporter, the Experiencer, the Great Lord and the Supreme Self.",
+  te: "ఈ దేహంలో ఉన్న పరమ పురుషుడిని సాక్షి అనీ, అనుమతించేవాడనీ, భరించేవాడనీ, అనుభవించేవాడనీ, మహేశ్వరుడనీ, పరమాత్మ అనీ కూడా అంటారు.",
+  hi: "इस देह में जो परम पुरुष है, उसे साक्षी, अनुमति देने वाला, धारण करने वाला, भोक्ता, महेश्वर और परमात्मा भी कहा जाता है।"
+},
+"gita_ch13_v23": {
+  en: "One who truly knows Puruṣa, and Prakṛti with its guṇas, in this way is not born again, however he may be living.",
+  te: "పురుషుడినీ, గుణాలతో కూడిన ప్రకృతినీ ఈ విధంగా నిజంగా తెలుసుకున్నవాడు ఏ విధంగా జీవిస్తున్నా మళ్ళీ పుట్టడు.",
+  hi: "जो पुरुष को और गुणों सहित प्रकृति को इस प्रकार जान लेता है, वह किसी भी तरह रहते हुए फिर जन्म नहीं लेता।"
+},
+"gita_ch13_v24": {
+  en: "Some see the Self within themselves through meditation, using their own purified mind; others through the path of knowledge; and still others through the path of selfless action.",
+  te: "కొందరు ధ్యానం ద్వారా శుద్ధమైన మనసుతో తమలోనే ఆత్మను దర్శిస్తారు; మరికొందరు సాంఖ్య యోగం (జ్ఞాన మార్గం) ద్వారా; ఇంకొందరు కర్మయోగం ద్వారా.",
+  hi: "कुछ लोग ध्यान के द्वारा शुद्ध मन से अपने भीतर आत्मा को देखते हैं; कुछ सांख्य योग (ज्ञान मार्ग) से; और कुछ कर्मयोग से।"
+},
+"gita_ch13_v25": {
+  en: "Others, not knowing this themselves, worship after hearing it from others. They too, devoted to what they have heard, cross beyond death.",
+  te: "మరికొందరు ఇవి స్వయంగా తెలియక, ఇతరుల నుండి విని ఉపాసిస్తారు. విన్నదానిపై శ్రద్ధతో నిలిచిన వారు కూడా మృత్యువును దాటుతారు.",
+  hi: "कुछ अन्य लोग यह स्वयं न जानकर, दूसरों से सुनकर उपासना करते हैं। सुने हुए पर श्रद्धा रखने वाले वे भी मृत्यु को पार कर जाते हैं।"
+},
+"gita_ch13_v26": {
+  en: "Best of the Bharatas, whatever is born — moving or unmoving — know that it comes from the union of the field and the knower of the field.",
+  te: "భరతశ్రేష్ఠా, కదిలేది గానీ కదలనిది గానీ, పుట్టే ప్రతి జీవీ క్షేత్ర-క్షేత్రజ్ఞుల కలయిక వల్లే పుడుతుందని తెలుసుకో.",
+  hi: "हे भरतश्रेष्ठ, जो कुछ भी उत्पन्न होता है — चल या अचल — उसे क्षेत्र और क्षेत्रज्ञ के संयोग से उत्पन्न जानो।"
+},
+"gita_ch13_v27": {
+  en: "One who sees the Supreme Lord dwelling equally in all beings — the undying within the dying — truly sees.",
+  te: "అన్ని ప్రాణులలో సమానంగా నెలకొని ఉన్న పరమేశ్వరుడిని, నశించేవాటిలో నశించనివాడిని ఎవరు చూస్తారో — వారే నిజంగా చూస్తున్నారు.",
+  hi: "जो सब प्राणियों में समान रूप से स्थित परमेश्वर को — नश्वर में अविनाशी को — देखता है, वही सच में देखता है।"
+},
+"gita_ch13_v28": {
+  en: "Seeing the same Lord present equally everywhere, he does not harm the Self by his own self, and so he reaches the highest goal.",
+  te: "అంతటా సమానంగా ఉన్న ఒకే ఈశ్వరుడిని చూసేవాడు తనను తానే హాని చేసుకోడు; అందువల్ల అతడు పరమ గతిని పొందుతాడు.",
+  hi: "सर्वत्र समान रूप से स्थित ईश्वर को देखते हुए वह स्वयं से अपनी हानि नहीं करता, और इसलिए परम गति को पाता है।"
+},
+"gita_ch13_v29": {
+  en: "One who sees that all actions are done entirely by Prakṛti, and that the Self is not the doer — he truly sees.",
+  te: "కర్మలన్నీ పూర్తిగా ప్రకృతి చేతనే జరుగుతున్నాయనీ, ఆత్మ కర్త కాదనీ ఎవరు చూస్తారో — వారే నిజంగా చూస్తున్నారు.",
+  hi: "जो देखता है कि सारे कर्म पूरी तरह प्रकृति द्वारा ही किए जा रहे हैं, और आत्मा कर्ता नहीं है — वही सच में देखता है।"
+},
+"gita_ch13_v30": {
+  en: "When one sees the many separate beings as resting in the One, and spreading out from that One alone, then one attains Brahman.",
+  te: "వేర్వేరుగా కనిపించే ప్రాణులన్నీ ఒక్కదానిలోనే ఉన్నాయనీ, ఆ ఒక్కదాని నుండే విస్తరించాయనీ ఎప్పుడు చూస్తాడో, అప్పుడు అతడు బ్రహ్మాన్ని పొందుతాడు.",
+  hi: "जब मनुष्य अलग-अलग प्राणियों को एक में ही स्थित देखता है, और उसी एक से उनका विस्तार देखता है, तब वह ब्रह्म को प्राप्त होता है।"
+},
+"gita_ch13_v31": {
+  en: "Kaunteya, because it has no beginning and is beyond the guṇas, this imperishable Supreme Self, though it dwells in the body, neither acts nor is touched by action.",
+  te: "కౌంతేయా, ఆది లేనిది, గుణాలకు అతీతమైనది కాబట్టి, ఈ నాశనం లేని పరమాత్మ శరీరంలో ఉన్నా ఏమీ చేయదు, దేనికీ అంటుకోదు.",
+  hi: "हे कौंतेय, अनादि और गुणों से परे होने के कारण यह अविनाशी परमात्मा शरीर में रहते हुए भी न कुछ करता है, न किसी से लिप्त होता है।"
+},
+"gita_ch13_v32": {
+  en: "Just as space, which is everywhere, is never stained because it is so subtle, so the Self, present throughout the body, is never stained.",
+  te: "అంతటా వ్యాపించి ఉన్న ఆకాశం అతి సూక్ష్మమైనది కాబట్టి దేనితోనూ మలినం కాదు; అలాగే శరీరమంతటా ఉన్న ఆత్మ కూడా మలినం కాదు.",
+  hi: "जैसे सर्वत्र व्याप्त आकाश सूक्ष्म होने के कारण किसी से लिप्त नहीं होता, वैसे ही देह में सर्वत्र स्थित आत्मा लिप्त नहीं होता।"
+},
+"gita_ch13_v33": {
+  en: "Bhārata, just as the one sun lights up this whole world, so the Lord of the field lights up the whole field.",
+  te: "భారతా, ఒక్క సూర్యుడే ఈ లోకమంతటినీ ఎలా ప్రకాశింపజేస్తాడో, అలాగే క్షేత్రజ్ఞుడు క్షేత్రమంతటినీ ప్రకాశింపజేస్తాడు.",
+  hi: "हे भारत, जैसे एक ही सूर्य इस पूरे संसार को प्रकाशित करता है, वैसे ही क्षेत्री (क्षेत्रज्ञ) पूरे क्षेत्र को प्रकाशित करता है।"
+},
+"gita_ch13_v34": {
+  en: "Those who, with the eye of wisdom, see this difference between the field and its knower, and know how beings are freed from Prakṛti, reach the Supreme.",
+  te: "క్షేత్రానికీ క్షేత్రజ్ఞుడికీ ఉన్న ఈ తేడాను, ప్రాణులు ప్రకృతి నుండి విముక్తి పొందే మార్గాన్ని జ్ఞాన నేత్రంతో తెలుసుకున్నవారు పరమాత్మను చేరుకుంటారు.",
+  hi: "जो ज्ञान की आँख से क्षेत्र और क्षेत्रज्ञ के इस अंतर को, और प्राणियों के प्रकृति से मुक्त होने को जान लेते हैं, वे परम को प्राप्त होते हैं।"
+},
+
+// ── Chapter 14 · Guṇatraya Vibhāga Yoga ──
+"gita_ch14_v1": {
+  en: "The Lord said: Once more I will tell you the highest knowledge, the best of all knowledge. By knowing it, all the sages passed from this world to the highest perfection.",
+  te: "శ్రీ భగవానుడు అన్నాడు: జ్ఞానాలన్నిటిలో ఉత్తమమైన పరమ జ్ఞానాన్ని మళ్ళీ చెబుతాను. దీనిని తెలుసుకుని మునులందరూ ఈ లోకం నుండి పరమ సిద్ధిని పొందారు.",
+  hi: "श्री भगवान ने कहा: मैं फिर से वह परम ज्ञान बताऊँगा, जो सब ज्ञानों में उत्तम है। इसे जानकर सब मुनि यहाँ से परम सिद्धि को प्राप्त हुए।"
+},
+"gita_ch14_v2": {
+  en: "Taking refuge in this knowledge, they have come to share My nature. They are not born even when the universe is created, nor are they disturbed when it dissolves.",
+  te: "ఈ జ్ఞానాన్ని ఆశ్రయించి వారు నా స్వభావాన్ని పొందారు. సృష్టి జరిగినప్పుడు కూడా వారు పుట్టరు, ప్రళయ సమయంలో కూడా వారు బాధపడరు.",
+  hi: "इस ज्ञान का आश्रय लेकर वे मेरे स्वरूप को प्राप्त हुए हैं। सृष्टि के समय भी वे जन्म नहीं लेते, और प्रलय के समय भी व्याकुल नहीं होते।"
+},
+"gita_ch14_v3": {
+  en: "Bhārata, great nature (Mahad Brahma) is My womb; in it I place the seed. From that, all beings come into existence.",
+  te: "భారతా, మహత్తైన ప్రకృతియే (మహద్ బ్రహ్మ) నా గర్భస్థానం; అందులో నేను బీజాన్ని ఉంచుతాను. దానినుండే సమస్త ప్రాణులు పుడతాయి.",
+  hi: "हे भारत, महान प्रकृति (महद् ब्रह्म) मेरी योनि है; उसमें मैं बीज रखता हूँ। उसी से सब प्राणियों का जन्म होता है।"
+},
+"gita_ch14_v4": {
+  en: "Kaunteya, whatever forms are born in any womb, great nature is their womb and I am the father who gives the seed.",
+  te: "కౌంతేయా, ఏ గర్భంలో ఏ రూపాలు పుట్టినా, వాటన్నిటికీ మహత్తైన ప్రకృతియే తల్లి; బీజాన్నిచ్చే తండ్రిని నేనే.",
+  hi: "हे कौंतेय, किसी भी योनि में जो भी रूप जन्म लेते हैं, उन सबकी माता महान प्रकृति है और बीज देने वाला पिता मैं हूँ।"
+},
+"gita_ch14_v5": {
+  en: "Sattva, rajas and tamas — these three guṇas born of nature, mighty-armed one, bind the imperishable soul to the body.",
+  te: "మహాబాహూ, సత్త్వం, రజస్సు, తమస్సు — ప్రకృతి నుండి పుట్టిన ఈ మూడు గుణాలు నాశనం లేని జీవాత్మను శరీరంలో బంధిస్తాయి.",
+  hi: "हे महाबाहु, सत्त्व, रज और तम — प्रकृति से उत्पन्न ये तीन गुण अविनाशी जीवात्मा को शरीर में बाँधते हैं।"
+},
+"gita_ch14_v6": {
+  en: "Of these, sattva, being pure, is bright and free from trouble. Yet, sinless one, it too binds — through attachment to happiness and attachment to knowledge.",
+  te: "వీటిలో సత్త్వగుణం నిర్మలమైనది కాబట్టి వెలుగునిస్తుంది, బాధ లేనిది. అయినా పాపరహితుడా, అది కూడా సుఖంపై ఆసక్తితో, జ్ఞానంపై ఆసక్తితో బంధిస్తుంది.",
+  hi: "इनमें सत्त्व निर्मल होने से प्रकाश देने वाला और कष्ट-रहित है। फिर भी, हे निष्पाप, वह भी सुख की आसक्ति और ज्ञान की आसक्ति से बाँधता है।"
+},
+"gita_ch14_v7": {
+  en: "Know that rajas is passion, born of craving and attachment. Kaunteya, it binds the soul through attachment to action.",
+  te: "రజోగుణం రాగ స్వభావం కలదని, తృష్ణ నుండీ ఆసక్తి నుండీ పుడుతుందని తెలుసుకో. కౌంతేయా, అది కర్మలపై ఆసక్తి ద్వారా జీవుడిని బంధిస్తుంది.",
+  hi: "जानो कि रजोगुण राग-रूप है, जो तृष्णा और आसक्ति से उत्पन्न होता है। हे कौंतेय, वह कर्म की आसक्ति से जीव को बाँधता है।"
+},
+"gita_ch14_v8": {
+  en: "Know that tamas is born of ignorance and deludes all embodied beings. Bhārata, it binds through carelessness, laziness and sleep.",
+  te: "తమోగుణం అజ్ఞానం నుండి పుట్టినదని, దేహధారులందరినీ మోహంలో ముంచుతుందని తెలుసుకో. భారతా, అది అజాగ్రత్త, సోమరితనం, నిద్ర ద్వారా బంధిస్తుంది.",
+  hi: "जानो कि तमोगुण अज्ञान से उत्पन्न है और सब देहधारियों को मोह में डालता है। हे भारत, वह प्रमाद, आलस्य और निद्रा से बाँधता है।"
+},
+"gita_ch14_v9": {
+  en: "Bhārata, sattva ties one to happiness, rajas to action, while tamas covers up knowledge and ties one to carelessness.",
+  te: "భారతా, సత్త్వం సుఖానికి, రజస్సు కర్మకు కట్టిపడేస్తాయి; తమస్సు జ్ఞానాన్ని కప్పివేసి అజాగ్రత్తకు కట్టిపడేస్తుంది.",
+  hi: "हे भारत, सत्त्व सुख में, रज कर्म में लगाता है; और तम ज्ञान को ढककर प्रमाद में लगाता है।"
+},
+"gita_ch14_v10": {
+  en: "Bhārata, sattva rises by overpowering rajas and tamas; rajas rises by overpowering sattva and tamas; and tamas rises by overpowering sattva and rajas.",
+  te: "భారతా, రజస్తమస్సులను అణచి సత్త్వం పెరుగుతుంది; సత్త్వతమస్సులను అణచి రజస్సు పెరుగుతుంది; సత్త్వరజస్సులను అణచి తమస్సు పెరుగుతుంది.",
+  hi: "हे भारत, रज और तम को दबाकर सत्त्व बढ़ता है; सत्त्व और तम को दबाकर रज; और सत्त्व और रज को दबाकर तम बढ़ता है।"
+},
+"gita_ch14_v11": {
+  en: "When the light of understanding shines through all the gates of this body, know that sattva has grown strong.",
+  te: "ఈ శరీరంలోని అన్ని ద్వారాలలోనూ జ్ఞానపు వెలుగు ప్రకాశించినప్పుడు, సత్త్వగుణం పెరిగిందని తెలుసుకోవాలి.",
+  hi: "जब इस शरीर के सब द्वारों में ज्ञान का प्रकाश फैल जाता है, तब जानना चाहिए कि सत्त्व बढ़ गया है।"
+},
+"gita_ch14_v12": {
+  en: "Best of the Bharatas, when rajas grows strong, these arise: greed, constant activity, rushing into new undertakings, restlessness and longing.",
+  te: "భరతశ్రేష్ఠా, రజోగుణం పెరిగినప్పుడు ఇవి పుడతాయి: లోభం, ఎడతెగని పనులు, కొత్త కొత్త ప్రయత్నాలు మొదలుపెట్టడం, అశాంతి, కోరిక.",
+  hi: "हे भरतश्रेष्ठ, रजोगुण बढ़ने पर ये उत्पन्न होते हैं: लोभ, निरंतर गतिविधि, नए-नए कामों का आरंभ, अशांति और लालसा।"
+},
+"gita_ch14_v13": {
+  en: "Joy of the Kurus, when tamas grows strong, these arise: darkness of mind, inertia, carelessness and confusion.",
+  te: "కురునందనా, తమోగుణం పెరిగినప్పుడు ఇవి పుడతాయి: మనసులో చీకటి, ఏమీ చేయాలనిపించకపోవడం, అజాగ్రత్త, మోహం.",
+  hi: "हे कुरुनंदन, तमोगुण बढ़ने पर ये उत्पन्न होते हैं: मन का अंधकार, निष्क्रियता, प्रमाद और मोह।"
+},
+"gita_ch14_v14": {
+  en: "If the embodied one dies when sattva is dominant, he goes to the pure worlds of those who know the highest.",
+  te: "సత్త్వగుణం పెరిగి ఉన్నప్పుడు దేహధారి మరణిస్తే, అతడు ఉత్తమ జ్ఞానుల నిర్మల లోకాలను పొందుతాడు.",
+  hi: "जब सत्त्व बढ़ा हुआ हो और देहधारी की मृत्यु हो, तब वह उत्तम ज्ञानियों के निर्मल लोकों को प्राप्त होता है।"
+},
+"gita_ch14_v15": {
+  en: "Dying when rajas is dominant, one is born among those attached to action; dying when tamas is dominant, one is born in the wombs of the dull and deluded.",
+  te: "రజోగుణం ఉన్నప్పుడు మరణిస్తే కర్మలపై ఆసక్తి గలవారిలో పుడతాడు; తమోగుణంలో మరణిస్తే మూఢ జన్మలలో పుడతాడు.",
+  hi: "रजोगुण में मृत्यु होने पर वह कर्मों में आसक्त लोगों में जन्म लेता है; तमोगुण में मरने पर मूढ़ योनियों में जन्म लेता है।"
+},
+"gita_ch14_v16": {
+  en: "The fruit of good action, it is said, is sāttvic and pure; the fruit of rajas is pain; and the fruit of tamas is ignorance.",
+  te: "మంచి కర్మ ఫలం సాత్త్వికమైనది, నిర్మలమైనది అని చెబుతారు; రజస్సు ఫలం దుఃఖం; తమస్సు ఫలం అజ్ఞానం.",
+  hi: "अच्छे कर्म का फल सात्त्विक और निर्मल कहा गया है; रज का फल दुःख है; और तम का फल अज्ञान है।"
+},
+"gita_ch14_v17": {
+  en: "From sattva comes knowledge; from rajas, greed; from tamas come carelessness, confusion and ignorance.",
+  te: "సత్త్వం నుండి జ్ఞానం పుడుతుంది; రజస్సు నుండి లోభం; తమస్సు నుండి అజాగ్రత్త, మోహం, అజ్ఞానం పుడతాయి.",
+  hi: "सत्त्व से ज्ञान उत्पन्न होता है; रज से लोभ; और तम से प्रमाद, मोह और अज्ञान उत्पन्न होते हैं।"
+},
+"gita_ch14_v18": {
+  en: "Those established in sattva rise upward; those in rajas stay in the middle; those in tamas, living in the ways of the lowest guṇa, go downward.",
+  te: "సత్త్వంలో నిలిచినవారు పైకి వెళతారు; రజోగుణం గలవారు మధ్యలోనే ఉంటారు; అధమ గుణమైన తమస్సు నడవడిలో ఉన్నవారు కిందికి వెళతారు.",
+  hi: "सत्त्व में स्थित लोग ऊपर उठते हैं; राजसी लोग बीच में रहते हैं; और निम्नतम गुण के आचरण वाले तामसी लोग नीचे जाते हैं।"
+},
+"gita_ch14_v19": {
+  en: "When the seer sees no doer other than the guṇas, and knows That which is beyond the guṇas, he attains My being.",
+  te: "గుణాలు తప్ప వేరే కర్త లేడని చూసి, గుణాలకు అతీతమైనదానిని తెలుసుకున్నప్పుడు, ఆ ద్రష్ట నా స్వరూపాన్ని పొందుతాడు.",
+  hi: "जब द्रष्टा गुणों के सिवा किसी और को कर्ता नहीं देखता, और गुणों से परे तत्त्व को जान लेता है, तब वह मेरे भाव को प्राप्त होता है।"
+},
+"gita_ch14_v20": {
+  en: "Going beyond these three guṇas, from which the body arises, the embodied soul is freed from birth, death, old age and sorrow, and tastes immortality.",
+  te: "శరీరానికి మూలమైన ఈ మూడు గుణాలను దాటిన జీవుడు పుట్టుక, చావు, ముసలితనం, దుఃఖం నుండి విముక్తుడై అమృతత్వాన్ని పొందుతాడు.",
+  hi: "शरीर के कारण इन तीन गुणों को पार करके देहधारी जन्म, मृत्यु, बुढ़ापे और दुःख से मुक्त होकर अमृत का अनुभव करता है।"
+},
+"gita_ch14_v21": {
+  en: "Arjuna said: Lord, by what signs is one known who has gone beyond these three guṇas? How does he live, and how does he rise above them?",
+  te: "అర్జునుడు అన్నాడు: ప్రభూ, ఈ మూడు గుణాలను దాటినవాడిని ఏ లక్షణాలతో గుర్తించగలం? అతని నడవడి ఎలా ఉంటుంది? అతడు ఈ గుణాలను ఎలా దాటుతాడు?",
+  hi: "अर्जुन ने कहा: हे प्रभु, इन तीन गुणों से परे गए व्यक्ति के क्या लक्षण होते हैं? उसका आचरण कैसा होता है, और वह इन गुणों को कैसे पार करता है?"
+},
+"gita_ch14_v22": {
+  en: "The Lord said: Pāṇḍava, he does not resent light, activity or delusion when they come, nor does he long for them when they go —",
+  te: "శ్రీ భగవానుడు అన్నాడు: పాండవా, వెలుగు, కార్యాసక్తి, మోహం వచ్చినప్పుడు వాటిని ద్వేషించడు; అవి వెళ్ళిపోయినప్పుడు వాటి కోసం ఆశపడడు —",
+  hi: "श्री भगवान ने कहा: हे पांडव, जो प्रकाश, प्रवृत्ति और मोह के आने पर उनसे द्वेष नहीं करता, और उनके चले जाने पर उनकी इच्छा नहीं करता —"
+},
+"gita_ch14_v23": {
+  en: "— he sits like one unconcerned, not shaken by the guṇas; knowing 'it is only the guṇas at work', he stays steady and does not waver —",
+  te: "— ఎవరితోనూ సంబంధం లేనివాడిలా ఉదాసీనంగా ఉంటాడు, గుణాలు అతనిని కదిలించలేవు; 'గుణాలే పనిచేస్తున్నాయి' అని తెలుసుకుని స్థిరంగా నిలుస్తాడు, చలించడు —",
+  hi: "— जो उदासीन की तरह रहता है, गुणों से विचलित नहीं होता; 'गुण ही अपना काम कर रहे हैं' यह जानकर स्थिर रहता है और डगमगाता नहीं —"
+},
+"gita_ch14_v24": {
+  en: "— he is the same in pain and pleasure, rests in his true Self, sees a lump of earth, a stone and gold alike, stays calm with the pleasant and the unpleasant, and is unmoved by blame or praise —",
+  te: "— సుఖదుఃఖాలలో సమంగా ఉంటాడు, తన ఆత్మలో నిలిచి ఉంటాడు; మట్టిముద్ద, రాయి, బంగారం అతనికి ఒకటే; ఇష్టమైనవీ అయిష్టమైనవీ సమానమే; ధీరుడు; నిందకూ పొగడ్తకూ సమంగా ఉంటాడు —",
+  hi: "— जो सुख-दुःख में समान है, अपने स्वरूप में स्थित है, मिट्टी के ढेले, पत्थर और सोने को समान देखता है, प्रिय-अप्रिय में एक-सा रहता है, धीर है, और निंदा-स्तुति में समान है —"
+},
+"gita_ch14_v25": {
+  en: "— he is the same in honour and dishonour, the same to friend and foe, and has given up all self-centred undertakings. Such a person is said to have gone beyond the guṇas.",
+  te: "— మానావమానాలలో సమంగా, మిత్రులకూ శత్రువులకూ సమంగా ఉంటాడు; స్వార్థంతో కొత్త ప్రయత్నాలన్నీ విడిచిపెట్టాడు. అలాంటివాడే గుణాతీతుడు అని చెబుతారు.",
+  hi: "— जो मान-अपमान में समान है, मित्र और शत्रु के प्रति समान है, और जिसने स्वार्थ से किए जाने वाले सब आरंभ छोड़ दिए हैं — वह गुणातीत कहलाता है।"
+},
+"gita_ch14_v26": {
+  en: "And whoever serves Me with unwavering devotion goes beyond these guṇas and becomes fit to be one with Brahman.",
+  te: "చెదరని భక్తియోగంతో నన్ను సేవించేవాడు ఈ గుణాలను పూర్తిగా దాటి బ్రహ్మభావాన్ని పొందడానికి అర్హుడవుతాడు.",
+  hi: "और जो अटल भक्तियोग से मेरी सेवा करता है, वह इन गुणों को पार करके ब्रह्म-भाव को प्राप्त होने योग्य बन जाता है।"
+},
+"gita_ch14_v27": {
+  en: "For I am the foundation of Brahman — of the immortal and the imperishable, of eternal dharma, and of perfect, unending bliss.",
+  te: "ఎందుకంటే అమృతమైన, నాశనం లేని బ్రహ్మానికి, శాశ్వత ధర్మానికి, పరిపూర్ణమైన ఆనందానికి ఆధారం నేనే.",
+  hi: "क्योंकि अमृत और अविनाशी ब्रह्म का, शाश्वत धर्म का, और पूर्ण, एकमात्र सुख का आधार मैं ही हूँ।"
 }
 
 });
