@@ -2779,6 +2779,230 @@ window.SIMPLE = Object.assign(window.SIMPLE || {}, {
   en: "Kṛṣṇa ends with a profound line: He Himself is the ground of the Infinite, of eternal dharma, and of the deepest joy. So loving Him is not a detour — it leads straight to everything the seeker is looking for.",
   te: "శ్రీకృష్ణుడు ఒక లోతైన మాటతో ముగిస్తాడు: అనంతమైన బ్రహ్మానికి, శాశ్వత ధర్మానికి, అత్యంత లోతైన ఆనందానికి ఆధారం తానే. కాబట్టి ఆయనను ప్రేమించడం పక్కదారి కాదు — సాధకుడు వెతికేదానికంతటికీ అది నేరుగా తీసుకువెళుతుంది.",
   hi: "श्रीकृष्ण एक गहरी बात से समाप्त करते हैं: अनंत ब्रह्म का, शाश्वत धर्म का, और सबसे गहरे आनंद का आधार वे स्वयं हैं। इसलिए उनसे प्रेम करना कोई घुमावदार रास्ता नहीं — यह सीधे वहाँ ले जाता है जिसे साधक खोज रहा है।"
+},
+
+// ── Chapter 15 · Puruṣottama Yoga ──
+"gita_ch15_v1": {
+  en: "Kṛṣṇa paints a strange picture: a huge tree growing upside down, its roots up in God and its branches spreading down into our world. That tree is life itself, this whole busy world. Understanding where it really comes from is the heart of all the Vedas teach.",
+  te: "శ్రీకృష్ణుడు ఒక విచిత్రమైన చిత్రం గీస్తాడు: తలకిందులుగా పెరిగే పెద్ద చెట్టు — వేర్లు పైన దేవునిలో, కొమ్మలు కిందకి మన లోకంలోకి. ఆ చెట్టే మన జీవితం, ఈ హడావిడి ప్రపంచం. ఇది నిజంగా ఎక్కడ నుండి వచ్చిందో అర్థం చేసుకోవడమే వేదాల సారం.",
+  hi: "श्रीकृष्ण एक अनोखा चित्र बनाते हैं: एक विशाल पेड़ जो उल्टा उगा है — जड़ें ऊपर भगवान में, और शाखाएँ नीचे हमारी दुनिया में फैली। वह पेड़ यही जीवन है, यह सारी भागदौड़ वाली दुनिया। यह कहाँ से आई है, यह समझना ही वेदों का सार है।"
+},
+"gita_ch15_v2": {
+  en: "This tree keeps growing in every direction, and the things we want are its fresh little shoots. Down here, its roots wrap around us through our actions and their results. That is why we feel so tangled in life — one desire leads to one action, which leads to the next.",
+  te: "ఈ చెట్టు అన్ని వైపులా పెరుగుతూనే ఉంటుంది; మనం కోరుకునే వస్తువులే దాని లేత చిగుళ్ళు. ఇక్కడ దాని వేర్లు మన పనుల ద్వారా, వాటి ఫలితాల ద్వారా మనల్ని చుట్టుకుంటాయి. అందుకే జీవితంలో ఇంతగా చిక్కుకుపోయినట్లు అనిపిస్తుంది — ఒక కోరిక ఒక పనికి, ఆ పని ఇంకొకదానికి దారితీస్తుంది.",
+  hi: "यह पेड़ हर दिशा में बढ़ता रहता है, और जिन चीज़ों को हम चाहते हैं, वे इसकी नई कोंपलें हैं। यहाँ नीचे इसकी जड़ें हमारे कर्मों और उनके फलों से हमें लपेट लेती हैं। इसीलिए हम जीवन में इतना उलझा हुआ महसूस करते हैं — एक इच्छा एक काम की ओर ले जाती है, और वह अगले की ओर।"
+},
+"gita_ch15_v3": {
+  en: "From inside the tree, you can't see where it begins or ends — just like we can't see the whole picture of our own lives. Kṛṣṇa says the way out is to cut through with the sharp axe of detachment. Not running away from life, but no longer being gripped by it.",
+  te: "చెట్టు లోపల ఉండి దాని మొదలూ చివరా కనిపించవు — మన జీవితపు పూర్తి చిత్రాన్ని మనం చూడలేనట్లే. బయటపడే దారి వైరాగ్యం అనే పదునైన గొడ్డలితో నరకడమే అని శ్రీకృష్ణుడు చెబుతాడు. జీవితం నుండి పారిపోవడం కాదు — అది మనల్ని పట్టి ఉంచకుండా ఉండడం.",
+  hi: "पेड़ के अंदर रहकर उसका आरंभ और अंत नहीं दिखता — जैसे हम अपने जीवन की पूरी तस्वीर नहीं देख पाते। श्रीकृष्ण कहते हैं कि बाहर निकलने का रास्ता वैराग्य की तेज़ कुल्हाड़ी से काटना है। जीवन से भागना नहीं, बल्कि उसकी पकड़ में न रहना।"
+},
+"gita_ch15_v4": {
+  en: "Once those tight knots are loosened, we can turn toward the source — God, from whom everything flows. Kṛṣṇa suggests a simple attitude: 'I take shelter in the One where it all began.' Reaching there is like finally coming home and never needing to wander again.",
+  te: "ఆ బిగుసుకున్న ముడులు సడలిన తర్వాత, అన్నిటికీ మూలమైన దేవుని వైపు తిరగవచ్చు. శ్రీకృష్ణుడు ఒక సరళమైన భావాన్ని సూచిస్తాడు: 'అంతా ఎక్కడ మొదలైందో ఆయననే శరణు వేడుతున్నాను.' అక్కడికి చేరడం అంటే చివరికి ఇంటికి చేరుకుని, ఇక తిరగనవసరం లేకపోవడం.",
+  hi: "जब ये कसी हुई गाँठें ढीली हो जाती हैं, तब हम स्रोत की ओर मुड़ सकते हैं — भगवान, जिनसे सब कुछ बहता है। श्रीकृष्ण एक सरल भाव सुझाते हैं: 'जहाँ से सब शुरू हुआ, मैं उन्हीं की शरण लेता हूँ।' वहाँ पहुँचना ऐसा है जैसे आखिरकार घर लौट आना, और फिर कभी भटकना न पड़े।"
+},
+"gita_ch15_v5": {
+  en: "Who reaches that home? People who have dropped their ego and confusion, who don't cling, who keep their attention on what is real, and who aren't tossed around by every pleasure and pain. These are qualities anyone can grow, little by little, starting today.",
+  te: "ఆ ఇంటికి ఎవరు చేరుకుంటారు? అహంకారాన్నీ గందరగోళాన్నీ వదిలినవారు, దేనికీ అతుక్కుపోనివారు, నిజమైనదానిపైనే మనసు నిలిపినవారు, ప్రతి సుఖానికీ దుఃఖానికీ ఊగిపోనివారు. ఈ గుణాలను ఎవరైనా ఈరోజు నుండే కొద్దికొద్దిగా పెంచుకోవచ్చు.",
+  hi: "उस घर तक कौन पहुँचता है? जिन्होंने अहंकार और भ्रम छोड़ दिया, जो चिपकते नहीं, जो सच्ची चीज़ पर ध्यान रखते हैं, और जो हर सुख-दुःख से डगमगाते नहीं। ये गुण कोई भी आज से धीरे-धीरे बढ़ा सकता है।"
+},
+"gita_ch15_v6": {
+  en: "God's own home doesn't need the sun, the moon or a lamp — it shines with its own light. Every light we know is borrowed; that place is the light itself. And once you reach it, you never have to leave.",
+  te: "దేవుని స్వంత నివాసానికి సూర్యుడు, చంద్రుడు, దీపం అక్కర్లేదు — అది తన స్వంత వెలుగుతో ప్రకాశిస్తుంది. మనకు తెలిసిన ప్రతి వెలుగూ అరువు తెచ్చుకున్నదే; ఆ స్థానం స్వయంగా వెలుగే. అక్కడికి చేరితే, ఇక ఎప్పటికీ వదలనవసరం లేదు.",
+  hi: "भगवान के अपने धाम को सूर्य, चंद्रमा या दीपक की ज़रूरत नहीं — वह अपनी ही रोशनी से चमकता है। हमारी जानी-पहचानी हर रोशनी उधार की है; वह स्थान स्वयं प्रकाश है। और वहाँ पहुँचकर कभी लौटना नहीं पड़ता।"
+},
+"gita_ch15_v7": {
+  en: "Here is a beautiful truth: each of us is a small, eternal piece of God. Like a spark from a fire, we share His nature. Living in a body, that spark gets busy with the mind and senses — but underneath, it is always divine.",
+  te: "ఇదొక అందమైన సత్యం: మనలో ప్రతి ఒక్కరం దేవుని చిన్న, శాశ్వతమైన అంశం. అగ్ని నుండి వచ్చిన నిప్పురవ్వలా, మనకూ ఆయన స్వభావమే ఉంది. శరీరంలో ఉండగా ఆ రవ్వ మనసుతో, ఇంద్రియాలతో బిజీ అవుతుంది — కానీ లోపల ఎప్పుడూ దివ్యమైనదే.",
+  hi: "यह एक सुंदर सच्चाई है: हम में से हर कोई भगवान का छोटा, सनातन अंश है। आग की चिंगारी की तरह, हम में भी उनका स्वभाव है। शरीर में रहते हुए वह चिंगारी मन और इंद्रियों में उलझ जाती है — पर भीतर से वह सदा दिव्य है।"
+},
+"gita_ch15_v8": {
+  en: "When the soul moves from one body to another, it takes the mind and its habits along — the way a breeze carries the smell of flowers from a garden. What we practise and think about now travels with us. That's a good reason to fill the mind with good things.",
+  te: "జీవుడు ఒక శరీరం నుండి మరొకదానికి వెళ్ళేటప్పుడు మనసునూ దాని అలవాట్లనూ తనతో తీసుకువెళతాడు — తోట నుండి గాలి పూల వాసనను మోసుకుపోయినట్లు. ఇప్పుడు మనం సాధన చేసేదీ, ఆలోచించేదీ మనతోనే ప్రయాణిస్తుంది. మనసును మంచి విషయాలతో నింపుకోవడానికి ఇది మంచి కారణం.",
+  hi: "जब आत्मा एक शरीर से दूसरे में जाती है, तो मन और उसकी आदतें साथ ले जाती है — जैसे हवा बगीचे से फूलों की खुशबू ले जाती है। जो हम अभी करते और सोचते हैं, वह हमारे साथ चलता है। मन को अच्छी चीज़ों से भरने का यह अच्छा कारण है।"
+},
+"gita_ch15_v9": {
+  en: "It is the soul who really hears music, sees colours, tastes food and smells the rain — the ears, eyes and tongue are just its tools. The senses are windows; someone is looking out through them. That someone is you, the real you.",
+  te: "నిజంగా సంగీతం వినేది, రంగులు చూసేది, ఆహారం రుచి చూసేది, వాన వాసన పీల్చేది జీవుడే — చెవులు, కళ్ళు, నాలుక కేవలం అతని పనిముట్లు. ఇంద్రియాలు కిటికీలు; వాటి గుండా ఎవరో చూస్తున్నారు. ఆ ఎవరో నువ్వే — నిజమైన నువ్వు.",
+  hi: "असल में संगीत सुनने वाली, रंग देखने वाली, खाने का स्वाद लेने वाली और बारिश की महक सूँघने वाली आत्मा ही है — कान, आँखें, जीभ तो बस उसके औज़ार हैं। इंद्रियाँ खिड़कियाँ हैं; उनसे कोई बाहर देख रहा है। वह कोई आप ही हैं — असली आप।"
+},
+"gita_ch15_v10": {
+  en: "The soul is always there — when we're living, enjoying, or leaving this body — yet most people never notice it. It's like not noticing the air until someone points it out. Those who look with wisdom begin to see it clearly.",
+  te: "జీవుడు ఎప్పుడూ ఉంటాడు — మనం జీవిస్తున్నప్పుడూ, అనుభవిస్తున్నప్పుడూ, ఈ శరీరాన్ని వదిలేటప్పుడూ — అయినా చాలామంది దానిని గమనించరు. ఎవరైనా చెప్పేవరకు గాలిని గమనించనట్లే. జ్ఞానంతో చూసేవారు దానిని స్పష్టంగా చూడడం మొదలుపెడతారు.",
+  hi: "आत्मा हमेशा मौजूद है — जब हम जी रहे हैं, आनंद ले रहे हैं, या यह शरीर छोड़ रहे हैं — फिर भी ज़्यादातर लोग उसे कभी नहीं देखते। जैसे हवा पर ध्यान तब तक नहीं जाता जब तक कोई बताए नहीं। जो ज्ञान से देखते हैं, उन्हें वह साफ़ दिखने लगती है।"
+},
+"gita_ch15_v11": {
+  en: "Effort alone isn't enough; the heart also needs to be clean. Someone who works hard at spiritual practice but stays full of selfishness won't see the Self. Like cleaning a mirror before you look into it, purity of heart is what lets the truth show.",
+  te: "ప్రయత్నం ఒక్కటే చాలదు; హృదయం కూడా నిర్మలంగా ఉండాలి. సాధనలో ఎంత కష్టపడినా స్వార్థంతో నిండి ఉంటే ఆత్మ కనిపించదు. అద్దంలో చూసే ముందు దానిని తుడిచినట్లు, హృదయ శుద్ధే సత్యాన్ని కనిపించేలా చేస్తుంది.",
+  hi: "सिर्फ़ मेहनत काफ़ी नहीं; दिल का साफ़ होना भी ज़रूरी है। जो साधना में खूब मेहनत करे पर स्वार्थ से भरा रहे, उसे आत्मा नहीं दिखती। जैसे देखने से पहले आईना पोंछते हैं, वैसे ही दिल की शुद्धता से सच दिखता है।"
+},
+"gita_ch15_v12": {
+  en: "Next time you see a sunrise, moonlight on water or a flickering lamp, Kṛṣṇa says: that brightness is Mine. God is not hidden far away — He shines through the everyday lights around us. Every glow is a small reminder of Him.",
+  te: "ఈసారి సూర్యోదయం చూసినప్పుడు, నీటిపై వెన్నెల చూసినప్పుడు, మిణుకుమిణుకుమనే దీపం చూసినప్పుడు — ఆ వెలుగు నాదే అంటాడు శ్రీకృష్ణుడు. దేవుడు ఎక్కడో దూరంగా దాక్కోలేదు — మన చుట్టూ ఉన్న రోజువారీ వెలుగులలోనే ప్రకాశిస్తున్నాడు. ప్రతి కాంతీ ఆయనను గుర్తు చేస్తుంది.",
+  hi: "अगली बार जब सूर्योदय, पानी पर चाँदनी या टिमटिमाता दीया देखें, तो याद रखें — श्रीकृष्ण कहते हैं: वह चमक मेरी है। भगवान कहीं दूर छिपे नहीं हैं — वे हमारे आसपास की रोज़ की रोशनियों में चमकते हैं। हर उजाला उनकी एक छोटी याद है।"
+},
+"gita_ch15_v13": {
+  en: "The ground that holds us up, the moonlight that helps crops grow — Kṛṣṇa says it is His energy at work. The food on our plate began with Him quietly nourishing the plants. That is a lovely thought to carry into every meal.",
+  te: "మనల్ని మోసే నేల, పంటలు పెరగడానికి సహాయపడే వెన్నెల — ఇదంతా తన శక్తే అని శ్రీకృష్ణుడు చెబుతాడు. మన పళ్ళెంలోని ఆహారం ఆయన మౌనంగా మొక్కలను పోషించడంతోనే మొదలైంది. ప్రతి భోజనంలోనూ గుర్తుంచుకోవలసిన చక్కని ఆలోచన ఇది.",
+  hi: "जो धरती हमें थामे है, जो चाँदनी फ़सलों को बढ़ाती है — श्रीकृष्ण कहते हैं कि यह उनकी ही शक्ति है। हमारी थाली का खाना उनके चुपचाप पौधों को पोषण देने से शुरू हुआ। हर भोजन के साथ याद रखने लायक यह सुंदर विचार है।"
+},
+"gita_ch15_v14": {
+  en: "Even the fire in our stomach that digests food is God at work inside us. This is one reason many families say a prayer before eating — offering the meal to the One who will digest it. Eating becomes a small act of worship.",
+  te: "మనం తిన్న ఆహారాన్ని జీర్ణం చేసే కడుపులోని అగ్ని కూడా మనలో పనిచేస్తున్న దేవుడే. చాలా కుటుంబాలు భోజనానికి ముందు ప్రార్థన చేయడానికి ఇదొక కారణం — జీర్ణం చేసేవాడికే ఆ ఆహారాన్ని సమర్పించడం. తినడం కూడా ఒక చిన్న పూజ అవుతుంది.",
+  hi: "पेट की वह आग भी, जो खाना पचाती है, हमारे भीतर काम कर रहे भगवान ही हैं। यही एक कारण है कि कई परिवार खाने से पहले प्रार्थना करते हैं — भोजन उसी को अर्पित करना जो उसे पचाएगा। खाना भी एक छोटी पूजा बन जाता है।"
+},
+"gita_ch15_v15": {
+  en: "God lives in your heart. When you remember something, understand something, or even forget something, He is involved. All the scriptures are ultimately about Him. So the One we search for in books is already sitting closest to us.",
+  te: "దేవుడు నీ హృదయంలో ఉన్నాడు. నువ్వు ఏదైనా గుర్తు చేసుకున్నా, అర్థం చేసుకున్నా, మరచిపోయినా కూడా ఆయన పాత్ర ఉంటుంది. శాస్త్రాలన్నీ చివరికి ఆయన గురించే. కాబట్టి పుస్తకాలలో వెతికేవాడు అప్పటికే మనకు అత్యంత దగ్గరగా కూర్చుని ఉన్నాడు.",
+  hi: "भगवान आपके हृदय में रहते हैं। जब आप कुछ याद करते हैं, समझते हैं, या भूल भी जाते हैं, तो उसमें उनका हाथ होता है। सारे शास्त्र अंत में उन्हीं के बारे में हैं। तो जिसे हम किताबों में खोजते हैं, वह पहले से ही हमारे सबसे पास बैठा है।"
+},
+"gita_ch15_v16": {
+  en: "Kṛṣṇa sorts reality into two parts. Everything that is born and changes — bodies, trees, mountains, even stars — is perishable. But there is also something that never changes, quietly underneath it all.",
+  te: "శ్రీకృష్ణుడు ఉన్నదాన్ని రెండు భాగాలుగా చెబుతాడు. పుట్టి మారేదంతా — శరీరాలు, చెట్లు, కొండలు, నక్షత్రాలు కూడా — నశించేది. కానీ వీటన్నిటి అడుగున మౌనంగా ఎప్పటికీ మారనిది కూడా ఒకటి ఉంది.",
+  hi: "श्रीकृष्ण सत्य को दो हिस्सों में बाँटते हैं। जो कुछ जन्म लेता और बदलता है — शरीर, पेड़, पहाड़, यहाँ तक कि तारे भी — वह नाशवान है। पर इन सबके नीचे चुपचाप कुछ ऐसा भी है जो कभी नहीं बदलता।"
+},
+"gita_ch15_v17": {
+  en: "And beyond both of these is the Highest — God, the Supreme Self, who fills all the worlds and holds them together. He is not just one more thing in the world; He is what keeps the whole world going.",
+  te: "ఈ రెండింటికీ అతీతంగా ఉత్తముడు ఉన్నాడు — దేవుడు, పరమాత్మ; ఆయనే అన్ని లోకాలలో నిండి వాటిని నిలబెడుతున్నాడు. ఆయన లోకంలో ఇంకొక వస్తువు కాదు; లోకమంతటినీ నడిపించేవాడు ఆయనే.",
+  hi: "और इन दोनों से परे है सबसे ऊँचा — भगवान, परमात्मा, जो सब लोकों में भरे हैं और उन्हें थामे हुए हैं। वे दुनिया की कोई और चीज़ नहीं; वे वह हैं जो पूरी दुनिया को चलाते हैं।"
+},
+"gita_ch15_v18": {
+  en: "That is why God is called Puruṣottama — the best and highest of all beings. He is greater than everything that changes and even greater than what never changes. The name tells us there is no one above Him.",
+  te: "అందుకే దేవుడిని పురుషోత్తముడు అంటారు — అందరిలోకీ ఉత్తముడు. మారే ప్రతిదానికంటే, మారనిదానికంటే కూడా ఆయన గొప్పవాడు. ఆయనకంటే పైన ఎవరూ లేరని ఆ పేరే చెబుతుంది.",
+  hi: "इसीलिए भगवान को पुरुषोत्तम कहा जाता है — सब में सर्वश्रेष्ठ। वे हर बदलने वाली चीज़ से बड़े हैं, और न बदलने वाली से भी। यह नाम ही बताता है कि उनसे ऊपर कोई नहीं।"
+},
+"gita_ch15_v19": {
+  en: "Someone who truly understands this has understood what matters most. And understanding naturally turns into love — they worship God with all their heart, not out of fear, but because they see who He really is.",
+  te: "దీనిని నిజంగా అర్థం చేసుకున్నవాడు అత్యంత ముఖ్యమైనదాన్ని అర్థం చేసుకున్నట్లే. ఆ అవగాహన సహజంగా ప్రేమగా మారుతుంది — భయంతో కాదు, ఆయన నిజంగా ఎవరో చూసినందువల్ల, మనస్ఫూర్తిగా దేవుని భజిస్తాడు.",
+  hi: "जो इसे सच में समझ लेता है, उसने सबसे ज़रूरी बात समझ ली। और यह समझ अपने आप प्रेम बन जाती है — वह डर से नहीं, बल्कि यह देखकर कि भगवान असल में कौन हैं, पूरे दिल से उनकी भक्ति करता है।"
+},
+"gita_ch15_v20": {
+  en: "Kṛṣṇa calls this His most precious secret. Short as this chapter is, it holds the essence of everything. Understand it, and you've done the most important work of a lifetime.",
+  te: "శ్రీకృష్ణుడు దీనిని తన అత్యంత విలువైన రహస్యం అంటాడు. ఈ అధ్యాయం చిన్నదే అయినా, అన్నిటి సారం ఇందులో ఉంది. దీనిని అర్థం చేసుకుంటే జీవితంలో చేయవలసిన అతి ముఖ్యమైన పని చేసినట్లే.",
+  hi: "श्रीकृष्ण इसे अपना सबसे कीमती रहस्य कहते हैं। यह अध्याय छोटा है, पर इसमें सबका सार है। इसे समझ लें, तो जीवन का सबसे ज़रूरी काम पूरा हो गया।"
+},
+
+// ── Chapter 16 · Daivāsura Sampad Vibhāga Yoga ──
+"gita_ch16_v1": {
+  en: "Now Kṛṣṇa lists the qualities of a good, God-centred person — almost like a checklist for the heart. It starts with being fearless and clean inside, then sharing, self-control, learning and honesty. These aren't rare gifts; they are habits we can build.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు మంచి, దైవభక్తి గల వ్యక్తి లక్షణాలను చెబుతాడు — హృదయానికి ఒక చెక్‌లిస్ట్ లాగా. భయం లేకపోవడం, లోపల నిర్మలంగా ఉండడంతో మొదలై, పంచుకోవడం, నిగ్రహం, చదువు, నిజాయితీ వరకు. ఇవి అరుదైన వరాలు కావు; మనం అలవరచుకోగల అలవాట్లు.",
+  hi: "अब श्रीकृष्ण एक अच्छे, ईश्वर-प्रेमी इंसान के गुण गिनाते हैं — मानो दिल के लिए एक चेकलिस्ट। निडर और भीतर से साफ़ होने से शुरू होकर, बाँटना, संयम, पढ़ना और ईमानदारी तक। ये दुर्लभ वरदान नहीं; ये आदतें हैं जो हम बना सकते हैं।"
+},
+"gita_ch16_v2": {
+  en: "The list goes on: don't hurt others, tell the truth, don't lose your temper, don't gossip, be kind to every living thing, and stay gentle. Notice how practical these are — they are about how we treat people every single day.",
+  te: "జాబితా కొనసాగుతుంది: ఎవరినీ బాధపెట్టకు, నిజం చెప్పు, కోపం తెచ్చుకోకు, చాడీలు చెప్పకు, ప్రతి ప్రాణిపైనా దయ చూపు, మృదువుగా ఉండు. ఇవి ఎంత ఆచరణాత్మకమో గమనించండి — ప్రతిరోజూ మనం మనుషులతో ఎలా ప్రవర్తిస్తామో అదే.",
+  hi: "सूची आगे चलती है: किसी को चोट न पहुँचाओ, सच बोलो, गुस्सा मत करो, चुगली मत करो, हर जीव पर दया करो, और नरम रहो। देखिए ये कितने व्यावहारिक हैं — ये इस बारे में हैं कि हम रोज़ लोगों से कैसे पेश आते हैं।"
+},
+"gita_ch16_v3": {
+  en: "And finally: inner strength, forgiveness, patience, cleanliness, holding no grudges, and staying humble. Put together, these make up the 'divine wealth' — the real riches a person can have. Someone with these qualities is truly rich, whatever their bank balance.",
+  te: "చివరిగా: అంతర్గత బలం, క్షమ, ఓర్పు, శుచిత్వం, ఎవరిపైనా పగ పెట్టుకోకపోవడం, వినయం. ఇవన్నీ కలిపి 'దైవీ సంపద' — మనిషికి ఉండగల నిజమైన ఐశ్వర్యం. ఈ గుణాలు ఉన్నవాడు, బ్యాంకులో ఎంత ఉన్నా లేకున్నా, నిజంగా ధనవంతుడే.",
+  hi: "और अंत में: भीतरी ताकत, क्षमा, धैर्य, सफ़ाई, किसी से बैर न रखना, और विनम्र रहना। ये सब मिलकर 'दैवी संपदा' हैं — इंसान की असली दौलत। जिसमें ये गुण हों, वह सचमुच अमीर है, चाहे उसके पास कितना भी पैसा हो।"
+},
+"gita_ch16_v4": {
+  en: "Then Kṛṣṇa shows the opposite: showing off, arrogance, big ego, anger, harsh words and not understanding what truly matters. We all see a little of these in ourselves sometimes. Naming them honestly is the first step to letting them go.",
+  te: "తర్వాత శ్రీకృష్ణుడు వ్యతిరేకమైనవి చూపిస్తాడు: ఆడంబరం, గర్వం, పెద్ద అహంకారం, కోపం, కఠినమైన మాటలు, నిజంగా ముఖ్యమైనది తెలియకపోవడం. ఇవి మనలోనూ అప్పుడప్పుడు కొంచెం కనిపిస్తాయి. వాటిని నిజాయితీగా గుర్తించడమే వాటిని వదిలించుకోవడానికి మొదటి మెట్టు.",
+  hi: "फिर श्रीकृष्ण उल्टा दिखाते हैं: दिखावा, घमंड, बड़ा अहंकार, गुस्सा, कड़वे बोल और असली ज़रूरी बात की समझ न होना। हम सब में कभी-कभी इनकी थोड़ी झलक दिखती है। इन्हें ईमानदारी से पहचानना ही इन्हें छोड़ने का पहला कदम है।"
+},
+"gita_ch16_v5": {
+  en: "Good qualities set us free; bad ones tie us up in trouble. Arjuna probably started worrying, 'Which kind am I?' — so Kṛṣṇa kindly reassures him: 'Don't worry, you have the good ones.' Sometimes a gentle word of confidence is exactly what someone needs.",
+  te: "మంచి గుణాలు మనల్ని విముక్తుల్ని చేస్తాయి; చెడ్డవి కష్టాలలో బంధిస్తాయి. 'నేను ఏ రకం?' అని అర్జునుడు బహుశా కంగారుపడి ఉంటాడు — అందుకే శ్రీకృష్ణుడు ప్రేమగా ధైర్యం చెబుతాడు: 'బాధపడకు, నీలో మంచి గుణాలే ఉన్నాయి.' కొన్నిసార్లు ఒక సున్నితమైన ధైర్యపు మాటే ఎవరికైనా కావలసినది.",
+  hi: "अच्छे गुण हमें मुक्त करते हैं; बुरे गुण मुसीबत में बाँधते हैं। अर्जुन शायद चिंता करने लगे, 'मैं किस तरह का हूँ?' — इसलिए श्रीकृष्ण प्यार से भरोसा दिलाते हैं: 'चिंता मत करो, तुममें अच्छे गुण हैं।' कभी-कभी हिम्मत का एक कोमल शब्द ही किसी को चाहिए होता है।"
+},
+"gita_ch16_v6": {
+  en: "Kṛṣṇa says there are two kinds of people in the world: those who lean toward the divine and those who lean toward the demonic. Having described the good side, He now describes the other side in detail — so we can recognise it, in the world and in ourselves.",
+  te: "లోకంలో రెండు రకాల మనుషులు ఉన్నారని శ్రీకృష్ణుడు చెబుతాడు: దైవీ వైపు మొగ్గేవారు, ఆసురీ వైపు మొగ్గేవారు. మంచి వైపు వివరించాక, ఇప్పుడు రెండో వైపును వివరంగా చెబుతాడు — లోకంలోనూ, మనలోనూ దానిని గుర్తించగలిగేలా.",
+  hi: "श्रीकृष्ण कहते हैं कि दुनिया में दो तरह के लोग हैं: जो दैवी की ओर झुकते हैं और जो आसुरी की ओर। अच्छे पक्ष को बताने के बाद, अब वे दूसरे पक्ष का विस्तार से वर्णन करते हैं — ताकि हम उसे दुनिया में और अपने भीतर पहचान सकें।"
+},
+"gita_ch16_v7": {
+  en: "People with a demonic nature can't tell right from wrong — or don't care to. Honesty, cleanliness and decent behaviour simply aren't part of their lives. When we stop asking 'Is this right?', we start drifting this way.",
+  te: "ఆసురీ స్వభావం ఉన్నవారు మంచీ చెడూ తేడా తెలుసుకోలేరు — లేదా పట్టించుకోరు. నిజాయితీ, శుచిత్వం, మంచి ప్రవర్తన వారి జీవితంలో ఉండవు. 'ఇది సరైనదేనా?' అని అడగడం మానేసినప్పుడు, మనం కూడా ఈ వైపు కొట్టుకుపోవడం మొదలవుతుంది.",
+  hi: "आसुरी स्वभाव के लोग सही-गलत का फ़र्क नहीं कर पाते — या परवाह नहीं करते। ईमानदारी, सफ़ाई और अच्छा व्यवहार उनके जीवन का हिस्सा ही नहीं होते। जब हम 'क्या यह सही है?' पूछना छोड़ देते हैं, तब हम इसी ओर बहने लगते हैं।"
+},
+"gita_ch16_v8": {
+  en: "Their outlook is: 'There's no God, no deeper meaning — the world just happened, and life is only about satisfying desires.' When someone believes nothing matters beyond pleasure, it changes everything about how they treat others.",
+  te: "వారి ఆలోచన ఇది: 'దేవుడు లేడు, లోతైన అర్థం లేదు — ప్రపంచం అలా జరిగిపోయింది, జీవితం కేవలం కోరికలు తీర్చుకోవడమే.' సుఖం తప్ప ఏదీ ముఖ్యం కాదని నమ్మినప్పుడు, ఇతరులతో ప్రవర్తించే విధానం పూర్తిగా మారిపోతుంది.",
+  hi: "उनकी सोच है: 'कोई भगवान नहीं, कोई गहरा अर्थ नहीं — दुनिया बस यूँ ही बन गई, और जीवन सिर्फ़ इच्छाएँ पूरी करने के लिए है।' जब कोई मानता है कि मज़े के सिवा कुछ मायने नहीं रखता, तो दूसरों से उसका पूरा व्यवहार बदल जाता है।"
+},
+"gita_ch16_v9": {
+  en: "Living by that belief, such people do cruel things and end up harming the world around them. History is full of examples. What we believe about life shapes what we do to others.",
+  te: "ఆ నమ్మకంతో జీవించేవారు క్రూరమైన పనులు చేసి, చుట్టూ ఉన్న లోకానికి హాని చేస్తారు. చరిత్రలో ఇలాంటి ఉదాహరణలు ఎన్నో. జీవితం గురించి మనం ఏమి నమ్ముతామో, అదే ఇతరుల పట్ల మన పనులను తీర్చిదిద్దుతుంది.",
+  hi: "उस विश्वास के साथ जीने वाले क्रूर काम करते हैं और आसपास की दुनिया को नुकसान पहुँचाते हैं। इतिहास ऐसे उदाहरणों से भरा है। जीवन के बारे में हम जो मानते हैं, वही तय करता है कि हम दूसरों के साथ क्या करते हैं।"
+},
+"gita_ch16_v10": {
+  en: "Their desires are like a bottomless bucket — no matter how much they pour in, it never fills. Puffed up with pride and showing off, they hold on to wrong ideas. Wanting more and more, with no 'enough', is a trap.",
+  te: "వారి కోరికలు అడుగు లేని బకెట్ లాంటివి — ఎంత పోసినా నిండదు. గర్వంతో, ఆడంబరంతో ఉబ్బిపోయి, తప్పుడు ఆలోచనలను పట్టుకుంటారు. 'చాలు' అనేది లేకుండా ఇంకా ఇంకా కావాలనుకోవడం ఒక ఉచ్చు.",
+  hi: "उनकी इच्छाएँ बिना तले की बाल्टी जैसी हैं — कितना भी डालो, कभी नहीं भरती। घमंड और दिखावे से फूले, वे गलत विचारों को पकड़े रहते हैं। 'बस' कहे बिना और-और चाहते रहना एक जाल है।"
+},
+"gita_ch16_v11": {
+  en: "They worry endlessly, right up to their last breath, because they think enjoying things is all there is to life. If pleasure is the only goal, every loss feels like a disaster — so the worrying never stops.",
+  te: "చివరి శ్వాస వరకు అంతులేకుండా చింతిస్తూనే ఉంటారు, ఎందుకంటే అనుభవించడమే జీవితమంతా అనుకుంటారు. సుఖమే ఏకైక లక్ష్యమైతే, ప్రతి నష్టమూ ఒక విపత్తులా అనిపిస్తుంది — అందుకే చింత ఎప్పటికీ ఆగదు.",
+  hi: "वे आखिरी साँस तक अंतहीन चिंता करते रहते हैं, क्योंकि उन्हें लगता है कि भोग ही जीवन का सब कुछ है। अगर मज़ा ही एकमात्र लक्ष्य हो, तो हर नुकसान आफ़त लगता है — इसलिए चिंता कभी नहीं रुकती।"
+},
+"gita_ch16_v12": {
+  en: "Tied down by hundreds of hopes and wants, ruled by desire and anger, they'll even cheat to get more money. It's a warning for all of us: when wanting becomes too strong, honesty is usually the first thing to go.",
+  te: "వందలాది ఆశలు, కోరికలతో కట్టివేయబడి, కామ క్రోధాలు ఏలుతుంటే, ఎక్కువ డబ్బు కోసం మోసం కూడా చేస్తారు. ఇది మనందరికీ హెచ్చరిక: కోరిక మరీ బలంగా అయినప్పుడు, సాధారణంగా ముందు పోయేది నిజాయితీయే.",
+  hi: "सैकड़ों आशाओं और चाहतों से बँधे, काम और क्रोध के वश में, वे ज़्यादा पैसे के लिए धोखा भी देते हैं। यह हम सबके लिए चेतावनी है: जब चाहत बहुत तेज़ हो जाती है, तो सबसे पहले ईमानदारी जाती है।"
+},
+"gita_ch16_v13": {
+  en: "Kṛṣṇa lets us hear their inner voice: 'I got this today, I'll get that tomorrow, I have so much and I'll have even more.' Sound familiar? It's the endless 'next thing' thinking that keeps a person restless.",
+  te: "శ్రీకృష్ణుడు వారి లోపలి గొంతును మనకు వినిపిస్తాడు: 'ఈరోజు ఇది దక్కింది, రేపు అది దక్కించుకుంటాను, నా దగ్గర ఇంత ఉంది, ఇంకా ఎక్కువ వస్తుంది.' పరిచయంగా అనిపిస్తోందా? మనిషిని ఎప్పుడూ అశాంతిగా ఉంచేది ఈ అంతులేని 'తర్వాతది' ఆలోచనే.",
+  hi: "श्रीकृष्ण हमें उनकी भीतरी आवाज़ सुनाते हैं: 'आज यह मिला, कल वह लूँगा, मेरे पास इतना है और और भी होगा।' जाना-पहचाना लगता है? यही अंतहीन 'अगली चीज़' वाली सोच इंसान को बेचैन रखती है।"
+},
+"gita_ch16_v14": {
+  en: "'I beat that rival, I'll beat the others too. I'm the boss, I'm successful, I'm strong and happy.' This is how ego talks when it's out of control. It believes it did everything alone and owes nothing to anyone.",
+  te: "'ఆ ప్రత్యర్థిని ఓడించాను, మిగతావారినీ ఓడిస్తాను. నేనే బాస్, నేను విజయవంతుడిని, బలవంతుడిని, సంతోషంగా ఉన్నాను.' అదుపు తప్పిన అహంకారం ఇలాగే మాట్లాడుతుంది. అంతా తానొక్కడే చేశాననీ, ఎవరికీ రుణపడి లేననీ నమ్ముతుంది.",
+  hi: "'उस प्रतिद्वंद्वी को हरा दिया, बाकियों को भी हराऊँगा। मैं ही बॉस हूँ, मैं सफल, ताकतवर और खुश हूँ।' बेकाबू अहंकार ऐसे ही बोलता है। वह मानता है कि सब कुछ उसने अकेले किया और किसी का कुछ नहीं देना।"
+},
+"gita_ch16_v15": {
+  en: "'I'm rich, from a great family — who can match me? I'll do big rituals and give big donations so everyone notices.' Even good acts like charity can be done just for show. The difference is whether we do it to help or to be admired.",
+  te: "'నేను ధనవంతుడిని, గొప్ప కుటుంబం నాది — నాకు సాటి ఎవరు? అందరూ గమనించేలా పెద్ద పూజలు చేస్తాను, పెద్ద దానాలు ఇస్తాను.' దానం లాంటి మంచి పనులు కూడా కేవలం ప్రదర్శన కోసం చేయవచ్చు. సహాయం కోసం చేస్తున్నామా, పొగడ్తల కోసం చేస్తున్నామా అన్నదే తేడా.",
+  hi: "'मैं अमीर हूँ, बड़े खानदान से हूँ — मेरी बराबरी कौन करेगा? मैं बड़े यज्ञ करूँगा और बड़े दान दूँगा ताकि सब देखें।' दान जैसे अच्छे काम भी सिर्फ़ दिखावे के लिए किए जा सकते हैं। फ़र्क इसमें है कि हम मदद के लिए करते हैं या तारीफ़ के लिए।"
+},
+"gita_ch16_v16": {
+  en: "With the mind pulled in a hundred directions and trapped in a web of illusions, such people sink deeper and deeper into misery. 'Hell' here is not only a place after death — it is also the restless, unhappy state such a life creates right now.",
+  te: "మనసు వంద దిక్కులకు లాగబడి, భ్రమల వలలో చిక్కుకుని, అలాంటివారు దుఃఖంలో ఇంకా ఇంకా లోతుకు మునిగిపోతారు. ఇక్కడ 'నరకం' అంటే చనిపోయాక వెళ్ళే చోటు మాత్రమే కాదు — అలాంటి జీవితం ఇప్పుడే సృష్టించే అశాంతి, దుఃఖ స్థితి కూడా.",
+  hi: "मन सौ दिशाओं में खिंचा हुआ, भ्रम के जाल में फँसा, ऐसे लोग दुःख में और गहरे डूबते जाते हैं। यहाँ 'नरक' सिर्फ़ मरने के बाद की जगह नहीं — यह वह बेचैन, दुःखी हालत भी है जो ऐसा जीवन अभी बना देता है।"
+},
+"gita_ch16_v17": {
+  en: "Full of themselves and their money, they may still do religious things — but only for the name and the photos, not with real devotion. God sees the heart, not the size of the show.",
+  te: "తమ గురించీ తమ డబ్బు గురించీ గర్వంతో నిండి, వారు పూజలు కూడా చేస్తారు — కానీ పేరు కోసం, ఫోటోల కోసం మాత్రమే, నిజమైన భక్తితో కాదు. దేవుడు చూసేది హృదయాన్ని, ప్రదర్శన ఎంత పెద్దదో కాదు.",
+  hi: "अपने आप और अपने पैसे के घमंड में भरे, वे धार्मिक काम भी करते हैं — पर सिर्फ़ नाम और तस्वीरों के लिए, सच्ची भक्ति से नहीं। भगवान दिल देखते हैं, दिखावे का आकार नहीं।"
+},
+"gita_ch16_v18": {
+  en: "Driven by ego, force, pride, desire and anger, they end up resenting everyone. Kṛṣṇa points out something deep: since God lives in every person, hating others is really hating God — and even hurting the God within ourselves.",
+  te: "అహంకారం, బలం, గర్వం, కామం, క్రోధంతో నడిపించబడి, అందరిపైనా అసూయ పెంచుకుంటారు. శ్రీకృష్ణుడు ఒక లోతైన విషయం చెబుతాడు: దేవుడు ప్రతి మనిషిలోనూ ఉన్నాడు కాబట్టి, ఇతరులను ద్వేషించడం నిజానికి దేవుడినే ద్వేషించడం — మనలోని దేవుడిని కూడా బాధపెట్టడం.",
+  hi: "अहंकार, बल, घमंड, काम और क्रोध से चलकर, वे सबसे जलने लगते हैं। श्रीकृष्ण एक गहरी बात बताते हैं: क्योंकि भगवान हर इंसान में रहते हैं, दूसरों से नफ़रत असल में भगवान से नफ़रत है — और अपने भीतर के भगवान को भी चोट पहुँचाना है।"
+},
+"gita_ch16_v19": {
+  en: "Those who keep choosing cruelty and hatred keep being born into lives that match those choices. It's the law of cause and effect: we become what we repeatedly do. God simply lets the seeds we plant grow.",
+  te: "క్రూరత్వాన్నీ ద్వేషాన్నీ మళ్ళీ మళ్ళీ ఎంచుకునేవారు ఆ ఎంపికలకు తగిన జన్మలలోనే మళ్ళీ మళ్ళీ పుడతారు. ఇది కార్యకారణ నియమం: మనం పదే పదే చేసేదే మనం అవుతాం. మనం నాటిన విత్తనాలను దేవుడు కేవలం పెరగనిస్తాడు.",
+  hi: "जो बार-बार क्रूरता और नफ़रत चुनते हैं, वे बार-बार उन्हीं चुनावों जैसे जन्मों में आते हैं। यह कारण और फल का नियम है: हम वही बन जाते हैं जो बार-बार करते हैं। भगवान बस हमारे बोए बीजों को उगने देते हैं।"
+},
+"gita_ch16_v20": {
+  en: "Life after life, stuck in confusion and never turning toward God, such souls keep sliding further down. It's a sad picture — but it also shows why turning around, even a little, matters so much. It is never too late to begin.",
+  te: "జన్మ జన్మకూ గందరగోళంలో చిక్కుకుని, ఎప్పుడూ దేవుని వైపు తిరగకుండా, అలాంటి జీవులు ఇంకా కిందికి జారిపోతూనే ఉంటారు. ఇది విచారకరమైన చిత్రం — కానీ కొంచెమైనా వెనక్కి తిరగడం ఎంత ముఖ్యమో కూడా ఇది చూపిస్తుంది. మొదలుపెట్టడానికి ఎప్పుడూ ఆలస్యం కాదు.",
+  hi: "जन्म-जन्म भ्रम में फँसे, कभी भगवान की ओर न मुड़ते हुए, ऐसी आत्माएँ और नीचे फिसलती रहती हैं। यह दुःखद तस्वीर है — पर यह यह भी दिखाती है कि थोड़ा-सा भी मुड़ना कितना ज़रूरी है। शुरुआत करने में कभी देर नहीं होती।"
+},
+"gita_ch16_v21": {
+  en: "Here is one of the most useful verses in the Gītā: lust, anger and greed are three doors to misery. Almost every big mistake people make walks through one of them. So guard these three doors carefully.",
+  te: "గీతలో అత్యంత ఉపయోగకరమైన శ్లోకాలలో ఇదొకటి: కామం, క్రోధం, లోభం — ఈ మూడూ దుఃఖానికి మూడు ద్వారాలు. మనుషులు చేసే దాదాపు ప్రతి పెద్ద తప్పూ వీటిలో ఏదో ఒకదాని గుండానే వస్తుంది. కాబట్టి ఈ మూడు ద్వారాలనూ జాగ్రత్తగా కాపాడుకోండి.",
+  hi: "यह गीता के सबसे काम के श्लोकों में से एक है: काम, क्रोध और लोभ — ये दुःख के तीन दरवाज़े हैं। लोगों की लगभग हर बड़ी गलती इनमें से किसी एक से होकर आती है। इसलिए इन तीन दरवाज़ों की ध्यान से रखवाली करें।"
+},
+"gita_ch16_v22": {
+  en: "Once you are free of these three, your life naturally starts moving in a good direction. You make choices that are truly good for you, and step by step you reach the highest goal. Closing those three doors opens every other good one.",
+  te: "ఈ మూడింటి నుండి విడివడితే, జీవితం సహజంగానే మంచి దిశలో సాగడం మొదలవుతుంది. నిజంగా నీకు మేలు చేసే నిర్ణయాలు తీసుకుంటావు, అడుగడుగునా పరమ లక్ష్యాన్ని చేరుకుంటావు. ఆ మూడు ద్వారాలు మూస్తే, మిగతా మంచి ద్వారాలన్నీ తెరుచుకుంటాయి.",
+  hi: "इन तीनों से मुक्त होते ही जीवन अपने आप अच्छी दिशा में चलने लगता है। आप वे फ़ैसले लेते हैं जो सच में आपके लिए भले हैं, और कदम-कदम पर सबसे ऊँचे लक्ष्य तक पहुँचते हैं। ये तीन दरवाज़े बंद करने से बाकी सब अच्छे दरवाज़े खुल जाते हैं।"
+},
+"gita_ch16_v23": {
+  en: "Someone who throws out all wise guidance and just does whatever they feel like doesn't end up happy or fulfilled. 'Follow your feelings' sounds freeing, but feelings change every hour. We need something steadier to guide us.",
+  te: "జ్ఞానుల మార్గదర్శనాన్ని పూర్తిగా పక్కనపెట్టి, తోచినట్లు చేసేవాడు సంతోషంగానూ, సంతృప్తిగానూ ఉండడు. 'మనసుకు నచ్చినట్లు చేయి' అనేది స్వేచ్ఛలా అనిపిస్తుంది, కానీ భావాలు గంటగంటకూ మారుతాయి. మనల్ని నడిపించడానికి అంతకంటే స్థిరమైనది కావాలి.",
+  hi: "जो सारे समझदार मार्गदर्शन को फेंककर बस मनमर्ज़ी करता है, वह न खुश होता है न संतुष्ट। 'दिल की सुनो' सुनने में आज़ादी लगती है, पर भावनाएँ हर घंटे बदलती हैं। हमें राह दिखाने के लिए कुछ ज़्यादा स्थिर चाहिए।"
+},
+"gita_ch16_v24": {
+  en: "So Kṛṣṇa says: let the wisdom of the scriptures be your guide for what to do and what not to do. Learn it, understand it, and then act. It's like having a trusted map on a long journey — you still walk, but you won't get lost.",
+  te: "అందుకే శ్రీకృష్ణుడు చెబుతాడు: ఏది చేయాలో, ఏది చేయకూడదో తెలుసుకోవడానికి శాస్త్ర జ్ఞానమే నీకు మార్గదర్శి. దానిని నేర్చుకో, అర్థం చేసుకో, ఆ తర్వాత ఆచరించు. ఇది దూర ప్రయాణంలో నమ్మకమైన మ్యాప్ ఉన్నట్లు — నడవాల్సింది నువ్వే, కానీ దారి తప్పవు.",
+  hi: "इसलिए श्रीकृष्ण कहते हैं: क्या करना है और क्या नहीं, इसके लिए शास्त्रों के ज्ञान को अपना मार्गदर्शक बनाओ। उसे सीखो, समझो, फिर काम करो। यह लंबे सफ़र में भरोसेमंद नक्शे जैसा है — चलना आपको ही है, पर रास्ता नहीं भटकेंगे।"
 }
 
 });

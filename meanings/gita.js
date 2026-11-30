@@ -2778,6 +2778,230 @@ window.MEANINGS = Object.assign(window.MEANINGS || {}, {
   en: "For I am the foundation of Brahman — of the immortal and the imperishable, of eternal dharma, and of perfect, unending bliss.",
   te: "ఎందుకంటే అమృతమైన, నాశనం లేని బ్రహ్మానికి, శాశ్వత ధర్మానికి, పరిపూర్ణమైన ఆనందానికి ఆధారం నేనే.",
   hi: "क्योंकि अमृत और अविनाशी ब्रह्म का, शाश्वत धर्म का, और पूर्ण, एकमात्र सुख का आधार मैं ही हूँ।"
+},
+
+// ── Chapter 15 · Puruṣottama Yoga ──
+"gita_ch15_v1": {
+  en: "The Lord said: They speak of an eternal aśvattha tree with its roots above and its branches below. Its leaves are the Vedic hymns. Whoever knows this tree truly knows the Vedas.",
+  te: "శ్రీ భగవానుడు అన్నాడు: వేర్లు పైన, కొమ్మలు కింద ఉండే నాశనం లేని ఒక అశ్వత్థ వృక్షం గురించి చెబుతారు. వేద మంత్రాలే దాని ఆకులు. ఆ వృక్షాన్ని తెలుసుకున్నవాడే వేదాన్ని తెలిసినవాడు.",
+  hi: "श्री भगवान ने कहा: ऊपर जड़ों और नीचे शाखाओं वाले एक अविनाशी अश्वत्थ वृक्ष की बात कही जाती है। वेद के मंत्र उसके पत्ते हैं। जो इस वृक्ष को जानता है, वही वेद को जानने वाला है।"
+},
+"gita_ch15_v2": {
+  en: "Its branches spread both downward and upward, fed by the guṇas, with the sense-objects as their young shoots. Below, in the world of humans, its roots stretch on and on, tying people to action.",
+  te: "దాని కొమ్మలు కిందకీ పైకీ వ్యాపించి ఉన్నాయి; గుణాలు వాటిని పెంచుతాయి, ఇంద్రియ విషయాలే వాటి చిగుళ్ళు. కింద మనుషుల లోకంలో దాని వేర్లు ఇంకా ఇంకా విస్తరించి, కర్మలతో బంధిస్తాయి.",
+  hi: "उसकी शाखाएँ नीचे और ऊपर फैली हैं, गुणों से पोषित, और इंद्रियों के विषय उनकी कोंपलें हैं। नीचे मनुष्य-लोक में उसकी जड़ें दूर तक फैली हैं, जो मनुष्य को कर्मों से बाँधती हैं।"
+},
+"gita_ch15_v3": {
+  en: "Its real form cannot be seen here — not its end, not its beginning, not what it stands on. Cutting down this deep-rooted aśvattha with the strong axe of detachment —",
+  te: "దాని నిజ రూపం ఇక్కడ కనిపించదు — దాని అంతం గానీ, మొదలు గానీ, అది దేనిపై నిలిచి ఉందో గానీ తెలియదు. బాగా వేళ్ళూనుకున్న ఈ అశ్వత్థాన్ని వైరాగ్యం అనే గట్టి గొడ్డలితో నరికి —",
+  hi: "यहाँ उसका असली रूप दिखाई नहीं देता — न उसका अंत, न आरंभ, न यह कि वह किस पर टिका है। गहरी जड़ों वाले इस अश्वत्थ को वैराग्य की मज़बूत कुल्हाड़ी से काटकर —"
+},
+"gita_ch15_v4": {
+  en: "— one should then seek that place from which those who reach it never return, thinking: 'I take refuge in that First Being, from whom this ancient flow of creation came forth.'",
+  te: "— ఆ తర్వాత, చేరినవారు మళ్ళీ తిరిగి రాని ఆ స్థానాన్ని వెతకాలి: 'ఈ పురాతన సృష్టి ప్రవాహం ఎవరి నుండి మొదలైందో ఆ ఆది పురుషుడినే శరణు వేడుతున్నాను' అని భావిస్తూ.",
+  hi: "— फिर उस पद को खोजना चाहिए जहाँ पहुँचकर कोई लौटता नहीं, यह सोचते हुए: 'मैं उसी आदि पुरुष की शरण लेता हूँ, जिससे सृष्टि का यह पुराना प्रवाह निकला है।'"
+},
+"gita_ch15_v5": {
+  en: "Free from pride and delusion, having overcome the fault of attachment, always turned toward the Self, with desires gone and released from the pairs called pleasure and pain — the undeluded reach that eternal state.",
+  te: "అహంకారం, మోహం లేకుండా, ఆసక్తి అనే దోషాన్ని జయించి, ఎప్పుడూ ఆత్మపై నిలిచి, కోరికలు తొలగిపోయి, సుఖదుఃఖాలనే ద్వంద్వాల నుండి విడివడిన జ్ఞానులు ఆ శాశ్వత స్థానాన్ని చేరుకుంటారు.",
+  hi: "जो अभिमान और मोह से मुक्त हैं, जिन्होंने आसक्ति के दोष को जीत लिया है, जो सदा आत्मा में लगे रहते हैं, जिनकी कामनाएँ मिट गई हैं और जो सुख-दुःख नामक द्वंद्वों से छूट गए हैं — ऐसे ज्ञानी उस अविनाशी पद को पाते हैं।"
+},
+"gita_ch15_v6": {
+  en: "Neither the sun, nor the moon, nor fire lights up that place. Those who go there do not come back. That is My supreme abode.",
+  te: "ఆ స్థానాన్ని సూర్యుడు గానీ, చంద్రుడు గానీ, అగ్ని గానీ ప్రకాశింపజేయవు. అక్కడికి వెళ్ళినవారు తిరిగి రారు. అదే నా పరమ ధామం.",
+  hi: "उस स्थान को न सूर्य प्रकाशित करता है, न चंद्रमा, न अग्नि। वहाँ जाकर कोई लौटता नहीं। वही मेरा परम धाम है।"
+},
+"gita_ch15_v7": {
+  en: "An eternal part of Me becomes the living soul in this world of beings. It draws to itself the mind and the five senses, which rest in nature.",
+  te: "నా శాశ్వతమైన అంశమే ఈ జీవలోకంలో జీవుడుగా అవుతుంది. ప్రకృతిలో ఉన్న మనసునూ ఐదు ఇంద్రియాలనూ అది తనవైపు ఆకర్షించుకుంటుంది.",
+  hi: "मेरा ही सनातन अंश इस जीव-लोक में जीव बनता है। वह प्रकृति में स्थित मन और पाँच इंद्रियों को अपनी ओर खींच लेता है।"
+},
+"gita_ch15_v8": {
+  en: "When the soul, the master of the body, takes up a body and when it leaves one, it carries these along with it, just as the wind carries scents from their source.",
+  te: "శరీరానికి యజమాని అయిన జీవుడు ఒక శరీరాన్ని పొందినప్పుడూ, దానిని విడిచి వెళ్ళినప్పుడూ, గాలి పూల నుండి సువాసనను మోసుకుపోయినట్లు వీటిని తనతో తీసుకువెళతాడు.",
+  hi: "शरीर का स्वामी जीव जब कोई शरीर पाता है और जब उसे छोड़ता है, तो इन्हें अपने साथ ले जाता है, जैसे हवा फूलों से गंध ले जाती है।"
+},
+"gita_ch15_v9": {
+  en: "Presiding over the ear, the eye, touch, taste and smell, and over the mind, the soul enjoys the objects of the senses.",
+  te: "చెవి, కన్ను, చర్మం, నాలుక, ముక్కు — వీటినీ మనసునూ ఆధారం చేసుకుని జీవుడు ఇంద్రియ విషయాలను అనుభవిస్తాడు.",
+  hi: "कान, आँख, त्वचा, जीभ और नाक, तथा मन का सहारा लेकर यह जीव विषयों का भोग करता है।"
+},
+"gita_ch15_v10": {
+  en: "Whether it is leaving the body, staying in it, or enjoying experiences through the guṇas, the deluded do not see it; those with the eye of wisdom do.",
+  te: "అది శరీరాన్ని విడిచి వెళుతున్నా, శరీరంలో ఉన్నా, గుణాలతో కలిసి అనుభవిస్తున్నా మూఢులు దానిని చూడలేరు; జ్ఞాన నేత్రం ఉన్నవారు చూస్తారు.",
+  hi: "चाहे वह शरीर छोड़ रहा हो, उसमें रह रहा हो, या गुणों के साथ भोग कर रहा हो — मूढ़ लोग उसे नहीं देखते; ज्ञान की आँख वाले देखते हैं।"
+},
+"gita_ch15_v11": {
+  en: "Yogīs who strive see the Self dwelling within themselves. But those whose minds are not purified, though they strive, do not see it, for they lack understanding.",
+  te: "ప్రయత్నించే యోగులు తమలోనే ఉన్న ఆత్మను చూస్తారు. కానీ మనసు శుద్ధి కాని వారు ప్రయత్నించినా అవగాహన లేక దానిని చూడలేరు.",
+  hi: "प्रयत्न करने वाले योगी अपने भीतर स्थित आत्मा को देखते हैं। पर जिनका मन शुद्ध नहीं हुआ, वे प्रयत्न करके भी समझ के अभाव में उसे नहीं देख पाते।"
+},
+"gita_ch15_v12": {
+  en: "The light in the sun that brightens the whole world, the light in the moon and in fire — know that light to be Mine.",
+  te: "లోకమంతటినీ వెలిగించే సూర్యుడిలోని తేజస్సు, చంద్రుడిలోని, అగ్నిలోని తేజస్సు — అది నాదే అని తెలుసుకో.",
+  hi: "सूर्य में जो तेज सारे जगत को प्रकाशित करता है, और जो चंद्रमा और अग्नि में है — उस तेज को मेरा ही जानो।"
+},
+"gita_ch15_v13": {
+  en: "Entering the earth, I hold up all beings by My strength. Becoming the moon, full of life-giving sap, I nourish all plants.",
+  te: "భూమిలో ప్రవేశించి నా శక్తితో సమస్త ప్రాణులనూ నిలబెడుతున్నాను. రసమయుడైన చంద్రుడినై అన్ని మొక్కలనూ పోషిస్తున్నాను.",
+  hi: "पृथ्वी में प्रवेश करके मैं अपनी शक्ति से सब प्राणियों को धारण करता हूँ। रस से भरा चंद्रमा बनकर मैं सब वनस्पतियों को पोषण देता हूँ।"
+},
+"gita_ch15_v14": {
+  en: "Becoming the fire of digestion (Vaiśvānara) in the bodies of living beings, joined with the in-breath and out-breath, I digest the four kinds of food.",
+  te: "ప్రాణుల శరీరాలలో వైశ్వానరుడు అనే జఠరాగ్నిగా ఉండి, ప్రాణాపాన వాయువులతో కలిసి, నాలుగు రకాల ఆహారాన్ని నేనే జీర్ణం చేస్తాను.",
+  hi: "प्राणियों के शरीर में वैश्वानर (जठराग्नि) बनकर, प्राण और अपान से मिलकर, मैं चार प्रकार के अन्न को पचाता हूँ।"
+},
+"gita_ch15_v15": {
+  en: "I dwell in the heart of everyone. From Me come memory, knowledge and their loss. I am the One to be known through all the Vedas; I am the author of Vedānta and the knower of the Vedas.",
+  te: "అందరి హృదయంలో నేను ఉన్నాను. జ్ఞాపకం, జ్ఞానం, వాటి మరుపు నా నుండే వస్తాయి. వేదాలన్నిటి ద్వారా తెలుసుకోవలసినవాడిని నేనే; వేదాంతాన్ని రచించినవాడినీ, వేదాన్ని తెలిసినవాడినీ నేనే.",
+  hi: "मैं सबके हृदय में बसा हूँ। स्मृति, ज्ञान और उनका लोप मुझसे ही होते हैं। सब वेदों से जानने योग्य मैं ही हूँ; वेदांत का कर्ता और वेदों का ज्ञाता भी मैं ही हूँ।"
+},
+"gita_ch15_v16": {
+  en: "There are two kinds of being in this world: the perishable and the imperishable. All created beings are perishable; the unchanging one is called imperishable.",
+  te: "ఈ లోకంలో రెండు రకాల పురుషులు ఉన్నారు: క్షరుడు (నశించేవాడు), అక్షరుడు (నశించనివాడు). సృష్టించబడిన ప్రాణులన్నీ క్షరం; మార్పు లేనిదానిని అక్షరం అంటారు.",
+  hi: "इस संसार में दो प्रकार के पुरुष हैं: क्षर (नाशवान) और अक्षर (अविनाशी)। सब प्राणी क्षर हैं; जो कभी नहीं बदलता, उसे अक्षर कहते हैं।"
+},
+"gita_ch15_v17": {
+  en: "But there is another, the highest Being, called the Supreme Self — the eternal Lord who enters the three worlds and sustains them.",
+  te: "కానీ వీరిద్దరికంటే వేరైన ఉత్తమ పురుషుడు ఒకడున్నాడు; ఆయనను పరమాత్మ అంటారు — మూడు లోకాలలోనూ ప్రవేశించి వాటిని పోషించే నాశనం లేని ఈశ్వరుడు.",
+  hi: "पर इनसे अलग एक उत्तम पुरुष है, जिसे परमात्मा कहते हैं — वह अविनाशी ईश्वर जो तीनों लोकों में प्रवेश करके उन्हें धारण करता है।"
+},
+"gita_ch15_v18": {
+  en: "Because I am beyond the perishable and higher even than the imperishable, I am known in the world and in the Vedas as Puruṣottama, the Highest Person.",
+  te: "నేను క్షరానికి అతీతుడిని, అక్షరం కంటే కూడా ఉత్తముడిని కాబట్టి, లోకంలోనూ వేదంలోనూ పురుషోత్తముడిగా ప్రసిద్ధి చెందాను.",
+  hi: "क्योंकि मैं क्षर से परे हूँ और अक्षर से भी उत्तम हूँ, इसलिए लोक में और वेद में पुरुषोत्तम नाम से प्रसिद्ध हूँ।"
+},
+"gita_ch15_v19": {
+  en: "Bhārata, whoever, free from confusion, knows Me as the Highest Person knows everything, and worships Me with their whole being.",
+  te: "భారతా, భ్రమ లేకుండా నన్ను పురుషోత్తముడిగా తెలుసుకున్నవాడు అన్నీ తెలిసినవాడు; అతడు సర్వభావాలతో నన్ను భజిస్తాడు.",
+  hi: "हे भारत, जो मोह से रहित होकर मुझे पुरुषोत्तम जानता है, वह सब कुछ जानता है और पूरे भाव से मेरा भजन करता है।"
+},
+"gita_ch15_v20": {
+  en: "Sinless one, I have now told you this most secret teaching. Understanding it, Bhārata, a person becomes truly wise and has done all that needs to be done.",
+  te: "పాపరహితుడా, అత్యంత రహస్యమైన ఈ శాస్త్రాన్ని నీకు చెప్పాను. భారతా, దీనిని అర్థం చేసుకున్నవాడు నిజమైన బుద్ధిమంతుడవుతాడు, చేయవలసినదంతా చేసినవాడవుతాడు.",
+  hi: "हे निष्पाप, मैंने तुम्हें यह सबसे गुप्त शास्त्र बताया। हे भारत, इसे समझकर मनुष्य सच्चा बुद्धिमान और कृतकृत्य हो जाता है।"
+},
+
+// ── Chapter 16 · Daivāsura Sampad Vibhāga Yoga ──
+"gita_ch16_v1": {
+  en: "The Lord said: Fearlessness, purity of heart, steadiness in the path of knowledge and yoga, giving, self-control, sacrifice, study of scripture, austerity, straightforwardness —",
+  te: "శ్రీ భగవానుడు అన్నాడు: భయం లేకపోవడం, మనసు నిర్మలంగా ఉండడం, జ్ఞానయోగంలో స్థిరంగా ఉండడం, దానం, ఇంద్రియ నిగ్రహం, యజ్ఞం, స్వాధ్యాయం, తపస్సు, ఋజుత్వం —",
+  hi: "श्री भगवान ने कहा: निर्भयता, मन की शुद्धि, ज्ञान और योग में दृढ़ता, दान, इंद्रिय-संयम, यज्ञ, स्वाध्याय, तप, सरलता —"
+},
+"gita_ch16_v2": {
+  en: "— non-violence, truthfulness, freedom from anger, letting go, calmness, not speaking ill of others, kindness to all beings, freedom from greed, gentleness, modesty, steadiness —",
+  te: "— అహింస, సత్యం, కోపం లేకపోవడం, త్యాగం, శాంతి, ఇతరుల గురించి చెడుగా మాట్లాడకపోవడం, ప్రాణులన్నిటిపై దయ, లోభం లేకపోవడం, మృదుత్వం, సిగ్గు (తప్పు చేయడానికి), చపలత్వం లేకపోవడం —",
+  hi: "— अहिंसा, सत्य, क्रोध न करना, त्याग, शांति, किसी की निंदा न करना, सब प्राणियों पर दया, लोभ न होना, कोमलता, लज्जा (बुरे काम से), चंचलता न होना —"
+},
+"gita_ch16_v3": {
+  en: "— vigour, forgiveness, fortitude, cleanliness, bearing no malice, and not thinking too highly of oneself: these, Bhārata, belong to one born with the divine nature.",
+  te: "— తేజస్సు, క్షమ, ధైర్యం, శుచిత్వం, ఎవరికీ ద్రోహం చేయకపోవడం, తనను తాను గొప్పగా భావించకపోవడం — భారతా, ఇవి దైవీ సంపదతో పుట్టినవాడి లక్షణాలు.",
+  hi: "— तेज, क्षमा, धैर्य, शुद्धता, किसी से द्रोह न करना, और अपने को बहुत बड़ा न मानना — हे भारत, ये दैवी संपदा लेकर जन्मे व्यक्ति के गुण हैं।"
+},
+"gita_ch16_v4": {
+  en: "Hypocrisy, arrogance, excessive pride, anger, harshness and ignorance — these, Pārtha, belong to one born with the demonic nature.",
+  te: "పార్థా, డాంబికం, గర్వం, అహంకారం, కోపం, కఠినత్వం, అజ్ఞానం — ఇవి ఆసురీ సంపదతో పుట్టినవాడి లక్షణాలు.",
+  hi: "हे पार्थ, दंभ, घमंड, अभिमान, क्रोध, कठोरता और अज्ञान — ये आसुरी संपदा लेकर जन्मे व्यक्ति के लक्षण हैं।"
+},
+"gita_ch16_v5": {
+  en: "The divine qualities lead to freedom; the demonic ones lead to bondage. Do not worry, Pāṇḍava — you were born with the divine qualities.",
+  te: "దైవీ సంపద మోక్షానికి దారి తీస్తుంది; ఆసురీ సంపద బంధానికి దారి తీస్తుంది. పాండవా, బాధపడకు — నువ్వు దైవీ సంపదతోనే పుట్టావు.",
+  hi: "दैवी संपदा मुक्ति की ओर ले जाती है, और आसुरी संपदा बंधन की ओर। हे पांडव, चिंता मत करो — तुम दैवी संपदा लेकर जन्मे हो।"
+},
+"gita_ch16_v6": {
+  en: "In this world there are two kinds of created beings: the divine and the demonic. I have described the divine at length; now hear from Me about the demonic, Pārtha.",
+  te: "ఈ లోకంలో రెండు రకాల ప్రాణి సృష్టి ఉంది: దైవీ, ఆసురీ. దైవీ స్వభావాన్ని వివరంగా చెప్పాను; పార్థా, ఇప్పుడు ఆసురీ స్వభావం గురించి నా దగ్గర విను.",
+  hi: "इस संसार में दो प्रकार के प्राणी हैं: दैवी और आसुरी। दैवी का विस्तार से वर्णन कर दिया; हे पार्थ, अब आसुरी के बारे में मुझसे सुनो।"
+},
+"gita_ch16_v7": {
+  en: "People of demonic nature do not know what to do and what to keep away from. There is no purity in them, no good conduct, and no truth.",
+  te: "ఆసురీ స్వభావం ఉన్నవారికి ఏది చేయాలో, దేనికి దూరంగా ఉండాలో తెలియదు. వారిలో శుచిత్వం గానీ, మంచి నడవడి గానీ, సత్యం గానీ ఉండవు.",
+  hi: "आसुरी स्वभाव वाले लोग नहीं जानते कि क्या करना है और किससे बचना है। उनमें न शुद्धता होती है, न अच्छा आचरण, न सत्य।"
+},
+"gita_ch16_v8": {
+  en: "They say the world is unreal, has no foundation and no God; that it came about from nothing but the coming together of things, driven by desire alone — what else could it be?",
+  te: "ఈ జగత్తు అసత్యమైనదనీ, దానికి ఆధారం లేదనీ, ఈశ్వరుడు లేడనీ వారు అంటారు; కేవలం కలయిక వల్ల, కామం వల్లే ఇది పుట్టిందనీ, ఇంకేం కారణం ఉంటుందనీ అంటారు.",
+  hi: "वे कहते हैं कि जगत असत्य है, इसका कोई आधार नहीं, कोई ईश्वर नहीं; यह केवल संयोग से, केवल काम के कारण बना है — और क्या कारण होगा?"
+},
+"gita_ch16_v9": {
+  en: "Holding on to this view, these lost souls of small understanding and cruel deeds rise up as enemies of the world, bringing about its ruin.",
+  te: "ఈ దృష్టిని పట్టుకుని, ఆత్మను కోల్పోయిన అల్పబుద్ధులు, క్రూర కర్మలు చేస్తూ, లోకానికి శత్రువులై దాని నాశనానికి పుడతారు.",
+  hi: "इस दृष्टि को पकड़कर, आत्मा को खो चुके ये अल्पबुद्धि लोग, क्रूर कर्म करते हुए, संसार के शत्रु बनकर उसके विनाश के लिए उठते हैं।"
+},
+"gita_ch16_v10": {
+  en: "Clinging to desire that can never be filled, full of hypocrisy, pride and arrogance, grabbing at wrong ideas out of delusion, they act with impure intentions.",
+  te: "ఎప్పటికీ తీరని కోరికను ఆశ్రయించి, డాంబికం, గర్వం, మదంతో నిండి, మోహం వల్ల తప్పుడు ఆలోచనలను పట్టుకుని, అపవిత్రమైన సంకల్పాలతో పనిచేస్తారు.",
+  hi: "कभी न भरने वाली कामना का सहारा लेकर, दंभ, मान और मद से भरे, मोह के कारण गलत धारणाएँ पकड़कर, वे अशुद्ध संकल्पों से काम करते हैं।"
+},
+"gita_ch16_v11": {
+  en: "Gripped by endless worries that last until death, they treat enjoying their desires as the highest goal, sure that this is all there is.",
+  te: "చనిపోయేవరకు అంతులేని చింతలలో మునిగి, కోరికలను అనుభవించడమే పరమ లక్ష్యమని, ఇంతకంటే ఇంకేమీ లేదని గట్టిగా నమ్ముతారు.",
+  hi: "मृत्यु तक चलने वाली अनगिनत चिंताओं में डूबे, वे कामनाओं के भोग को ही सबसे बड़ा लक्ष्य मानते हैं, और निश्चित हैं कि बस यही सब कुछ है।"
+},
+"gita_ch16_v12": {
+  en: "Bound by hundreds of ropes of hope, given over to desire and anger, they try to pile up wealth by unfair means, just to feed their cravings.",
+  te: "వందలాది ఆశా పాశాలతో బంధించబడి, కామ క్రోధాలకు లొంగిపోయి, కోరికలు తీర్చుకోవడం కోసం అన్యాయమైన మార్గాలలో ధనాన్ని కూడబెట్టడానికి ప్రయత్నిస్తారు.",
+  hi: "आशा की सैकड़ों रस्सियों से बँधे, काम और क्रोध के वश में, वे अपनी कामनाओं के भोग के लिए अन्याय से धन जोड़ने का प्रयास करते हैं।"
+},
+"gita_ch16_v13": {
+  en: "'This I have gained today; this wish I will fulfil next. This wealth is mine, and more will be mine too.'",
+  te: "'ఇది ఈరోజు నాకు దక్కింది; ఈ కోరికను ఇక తీర్చుకుంటాను. ఈ ధనం నాది, ఇంకా ఎంతో ధనం నాకు వస్తుంది.'",
+  hi: "'यह आज मुझे मिल गया; यह इच्छा अब पूरी करूँगा। यह धन मेरा है, और आगे और भी धन मेरा होगा।'"
+},
+"gita_ch16_v14": {
+  en: "'That enemy I have killed, and I will kill others too. I am the lord, I am the enjoyer; I am successful, strong and happy.'",
+  te: "'ఆ శత్రువును నేను చంపాను, ఇంకా మిగతావారిని కూడా చంపుతాను. నేనే ప్రభువును, నేనే భోగిని; నేను సిద్ధుడిని, బలవంతుడిని, సుఖవంతుడిని.'",
+  hi: "'वह शत्रु मैंने मार दिया, और दूसरों को भी मारूँगा। मैं ही स्वामी हूँ, मैं ही भोगने वाला; मैं सफल, बलवान और सुखी हूँ।'"
+},
+"gita_ch16_v15": {
+  en: "'I am rich and well-born; who else is equal to me? I will perform sacrifices, I will give gifts, I will celebrate.' So they think, deluded by ignorance.",
+  te: "'నేను ధనవంతుడిని, గొప్ప వంశంలో పుట్టినవాడిని; నాతో సమానుడు ఇంకెవరు? యజ్ఞాలు చేస్తాను, దానాలు ఇస్తాను, ఆనందిస్తాను.' — అజ్ఞానంతో మోహపడి ఇలా అనుకుంటారు.",
+  hi: "'मैं धनी हूँ, ऊँचे कुल का हूँ; मेरे बराबर और कौन है? मैं यज्ञ करूँगा, दान दूँगा, मौज करूँगा।' — अज्ञान से मोहित होकर वे ऐसा सोचते हैं।"
+},
+"gita_ch16_v16": {
+  en: "Confused by many thoughts, caught in a net of delusion, and hooked on the enjoyment of desires, they fall into a foul hell.",
+  te: "అనేక ఆలోచనలతో గందరగోళపడి, మోహజాలంలో చిక్కుకుని, కోరికల అనుభవానికి అతుక్కుపోయి, వారు అపవిత్రమైన నరకంలో పడతారు.",
+  hi: "अनेक विचारों से भटके, मोह के जाल में फँसे, और कामनाओं के भोग में डूबे, वे अपवित्र नरक में गिरते हैं।"
+},
+"gita_ch16_v17": {
+  en: "Self-admiring, stubborn, drunk on wealth and pride, they perform sacrifices only in name, for show, without following the proper way.",
+  te: "తమను తామే గొప్పగా భావించుకుంటూ, మొండిగా, ధనం గౌరవాల మదంతో, పేరుకు మాత్రమే యజ్ఞాలు చేస్తారు — ఆడంబరం కోసం, విధి ప్రకారం కాకుండా.",
+  hi: "अपने को ही बड़ा मानने वाले, अकड़ से भरे, धन और मान के मद में चूर, वे केवल नाम के यज्ञ करते हैं — दिखावे के लिए, विधि के बिना।"
+},
+"gita_ch16_v18": {
+  en: "Given over to ego, force, arrogance, desire and anger, these resentful people hate Me, who dwell in their own bodies and in the bodies of others.",
+  te: "అహంకారం, బలం, గర్వం, కామం, క్రోధం — వీటిని ఆశ్రయించిన ఈ అసూయాపరులు తమ శరీరంలోనూ ఇతరుల శరీరాలలోనూ ఉన్న నన్నే ద్వేషిస్తారు.",
+  hi: "अहंकार, बल, घमंड, काम और क्रोध का सहारा लेने वाले ये ईर्ष्यालु लोग, अपने और दूसरों के शरीर में रहने वाले मुझसे ही द्वेष करते हैं।"
+},
+"gita_ch16_v19": {
+  en: "These hateful, cruel, lowest of people, doing harm in the world, I cast again and again into demonic births in the cycle of birth and death.",
+  te: "ద్వేషించే, క్రూరులైన, అశుభమైన పనులు చేసే ఈ నరాధములను సంసార చక్రంలో మళ్ళీ మళ్ళీ ఆసురీ జన్మలలోకే పడవేస్తాను.",
+  hi: "इन द्वेषी, क्रूर, अशुभ कर्म करने वाले अधम मनुष्यों को मैं संसार-चक्र में बार-बार आसुरी योनियों में ही डालता हूँ।"
+},
+"gita_ch16_v20": {
+  en: "Falling into demonic births, deluded life after life, never reaching Me, Kaunteya, they sink to an even lower state.",
+  te: "కౌంతేయా, ఆసురీ జన్మలు పొంది, జన్మ జన్మకూ మోహంలో మునిగి, నన్ను ఎప్పటికీ చేరకుండా, వారు ఇంకా దిగజారిన స్థితికి వెళతారు.",
+  hi: "हे कौंतेय, आसुरी योनियों में पड़कर, जन्म-जन्म मोह में डूबे, मुझे कभी न पाकर, वे और भी नीची गति को जाते हैं।"
+},
+"gita_ch16_v21": {
+  en: "Desire, anger and greed — these three are the gates of hell that ruin the self. Therefore one should give up all three.",
+  te: "కామం, క్రోధం, లోభం — ఈ మూడూ ఆత్మను నాశనం చేసే నరక ద్వారాలు. కాబట్టి ఈ మూడింటినీ విడిచిపెట్టాలి.",
+  hi: "काम, क्रोध और लोभ — ये तीन नरक के द्वार हैं जो आत्मा का नाश करते हैं। इसलिए इन तीनों को त्याग देना चाहिए।"
+},
+"gita_ch16_v22": {
+  en: "Kaunteya, a person freed from these three gates of darkness does what is truly good for the self, and then reaches the highest goal.",
+  te: "కౌంతేయా, చీకటికి దారితీసే ఈ మూడు ద్వారాల నుండి విడివడినవాడు తనకు నిజంగా మేలు చేసేదాన్ని ఆచరిస్తాడు; ఆ తర్వాత పరమ గతిని చేరుకుంటాడు.",
+  hi: "हे कौंतेय, अंधकार के इन तीन द्वारों से छूटा हुआ मनुष्य वही करता है जो उसके लिए सच में कल्याणकारी है, और फिर परम गति को पाता है।"
+},
+"gita_ch16_v23": {
+  en: "Whoever throws aside the guidance of scripture and acts on the impulse of desire gains neither perfection, nor happiness, nor the highest goal.",
+  te: "శాస్త్ర విధిని పక్కన పెట్టి కోరిక తోచినట్లు నడుచుకునేవాడు సిద్ధిని గానీ, సుఖాన్ని గానీ, పరమ గతిని గానీ పొందడు.",
+  hi: "जो शास्त्र की विधि को छोड़कर मनमाने ढंग से चलता है, उसे न सिद्धि मिलती है, न सुख, न परम गति।"
+},
+"gita_ch16_v24": {
+  en: "So let scripture be your guide in deciding what should and should not be done. Knowing what the scriptures teach, you should do your work here.",
+  te: "కాబట్టి ఏది చేయాలో, ఏది చేయకూడదో నిర్ణయించుకోవడానికి శాస్త్రమే నీకు ప్రమాణం. శాస్త్రం చెప్పినదానిని తెలుసుకుని, ఇక్కడ నీ కర్తవ్యాన్ని చేయి.",
+  hi: "इसलिए क्या करना चाहिए और क्या नहीं, यह तय करने में शास्त्र ही तुम्हारा प्रमाण है। शास्त्र की बात जानकर तुम्हें यहाँ अपना कर्म करना चाहिए।"
 }
 
 });
