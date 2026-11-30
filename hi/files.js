@@ -158,4 +158,8 @@ window.HI_FILES = [
   'hi/kings/skandagupta.js',
   'hi/kings/harsha.js',
   'hi/kings/pulakeshin.js',
+  'hi/kings/narasimhavarman.js',
+  'hi/kings/lalitaditya.js',
+  'hi/kings/rajaraja.js',
+  'hi/kings/rajendra.js',
 ];
