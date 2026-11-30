@@ -48,11 +48,15 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Śaśāṅka (shashanka) — king of Gauḍa; the Rohtāsgaḍh seal; the killing of Rājyavardhana (Bāṇa, Xuanzang); war with Harṣa; Karṇasuvarṇa; Buddhist charges and how historians weigh them
 - [ ] Kṛṣṇa III (krishna3) — Rāṣṭrakūṭa of Mānyakheṭa; the victory at Takkolam over the Cōḷas (949); Kāñcī and Tanjore; Ponna and Kannada letters; the Karhāḍ and Jura records
 - [ ] Kumāragupta I (kumaragupta) — the long peaceful Gupta reign; Mahendrāditya and his peacock coins; Nālandā's beginnings (Xuanzang); the Puṣyamitra rising and the Bhitarī memory
 - [ ] Hemu (hemu) — from Rewari to Delhi; minister of Ādil Shāh Sūr; twenty-two battles; crowned Vikramāditya in Delhi (1556); the second battle of Pānipat
 - [ ] Rāṇī Durgāvatī (durgavati) — Candela princess, Gond queen of Garha-Katanga; her reservoirs; wars with Bāz Bahādur of Malwa; the Mughal invasion under Āsaf Khān and her last stand (1564)
+- [ ] Rājā Mān Siṃh I (mansingh) — Kachhwāhā of Amber; Akbar's general; Haldīghāṭī from the other side; Kabul, Bihar, Bengal and Odisha; the Govinddevjī temple at Vrindavan and his building at Rohtās and Amber
+- [ ] Pratāparudra (prataparudra) — last Kākatīya of Orugallu; the Nāyaka system; the Delhi invasions of 1303–1323; the fall of Orugallu; the Pratāparudrīya and later Telugu memory
+- [ ] Rāṇī Abbakka Cauṭa (abbakka) — Tuḷu queen of Ullāḷ; refusing Portuguese tribute; the fights of the 1550s–1570s; alliances with Calicut and Bijapur; folk songs and the Yakṣagāna memory
+- [ ] Kittūr Rāṇī Cennamma (chennamma) — Kittūr in Karnataka; the East India Company's refusal of her adopted son (1824); the first battle and the death of Thackeray; capture and Bailhoṅgal; Rāyaṇṇa
+- [ ] Mārtāṇḍa Varma (marthandavarma) — maker of Travancore; Colachel (1741) against the Dutch; De Lannoy; the Tṛppaṭidānam to Padmanābha (1750); the Padmanābhaswāmy temple
 
 Add more when fewer than five remain: e.g. Puṣyamitra Śuṅga, Rudradāman's rival kings, Kumāragupta,
 Yaśodharman, Śaśāṅka, Mihira Bhoja, Dharmapāla, Amoghavarṣa I, Kṛṣṇa III, Vikramāditya VI, Hoysaḷa
@@ -96,3 +100,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Dharmapāla (dharmapala) — 8 chapters — 2026-11-27
 - [x] Mahādajī Śinde (mahadji) — 9 chapters — 2026-11-28
 - [x] Ranjīt Siṃh (ranjit) — 9 chapters — 2026-11-29
+- [x] Śaśāṅka (shashanka) — 8 chapters — 2026-11-30

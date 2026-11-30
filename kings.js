@@ -47,6 +47,7 @@
     ['dharmapala', 'Dharmapāla', 'ధర్మపాలుడు', 'Pāla of Bengal · Kanauj and Vikramaśīla', 'బెంగాల్ పాల రాజు · కనౌజ్, విక్రమశిల', '☸️', 'linear-gradient(160deg,#0a1a2a,#b0803a)'],
     ['mahadji', 'Mahādajī', 'మహాదజీ శిందే', 'Śinde of Gwalior · Pānipat, Salbai and Delhi', 'గ్వాలియర్ శిందే · పానిపట్, సాల్బాయి, ఢిల్లీ', '🛡️', 'linear-gradient(160deg,#1a0a2a,#c0702a)'],
     ['ranjit', 'Ranjīt Siṃh', 'రంజిత్ సింగ్', 'Sher-e-Panjāb · Lahore, Kashmir and Peshawar', 'షేర్-ఎ-పంజాబ్ · లాహోర్, కాశ్మీరం, పెషావర్', '🦁', 'linear-gradient(160deg,#0a1a2a,#d0a030)'],
+    ['shashanka', 'Śaśāṅka', 'శశాంకుడు', 'Gauḍa · Karṇasuvarṇa · rival of Harṣa', 'గౌడ · కర్ణసువర్ణం · హర్షుని ప్రత్యర్థి', '🌙', 'linear-gradient(160deg,#0a0a2a,#8a7ab0)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
