@@ -161,11 +161,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Nahuṣa the Serpent Questions Yudhiṣṭhira (Mahābhārata) — nahusha-the-serpent
 - [x] Bharata's Bad Dream (Rāmāyaṇa) — bharatas-bad-dream
 - [x] King Śibi and the Dove (Mahābhārata) — king-shibi-and-the-dove
+- [x] Virādha, the Forest Giant (Rāmāyaṇa) — viradha-the-forest-giant
+- [x] Agastya Drinks the Ocean (Mahābhārata) — agastya-drinks-the-ocean
+- [x] Rāma Promises to Protect the Sages of Daṇḍaka (Rāmāyaṇa) — rama-promises-to-protect-the-sages
 
 ## Next
-- [ ] Rāma Promises to Protect the Sages of Daṇḍaka (Rāmāyaṇa) — Rāma, Sītā, Lakṣmaṇa
-- [ ] Agastya Drinks the Ocean (Mahābhārata) — Agastya, Indra
-- [ ] Virādha, the Forest Giant (Rāmāyaṇa) — Virādha, Rāma, Lakṣmaṇa
 - [ ] Bhīma and the Demon Kirmīra (Mahābhārata) — Bhīma, Kirmīra, Yudhiṣṭhira
 - [ ] Rāma Shoots Through the Seven Sāla Trees (Rāmāyaṇa) — Rāma, Sugrīva, Lakṣmaṇa
 - [ ] Arjuna Saves Droṇa from the Crocodile (Mahābhārata) — Arjuna, Droṇa, Duryodhana
