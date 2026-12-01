@@ -164,11 +164,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Virādha, the Forest Giant (Rāmāyaṇa) — viradha-the-forest-giant
 - [x] Agastya Drinks the Ocean (Mahābhārata) — agastya-drinks-the-ocean
 - [x] Rāma Promises to Protect the Sages of Daṇḍaka (Rāmāyaṇa) — rama-promises-to-protect-the-sages
+- [x] Bhīma and the Demon Kirmīra (Mahābhārata) — bhima-and-the-demon-kirmira
+- [x] Rāma Shoots Through the Seven Sāla Trees (Rāmāyaṇa) — rama-and-the-seven-sala-trees
+- [x] Arjuna Saves Droṇa from the Crocodile (Mahābhārata) — arjuna-saves-drona-from-the-crocodile
 
 ## Next
-- [ ] Bhīma and the Demon Kirmīra (Mahābhārata) — Bhīma, Kirmīra, Yudhiṣṭhira
-- [ ] Rāma Shoots Through the Seven Sāla Trees (Rāmāyaṇa) — Rāma, Sugrīva, Lakṣmaṇa
-- [ ] Arjuna Saves Droṇa from the Crocodile (Mahābhārata) — Arjuna, Droṇa, Duryodhana
 - [ ] Vāli and the Buffalo Demon Dundubhi (Rāmāyaṇa) — Vāli, Dundubhi, Mataṅga
 - [ ] Arjuna and the Gandharva Citraratha (Mahābhārata) — Arjuna, Citraratha, Kuntī
 - [ ] Hanumān and Laṅkinī, the Guardian of the Gate (Rāmāyaṇa) — Hanumān, Laṅkinī

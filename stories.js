@@ -4069,4 +4069,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'bhima-and-the-demon-kirmira',
+    added: '2026-12-01',
+    epic: 'Mahabharata',
+    chars: ['Bhīma', 'Kirmīra', 'Yudhiṣṭhira', 'Draupadī', 'Dhaumya'],
+    title: { en: 'Bhīma and the Demon Kirmīra', te: 'భీముడు, కిమ్మీరుడు' },
+    moral: { en: 'Courage that protects others is the truest strength.', te: 'ఇతరులను కాపాడే ధైర్యమే నిజమైన బలం.' },
+    cover: { bg: 'night', props: [['moon', 60, 70, 1], ['person', 130, 198, 1.6, { raise: true, cloth: '#a8392a' }], ['tree', 190, 196, 0.8], ['fire', 250, 120, 0.6], ['demon', 300, 198, 1.25, { raise: true, flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 360, 55, 0.9], ['person', 45, 198, 1.1, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 90, 198, 1.2, { cloth: '#f0c040' }], ['person', 135, 198, 1.2, { female: true, skin: 'fair', cloth: '#d9577a', pallu: '#f0c040' }], ['person', 185, 198, 1.45, { cloth: '#a8392a' }], ['fire', 255, 120, 0.55], ['demon', 300, 198, 1.2, { raise: true, flip: true }]] },
+        en: 'After losing their kingdom in the game of dice, the five Pāṇḍava brothers set out for the forest with Draupadī and their family priest, Dhaumya. For three days and nights they walked, until they reached the edge of the deep Kāmyaka forest. It was midnight. Owls hooted, and the trees stood dark and still. Suddenly a huge figure leapt onto the path, waving a blazing torch. His eyes glowed red, his teeth were long and sharp, and his roar shook the leaves. Draupadī was so frightened that she shut her eyes tight. At once the brothers stood around her like a wall.',
+        te: 'జూదంలో రాజ్యం కోల్పోయిన తరువాత పాండవులు ఐదుగురూ ద్రౌపదితో, తమ పురోహితుడు ధౌమ్యుడితో కలిసి అడవికి బయలుదేరారు. మూడు పగళ్ళు, మూడు రాత్రులు నడిచి దట్టమైన కామ్యక వనం అంచుకు చేరుకున్నారు. అది అర్ధరాత్రి. గుడ్లగూబలు అరుస్తున్నాయి, చెట్లు చీకటిలో నిశ్శబ్దంగా నిలబడి ఉన్నాయి. హఠాత్తుగా మండుతున్న కాగడా ఊపుతూ ఒక పెద్ద ఆకారం దారికి అడ్డంగా దూకింది. వాడి కళ్ళు ఎర్రగా మెరుస్తున్నాయి, కోరలు పొడవుగా, వాడిగా ఉన్నాయి. వాడి గర్జనకు ఆకులు వణికాయి. ద్రౌపది భయంతో కళ్ళు గట్టిగా మూసుకుంది. వెంటనే అన్నదమ్ములు ఆమె చుట్టూ గోడలా నిలబడ్డారు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 60, 0.9], ['person', 70, 198, 1.2, { cloth: '#f0c040' }], ['person', 150, 198, 1.55, { raise: true, cloth: '#a8392a' }], ['tree', 200, 196, 0.75], ['tree', 265, 196, 0.75], ['demon', 320, 198, 1.2, { raise: true, flip: true }]] },
+        en: 'Dhaumya, the wise priest, began to chant holy verses, and the demon\'s tricks of magic melted away. Yudhiṣṭhira stepped forward calmly. "Who are you, and what do you want?" "I am Kirmīra!" the demon growled. "Baka, whom your Bhīma defeated in the town of Ekacakrā, was my brother! I have waited a long time. Tonight I will pay him back!" Bhīma\'s eyes flashed. He did not say a word. He simply walked to a big tree, wrapped his arms around it and pulled it out of the ground, roots and all. Kirmīra tore up a tree too. With a crash like thunder, the two giants rushed at each other.',
+        te: 'జ్ఞాని అయిన ధౌమ్యుడు పవిత్రమైన మంత్రాలు చదవడం మొదలుపెట్టాడు. ఆ మంత్రాల శక్తికి రాక్షసుడి మాయలన్నీ కరిగిపోయాయి. ధర్మరాజు ప్రశాంతంగా ముందుకు వచ్చాడు. "నువ్వు ఎవరు? నీకేం కావాలి?" అని అడిగాడు. "నేను కిమ్మీరుణ్ణి!" అని రాక్షసుడు గర్జించాడు. "ఏకచక్రపురంలో మీ భీముడు ఓడించిన బకాసురుడు నా అన్న! ఇంత కాలం ఎదురు చూశాను. ఈ రాత్రి పగ తీర్చుకుంటాను!" భీముడి కళ్ళు ఎర్రబడ్డాయి. అతడు ఒక్క మాట కూడా మాట్లాడలేదు. నేరుగా ఒక పెద్ద చెట్టు దగ్గరకు వెళ్ళి, దాన్ని రెండు చేతులతో పట్టుకుని వేళ్ళతో సహా పెకలించాడు. కిమ్మీరుడు కూడా ఒక చెట్టు పీకాడు. ఉరుము లాంటి చప్పుడుతో ఇద్దరూ ఒకరి మీదకు ఒకరు దూకారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 360, 55, 0.9], ['person', 50, 198, 1.2, { cloth: '#f0c040' }], ['archer', 100, 198, 1.2], ['person', 170, 198, 1.5, { cloth: '#a8392a' }], ['mace', 195, 198, 1], ['person', 240, 198, 1.2, { female: true, skin: 'fair', cloth: '#d9577a', pallu: '#f0c040' }], ['person', 290, 198, 1.05, { cloth: '#4f9d69' }], ['person', 330, 198, 1.05, { cloth: '#7a5ab0' }]] },
+        en: 'The trees broke into splinters, so the two wrestled with bare hands. They pushed and rolled like two great bulls, until the ground shook. Kirmīra was strong, but Bhīma was stronger. At last Bhīma lifted the demon high, spun him round and threw him down with all his might. Kirmīra never rose again, and the forest was free of the cruel demon who had frightened travellers for years. Draupadī opened her eyes and smiled. The brothers praised Bhīma, and at sunrise they walked on into Kāmyaka to make their new forest home. Even in hard times, they knew, they would always protect one another.',
+        te: 'చెట్లు ముక్కలు ముక్కలుగా విరిగిపోయాయి. దాంతో ఇద్దరూ చేతులతోనే కుస్తీ పట్టారు. రెండు పెద్ద ఆబోతులు పోట్లాడినట్టు ఒకరినొకరు తోసుకుంటూ దొర్లారు, నేల దద్దరిల్లింది. కిమ్మీరుడు బలవంతుడే, కానీ భీముడు ఇంకా బలవంతుడు. చివరకు భీముడు రాక్షసుణ్ణి పైకి ఎత్తి, గిరగిరా తిప్పి, బలమంతా ఉపయోగించి నేల మీదకు విసిరికొట్టాడు. కిమ్మీరుడు మళ్ళీ లేవలేదు. ఏళ్ళ తరబడి బాటసారులను భయపెట్టిన ఆ క్రూర రాక్షసుడి పీడ అడవికి వదిలిపోయింది. ద్రౌపది కళ్ళు తెరిచి చిరునవ్వు నవ్వింది. అన్నదమ్ములంతా భీముణ్ణి మెచ్చుకున్నారు. తెల్లవారగానే వారు కామ్యక వనంలోకి వెళ్ళి అక్కడ తమ కొత్త ఇల్లు ఏర్పాటు చేసుకున్నారు. కష్టకాలంలోనూ ఒకరినొకరు ఎప్పుడూ కాపాడుకుంటామని వారికి తెలుసు.',
+      },
+    ],
+  },
+  {
+    id: 'rama-and-the-seven-sala-trees',
+    added: '2026-12-01',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Sugrīva', 'Lakṣmaṇa'],
+    title: { en: 'Rāma Shoots Through the Seven Sāla Trees', te: 'రాముడి బాణం, ఏడు సాల వృక్షాలు' },
+    moral: { en: 'Answer a friend\'s doubts with patience, not anger.', te: 'మిత్రుడి సందేహాన్ని కోపంతో కాదు, ఓర్పుతో తీర్చాలి.' },
+    cover: { bg: 'mountain', props: [['archer', 60, 198, 1.3, { skin: 'blue', cloth: '#c9a26b', top: '#4a78b8' }], ['tree', 165, 196, 0.65], ['tree', 200, 196, 0.65], ['tree', 235, 196, 0.65], ['tree', 270, 196, 0.65], ['tree', 305, 196, 0.65], ['tree', 340, 196, 0.65], ['tree', 375, 196, 0.65], ['arrow', 240, 150, 1.3]] },
+    pages: [
+      {
+        scene: { bg: 'mountain', props: [['sun', 360, 45, 0.8], ['archer', 70, 198, 1.15, { skin: 'fair', cloth: '#c9a26b' }], ['archer', 145, 198, 1.3, { skin: 'blue', cloth: '#c9a26b', top: '#4a78b8' }], ['monkey', 290, 198, 1.8, { color: '#b8823f', flip: true }]] },
+        en: 'On the hill Ṛṣyamūka, Rāma and the monkey prince Sugrīva had just become friends. They had promised to help each other: Rāma would win back Sugrīva\'s kingdom from his mighty brother Vāli, and Sugrīva\'s monkeys would search for Sītā. But Sugrīva was still worried. "Rāma, you do not know how strong Vāli is," he said softly. "Every morning, before sunrise, he leaps from the western sea to the eastern sea, and from the southern sea to the northern sea, and he is not even tired! He tosses mountain peaks about like balls." Lakṣmaṇa smiled. "Then tell us, Sugrīva — what would make you believe in my brother?"',
+        te: 'ఋష్యమూక పర్వతం మీద రాముడికి, వానర రాజకుమారుడు సుగ్రీవుడికి అప్పుడే స్నేహం కుదిరింది. ఒకరికొకరు సహాయం చేసుకుంటామని మాట ఇచ్చుకున్నారు — మహాబలుడైన అన్న వాలి నుంచి సుగ్రీవుడి రాజ్యాన్ని రాముడు తిరిగి ఇప్పిస్తాడు, సుగ్రీవుడి వానరులు సీతాదేవిని వెదుకుతారు. కానీ సుగ్రీవుడి మనసులో ఇంకా భయం పోలేదు. "రామా, వాలి ఎంత బలవంతుడో మీకు తెలియదు," అని మెల్లగా అన్నాడు. "ప్రతి రోజూ తెల్లవారకముందే వాడు పడమటి సముద్రం నుంచి తూర్పు సముద్రానికి, దక్షిణ సముద్రం నుంచి ఉత్తర సముద్రానికి దూకుతాడు. అయినా కొంచెం కూడా అలసిపోడు! కొండ శిఖరాలను బంతుల్లా ఎగరేస్తాడు." లక్ష్మణుడు చిరునవ్వు నవ్వాడు. "అయితే చెప్పు సుగ్రీవా — మా అన్న మీద నీకు నమ్మకం కలగాలంటే ఏం చేయాలి?"',
+      },
+      {
+        scene: { bg: 'forest', props: [['cloud', 90, 45, 0.9], ['rock', 300, 70, 0.6], ['archer', 110, 198, 1.35, { skin: 'blue', cloth: '#c9a26b', top: '#4a78b8' }], ['monkey', 230, 198, 1.6, { color: '#b8823f', flip: true }], ['archer', 320, 198, 1.1, { skin: 'fair', cloth: '#c9a26b', flip: true }]] },
+        en: 'Sugrīva led them to a heap of dry white bones, as big as a hill. "This was Dundubhi, a buffalo demon as large as a mountain," he said. "Vāli fought him, whirled him round and kicked his body so hard that it flew a whole yojana through the air!" Rāma said nothing. He simply touched the heap with his big toe and gave it a little flick. Whoosh! The bones sailed away, ten times farther than Vāli had kicked them. Sugrīva blinked. "But Rāma," he said politely, "when Vāli kicked it, the body was fresh and heavy. Now it is only dry bones." Rāma did not get angry. "Then let me show you something more," he said.',
+        te: 'సుగ్రీవుడు వారిని కొండంత ఎత్తున్న ఎండిపోయిన తెల్లని ఎముకల గుట్ట దగ్గరకు తీసుకెళ్ళాడు. "ఇది దుందుభి అనే దున్నపోతు రాక్షసుడిది. వాడు పర్వతమంత పెద్దవాడు," అన్నాడు. "వాలి వాడితో పోరాడి, గిరగిరా తిప్పి, వాడి శరీరం ఒక యోజనం దూరం ఎగిరిపడేలా తన్నాడు!" రాముడు ఏమీ మాట్లాడలేదు. ఆ గుట్టను కాలి బొటనవేలితో తాకి చిన్నగా విదిలించాడు. రివ్వున ఎగిరిన ఆ ఎముకలు, వాలి తన్నిన దానికంటే పది రెట్లు దూరంలో పడ్డాయి! సుగ్రీవుడు ఆశ్చర్యంతో కళ్ళు ఆర్పాడు. "కానీ రామా," అని వినయంగా అన్నాడు, "వాలి తన్నినప్పుడు ఆ శరీరం తాజాగా, బరువుగా ఉంది. ఇప్పుడు ఉన్నవి ఎండిన ఎముకలు మాత్రమే." రాముడికి కోపం రాలేదు. "అయితే ఇంకొకటి చూపిస్తాను," అన్నాడు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['archer', 50, 198, 1.2, { skin: 'blue', cloth: '#c9a26b', top: '#4a78b8' }], ['monkey', 120, 198, 1.2, { color: '#b8823f' }], ['tree', 180, 196, 0.62], ['tree', 212, 196, 0.62], ['tree', 244, 196, 0.62], ['tree', 276, 196, 0.62], ['tree', 308, 196, 0.62], ['tree', 340, 196, 0.62], ['tree', 372, 196, 0.62], ['arrow', 290, 150, 1.3]] },
+        en: 'Then Sugrīva pointed to seven tall sāla trees standing in a row. Their trunks were so thick that no one could put his arms around even one. "Vāli can pierce one of these with an arrow," Sugrīva said. "Only one." Rāma took up his great bow, drew the string back to his ear and let fly a single golden arrow. Zing! It went through the first tree, the second, the third — through all seven! On it flew, through the hill behind them and deep into the earth, and then it came back into Rāma\'s quiver. Sugrīva fell at Rāma\'s feet, his eyes full of happy tears. "Now I have no fear at all," he said.',
+        te: 'అప్పుడు సుగ్రీవుడు వరుసగా నిలబడి ఉన్న ఏడు పొడవైన సాల వృక్షాలను చూపించాడు. వాటి కాండాలు ఎంత లావుగా ఉన్నాయంటే, ఒక్క చెట్టును కూడా ఎవరూ చేతులతో చుట్టలేరు. "వాలి వీటిలో ఒక్క చెట్టును బాణంతో చీల్చగలడు," అన్నాడు సుగ్రీవుడు. "ఒక్కదాన్ని మాత్రమే." రాముడు తన గొప్ప విల్లు అందుకుని, నారిని చెవి వరకు లాగి, ఒకే ఒక బంగారు బాణం వదిలాడు. రివ్వున దూసుకెళ్ళిన ఆ బాణం మొదటి చెట్టును, రెండో చెట్టును, మూడో చెట్టును — ఏడు చెట్లనూ చీల్చుకుంటూ వెళ్ళింది! వాటి వెనకున్న కొండను కూడా దాటి భూమిలోకి లోతుగా దిగి, మళ్ళీ తిరిగి వచ్చి రాముడి అమ్ములపొదిలో చేరింది. సుగ్రీవుడు ఆనందబాష్పాలతో రాముడి పాదాలపై పడ్డాడు. "ఇప్పుడు నాకు ఏ భయమూ లేదు," అన్నాడు.',
+      },
+    ],
+  },
+  {
+    id: 'arjuna-saves-drona-from-the-crocodile',
+    added: '2026-12-01',
+    epic: 'Mahabharata',
+    chars: ['Arjuna', 'Droṇa', 'Duryodhana'],
+    title: { en: 'Arjuna Saves Droṇa from the Crocodile', te: 'ద్రోణుడిని మొసలి నుంచి కాపాడిన అర్జునుడు' },
+    moral: { en: 'When someone needs help, act quickly and bravely.', te: 'ఆపదలో ఉన్నవారికి వెంటనే, ధైర్యంగా సహాయం చేయాలి.' },
+    cover: { bg: 'river', props: [['sun', 360, 45, 0.8], ['archer', 90, 198, 1.4], ['person', 240, 208, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['crocodile', 320, 214, 0.8, { flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'river', props: [['sun', 50, 45, 0.8], ['person', 60, 190, 1, { cloth: '#f0c040' }], ['person', 100, 190, 1.1, { cloth: '#a8392a' }], ['person', 140, 190, 1, { cloth: '#3a6ab0' }], ['person', 180, 190, 1, { cloth: '#c9952a', crown: true }], ['person', 260, 208, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['crocodile', 335, 214, 0.75, { flip: true }]] },
+        en: 'When the princes of Hastināpura had learnt archery well, Guru Droṇa took them all to the river Gaṅgā. It was a bright morning. The Pāṇḍavas and the Kauravas — Yudhiṣṭhira, Bhīma, Arjuna, Duryodhana and many more — sat on the bank with their bows beside them. Droṇa stepped into the cool water to bathe and say his morning prayers. Suddenly the water splashed and churned. A huge crocodile had shot up from the river and caught Droṇa by the leg! "Help! Save me, my students!" cried the guru. "Strike this crocodile and set me free!"',
+        te: 'హస్తినాపుర యువరాజులు విలువిద్య బాగా నేర్చుకున్న తరువాత, ద్రోణాచార్యుడు వారందరినీ గంగా నది దగ్గరకు తీసుకెళ్ళాడు. అది ఒక చక్కటి ఉదయం. ధర్మరాజు, భీముడు, అర్జునుడు, దుర్యోధనుడు — పాండవులు, కౌరవులు అందరూ విల్లులు పక్కన పెట్టుకుని ఒడ్డున కూర్చున్నారు. ద్రోణుడు స్నానం చేసి, సంధ్యావందనం చేసుకోవడానికి చల్లని నీటిలోకి దిగాడు. హఠాత్తుగా నీళ్ళు అల్లకల్లోలమయ్యాయి. ఒక పెద్ద మొసలి నదిలోంచి పైకి దూసుకొచ్చి ద్రోణుడి కాలు పట్టుకుంది! "రక్షించండి! శిష్యులారా, నన్ను కాపాడండి!" అని గురువు కేక వేశాడు. "ఈ మొసలిని కొట్టి నన్ను విడిపించండి!"',
+      },
+      {
+        scene: { bg: 'river', props: [['person', 40, 190, 1, { cloth: '#c9952a', crown: true }], ['person', 75, 190, 1, { cloth: '#a8392a' }], ['archer', 130, 192, 1.35], ['arrow', 225, 175, 1], ['person', 280, 208, 1.2, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['crocodile', 350, 216, 0.7, { flip: true }]] },
+        en: 'The princes jumped up, but they did not know what to do. Some stared at the water in shock. Some ran up and down the bank, shouting. Some reached for their bows and then stopped, afraid of hitting their teacher. Even Duryodhana stood frozen. But Arjuna did not wait even a moment. In one swift movement he picked up his bow, fitted five arrows to it and let them fly. Swish, swish, swish, swish, swish! The arrows flashed into the water, straight at the crocodile, without even touching Droṇa. The great beast let go of the guru\'s leg and sank away beneath the water, never to trouble anyone again.',
+        te: 'యువరాజులు చటుక్కున లేచారు, కానీ ఏం చేయాలో వారికి తోచలేదు. కొందరు నిర్ఘాంతపోయి నీళ్ళ వైపు చూస్తూ ఉండిపోయారు. కొందరు అరుస్తూ ఒడ్డున అటూ ఇటూ పరుగెత్తారు. కొందరు విల్లు అందుకుని, గురువుకు తగులుతుందేమో అని భయపడి ఆగిపోయారు. దుర్యోధనుడు కూడా బొమ్మలా నిలబడిపోయాడు. కానీ అర్జునుడు ఒక్క క్షణం కూడా ఆలస్యం చేయలేదు. చటుక్కున విల్లు అందుకుని, ఐదు బాణాలు సంధించి వదిలాడు. రివ్వు రివ్వుమంటూ ఆ బాణాలు నీటిలోకి దూసుకెళ్ళి, ద్రోణుడికి ఏమాత్రం తగలకుండా సూటిగా మొసలికి తగిలాయి. ఆ పెద్ద మొసలి గురువు కాలు వదిలేసి నీటి అడుగుకు మునిగిపోయింది. మళ్ళీ ఎవరినీ బాధపెట్టలేదు.',
+      },
+      {
+        scene: { bg: 'river', props: [['sun', 360, 45, 0.8], ['person', 150, 192, 1.45, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['glow', 225, 192, 1], ['archer', 215, 192, 1.25], ['person', 340, 190, 1.15, { cloth: '#c9952a', crown: true, flip: true }]] },
+        en: 'Droṇa walked out of the river, smiling. The truth was, the guru was strong enough to free himself. He had cried for help to test his students — and only one had passed. Droṇa placed his hand on Arjuna\'s head. "My child, you think fast and aim true. I will give you a very special gift." He taught Arjuna the secret mantra of a mighty divine weapon called the Brahmaśira. "But remember," he warned, "never use it against ordinary people. It is only for the greatest danger." Arjuna bowed and promised. Watching from the bank, Duryodhana frowned. Once again, Arjuna had won the guru\'s heart.',
+        te: 'ద్రోణుడు చిరునవ్వుతో నదిలోంచి బయటకు వచ్చాడు. నిజానికి గురువు తనను తాను విడిపించుకోగల బలవంతుడే. శిష్యులను పరీక్షించడానికే సహాయం కోసం కేక వేశాడు — ఆ పరీక్షలో ఒక్కరే నెగ్గారు. ద్రోణుడు అర్జునుడి తల మీద చేయి ఉంచాడు. "నాయనా, నువ్వు వేగంగా ఆలోచిస్తావు, నీ గురి తప్పదు. నీకు ఒక ప్రత్యేకమైన కానుక ఇస్తాను." బ్రహ్మశిరం అనే మహా దివ్యాస్త్రం మంత్రాన్ని అర్జునుడికి ఉపదేశించాడు. "కానీ గుర్తుంచుకో," అని హెచ్చరించాడు, "సామాన్య మనుషుల మీద దీన్ని ఎప్పుడూ ప్రయోగించకూడదు. చాలా పెద్ద ఆపద వచ్చినప్పుడే వాడాలి." అర్జునుడు నమస్కరించి మాట ఇచ్చాడు. ఒడ్డు మీద నుంచి చూస్తున్న దుర్యోధనుడి ముఖం చిట్లింది. మరోసారి అర్జునుడు గురువు మనసు గెలుచుకున్నాడు.',
+      },
+    ],
+  },
 ];
