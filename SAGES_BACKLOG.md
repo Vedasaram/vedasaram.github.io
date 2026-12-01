@@ -42,12 +42,12 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Ekata, Dvita and Trita (trita) — the three Āptya brothers, Trita left in the well by his brothers, his soma-sacrifice from the pit, and Trita in the Ṛgveda (Ṛgveda 1.105; MBh Śalya).
 - [ ] Satyakāma Jābāla (satyakama) — the boy who told the truth about not knowing his father, Gautama Hāridrumata's acceptance, four hundred cows that became a thousand, lessons from the bull, fire, swan and diver-bird, and his own pupil Upakosala (Chāndogya Upaniṣad 4; Bṛhadāraṇyaka 4).
 - [ ] Kauśika and the Dharmavyādha (kaushika) — the angry ascetic who burnt a crane with a glance, the housewife who made him wait, and the meat-seller of Mithilā who taught him dharma (MBh Vana, Pativratā and Vyādha-gītā sections).
 - [ ] Ṛṣabha (rishabha) — Nābhi's son, the king who ruled well, taught his hundred sons, then left the throne to wander as a silent avadhūta, father of Bharata (Bhāgavata 5; Viṣṇu Purāṇa 2).
 - [ ] Gṛtsamada (gritsamada) — seer of the second maṇḍala of the Ṛgveda, the “sa janāsa indraḥ” hymn, born in Aṅgiras' line and adopted among the Bhṛgus, and his stories in the Mahābhārata (Ṛgveda 2; Bṛhaddevatā; MBh Anuśāsana).
 - [ ] Śaunaka (shaunaka) — kulapati of the twelve-year sacrifice in the Naimiṣa forest, the questioner of the Mahābhārata and Bhāgavata, and the Ṛgveda teacher of the Anukramaṇīs (MBh Ādi; Bhāgavata 1; Bṛhaddevatā).
+
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
 Śuka, Jaimini, Vālakhilyas, the four Kumāras, Upamanyu, Āruṇi, Sāndīpani, Garga, Śāṇḍilya, Cyavana.
@@ -112,3 +112,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Jaḍabharata (jadabharata) — 12 chapters — 2026-11-28
 - [x] Śvetaketu (shvetaketu) — 10 chapters — 2026-11-29
 - [x] Nāciketas (naciketas) — 11 chapters — 2026-11-30
+- [x] Trita Āptya, with Ekata and Dvita (trita) — 12 chapters — 2026-12-01

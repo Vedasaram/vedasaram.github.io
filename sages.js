@@ -66,6 +66,7 @@
     ['jadabharata', 'Jaḍabharata', 'జడభరతుడు', 'King, deer, then the silent sage who carried a palanquin', 'రాజు, లేడి, పల్లకీ మోసిన మౌనజ్ఞాని — మూడు జన్మలు', '🦌', 'linear-gradient(160deg,#142a0a,#8aa04a)'],
     ['shvetaketu', 'Śvetaketu', 'శ్వేతకేతువు', 'The proud son taught “That you are”', '“తత్త్వమసి” ఉపదేశం పొందిన గర్విష్ఠి కుమారుడు', '🏳️', 'linear-gradient(160deg,#1a2a3a,#c8d0e0)'],
     ['naciketas', 'Naciketas', 'నచికేతుడు', 'The boy who questioned Death', 'మృత్యువును ప్రశ్నించిన బాలుడు', '🚪', 'linear-gradient(160deg,#0a0a1a,#8a3a1a)'],
+    ['trita', 'Trita Āptya', 'త్రిత ఆప్త్యుడు', 'Left in a well, he called the gods from below', 'బావిలో నుండి దేవతలను పిలిచిన ఋషి', '🪣', 'linear-gradient(160deg,#06202a,#4a8a9a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
