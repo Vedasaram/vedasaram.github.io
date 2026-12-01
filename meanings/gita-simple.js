@@ -3003,6 +3003,148 @@ window.SIMPLE = Object.assign(window.SIMPLE || {}, {
   en: "So Kṛṣṇa says: let the wisdom of the scriptures be your guide for what to do and what not to do. Learn it, understand it, and then act. It's like having a trusted map on a long journey — you still walk, but you won't get lost.",
   te: "అందుకే శ్రీకృష్ణుడు చెబుతాడు: ఏది చేయాలో, ఏది చేయకూడదో తెలుసుకోవడానికి శాస్త్ర జ్ఞానమే నీకు మార్గదర్శి. దానిని నేర్చుకో, అర్థం చేసుకో, ఆ తర్వాత ఆచరించు. ఇది దూర ప్రయాణంలో నమ్మకమైన మ్యాప్ ఉన్నట్లు — నడవాల్సింది నువ్వే, కానీ దారి తప్పవు.",
   hi: "इसलिए श्रीकृष्ण कहते हैं: क्या करना है और क्या नहीं, इसके लिए शास्त्रों के ज्ञान को अपना मार्गदर्शक बनाओ। उसे सीखो, समझो, फिर काम करो। यह लंबे सफ़र में भरोसेमंद नक्शे जैसा है — चलना आपको ही है, पर रास्ता नहीं भटकेंगे।"
+},
+
+// ── Chapter 17 · Śraddhātraya Vibhāga Yoga ──
+"gita_ch17_v1": {
+  en: "Arjuna asks a very honest question: what about good people who don't know all the rules, but still pray sincerely? Does their faith count? It's the question many of us have when we pray in our own simple way.",
+  te: "అర్జునుడు చాలా నిజాయితీగల ప్రశ్న అడుగుతాడు: శాస్త్ర నియమాలన్నీ తెలియకపోయినా, మనస్ఫూర్తిగా ప్రార్థించే మంచివారి సంగతేమిటి? వారి శ్రద్ధకు విలువ ఉందా? మనలో చాలామంది మన సొంత సాదాసీదా పద్ధతిలో పూజ చేసేటప్పుడు ఇదే ప్రశ్న వస్తుంది.",
+  hi: "अर्जुन एक बहुत ईमानदार सवाल पूछते हैं: उन अच्छे लोगों का क्या जो सारे नियम नहीं जानते, पर फिर भी सच्चे मन से प्रार्थना करते हैं? क्या उनकी श्रद्धा मायने रखती है? अपने सीधे-सादे तरीके से पूजा करते समय हममें से कई लोगों के मन में यही सवाल आता है।"
+},
+"gita_ch17_v2": {
+  en: "Kṛṣṇa says faith isn't all the same — it comes in three flavours, depending on a person's nature. Everyone believes in something; the question is what kind of belief it is. He is about to help us look at our own.",
+  te: "శ్రద్ధ అంతా ఒకేలా ఉండదని శ్రీకృష్ణుడు చెబుతాడు — మనిషి స్వభావాన్ని బట్టి అది మూడు రకాలుగా ఉంటుంది. ప్రతి ఒక్కరూ దేనినో ఒకదానిని నమ్ముతారు; ఆ నమ్మకం ఎలాంటిది అన్నదే ప్రశ్న. మన నమ్మకాన్ని మనమే చూసుకోవడానికి ఆయన సహాయం చేయబోతున్నాడు.",
+  hi: "श्रीकृष्ण कहते हैं कि श्रद्धा सब में एक जैसी नहीं होती — इंसान के स्वभाव के हिसाब से यह तीन तरह की होती है। हर कोई किसी न किसी चीज़ पर विश्वास करता है; सवाल यह है कि वह विश्वास कैसा है। वे हमें अपनी श्रद्धा को परखने में मदद करने वाले हैं।"
+},
+"gita_ch17_v3": {
+  en: "This is one of the most powerful lines in the Gītā: you become what you truly believe in. If you deeply trust in goodness, you grow good; if you trust in money or fame, you slowly become shaped by that. So choose carefully what you put your faith in.",
+  te: "గీతలోని అత్యంత శక్తివంతమైన వాక్యాలలో ఇది ఒకటి: నువ్వు నిజంగా దేనిని నమ్ముతావో, అదే అవుతావు. మంచితనాన్ని గాఢంగా నమ్మితే మంచివాడివి అవుతావు; డబ్బునో, పేరునో నమ్మితే నెమ్మదిగా అదే నిన్ను తీర్చిదిద్దుతుంది. కాబట్టి దేనిపై శ్రద్ధ పెడుతున్నావో జాగ్రత్తగా ఎంచుకో.",
+  hi: "यह गीता की सबसे गहरी पंक्तियों में से एक है: आप वही बन जाते हैं जिस पर आप सच में विश्वास करते हैं। अगर आप अच्छाई पर गहरा भरोसा रखते हैं, तो अच्छे बनते हैं; अगर पैसे या नाम पर, तो धीरे-धीरे वही आपको गढ़ने लगता है। इसलिए सोच-समझकर चुनिए कि श्रद्धा किस पर रखनी है।"
+},
+"gita_ch17_v4": {
+  en: "What people worship shows what's inside them. Gentle, clear-minded people turn to the divine; restless, power-hungry people chase forces that give wealth and might; dull, fearful people get caught up with ghosts and dark things. Our prayers reveal our hearts.",
+  te: "మనుషులు దేనిని పూజిస్తారో అది వారి లోపల ఏముందో చూపిస్తుంది. సాత్వికులు, స్పష్టమైన మనసు గలవారు దైవం వైపు తిరుగుతారు; అశాంతిగా, అధికారం కోసం తపించేవారు సంపద, బలం ఇచ్చే శక్తుల వెంట పడతారు; మందబుద్ధి, భయం ఉన్నవారు భూతప్రేతాలలో చిక్కుకుంటారు. మన ప్రార్థనలే మన హృదయాన్ని బయటపెడతాయి.",
+  hi: "लोग किसे पूजते हैं, यह दिखाता है कि उनके भीतर क्या है। शांत, साफ़ मन वाले ईश्वर की ओर मुड़ते हैं; बेचैन, ताकत के भूखे लोग धन और बल देने वाली शक्तियों के पीछे भागते हैं; सुस्त, डरे हुए लोग भूत-प्रेतों में उलझ जाते हैं। हमारी प्रार्थनाएँ हमारा दिल खोलकर रख देती हैं।"
+},
+"gita_ch17_v5": {
+  en: "Some people do extreme, painful things in the name of religion — not because scripture asks, but to show off or to get what they want. It looks very holy from outside, but inside it is pride and desire. Kṛṣṇa is not impressed by suffering for show.",
+  te: "కొందరు మతం పేరుతో అతి కఠినమైన, బాధాకరమైన పనులు చేస్తారు — శాస్త్రం చెప్పిందని కాదు, గొప్పలు చూపించుకోవడానికో, కోరుకున్నది పొందడానికో. బయటినుంచి చాలా పవిత్రంగా కనిపిస్తుంది, కానీ లోపల ఉన్నది గర్వం, కోరిక. ప్రదర్శన కోసం పడే బాధను శ్రీకృష్ణుడు మెచ్చుకోడు.",
+  hi: "कुछ लोग धर्म के नाम पर बहुत कठोर, दर्दनाक काम करते हैं — शास्त्र के कहने से नहीं, बल्कि दिखावे के लिए या मनचाही चीज़ पाने के लिए। बाहर से यह बहुत पवित्र लगता है, पर अंदर घमंड और इच्छा होती है। दिखावे के लिए सहे गए कष्ट से श्रीकृष्ण प्रभावित नहीं होते।"
+},
+"gita_ch17_v6": {
+  en: "Hurting your own body like this also hurts God, because He lives inside you. Your body is a temple, not an enemy to be punished. Real spirituality is kind — even to yourself.",
+  te: "ఇలా సొంత శరీరాన్ని బాధపెట్టడం దేవుడిని కూడా బాధపెట్టడమే, ఎందుకంటే ఆయన నీ లోపలే ఉన్నాడు. నీ శరీరం ఒక దేవాలయం, శిక్షించాల్సిన శత్రువు కాదు. నిజమైన ఆధ్యాత్మికత దయతో ఉంటుంది — నీ పట్ల కూడా.",
+  hi: "इस तरह अपने शरीर को सताना भगवान को भी सताना है, क्योंकि वे आपके भीतर ही रहते हैं। आपका शरीर एक मंदिर है, सज़ा देने लायक दुश्मन नहीं। सच्ची आध्यात्मिकता दयालु होती है — अपने प्रति भी।"
+},
+"gita_ch17_v7": {
+  en: "Kṛṣṇa now gets very practical: even the food we like says something about who we are. The same is true of how we worship, how we discipline ourselves and how we give. Small daily choices reveal our nature.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు చాలా ఆచరణాత్మకంగా మాట్లాడతాడు: మనకు ఇష్టమైన ఆహారం కూడా మనం ఎలాంటివాళ్లమో చెబుతుంది. మనం పూజించే తీరు, నిగ్రహం పాటించే తీరు, ఇచ్చే తీరు కూడా అంతే. చిన్న చిన్న రోజువారీ ఎంపికలే మన స్వభావాన్ని బయటపెడతాయి.",
+  hi: "अब श्रीकृष्ण बहुत व्यावहारिक बात करते हैं: हमें पसंद आने वाला खाना भी बताता है कि हम कैसे हैं। यही बात हमारी पूजा, हमारे संयम और हमारे दान पर भी लागू होती है। रोज़ के छोटे-छोटे चुनाव हमारा स्वभाव दिखा देते हैं।"
+},
+"gita_ch17_v8": {
+  en: "Good food is fresh, tasty, nourishing and leaves you feeling light, strong and happy. Think of a simple home-cooked meal made with love. That kind of food keeps both body and mind calm and healthy.",
+  te: "మంచి ఆహారం తాజాగా, రుచిగా, పోషకంగా ఉండి, తిన్న తర్వాత తేలికగా, బలంగా, సంతోషంగా ఉండేలా చేస్తుంది. ప్రేమతో వండిన సాదా ఇంటి భోజనాన్ని ఊహించుకో. అలాంటి ఆహారం శరీరాన్నీ, మనసునూ ప్రశాంతంగా, ఆరోగ్యంగా ఉంచుతుంది.",
+  hi: "अच्छा भोजन ताज़ा, स्वादिष्ट, पौष्टिक होता है और खाने के बाद हल्का, ताकतवर और खुश महसूस कराता है। प्यार से बना सादा घर का खाना सोचिए। ऐसा भोजन शरीर और मन दोनों को शांत और स्वस्थ रखता है।"
+},
+"gita_ch17_v9": {
+  en: "Food that's too spicy, too salty, too sour or too hot excites us for a moment but leaves us uncomfortable, irritable and sometimes ill. It's like living on strong flavours and quick thrills. A little is fine; a life built on it brings trouble.",
+  te: "మరీ కారంగా, మరీ ఉప్పగా, మరీ పుల్లగా, మరీ వేడిగా ఉండే ఆహారం క్షణంపాటు ఉత్సాహం ఇస్తుంది, కానీ తర్వాత అసౌకర్యం, చిరాకు, కొన్నిసార్లు జబ్బు తెస్తుంది. ఇది ఘాటైన రుచులు, తాత్కాలిక థ్రిల్‌ల మీద బతకడం లాంటిది. కొంచెం పర్వాలేదు; జీవితమంతా అదే అయితే కష్టాలు వస్తాయి.",
+  hi: "बहुत तीखा, बहुत नमकीन, बहुत खट्टा या बहुत गरम खाना पल भर को उत्तेजना देता है, पर बाद में बेचैनी, चिड़चिड़ापन और कभी-कभी बीमारी छोड़ जाता है। यह तेज़ स्वादों और झटपट रोमांच पर जीने जैसा है। थोड़ा चलता है; पूरी ज़िंदगी उसी पर टिकी हो तो मुसीबत आती है।"
+},
+"gita_ch17_v10": {
+  en: "Stale, spoiled or careless food makes us sluggish and dull. When we eat without care for freshness or cleanliness, our energy and mood sink too. How we eat quietly shapes how we think.",
+  te: "నిల్వ ఉన్న, పాడైపోయిన, నిర్లక్ష్యంగా తయారైన ఆహారం మనల్ని మందకొడిగా, బద్ధకంగా చేస్తుంది. తాజాదనం, శుభ్రత గురించి పట్టించుకోకుండా తింటే మన శక్తీ, మూడ్ కూడా పడిపోతాయి. మనం తినే తీరు నిశ్శబ్దంగా మన ఆలోచనను తీర్చిదిద్దుతుంది.",
+  hi: "बासी, खराब या लापरवाही से बना खाना हमें सुस्त और भारी बना देता है। जब हम ताज़गी और सफ़ाई की परवाह किए बिना खाते हैं, तो हमारी ऊर्जा और मन भी गिर जाते हैं। हम कैसे खाते हैं, यह चुपचाप तय करता है कि हम कैसे सोचते हैं।"
+},
+"gita_ch17_v11": {
+  en: "The best kind of worship is done simply because it is right — not as a deal with God. Like a child helping a parent without asking for a reward. That pure intention is what makes it beautiful.",
+  te: "అత్యుత్తమ పూజ అంటే ఇది సరైనది కాబట్టి చేయడం — దేవుడితో బేరం కాదు. ఏ బహుమతీ అడగకుండా అమ్మానాన్నలకు సహాయం చేసే పిల్లవాడిలాగా. ఆ స్వచ్ఛమైన ఉద్దేశమే దానిని అందంగా చేస్తుంది.",
+  hi: "सबसे अच्छी पूजा वह है जो सिर्फ़ इसलिए की जाए कि वह सही है — भगवान से सौदा करके नहीं। जैसे कोई बच्चा बिना इनाम माँगे माता-पिता की मदद करता है। वही साफ़ नीयत उसे सुंदर बनाती है।"
+},
+"gita_ch17_v12": {
+  en: "When worship is done to get something, or so that others will see how religious we are, it becomes a kind of business or a show. It may still be grand, but the heart has gone out of it.",
+  te: "ఏదో పొందడానికో, మనం ఎంత భక్తులమో ఇతరులు చూడాలనో పూజ చేస్తే, అది ఒక వ్యాపారంలా, ప్రదర్శనలా మారిపోతుంది. అది ఎంత ఘనంగా జరిగినా, అందులో హృదయం ఉండదు.",
+  hi: "जब पूजा कुछ पाने के लिए, या इसलिए की जाए कि दूसरे देखें हम कितने धार्मिक हैं, तो वह एक तरह का व्यापार या दिखावा बन जाती है। वह भव्य हो सकती है, पर उसमें से दिल निकल चुका होता है।"
+},
+"gita_ch17_v13": {
+  en: "Worship done carelessly, with no faith, no respect and no sharing, is empty. Going through the motions while thinking it doesn't matter helps no one. Even a small offering means more when done with care and heart.",
+  te: "శ్రద్ధ లేకుండా, గౌరవం లేకుండా, ఎవరితోనూ పంచుకోకుండా నిర్లక్ష్యంగా చేసే పూజ శూన్యం. 'ఏమైనా పర్వాలేదు' అనుకుంటూ మొక్కుబడిగా చేస్తే ఎవరికీ మేలు జరగదు. చిన్న నైవేద్యమైనా శ్రద్ధతో, మనసుపెట్టి చేస్తే దానికి ఎక్కువ విలువ.",
+  hi: "जो पूजा लापरवाही से, बिना श्रद्धा, बिना आदर और बिना किसी के साथ बाँटे की जाए, वह खोखली है। 'कोई फ़र्क नहीं पड़ता' सोचकर बस रस्म निभाने से किसी का भला नहीं होता। छोटी-सी भेंट भी ध्यान और दिल से दी जाए तो ज़्यादा मायने रखती है।"
+},
+"gita_ch17_v14": {
+  en: "'Tapas' doesn't have to mean harsh penance. With the body, it simply means respecting elders, teachers and the holy, keeping clean, being straightforward, self-controlled and never hurting others. Everyday discipline is real spiritual practice.",
+  te: "'తపస్సు' అంటే కఠోర దీక్ష మాత్రమే కాదు. శరీరంతో చేసే తపస్సు అంటే పెద్దలను, గురువులను, పవిత్రమైనవాటిని గౌరవించడం, శుభ్రంగా ఉండడం, సూటిగా ఉండడం, నిగ్రహం పాటించడం, ఎవరినీ బాధపెట్టకపోవడం. రోజువారీ క్రమశిక్షణే నిజమైన సాధన.",
+  hi: "'तप' का मतलब हमेशा कठोर तपस्या नहीं। शरीर का तप बस इतना है — बड़ों, गुरुओं और पवित्र का आदर करना, साफ़-सुथरा रहना, सीधा-सच्चा रहना, संयम रखना और किसी को चोट न पहुँचाना। रोज़ का अनुशासन ही असली साधना है।"
+},
+"gita_ch17_v15": {
+  en: "Our words are a spiritual practice too. Speak what is true, but in a kind and helpful way, without upsetting people needlessly — and spend some time reading or chanting good things. Before speaking, ask: is it true, is it kind, does it help?",
+  te: "మన మాటలు కూడా ఒక సాధనే. నిజమే చెప్పు, కానీ దయగా, మేలు చేసే విధంగా, అనవసరంగా ఎవరినీ కలవరపెట్టకుండా — రోజూ కొంత సమయం మంచి గ్రంథాలు చదవడానికో, జపానికో కేటాయించు. మాట్లాడే ముందు అడుగు: ఇది నిజమా, దయగా ఉందా, మేలు చేస్తుందా?",
+  hi: "हमारी बातें भी साधना हैं। सच बोलिए, पर दयालु और भलाई वाले ढंग से, बिना किसी को बेवजह दुखी किए — और कुछ समय अच्छी चीज़ें पढ़ने या जपने में लगाइए। बोलने से पहले पूछिए: क्या यह सच है, क्या यह दयालु है, क्या इससे भला होगा?"
+},
+"gita_ch17_v16": {
+  en: "The mind has its own discipline: staying cheerful, gentle, quiet inside, in control of itself, and keeping our intentions clean. This is the hardest tapas and the most important. A calm, kind mind is worth more than any outward ritual.",
+  te: "మనసుకూ తన క్రమశిక్షణ ఉంది: ప్రసన్నంగా, సౌమ్యంగా, లోపల నిశ్శబ్దంగా, తనను తాను అదుపులో ఉంచుకుంటూ, ఉద్దేశాలను స్వచ్ఛంగా ఉంచుకోవడం. ఇదే అత్యంత కష్టమైన, అత్యంత ముఖ్యమైన తపస్సు. ప్రశాంతమైన, దయగల మనసు ఏ బాహ్య ఆచారం కంటే విలువైనది.",
+  hi: "मन का भी अपना अनुशासन है: प्रसन्न रहना, सौम्य रहना, भीतर से शांत रहना, खुद पर काबू रखना और अपनी नीयत साफ़ रखना। यही सबसे कठिन और सबसे ज़रूरी तप है। शांत, दयालु मन किसी भी बाहरी कर्मकांड से ज़्यादा कीमती है।"
+},
+"gita_ch17_v17": {
+  en: "When we practise this discipline of body, speech and mind with deep faith and without wanting anything back, it becomes pure and sattvic. The secret is not how hard we try but why we try.",
+  te: "శరీరం, మాట, మనసు — ఈ మూడింటి క్రమశిక్షణను గాఢమైన శ్రద్ధతో, ఏమీ తిరిగి ఆశించకుండా పాటిస్తే, అది స్వచ్ఛమైన సాత్త్విక తపస్సు అవుతుంది. రహస్యం ఎంత కష్టపడ్డామన్నది కాదు, ఎందుకు కష్టపడ్డామన్నది.",
+  hi: "जब हम शरीर, वाणी और मन का यह अनुशासन गहरी श्रद्धा से और बदले में कुछ न चाहते हुए करते हैं, तो वह शुद्ध और सात्त्विक बन जाता है। राज़ यह नहीं कि हम कितनी मेहनत करते हैं, बल्कि यह कि क्यों करते हैं।"
+},
+"gita_ch17_v18": {
+  en: "If we fast, pray or practise discipline mainly so people will praise and respect us, it doesn't last. The moment the applause stops, our motivation disappears. Discipline built on approval is shaky.",
+  te: "ప్రజలు మెచ్చుకోవాలని, గౌరవించాలని ఉపవాసాలు, ప్రార్థనలు, నియమాలు పాటిస్తే, అవి నిలవవు. చప్పట్లు ఆగిన వెంటనే మన ఉత్సాహం కూడా మాయమవుతుంది. పొగడ్తల మీద కట్టిన క్రమశిక్షణ కదిలిపోతూ ఉంటుంది.",
+  hi: "अगर हम उपवास, प्रार्थना या संयम मुख्य रूप से इसलिए करते हैं कि लोग तारीफ़ और इज़्ज़त करें, तो वह टिकता नहीं। तालियाँ रुकते ही हमारा जोश भी गायब हो जाता है। वाहवाही पर टिका अनुशासन डगमगाता रहता है।"
+},
+"gita_ch17_v19": {
+  en: "The worst kind of 'discipline' is stubborn self-punishment, or effort aimed at hurting someone else. That isn't spirituality at all — it's darkness dressed up as devotion. Real practice heals; it never harms.",
+  te: "అత్యంత చెడ్డ 'క్రమశిక్షణ' అంటే మొండిగా తనను తాను శిక్షించుకోవడం, లేదా ఇతరులకు హాని చేయాలనే లక్ష్యంతో చేసే ప్రయత్నం. అది అసలు ఆధ్యాత్మికతే కాదు — భక్తి వేషం వేసుకున్న చీకటి. నిజమైన సాధన బాగుచేస్తుంది; ఎప్పుడూ హాని చేయదు.",
+  hi: "सबसे बुरा 'तप' है ज़िद में खुद को सज़ा देना, या किसी दूसरे को नुकसान पहुँचाने के इरादे से की गई कोशिश। यह आध्यात्मिकता है ही नहीं — यह भक्ति का भेस पहने अंधेरा है। सच्ची साधना घाव भरती है; कभी चोट नहीं पहुँचाती।"
+},
+"gita_ch17_v20": {
+  en: "The purest giving is when we give because it's the right thing to do, to someone who really needs it and can't pay us back, at the right time and place. Like quietly helping a struggling student with their fees. No strings, no expectations.",
+  te: "నిజంగా అవసరం ఉన్నవారికి, తిరిగి ఇవ్వలేనివారికి, సరైన సమయంలో, సరైన చోట, 'ఇవ్వడం సరైనది' అనే భావంతో ఇవ్వడమే అత్యంత స్వచ్ఛమైన దానం. కష్టపడుతున్న విద్యార్థికి నిశ్శబ్దంగా ఫీజు కట్టడం లాంటిది. ఏ షరతులూ లేవు, ఏ ఆశలూ లేవు.",
+  hi: "सबसे शुद्ध दान वह है जो हम इसलिए देते हैं कि देना सही है — ऐसे व्यक्ति को जिसे सच में ज़रूरत हो और जो लौटा न सके, सही समय और सही जगह पर। जैसे किसी संघर्ष करते छात्र की फ़ीस चुपचाप भर देना। न कोई शर्त, न कोई उम्मीद।"
+},
+"gita_ch17_v21": {
+  en: "Giving with a hidden hope of getting something back, or giving while grumbling inside, is a lesser kind of giving. It's more like an investment or a burden than a gift. A gift is truest when it's given with an open hand and an open heart.",
+  te: "ఏదో తిరిగి వస్తుందనే లోపలి ఆశతో ఇవ్వడం, లోలోపల గొణుక్కుంటూ ఇవ్వడం — ఇవి తక్కువ రకం దానాలు. అది బహుమతి కంటే పెట్టుబడిలాగో, భారంలాగో ఉంటుంది. తెరిచిన చేతితో, తెరిచిన మనసుతో ఇచ్చినప్పుడే దానం నిజమైనది అవుతుంది.",
+  hi: "बदले में कुछ मिलने की छिपी उम्मीद से देना, या अंदर-अंदर कुढ़ते हुए देना, घटिया किस्म का दान है। वह तोहफ़ा कम, निवेश या बोझ ज़्यादा लगता है। दान तभी सच्चा है जब खुले हाथ और खुले दिल से दिया जाए।"
+},
+"gita_ch17_v22": {
+  en: "Giving carelessly — to the wrong people, at the wrong time, or in an insulting way — is the lowest kind. Throwing money at someone while looking down on them hurts more than it helps. How we give matters as much as what we give.",
+  te: "నిర్లక్ష్యంగా ఇవ్వడం — తప్పు వ్యక్తులకు, తప్పు సమయంలో, లేదా అవమానించే విధంగా — ఇది అత్యంత తక్కువ రకం. ఎవరినైనా చిన్నచూపు చూస్తూ డబ్బు విసిరేస్తే, అది సహాయం కంటే ఎక్కువ బాధ కలిగిస్తుంది. ఏమి ఇస్తామన్నంత ముఖ్యం ఎలా ఇస్తామన్నది కూడా.",
+  hi: "लापरवाही से देना — गलत लोगों को, गलत समय पर, या अपमानजनक तरीके से — सबसे निचली किस्म का दान है। किसी को नीचा दिखाते हुए पैसे फेंकना मदद से ज़्यादा दुख देता है। क्या देते हैं, उतना ही ज़रूरी है कि कैसे देते हैं।"
+},
+"gita_ch17_v23": {
+  en: "Kṛṣṇa now shares three sacred words — 'Om Tat Sat' — that point to God, the Ultimate Reality. All of Vedic worship grew from them. Saying them reminds us who all our actions are really for.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు మూడు పవిత్ర పదాలను చెబుతాడు — 'ఓం తత్ సత్' — ఇవి పరమాత్మను, పరమ సత్యాన్ని సూచిస్తాయి. వైదిక ఆరాధన అంతా వీటి నుండే పెరిగింది. వీటిని పలకడం మన పనులన్నీ నిజానికి ఎవరి కోసమో గుర్తుచేస్తుంది.",
+  hi: "अब श्रीकृष्ण तीन पवित्र शब्द बताते हैं — 'ॐ तत् सत्' — जो ईश्वर, परम सत्य की ओर इशारा करते हैं। सारी वैदिक उपासना इन्हीं से निकली है। इन्हें बोलना हमें याद दिलाता है कि हमारे सारे काम असल में किसके लिए हैं।"
+},
+"gita_ch17_v24": {
+  en: "That's why we begin prayers and good deeds with 'Om'. It's like dedicating the work to God before starting — the way some people touch the floor before stepping onto a stage. It sets the right intention from the very first moment.",
+  te: "అందుకే మనం ప్రార్థనలు, మంచి పనులు 'ఓం'తో మొదలుపెడతాం. పని మొదలుపెట్టే ముందే దాన్ని దేవుడికి అంకితం చేయడం లాంటిది — కొందరు వేదిక ఎక్కే ముందు నేలను తాకి నమస్కరించినట్లు. మొదటి క్షణం నుండే సరైన ఉద్దేశాన్ని నిలుపుతుంది.",
+  hi: "इसीलिए हम प्रार्थना और अच्छे काम 'ॐ' से शुरू करते हैं। यह काम शुरू करने से पहले उसे भगवान को समर्पित करने जैसा है — जैसे कुछ लोग मंच पर चढ़ने से पहले धरती को छूकर प्रणाम करते हैं। यह पहले ही पल से सही नीयत तय कर देता है।"
+},
+"gita_ch17_v25": {
+  en: "'Tat' means 'That' — the Divine, which isn't 'mine'. People seeking freedom say 'Tat' to remind themselves: this work isn't for my gain, it's an offering to That. It turns ordinary acts into something selfless.",
+  te: "'తత్' అంటే 'అది' — 'నాది' కాని ఆ దైవం. మోక్షాన్ని కోరేవారు తమకు తామే గుర్తుచేసుకోవడానికి 'తత్' అంటారు: ఈ పని నా లాభం కోసం కాదు, ఆ పరమాత్మకు అర్పణ. ఇది సాధారణ పనులను నిస్వార్థమైనవిగా మారుస్తుంది.",
+  hi: "'तत्' का अर्थ है 'वह' — वह ईश्वर, जो 'मेरा' नहीं है। मुक्ति चाहने वाले खुद को याद दिलाने के लिए 'तत्' कहते हैं: यह काम मेरे फ़ायदे के लिए नहीं, उस परमात्मा को अर्पण है। यह साधारण कामों को निःस्वार्थ बना देता है।"
+},
+"gita_ch17_v26": {
+  en: "'Sat' means what is real, true and good. We use it to praise any noble deed. When we call something 'sat', we are saying: this is genuine and worthy.",
+  te: "'సత్' అంటే నిజమైనది, సత్యమైనది, మంచిది. ఏ గొప్ప పనినైనా మెచ్చుకోవడానికి ఈ పదాన్ని వాడతాం. దేనినైనా 'సత్' అని అన్నామంటే, 'ఇది నిజమైనది, విలువైనది' అని చెబుతున్నట్లు.",
+  hi: "'सत्' का अर्थ है जो वास्तविक, सच्चा और अच्छा है। किसी भी नेक काम की तारीफ़ में हम इसका उपयोग करते हैं। जब हम किसी चीज़ को 'सत्' कहते हैं, तो कह रहे होते हैं: यह असली और योग्य है।"
+},
+"gita_ch17_v27": {
+  en: "Sticking faithfully with worship, self-discipline and giving is also 'sat' — and so is any work done to support them. Steady goodness, kept up day after day, is the real thing.",
+  te: "పూజ, క్రమశిక్షణ, దానం — వీటిలో నమ్మకంగా నిలకడగా ఉండడం కూడా 'సత్' — వాటికి తోడ్పడే ఏ పనైనా కూడా అంతే. రోజు తర్వాత రోజు నిలకడగా కొనసాగే మంచితనమే నిజమైనది.",
+  hi: "पूजा, अनुशासन और दान में निष्ठा से टिके रहना भी 'सत्' है — और उनकी मदद के लिए किया गया हर काम भी। दिन-ब-दिन बनी रहने वाली अच्छाई ही असली है।"
+},
+"gita_ch17_v28": {
+  en: "Kṛṣṇa ends the chapter with a strong point: anything done without faith — even good things like charity or prayer — is hollow and brings no real benefit, now or later. Faith is the life inside our actions. Do less if you must, but do it with your heart.",
+  te: "శ్రీకృష్ణుడు ఈ అధ్యాయాన్ని గట్టి మాటతో ముగిస్తాడు: శ్రద్ధ లేకుండా చేసే ఏ పనైనా — దానం, ప్రార్థన వంటి మంచి పనులైనా — శూన్యమే; ఇప్పుడూ, తర్వాతా నిజమైన మేలు చేయదు. శ్రద్ధే మన పనులకు ప్రాణం. అవసరమైతే తక్కువ చెయ్యి, కానీ మనస్ఫూర్తిగా చెయ్యి.",
+  hi: "श्रीकृष्ण अध्याय को एक ज़ोरदार बात से समाप्त करते हैं: बिना श्रद्धा के किया गया कोई भी काम — दान या प्रार्थना जैसे अच्छे काम भी — खोखला है, न अभी कोई सच्चा लाभ देता है, न बाद में। श्रद्धा ही हमारे कामों की जान है। ज़रूरत हो तो कम कीजिए, पर दिल से कीजिए।"
 }
 
 });

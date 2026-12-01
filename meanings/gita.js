@@ -3002,6 +3002,148 @@ window.MEANINGS = Object.assign(window.MEANINGS || {}, {
   en: "So let scripture be your guide in deciding what should and should not be done. Knowing what the scriptures teach, you should do your work here.",
   te: "కాబట్టి ఏది చేయాలో, ఏది చేయకూడదో నిర్ణయించుకోవడానికి శాస్త్రమే నీకు ప్రమాణం. శాస్త్రం చెప్పినదానిని తెలుసుకుని, ఇక్కడ నీ కర్తవ్యాన్ని చేయి.",
   hi: "इसलिए क्या करना चाहिए और क्या नहीं, यह तय करने में शास्त्र ही तुम्हारा प्रमाण है। शास्त्र की बात जानकर तुम्हें यहाँ अपना कर्म करना चाहिए।"
+},
+
+// ── Chapter 17 · Śraddhātraya Vibhāga Yoga ──
+"gita_ch17_v1": {
+  en: "Arjuna said: Kṛṣṇa, what about those who set aside the rules of scripture yet still worship with faith? Where do they stand — in sattva, in rajas, or in tamas?",
+  te: "అర్జునుడు అన్నాడు: కృష్ణా, శాస్త్ర విధిని పక్కన పెట్టినా శ్రద్ధతో పూజించేవారి స్థితి ఏమిటి? వారు సత్త్వంలో ఉన్నారా, రజస్సులోనా, తమస్సులోనా?",
+  hi: "अर्जुन ने कहा: हे कृष्ण, जो शास्त्र की विधि को छोड़कर भी श्रद्धा से पूजा करते हैं, उनकी स्थिति क्या है — सत्त्व, रज या तम?"
+},
+"gita_ch17_v2": {
+  en: "The Lord said: The faith of embodied beings is of three kinds, born of each one's own nature — sattvic, rajasic and tamasic. Hear about it.",
+  te: "శ్రీ భగవానుడు అన్నాడు: దేహధారుల శ్రద్ధ వారి స్వభావం నుండి పుట్టి మూడు విధాలుగా ఉంటుంది — సాత్త్వికం, రాజసం, తామసం. దాని గురించి విను.",
+  hi: "श्री भगवान ने कहा: देहधारियों की श्रद्धा उनके स्वभाव से उपजी तीन प्रकार की होती है — सात्त्विक, राजसिक और तामसिक। उसे सुनो।"
+},
+"gita_ch17_v3": {
+  en: "Bhārata, everyone's faith takes the shape of their inner nature. A person is made of faith: whatever one's faith is, that is what one is.",
+  te: "భారతా, ప్రతి ఒక్కరి శ్రద్ధ వారి అంతఃస్వభావానికి తగినట్లే ఉంటుంది. మనిషి శ్రద్ధామయుడు; ఎవరి శ్రద్ధ ఎలాంటిదో, వారు అలాంటివారే.",
+  hi: "हे भारत, हर किसी की श्रद्धा उसके भीतरी स्वभाव के अनुरूप होती है। मनुष्य श्रद्धामय है; जिसकी जैसी श्रद्धा, वह वैसा ही है।"
+},
+"gita_ch17_v4": {
+  en: "Sattvic people worship the gods; rajasic people worship yakṣas and rākṣasas; and tamasic people worship ghosts and hosts of spirits.",
+  te: "సాత్త్వికులు దేవతలను పూజిస్తారు; రాజసులు యక్షులను, రాక్షసులను పూజిస్తారు; తామసులు ప్రేతాలను, భూతగణాలను పూజిస్తారు.",
+  hi: "सात्त्विक लोग देवताओं को पूजते हैं; राजसिक लोग यक्षों और राक्षसों को; और तामसिक लोग प्रेतों और भूतगणों को पूजते हैं।"
+},
+"gita_ch17_v5": {
+  en: "Those who practise fierce austerities not taught by scripture, full of show and ego, driven by the force of desire and attachment —",
+  te: "శాస్త్రం చెప్పని ఘోర తపస్సులు చేసేవారు, ఆడంబరం, అహంకారంతో నిండి, కోరిక, ఆసక్తుల బలంతో నడిచేవారు —",
+  hi: "जो लोग शास्त्र में न बताए गए घोर तप करते हैं, दिखावे और अहंकार से भरे, कामना और आसक्ति के बल से प्रेरित —"
+},
+"gita_ch17_v6": {
+  en: "— senselessly tormenting the elements of the body, and Me too, who dwell within the body: know them to be of demonic resolve.",
+  te: "— వివేకం లేక శరీరంలోని భూతసమూహాన్నీ, శరీరంలోనే ఉన్న నన్నూ బాధపెడతారు. వారిని ఆసుర నిశ్చయం గలవారిగా తెలుసుకో.",
+  hi: "— बिना विवेक के शरीर के तत्वों को, और शरीर के भीतर रहने वाले मुझको भी सताते हैं; उन्हें आसुरी निश्चय वाला जानो।"
+},
+"gita_ch17_v7": {
+  en: "Even the food that each person likes is of three kinds, and so are sacrifice, austerity and giving. Hear how they differ.",
+  te: "ప్రతి ఒక్కరికీ ఇష్టమైన ఆహారం కూడా మూడు రకాలు; అలాగే యజ్ఞం, తపస్సు, దానం కూడా. వాటి భేదాన్ని విను.",
+  hi: "हर किसी को प्रिय भोजन भी तीन प्रकार का होता है; वैसे ही यज्ञ, तप और दान भी। उनका यह भेद सुनो।"
+},
+"gita_ch17_v8": {
+  en: "Foods that increase life, clarity, strength, health, happiness and contentment — tasty, wholesome, nourishing and pleasing to the heart — are dear to sattvic people.",
+  te: "ఆయుష్షు, సత్త్వం, బలం, ఆరోగ్యం, సుఖం, ప్రీతిని పెంచేవి, రుచిగా, స్నిగ్ధంగా, బలాన్ని నిలిపేవిగా, మనసుకు నచ్చేవిగా ఉండే ఆహారాలు సాత్త్వికులకు ప్రియమైనవి.",
+  hi: "आयु, सत्त्व, बल, आरोग्य, सुख और प्रसन्नता बढ़ाने वाले, रसीले, स्निग्ध, पौष्टिक और मन को भाने वाले आहार सात्त्विक लोगों को प्रिय होते हैं।"
+},
+"gita_ch17_v9": {
+  en: "Foods that are bitter, sour, salty, too hot, sharp, dry and burning are liked by rajasic people; they bring pain, grief and illness.",
+  te: "చేదు, పులుపు, ఉప్పు ఎక్కువగా ఉండేవి, అతి వేడివి, ఘాటైనవి, ఎండినవి, మంట పుట్టించేవి రాజసులకు ఇష్టం; అవి దుఃఖాన్నీ, శోకాన్నీ, రోగాన్నీ ఇస్తాయి.",
+  hi: "कड़वे, खट्टे, अधिक नमकीन, बहुत गरम, तीखे, रूखे और जलन पैदा करने वाले आहार राजसिक लोगों को प्रिय होते हैं; वे दुःख, शोक और रोग देते हैं।"
+},
+"gita_ch17_v10": {
+  en: "Food that is stale, tasteless, foul-smelling, left overnight, leftover from others' plates and impure is dear to tamasic people.",
+  te: "చాలాసేపటి క్రితం వండినది, రుచి పోయినది, దుర్వాసన వచ్చేది, రాత్రంతా నిల్వ ఉన్నది, ఇతరులు తిని వదిలినది, అపవిత్రమైనది — అలాంటి భోజనం తామసులకు ప్రియం.",
+  hi: "बासी, बेस्वाद, दुर्गंध वाला, रात भर पड़ा हुआ, दूसरों का जूठा और अपवित्र भोजन तामसिक लोगों को प्रिय होता है।"
+},
+"gita_ch17_v11": {
+  en: "A sacrifice offered as scripture directs, by those who seek no reward, with the mind settled on the thought 'this is simply to be done', is sattvic.",
+  te: "ఫలాన్ని కోరకుండా, 'ఇది చేయవలసినదే' అని మనసును నిలిపి, శాస్త్ర విధి ప్రకారం చేసే యజ్ఞం సాత్త్వికమైనది.",
+  hi: "जो यज्ञ फल की इच्छा न रखने वालों द्वारा, शास्त्र-विधि के अनुसार, 'यह करना ही है' — ऐसा मन में ठानकर किया जाता है, वह सात्त्विक है।"
+},
+"gita_ch17_v12": {
+  en: "But a sacrifice performed with an eye on the reward, or just for show, know that to be rajasic, O best of the Bharatas.",
+  te: "భరతశ్రేష్ఠా, ఫలాన్ని దృష్టిలో పెట్టుకుని గానీ, కేవలం ఆడంబరం కోసం గానీ చేసే యజ్ఞాన్ని రాజసమని తెలుసుకో.",
+  hi: "हे भरतश्रेष्ठ, जो यज्ञ फल पर नज़र रखकर या केवल दिखावे के लिए किया जाता है, उसे राजसिक जानो।"
+},
+"gita_ch17_v13": {
+  en: "A sacrifice done without any rule, without food being shared, without mantras, without gifts to the priests and without faith is called tamasic.",
+  te: "విధి లేకుండా, అన్నదానం లేకుండా, మంత్రాలు లేకుండా, దక్షిణ ఇవ్వకుండా, శ్రద్ధ లేకుండా చేసే యజ్ఞాన్ని తామసమని అంటారు.",
+  hi: "जो यज्ञ बिना विधि के, बिना अन्न-दान के, बिना मंत्रों के, बिना दक्षिणा के और बिना श्रद्धा के किया जाए, उसे तामसिक कहते हैं।"
+},
+"gita_ch17_v14": {
+  en: "Honouring the gods, the twice-born, teachers and the wise; cleanliness, straightforwardness, self-restraint and non-violence — this is called austerity of the body.",
+  te: "దేవతలను, ద్విజులను, గురువులను, జ్ఞానులను పూజించడం, శుచిత్వం, ఋజుత్వం, బ్రహ్మచర్యం, అహింస — ఇది శారీరక తపస్సు అని చెప్పబడుతుంది.",
+  hi: "देवताओं, द्विजों, गुरुओं और ज्ञानियों का आदर, पवित्रता, सरलता, ब्रह्मचर्य और अहिंसा — इसे शरीर का तप कहते हैं।"
+},
+"gita_ch17_v15": {
+  en: "Speech that causes no distress, that is true, pleasant and helpful, along with the regular practice of reciting scripture — this is called austerity of speech.",
+  te: "ఎవరినీ కలవరపెట్టని, సత్యమైన, ప్రియమైన, మేలు చేసే మాట, దానితో పాటు క్రమం తప్పని స్వాధ్యాయం — ఇది వాక్కుకు సంబంధించిన తపస్సు.",
+  hi: "ऐसी वाणी जो किसी को व्याकुल न करे, जो सच्ची, प्रिय और हितकारी हो, और साथ में नियमित स्वाध्याय — इसे वाणी का तप कहते हैं।"
+},
+"gita_ch17_v16": {
+  en: "A cheerful mind, gentleness, silence, self-control and purity of intention — this is called austerity of the mind.",
+  te: "మనసు ప్రసన్నంగా ఉండడం, సౌమ్యత, మౌనం, ఆత్మనిగ్రహం, భావశుద్ధి — ఇది మానసిక తపస్సు అని చెప్పబడుతుంది.",
+  hi: "मन की प्रसन्नता, सौम्यता, मौन, आत्म-संयम और भावों की शुद्धि — इसे मन का तप कहते हैं।"
+},
+"gita_ch17_v17": {
+  en: "When this threefold austerity is practised with the highest faith by disciplined people who seek no reward, it is called sattvic.",
+  te: "ఫలాన్ని కోరని, యోగయుక్తులైన మనుషులు పరమ శ్రద్ధతో ఈ మూడు విధాల తపస్సును ఆచరిస్తే, దానిని సాత్త్వికమని అంటారు.",
+  hi: "जब फल न चाहने वाले, संयमी लोग परम श्रद्धा से इस तीन प्रकार के तप को करते हैं, तो उसे सात्त्विक कहते हैं।"
+},
+"gita_ch17_v18": {
+  en: "Austerity done with show, to win respect, honour and worship from others, is called rajasic here; it is unsteady and does not last.",
+  te: "గౌరవం, మన్నన, పూజలు పొందడం కోసం ఆడంబరంగా చేసే తపస్సును ఇక్కడ రాజసమని అంటారు; అది చంచలమైనది, నిలవనిది.",
+  hi: "जो तप सत्कार, मान और पूजा पाने के लिए दिखावे के साथ किया जाता है, उसे यहाँ राजसिक कहा गया है; वह चंचल और अस्थिर होता है।"
+},
+"gita_ch17_v19": {
+  en: "Austerity undertaken out of foolish stubbornness, by torturing oneself, or in order to harm someone else, is called tamasic.",
+  te: "మూర్ఖమైన పట్టుదలతో తనను తాను బాధించుకుంటూ గానీ, ఇతరులను నాశనం చేయడానికి గానీ చేసే తపస్సును తామసమని అంటారు.",
+  hi: "जो तप मूर्खतापूर्ण हठ से, खुद को पीड़ा देकर, या किसी दूसरे का नाश करने के लिए किया जाता है, उसे तामसिक कहा गया है।"
+},
+"gita_ch17_v20": {
+  en: "A gift given simply because giving is right, to someone who cannot return the favour, at the proper place and time and to a worthy person, is considered sattvic.",
+  te: "'ఇవ్వడం నా ధర్మం' అనే భావంతో, తిరిగి ఉపకారం చేయలేనివారికి, తగిన చోట, తగిన సమయంలో, తగిన వ్యక్తికి ఇచ్చే దానం సాత్త్వికమైనది.",
+  hi: "जो दान 'देना चाहिए' — इस भाव से, बदले में उपकार न कर सकने वाले को, उचित स्थान, समय और योग्य व्यक्ति को दिया जाता है, वह सात्त्विक माना गया है।"
+},
+"gita_ch17_v21": {
+  en: "But a gift given expecting something back, or with an eye on some reward, or given grudgingly, is considered rajasic.",
+  te: "కానీ ప్రత్యుపకారాన్ని ఆశించి గానీ, ఏదో ఫలాన్ని ఉద్దేశించి గానీ, మనసులో బాధపడుతూ గానీ ఇచ్చే దానం రాజసమైనది.",
+  hi: "पर जो दान बदले में कुछ पाने के लिए, किसी फल के उद्देश्य से, या मन मारकर दिया जाता है, वह राजसिक माना गया है।"
+},
+"gita_ch17_v22": {
+  en: "A gift given at the wrong place and time, to unworthy people, without respect and with contempt, is called tamasic.",
+  te: "తగని చోట, తగని సమయంలో, అర్హత లేనివారికి, గౌరవం లేకుండా, చులకనగా ఇచ్చే దానాన్ని తామసమని అంటారు.",
+  hi: "जो दान अनुचित स्थान और समय पर, अयोग्य लोगों को, बिना आदर के और तिरस्कार के साथ दिया जाता है, उसे तामसिक कहा गया है।"
+},
+"gita_ch17_v23": {
+  en: "'Om Tat Sat' is remembered as the threefold name of Brahman. By it, long ago, the knowers of Brahman, the Vedas and sacrifices were established.",
+  te: "'ఓం తత్ సత్' అనేది బ్రహ్మానికి మూడు విధాల నామంగా చెప్పబడింది. దీని ద్వారానే పూర్వం బ్రాహ్మణులు, వేదాలు, యజ్ఞాలు ఏర్పడ్డాయి.",
+  hi: "'ॐ तत् सत्' — यह ब्रह्म का तीन प्रकार का नाम माना गया है। इसी से प्राचीन काल में ब्राह्मण, वेद और यज्ञ रचे गए।"
+},
+"gita_ch17_v24": {
+  en: "That is why those devoted to Brahman always begin their acts of sacrifice, giving and austerity, as scripture prescribes, by uttering 'Om'.",
+  te: "అందుకే బ్రహ్మవాదులు శాస్త్రం చెప్పిన యజ్ఞ, దాన, తపః కర్మలను ఎల్లప్పుడూ 'ఓం' అని ఉచ్చరించి మొదలుపెడతారు.",
+  hi: "इसीलिए ब्रह्म को जानने वाले शास्त्र में बताए यज्ञ, दान और तप के कर्म सदा 'ॐ' का उच्चारण करके ही आरंभ करते हैं।"
+},
+"gita_ch17_v25": {
+  en: "Saying 'Tat', those who seek liberation perform their many acts of sacrifice, austerity and giving without aiming at any reward.",
+  te: "మోక్షాన్ని కోరేవారు 'తత్' అని పలికి, ఏ ఫలాన్నీ ఉద్దేశించకుండా రకరకాల యజ్ఞ, తపో, దాన కర్మలు చేస్తారు.",
+  hi: "मोक्ष चाहने वाले 'तत्' कहकर, किसी फल का लक्ष्य रखे बिना, तरह-तरह के यज्ञ, तप और दान के कर्म करते हैं।"
+},
+"gita_ch17_v26": {
+  en: "The word 'Sat' is used to mean what is real and what is good; and, Pārtha, it is also used for any praiseworthy deed.",
+  te: "'సత్' అనే పదాన్ని ఉన్నదానిని, మంచిదానిని సూచించడానికి వాడతారు; పార్థా, మెచ్చుకోదగిన ఏ పనికైనా కూడా 'సత్' అనే మాట వాడతారు.",
+  hi: "'सत्' शब्द का प्रयोग सत्य-भाव और साधु-भाव के लिए होता है; और हे पार्थ, किसी भी प्रशंसनीय कर्म के लिए भी 'सत्' शब्द कहा जाता है।"
+},
+"gita_ch17_v27": {
+  en: "Steadfastness in sacrifice, austerity and giving is also called 'Sat', and so is any action done for the sake of these.",
+  te: "యజ్ఞంలో, తపస్సులో, దానంలో స్థిరంగా ఉండడాన్ని కూడా 'సత్' అంటారు; వాటి కోసం చేసే ఏ కర్మనైనా 'సత్' అనే అంటారు.",
+  hi: "यज्ञ, तप और दान में दृढ़ता को भी 'सत्' कहते हैं, और उनके लिए किए गए हर कर्म को भी 'सत्' ही कहा जाता है।"
+},
+"gita_ch17_v28": {
+  en: "But whatever is offered, given, practised as austerity or done without faith is called 'asat', Pārtha; it is of no use either here or hereafter.",
+  te: "పార్థా, శ్రద్ధ లేకుండా చేసే హోమం, ఇచ్చే దానం, చేసే తపస్సు, చేసే ఏ పనైనా 'అసత్' అనబడుతుంది; అది ఇక్కడా పనికిరాదు, మరణానంతరమూ పనికిరాదు.",
+  hi: "हे पार्थ, बिना श्रद्धा के किया गया हवन, दिया गया दान, किया गया तप या कोई भी कर्म 'असत्' कहलाता है; वह न यहाँ काम का है, न मरने के बाद।"
 }
 
 });
