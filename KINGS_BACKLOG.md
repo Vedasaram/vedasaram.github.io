@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Kṛṣṇa III (krishna3) — Rāṣṭrakūṭa of Mānyakheṭa; the victory at Takkolam over the Cōḷas (949); Kāñcī and Tanjore; Ponna and Kannada letters; the Karhāḍ and Jura records
 - [ ] Kumāragupta I (kumaragupta) — the long peaceful Gupta reign; Mahendrāditya and his peacock coins; Nālandā's beginnings (Xuanzang); the Puṣyamitra rising and the Bhitarī memory
 - [ ] Hemu (hemu) — from Rewari to Delhi; minister of Ādil Shāh Sūr; twenty-two battles; crowned Vikramāditya in Delhi (1556); the second battle of Pānipat
 - [ ] Rāṇī Durgāvatī (durgavati) — Candela princess, Gond queen of Garha-Katanga; her reservoirs; wars with Bāz Bahādur of Malwa; the Mughal invasion under Āsaf Khān and her last stand (1564)
@@ -101,3 +100,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Mahādajī Śinde (mahadji) — 9 chapters — 2026-11-28
 - [x] Ranjīt Siṃh (ranjit) — 9 chapters — 2026-11-29
 - [x] Śaśāṅka (shashanka) — 8 chapters — 2026-11-30
+- [x] Kṛṣṇa III (kannara) — 8 chapters — 2026-12-01
