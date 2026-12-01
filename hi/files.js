@@ -162,4 +162,8 @@ window.HI_FILES = [
   'hi/kings/lalitaditya.js',
   'hi/kings/rajaraja.js',
   'hi/kings/rajendra.js',
+  'hi/kings/bhoja.js',
+  'hi/kings/kakatiya.js',
+  'hi/kings/prithviraj.js',
+  'hi/kings/vijayanagara.js',
 ];

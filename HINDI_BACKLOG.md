@@ -83,10 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] kings/bhoja.js
-- [ ] kings/kakatiya.js
-- [ ] kings/prithviraj.js
-- [ ] kings/vijayanagara.js
 - [ ] kings/krishnadevaraya.js
 - [ ] kings/sanga.js
 - [ ] kings/pratap.js
@@ -200,6 +196,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: king-shibi-and-the-dove
 - [ ] sages/shvetaketu.js
 - [ ] kings/ranjit.js
+- [ ] story: viradha-the-forest-giant
+- [ ] story: agastya-drinks-the-ocean
+- [ ] story: rama-promises-to-protect-the-sages
+- [ ] sages/naciketas.js
+- [ ] kings/shashanka.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -365,3 +366,7 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] kings/lalitaditya.js — 2026-11-30
 - [x] kings/rajaraja.js — 2026-11-30
 - [x] kings/rajendra.js — 2026-11-30
+- [x] kings/bhoja.js — 2026-12-01
+- [x] kings/kakatiya.js — 2026-12-01
+- [x] kings/prithviraj.js — 2026-12-01
+- [x] kings/vijayanagara.js — 2026-12-01
