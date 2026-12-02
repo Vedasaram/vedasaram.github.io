@@ -3144,6 +3144,397 @@ window.MEANINGS = Object.assign(window.MEANINGS || {}, {
   en: "But whatever is offered, given, practised as austerity or done without faith is called 'asat', Pārtha; it is of no use either here or hereafter.",
   te: "పార్థా, శ్రద్ధ లేకుండా చేసే హోమం, ఇచ్చే దానం, చేసే తపస్సు, చేసే ఏ పనైనా 'అసత్' అనబడుతుంది; అది ఇక్కడా పనికిరాదు, మరణానంతరమూ పనికిరాదు.",
   hi: "हे पार्थ, बिना श्रद्धा के किया गया हवन, दिया गया दान, किया गया तप या कोई भी कर्म 'असत्' कहलाता है; वह न यहाँ काम का है, न मरने के बाद।"
+},
+// ── Chapter 18 · Mokṣa Sannyāsa Yoga ──
+"gita_ch18_v1": {
+  en: "Arjuna said: Mighty-armed Hṛṣīkeśa, slayer of Keśī, I wish to know the true nature of sannyāsa (renunciation) and of tyāga (letting go), and how the two differ.",
+  te: "అర్జునుడు అన్నాడు: మహాబాహో, హృషీకేశా, కేశిని సంహరించినవాడా, సన్న్యాసం యొక్క నిజస్వరూపాన్నీ, త్యాగం యొక్క నిజస్వరూపాన్నీ, ఆ రెండింటి మధ్య భేదాన్నీ తెలుసుకోవాలని ఉంది.",
+  hi: "अर्जुन ने कहा: हे महाबाहो, हे हृषीकेश, हे केशी का वध करने वाले, मैं संन्यास और त्याग का सच्चा स्वरूप, और दोनों का अंतर अलग-अलग जानना चाहता हूँ।"
+},
+"gita_ch18_v2": {
+  en: "The Lord said: The wise understand sannyāsa as giving up actions done out of desire; the discerning call the giving up of the fruits of all actions tyāga.",
+  te: "శ్రీ భగవానుడు అన్నాడు: కోరికలతో చేసే కర్మలను వదిలిపెట్టడమే సన్న్యాసమని జ్ఞానులు అంటారు; అన్ని కర్మల ఫలాన్ని వదిలిపెట్టడమే త్యాగమని వివేకులు చెబుతారు.",
+  hi: "श्री भगवान ने कहा: ज्ञानी कामना से किए जाने वाले कर्मों को छोड़ने को संन्यास समझते हैं; और विवेकी लोग सब कर्मों के फल को छोड़ने को त्याग कहते हैं।"
+},
+"gita_ch18_v3": {
+  en: "Some thinkers say that all action should be given up as if it were a fault; others say that acts of sacrifice, giving and austerity should never be given up.",
+  te: "కొందరు ఆలోచనాపరులు కర్మ అంతా దోషం లాంటిదే కాబట్టి వదిలేయాలంటారు; మరికొందరు యజ్ఞం, దానం, తపస్సు అనే కర్మలను ఎప్పుడూ వదలకూడదంటారు.",
+  hi: "कुछ विचारक कहते हैं कि सारे कर्म दोष की तरह छोड़ देने चाहिए; दूसरे कहते हैं कि यज्ञ, दान और तप के कर्म कभी नहीं छोड़ने चाहिए।"
+},
+"gita_ch18_v4": {
+  en: "Best of the Bhāratas, now hear My settled view on letting go. Tiger among men, tyāga is declared to be of three kinds.",
+  te: "భరతశ్రేష్ఠా, త్యాగం విషయంలో నా నిశ్చయమైన మాట విను. పురుషసింహమా, త్యాగం మూడు విధాలని చెప్పబడింది.",
+  hi: "हे भरतश्रेष्ठ, त्याग के बारे में मेरा निश्चित मत सुनो। हे पुरुषसिंह, त्याग तीन प्रकार का बताया गया है।"
+},
+"gita_ch18_v5": {
+  en: "Acts of sacrifice, giving and austerity should not be abandoned; they must surely be done. Sacrifice, giving and austerity purify even the wise.",
+  te: "యజ్ఞం, దానం, తపస్సు అనే కర్మలను విడిచిపెట్టకూడదు; వాటిని తప్పక చేయాలి. యజ్ఞం, దానం, తపస్సు జ్ఞానులను కూడా పవిత్రం చేస్తాయి.",
+  hi: "यज्ञ, दान और तप के कर्म छोड़ने नहीं चाहिए; उन्हें अवश्य करना चाहिए। यज्ञ, दान और तप ज्ञानियों को भी पवित्र करते हैं।"
+},
+"gita_ch18_v6": {
+  en: "But even these actions should be done giving up attachment and the desire for their fruits. This, Pārtha, is My firm and highest view.",
+  te: "కానీ ఈ కర్మలను కూడా ఆసక్తినీ, ఫలాపేక్షనూ వదిలి చేయాలి. పార్థా, ఇదే నా నిశ్చితమైన, ఉత్తమమైన అభిప్రాయం.",
+  hi: "पर इन कर्मों को भी आसक्ति और फल की इच्छा छोड़कर करना चाहिए। हे पार्थ, यही मेरा निश्चित और उत्तम मत है।"
+},
+"gita_ch18_v7": {
+  en: "Giving up one's rightful, prescribed duty is not proper. Abandoning it out of delusion is called tamasic renunciation.",
+  te: "తనకు నియమించబడిన కర్తవ్యాన్ని వదిలిపెట్టడం తగదు. మోహంతో దానిని వదిలేయడాన్ని తామస త్యాగం అంటారు.",
+  hi: "अपने नियत कर्तव्य को छोड़ना उचित नहीं है। मोह के कारण उसे छोड़ देना तामसिक त्याग कहलाता है।"
+},
+"gita_ch18_v8": {
+  en: "One who gives up an action just because it is painful, out of fear of bodily strain, makes a rajasic renunciation and does not gain the fruit of true letting go.",
+  te: "కష్టంగా ఉందని, శరీరానికి శ్రమ అవుతుందనే భయంతో ఒక పనిని వదిలేసేవాడు రాజస త్యాగం చేస్తాడు; అతనికి నిజమైన త్యాగ ఫలం దక్కదు.",
+  hi: "जो किसी कर्म को केवल दुखदायी मानकर, शरीर के कष्ट के डर से छोड़ देता है, वह राजसिक त्याग करता है और उसे सच्चे त्याग का फल नहीं मिलता।"
+},
+"gita_ch18_v9": {
+  en: "Arjuna, when a prescribed duty is done simply because it ought to be done, giving up attachment and the fruit, that letting go is considered sattvic.",
+  te: "అర్జునా, చేయవలసినది కాబట్టి అనే భావంతో, ఆసక్తినీ ఫలాన్నీ వదిలి నియమిత కర్మను చేస్తే, ఆ త్యాగమే సాత్త్వికమైనది.",
+  hi: "हे अर्जुन, जब नियत कर्म केवल इसलिए किया जाता है कि वह करना चाहिए, आसक्ति और फल को छोड़कर, तो वह त्याग सात्त्विक माना जाता है।"
+},
+"gita_ch18_v10": {
+  en: "The wise renouncer, filled with sattva and free of doubts, neither dislikes unpleasant work nor clings to pleasant work.",
+  te: "సత్త్వంతో నిండి, సందేహాలు తొలగిన జ్ఞానియైన త్యాగి, అసౌకర్యమైన పనిని ద్వేషించడు, సౌకర్యమైన పనికి అంటుకుపోడు.",
+  hi: "सत्त्व से भरा, संशयों से मुक्त, बुद्धिमान त्यागी न अप्रिय कर्म से द्वेष करता है, न प्रिय कर्म में आसक्त होता है।"
+},
+"gita_ch18_v11": {
+  en: "It is impossible for anyone in a body to give up action entirely. So the one who gives up the fruits of action is the one truly called a renouncer.",
+  te: "దేహం ఉన్నవారెవరూ కర్మలను పూర్తిగా వదిలిపెట్టలేరు. కాబట్టి కర్మఫలాన్ని వదిలినవాడే నిజమైన త్యాగి అనబడతాడు.",
+  hi: "देहधारी के लिए कर्मों को पूरी तरह छोड़ना संभव नहीं है। इसलिए जो कर्म के फल को छोड़ता है, वही सच्चा त्यागी कहलाता है।"
+},
+"gita_ch18_v12": {
+  en: "The fruit of action is threefold — unwanted, wanted and mixed. It comes after death to those who have not let go, but never to those who have truly renounced.",
+  te: "కర్మ ఫలం మూడు రకాలు — ఇష్టం లేనిది, ఇష్టమైనది, మిశ్రమమైనది. త్యాగం చేయనివారికి మరణానంతరం అది కలుగుతుంది; నిజంగా సన్న్యసించినవారికి ఎప్పుడూ కలగదు.",
+  hi: "कर्म का फल तीन प्रकार का होता है — अनचाहा, चाहा हुआ और मिला-जुला। यह त्याग न करने वालों को मृत्यु के बाद मिलता है, पर सच्चे संन्यासियों को कभी नहीं।"
+},
+"gita_ch18_v13": {
+  en: "Mighty-armed one, learn from Me the five causes for the completion of every action, as taught in the Sāṅkhya teaching.",
+  te: "మహాబాహో, సాంఖ్య సిద్ధాంతంలో చెప్పబడిన, ప్రతి కర్మ పూర్తి కావడానికి కారణమైన ఐదు కారణాలను నా నుండి తెలుసుకో.",
+  hi: "हे महाबाहो, सांख्य सिद्धांत में बताए गए, हर कर्म के पूरा होने के पाँच कारण मुझसे जानो।"
+},
+"gita_ch18_v14": {
+  en: "They are: the body as the seat of action, the doer, the various instruments, the many different efforts, and fifth, the divine or unseen factor.",
+  te: "అవి: కర్మకు ఆధారమైన శరీరం, కర్త, వివిధ సాధనాలు (ఇంద్రియాలు), అనేక రకాల ప్రయత్నాలు, ఐదవది దైవం.",
+  hi: "वे हैं: कर्म का आधार शरीर, कर्ता, अलग-अलग साधन (इंद्रियाँ), तरह-तरह की चेष्टाएँ, और पाँचवाँ दैव।"
+},
+"gita_ch18_v15": {
+  en: "Whatever action a person begins with body, speech or mind, whether right or wrong, these five are its causes.",
+  te: "మనిషి శరీరంతో, మాటతో, మనసుతో మొదలుపెట్టే ఏ కర్మకైనా — అది న్యాయమైనదైనా, వ్యతిరేకమైనదైనా — ఈ ఐదే కారణాలు.",
+  hi: "मनुष्य शरीर, वाणी या मन से जो भी कर्म आरंभ करता है — चाहे सही हो या गलत — उसके ये पाँच ही कारण हैं।"
+},
+"gita_ch18_v16": {
+  en: "That being so, whoever, through an untrained understanding, sees the pure Self alone as the doer does not truly see; such a person's thinking is clouded.",
+  te: "ఇలా ఉండగా, సంస్కారం లేని బుద్ధి వల్ల కేవలం శుద్ధమైన ఆత్మనే కర్తగా చూసేవాడు నిజంగా చూడడం లేదు; అతని బుద్ధి మసకబారింది.",
+  hi: "ऐसा होने पर भी, जो अपरिपक्व बुद्धि के कारण केवल शुद्ध आत्मा को ही कर्ता देखता है, वह सही नहीं देखता; उसकी बुद्धि धुंधली है।"
+},
+"gita_ch18_v17": {
+  en: "One who has no sense of 'I am the doer' and whose understanding is not stained — even if he were to slay these people, he does not slay and is not bound.",
+  te: "'నేనే కర్తను' అనే భావం లేనివాడు, బుద్ధి మలినపడనివాడు — ఈ లోకులను చంపినా కూడా అతను చంపినవాడు కాడు, బంధింపబడడు.",
+  hi: "जिसमें 'मैं कर्ता हूँ' का भाव नहीं है और जिसकी बुद्धि लिप्त नहीं होती — वह इन लोगों को मारकर भी न मारता है, न बँधता है।"
+},
+"gita_ch18_v18": {
+  en: "Knowledge, the thing to be known and the knower are the threefold urge to action; the instrument, the action and the doer are the threefold makeup of action.",
+  te: "జ్ఞానం, తెలుసుకోవలసినది, తెలుసుకునేవాడు — ఈ మూడూ కర్మను ప్రేరేపిస్తాయి; సాధనం, కర్మ, కర్త — ఈ మూడూ కర్మ యొక్క కూర్పు.",
+  hi: "ज्ञान, जानने योग्य वस्तु और जानने वाला — ये तीन कर्म की प्रेरणा हैं; साधन, कर्म और कर्ता — ये तीन कर्म के अंग हैं।"
+},
+"gita_ch18_v19": {
+  en: "In the study of the guṇas, knowledge, action and the doer are each said to be of three kinds, according to the guṇas. Hear about them as they truly are.",
+  te: "గుణాల శాస్త్రంలో జ్ఞానం, కర్మ, కర్త — ఒక్కొక్కటీ గుణభేదాన్ని బట్టి మూడు రకాలని చెప్పబడింది. వాటిని ఉన్నది ఉన్నట్లు విను.",
+  hi: "गुणों के विवेचन में ज्ञान, कर्म और कर्ता — हर एक गुणों के भेद से तीन प्रकार का बताया गया है। उन्हें भी यथार्थ रूप में सुनो।"
+},
+"gita_ch18_v20": {
+  en: "The knowledge by which one sees a single, imperishable reality in all beings — undivided among the divided — know that knowledge to be sattvic.",
+  te: "ఏ జ్ఞానంతో అన్ని ప్రాణులలోనూ నాశనం లేని ఒకే తత్త్వాన్ని — వేరువేరుగా ఉన్నవాటిలో వేరుపడనిదానిని — చూస్తారో, ఆ జ్ఞానం సాత్త్వికమని తెలుసుకో.",
+  hi: "जिस ज्ञान से सब प्राणियों में एक ही अविनाशी सत्ता दिखती है — बँटे हुओं में बिना बँटी — उस ज्ञान को सात्त्विक जानो।"
+},
+"gita_ch18_v21": {
+  en: "But the knowledge that sees in all beings only separate, different entities of various kinds, each apart from the others — know that knowledge to be rajasic.",
+  te: "కానీ ఏ జ్ఞానం అన్ని ప్రాణులలో వేర్వేరు, రకరకాల, ఒకదానితో ఒకటి సంబంధం లేని అస్తిత్వాలను మాత్రమే చూస్తుందో, ఆ జ్ఞానం రాజసమని తెలుసుకో.",
+  hi: "पर जो ज्ञान सब प्राणियों में केवल अलग-अलग, तरह-तरह की, एक-दूसरे से भिन्न सत्ताएँ ही देखता है, उस ज्ञान को राजसिक जानो।"
+},
+"gita_ch18_v22": {
+  en: "And the knowledge that clings to one small thing as if it were the whole, without reason, without grasp of the truth, narrow and petty — that is called tamasic.",
+  te: "ఏ జ్ఞానం ఒక చిన్న విషయాన్నే సర్వస్వం అన్నట్లు పట్టుకుంటుందో — కారణం లేకుండా, సత్యాన్ని గ్రహించకుండా, సంకుచితంగా — అది తామస జ్ఞానం.",
+  hi: "और जो ज्ञान किसी एक छोटी बात को ही सब कुछ मानकर उससे चिपका रहता है — बिना कारण, सत्य को समझे बिना, संकुचित और तुच्छ — वह तामसिक कहलाता है।"
+},
+"gita_ch18_v23": {
+  en: "Action that is rightly prescribed, done without attachment, without liking or hatred, by one who does not crave its fruit — that is called sattvic.",
+  te: "నియమించబడిన కర్మను ఆసక్తి లేకుండా, రాగద్వేషాలు లేకుండా, ఫలాన్ని కోరనివాడు చేస్తే — ఆ కర్మ సాత్త్వికమని అనబడుతుంది.",
+  hi: "जो नियत कर्म आसक्ति के बिना, राग-द्वेष के बिना, फल न चाहने वाले द्वारा किया जाता है — वह सात्त्विक कहलाता है।"
+},
+"gita_ch18_v24": {
+  en: "But action done by one who craves desires, or with ego, and with a great deal of strain — that is called rajasic.",
+  te: "కానీ కోరికలు కోరుకునేవాడు, లేదా అహంకారంతో, ఎంతో శ్రమపడుతూ చేసే కర్మ — అది రాజసమని అనబడుతుంది.",
+  hi: "पर जो कर्म कामनाओं की चाह से, या अहंकार के साथ, बहुत खिंचाव और परिश्रम से किया जाता है — वह राजसिक कहलाता है।"
+},
+"gita_ch18_v25": {
+  en: "Action begun out of delusion, without regard for consequences, loss, harm to others or one's own capacity — that is called tamasic.",
+  te: "పర్యవసానాన్ని, నష్టాన్ని, ఇతరులకు కలిగే హానిని, తన సామర్థ్యాన్నీ లెక్కచేయకుండా మోహంతో మొదలుపెట్టే కర్మ — అది తామసమని అనబడుతుంది.",
+  hi: "जो कर्म मोह से, परिणाम, हानि, दूसरों को होने वाली हिंसा और अपनी सामर्थ्य का विचार किए बिना शुरू किया जाता है — वह तामसिक कहलाता है।"
+},
+"gita_ch18_v26": {
+  en: "A doer who is free of attachment, does not boast of himself, is full of steadiness and enthusiasm, and is unshaken by success or failure — is called sattvic.",
+  te: "ఆసక్తి లేనివాడు, తనను తాను పొగడుకోనివాడు, ధైర్యం, ఉత్సాహం కలిగినవాడు, విజయంలోనూ అపజయంలోనూ చలించనివాడు — అలాంటి కర్త సాత్త్వికుడు.",
+  hi: "जो कर्ता आसक्ति से मुक्त है, अपनी बड़ाई नहीं करता, धैर्य और उत्साह से भरा है, और सफलता-असफलता में विचलित नहीं होता — वह सात्त्विक कहलाता है।"
+},
+"gita_ch18_v27": {
+  en: "A doer who is full of passion, eager for the fruits of action, greedy, harmful, impure and tossed between joy and grief — is called rajasic.",
+  te: "రాగంతో నిండినవాడు, కర్మఫలం కోసం ఆరాటపడేవాడు, లోభి, హింసించే స్వభావం గలవాడు, అశుచి, సంతోషం, దుఃఖాల మధ్య ఊగిసలాడేవాడు — అలాంటి కర్త రాజసుడు.",
+  hi: "जो कर्ता राग से भरा, कर्म के फल का लालची, लोभी, हिंसक स्वभाव का, अपवित्र और हर्ष-शोक में डोलता रहता है — वह राजसिक कहलाता है।"
+},
+"gita_ch18_v28": {
+  en: "A doer who is undisciplined, crude, stubborn, deceitful, spiteful, lazy, gloomy and always putting things off — is called tamasic.",
+  te: "క్రమశిక్షణ లేనివాడు, సంస్కారం లేనివాడు, మొండివాడు, మోసగాడు, ఇతరుల పనిని చెడగొట్టేవాడు, సోమరి, నిరుత్సాహి, ప్రతి పనినీ వాయిదా వేసేవాడు — అలాంటి కర్త తామసుడు.",
+  hi: "जो कर्ता असंयमी, असंस्कृत, अकड़ा हुआ, कपटी, दूसरों का काम बिगाड़ने वाला, आलसी, उदास और हर काम टालने वाला है — वह तामसिक कहलाता है।"
+},
+"gita_ch18_v29": {
+  en: "Now hear, Dhanañjaya, the threefold division of understanding (buddhi) and of resolve (dhṛti) according to the guṇas, explained fully and one by one.",
+  te: "ధనంజయా, ఇప్పుడు గుణాలను బట్టి బుద్ధి, ధృతి (ధైర్యం, దృఢసంకల్పం) మూడు విధాలుగా ఎలా ఉంటాయో — పూర్తిగా, విడివిడిగా చెబుతాను, విను.",
+  hi: "हे धनंजय, अब गुणों के अनुसार बुद्धि और धृति (दृढ़ता) के तीन-तीन भेद पूरी तरह और अलग-अलग सुनो।"
+},
+"gita_ch18_v30": {
+  en: "Pārtha, the understanding that knows when to act and when to hold back, what should and should not be done, what to fear and what not to fear, what binds and what frees — that is sattvic.",
+  te: "పార్థా, ఎప్పుడు పని చేయాలో, ఎప్పుడు ఆగాలో, ఏది చేయదగినదో, ఏది కాదో, దేనికి భయపడాలో, దేనికి అక్కర్లేదో, ఏది బంధిస్తుందో, ఏది విడిపిస్తుందో తెలిసిన బుద్ధి సాత్త్వికమైనది.",
+  hi: "हे पार्थ, जो बुद्धि जानती है कि कब कर्म करना है और कब रुकना है, क्या करने योग्य है और क्या नहीं, किससे डरना है और किससे नहीं, क्या बाँधता है और क्या मुक्त करता है — वह सात्त्विक है।"
+},
+"gita_ch18_v31": {
+  en: "Pārtha, the understanding that judges wrongly between dharma and adharma, and between what should and should not be done — that is rajasic.",
+  te: "పార్థా, ధర్మాన్నీ అధర్మాన్నీ, చేయదగినదాన్నీ చేయకూడనిదాన్నీ సరిగ్గా గుర్తించలేని బుద్ధి రాజసమైనది.",
+  hi: "हे पार्थ, जो बुद्धि धर्म और अधर्म को, करने योग्य और न करने योग्य को ठीक-ठीक नहीं पहचानती — वह राजसिक है।"
+},
+"gita_ch18_v32": {
+  en: "Pārtha, the understanding which, wrapped in darkness, takes adharma for dharma and sees everything upside down — that is tamasic.",
+  te: "పార్థా, అజ్ఞానపు చీకటితో కప్పబడి అధర్మాన్నే ధర్మంగా భావించి, ప్రతిదాన్నీ తలకిందులుగా చూసే బుద్ధి తామసమైనది.",
+  hi: "हे पार्थ, जो बुद्धि अंधकार से ढकी होकर अधर्म को ही धर्म मान लेती है और हर बात को उल्टा देखती है — वह तामसिक है।"
+},
+"gita_ch18_v33": {
+  en: "Pārtha, the unwavering resolve by which, through yoga, one holds steady the workings of the mind, the life-breath and the senses — that resolve is sattvic.",
+  te: "పార్థా, యోగం ద్వారా మనసు, ప్రాణం, ఇంద్రియాల పనులను ఏ చలించని ధృతితో నిలకడగా పట్టి ఉంచుతారో — ఆ ధృతి సాత్త్వికమైనది.",
+  hi: "हे पार्थ, जिस अटल धृति से योग के द्वारा मन, प्राण और इंद्रियों की क्रियाओं को स्थिर रखा जाता है — वह धृति सात्त्विक है।"
+},
+"gita_ch18_v34": {
+  en: "But Arjuna, the resolve by which one holds on to duty, pleasure and wealth, wanting their fruits as each occasion arises — that resolve, Pārtha, is rajasic.",
+  te: "అర్జునా, ఏ ధృతితో మనిషి ధర్మం, కామం, అర్థాలను పట్టుకుని, సందర్భం వచ్చినప్పుడల్లా వాటి ఫలాలను కోరుకుంటాడో — పార్థా, ఆ ధృతి రాజసమైనది.",
+  hi: "हे अर्जुन, जिस धृति से मनुष्य धर्म, काम और अर्थ को पकड़े रहता है और मौका आने पर उनके फल चाहता है — हे पार्थ, वह धृति राजसिक है।"
+},
+"gita_ch18_v35": {
+  en: "The resolve by which a dull-minded person will not let go of sleep, fear, grief, despair and arrogance — that resolve is considered tamasic.",
+  te: "ఏ ధృతితో మందబుద్ధి నిద్రనూ, భయాన్నీ, శోకాన్నీ, నిరాశనూ, మదాన్నీ వదలకుండా పట్టుకుని ఉంటాడో — ఆ ధృతి తామసమైనది.",
+  hi: "जिस धृति से मंदबुद्धि मनुष्य नींद, भय, शोक, निराशा और घमंड को नहीं छोड़ता — वह धृति तामसिक मानी जाती है।"
+},
+"gita_ch18_v36": {
+  en: "And now, best of the Bhāratas, hear from Me the three kinds of happiness — the happiness one comes to enjoy through practice, and in which one reaches the end of sorrow.",
+  te: "భరతశ్రేష్ఠా, ఇప్పుడు మూడు రకాల సుఖాన్ని నా నుండి విను — అభ్యాసంతో మనిషి ఆనందించడం నేర్చుకునేది, దుఃఖానికి అంతం చూసేది అయిన సుఖం.",
+  hi: "हे भरतश्रेष्ठ, अब मुझसे तीन प्रकार के सुख सुनो — वह सुख जिसमें अभ्यास से मनुष्य रमता है और जिसमें दुख का अंत पाता है।"
+},
+"gita_ch18_v37": {
+  en: "That which is like poison at first but like nectar in the end, born of the clarity of one's own mind and Self — that happiness is called sattvic.",
+  te: "మొదట విషంలా ఉండి, చివరికి అమృతంలా మారేది, తన బుద్ధి, ఆత్మ ప్రసన్నత నుండి పుట్టేది — ఆ సుఖం సాత్త్వికమని చెప్పబడింది.",
+  hi: "जो पहले विष जैसा लगे पर अंत में अमृत जैसा हो, जो अपनी बुद्धि और आत्मा की निर्मलता से उपजे — वह सुख सात्त्विक कहलाता है।"
+},
+"gita_ch18_v38": {
+  en: "That which comes from the senses meeting their objects, like nectar at first but like poison in the end — that happiness is known as rajasic.",
+  te: "ఇంద్రియాలు విషయాలను తాకడం వల్ల కలిగేది, మొదట అమృతంలా ఉండి చివరికి విషంలా మారేది — ఆ సుఖం రాజసమైనది.",
+  hi: "जो इंद्रियों और विषयों के मेल से मिले, पहले अमृत जैसा और अंत में विष जैसा — वह सुख राजसिक माना गया है।"
+},
+"gita_ch18_v39": {
+  en: "That which deludes the self both at the start and afterwards, arising from sleep, laziness and carelessness — that happiness is called tamasic.",
+  te: "మొదట్లోనూ, తర్వాత కూడా మనిషిని మోహంలో ముంచేది, నిద్ర, సోమరితనం, అజాగ్రత్తల నుండి పుట్టేది — ఆ సుఖం తామసమైనది.",
+  hi: "जो शुरू में भी और बाद में भी मनुष्य को मोह में डाले, जो नींद, आलस्य और लापरवाही से उपजे — वह सुख तामसिक कहलाता है।"
+},
+"gita_ch18_v40": {
+  en: "There is no being, on earth or in heaven among the gods, that is free of these three guṇas born of nature.",
+  te: "భూమిపైనా, స్వర్గంలో దేవతలలోనూ, ప్రకృతి నుండి పుట్టిన ఈ మూడు గుణాల నుండి విముక్తమైన ప్రాణి ఏదీ లేదు.",
+  hi: "पृथ्वी पर या स्वर्ग में देवताओं में भी ऐसा कोई प्राणी नहीं है जो प्रकृति से उत्पन्न इन तीन गुणों से मुक्त हो।"
+},
+"gita_ch18_v41": {
+  en: "Scorcher of foes, the duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras are divided according to the qualities that arise from their own nature.",
+  te: "పరంతపా, బ్రాహ్మణులు, క్షత్రియులు, వైశ్యులు, శూద్రుల కర్మలు వారి స్వభావం నుండి పుట్టిన గుణాలను బట్టి విభజించబడ్డాయి.",
+  hi: "हे परंतप, ब्राह्मणों, क्षत्रियों, वैश्यों और शूद्रों के कर्म उनके स्वभाव से उत्पन्न गुणों के अनुसार बाँटे गए हैं।"
+},
+"gita_ch18_v42": {
+  en: "Calm, self-control, austerity, purity, patience, straightforwardness, knowledge, wisdom and faith in the sacred — these are the natural duties of a brāhmaṇa.",
+  te: "శాంతి, ఇంద్రియనిగ్రహం, తపస్సు, శుచి, ఓర్పు, నిజాయితీ, జ్ఞానం, విజ్ఞానం, దైవంపై విశ్వాసం — ఇవి బ్రాహ్మణుడి స్వభావసిద్ధమైన కర్మలు.",
+  hi: "शांति, इंद्रिय-संयम, तप, पवित्रता, क्षमा, सरलता, ज्ञान, विज्ञान और ईश्वर में आस्था — ये ब्राह्मण के स्वाभाविक कर्म हैं।"
+},
+"gita_ch18_v43": {
+  en: "Courage, vigour, steadiness, skill, not fleeing from battle, generosity and the bearing of a leader — these are the natural duties of a kṣatriya.",
+  te: "శౌర్యం, తేజస్సు, ధైర్యం, నేర్పు, యుద్ధంలో వెన్ను చూపకపోవడం, దానగుణం, నాయకత్వం — ఇవి క్షత్రియుడి స్వభావసిద్ధమైన కర్మలు.",
+  hi: "शौर्य, तेज, धैर्य, दक्षता, युद्ध से न भागना, दानशीलता और नेतृत्व का भाव — ये क्षत्रिय के स्वाभाविक कर्म हैं।"
+},
+"gita_ch18_v44": {
+  en: "Farming, caring for cattle and trade are the natural duties of a vaiśya; and work that takes the form of service is the natural duty of a śūdra.",
+  te: "వ్యవసాయం, గోసంరక్షణ, వ్యాపారం వైశ్యుడి స్వభావసిద్ధమైన కర్మలు; సేవారూపమైన కర్మ శూద్రుడి స్వభావసిద్ధమైనది.",
+  hi: "खेती, गौ-पालन और व्यापार वैश्य के स्वाभाविक कर्म हैं; और सेवा-रूप कर्म शूद्र का स्वाभाविक कर्म है।"
+},
+"gita_ch18_v45": {
+  en: "Devoted each to one's own work, a person attains perfection. Hear how one who is dedicated to one's own work finds that perfection.",
+  te: "ప్రతి ఒక్కరూ తమ తమ కర్మలో నిష్ఠగా ఉంటే సిద్ధిని పొందుతారు. తన కర్మలో నిమగ్నుడైనవాడు ఆ సిద్ధిని ఎలా పొందుతాడో విను.",
+  hi: "अपने-अपने कर्म में लगा हुआ मनुष्य सिद्धि पाता है। अपने कर्म में निष्ठा रखने वाला वह सिद्धि कैसे पाता है, यह सुनो।"
+},
+"gita_ch18_v46": {
+  en: "By worshipping, through one's own work, Him from whom all beings come forth and by whom all this is pervaded, a person attains perfection.",
+  te: "ఎవరి నుండి సమస్త ప్రాణులు పుడతాయో, ఎవరితో ఈ జగత్తంతా వ్యాపించి ఉందో, ఆయనను తన కర్మ ద్వారానే పూజించి మనిషి సిద్ధిని పొందుతాడు.",
+  hi: "जिससे सब प्राणी उत्पन्न होते हैं और जिससे यह सारा जगत व्याप्त है, उसकी अपने कर्म के द्वारा पूजा करके मनुष्य सिद्धि पाता है।"
+},
+"gita_ch18_v47": {
+  en: "Better is one's own dharma, even done imperfectly, than another's dharma done well. Doing the work that suits one's own nature, one incurs no sin.",
+  te: "పరధర్మాన్ని బాగా చేయడం కంటే, లోపాలతో ఉన్నా స్వధర్మమే మేలు. తన స్వభావానికి తగిన కర్మను చేసేవాడికి పాపం అంటదు.",
+  hi: "दूसरे का धर्म अच्छी तरह निभाने से अपना धर्म, कमियों के साथ भी, श्रेष्ठ है। अपने स्वभाव के अनुसार कर्म करने वाले को पाप नहीं लगता।"
+},
+"gita_ch18_v48": {
+  en: "Kaunteya, one should not give up the work one is born to, even if it has flaws; for every undertaking is wrapped in some flaw, as fire is wrapped in smoke.",
+  te: "కౌంతేయా, సహజంగా వచ్చిన కర్మలో లోపం ఉన్నా దానిని వదలకూడదు; ఎందుకంటే అగ్ని పొగతో కప్పబడినట్లు, ప్రతి ప్రయత్నమూ ఏదో ఒక లోపంతో కప్పబడే ఉంటుంది.",
+  hi: "हे कौंतेय, स्वभाव से मिले कर्म को, उसमें दोष हो तब भी, नहीं छोड़ना चाहिए; क्योंकि जैसे आग धुएँ से ढकी रहती है, वैसे ही हर काम किसी न किसी दोष से ढका रहता है।"
+},
+"gita_ch18_v49": {
+  en: "One whose mind is unattached everywhere, who has mastered himself and is free from cravings, reaches through renunciation the supreme perfection of freedom from action.",
+  te: "అన్నిచోట్లా ఆసక్తి లేని బుద్ధి గలవాడు, తనను తాను జయించినవాడు, కోరికలు లేనివాడు సన్న్యాసం ద్వారా నైష్కర్మ్యమనే పరమ సిద్ధిని పొందుతాడు.",
+  hi: "जिसकी बुद्धि कहीं आसक्त नहीं है, जिसने स्वयं को जीत लिया है और जो इच्छाओं से मुक्त है, वह संन्यास के द्वारा नैष्कर्म्य की परम सिद्धि पाता है।"
+},
+"gita_ch18_v50": {
+  en: "Kaunteya, learn from Me briefly how one who has reached that perfection attains Brahman, the highest culmination of knowledge.",
+  te: "కౌంతేయా, ఆ సిద్ధిని పొందినవాడు జ్ఞానానికి పరాకాష్ఠ అయిన బ్రహ్మను ఎలా పొందుతాడో క్లుప్తంగా నా నుండి తెలుసుకో.",
+  hi: "हे कौंतेय, संक्षेप में मुझसे जानो कि वह सिद्धि पाया हुआ मनुष्य ज्ञान की परम निष्ठा, ब्रह्म को कैसे प्राप्त करता है।"
+},
+"gita_ch18_v51": {
+  en: "Endowed with a purified understanding, firmly restraining himself with resolve, setting aside sound and the other sense objects, and casting off attraction and aversion —",
+  te: "శుద్ధమైన బుద్ధితో కూడి, ధృతితో తనను తాను నిగ్రహించుకుని, శబ్దం మొదలైన విషయాలను వదిలి, రాగద్వేషాలను పారద్రోలి —",
+  hi: "शुद्ध बुद्धि से युक्त होकर, धृति से अपने को वश में करके, शब्द आदि विषयों को छोड़कर, और राग-द्वेष को त्यागकर —"
+},
+"gita_ch18_v52": {
+  en: "— living in solitude, eating lightly, controlling speech, body and mind, ever devoted to meditation and resting in dispassion —",
+  te: "— ఏకాంతంలో ఉంటూ, మితంగా తింటూ, మాటనూ శరీరాన్నీ మనసునూ అదుపులో ఉంచుకుని, ఎప్పుడూ ధ్యానయోగంలో నిమగ్నమై, వైరాగ్యాన్ని ఆశ్రయించి —",
+  hi: "— एकांत में रहकर, थोड़ा भोजन करके, वाणी, शरीर और मन को संयमित रखकर, सदा ध्यानयोग में लगा हुआ और वैराग्य का सहारा लेकर —"
+},
+"gita_ch18_v53": {
+  en: "— letting go of ego, force, arrogance, desire, anger and possessiveness, free of 'mine' and at peace, one becomes fit to be one with Brahman.",
+  te: "— అహంకారం, బలప్రదర్శన, గర్వం, కామం, క్రోధం, సంపాదించుకోవాలనే తపన — వీటన్నిటినీ వదిలి, 'నాది' అనే భావం లేక, శాంతంగా ఉండేవాడు బ్రహ్మభావానికి అర్హుడవుతాడు.",
+  hi: "— अहंकार, बल, घमंड, काम, क्रोध और संग्रह को छोड़कर, 'मेरा' के भाव से मुक्त और शांत होकर, वह ब्रह्म से एक होने योग्य बनता है।"
+},
+"gita_ch18_v54": {
+  en: "One who has become one with Brahman, serene within, neither grieves nor craves. Seeing all beings equally, he attains supreme devotion to Me.",
+  te: "బ్రహ్మభావం పొందినవాడు, ప్రసన్నమైన మనసు గలవాడు దుఃఖించడు, కోరుకోడు. అన్ని ప్రాణులను సమానంగా చూస్తూ, నాపై పరమ భక్తిని పొందుతాడు.",
+  hi: "जो ब्रह्मभूत हो गया है, प्रसन्नचित्त है, वह न शोक करता है, न कामना। सब प्राणियों में समभाव रखकर वह मेरी परम भक्ति पाता है।"
+},
+"gita_ch18_v55": {
+  en: "Through devotion he comes to know Me truly — how great I am and who I am. Then, having known Me in truth, he enters into Me at once.",
+  te: "భక్తి ద్వారా నేను ఎంతటివాడినో, ఎవరినో నిజంగా తెలుసుకుంటాడు. అలా నన్ను తత్త్వంగా తెలుసుకున్న తర్వాత వెంటనే నాలో ప్రవేశిస్తాడు.",
+  hi: "भक्ति के द्वारा वह मुझे सच में जान लेता है — मैं कितना हूँ और कौन हूँ। फिर मुझे तत्त्व से जानकर वह तुरंत मुझमें प्रवेश कर जाता है।"
+},
+"gita_ch18_v56": {
+  en: "Even while always doing all actions, one who takes refuge in Me reaches, by My grace, the eternal, imperishable abode.",
+  te: "ఎల్లప్పుడూ అన్ని కర్మలూ చేస్తూనే ఉన్నా, నన్ను ఆశ్రయించినవాడు నా అనుగ్రహం వల్ల శాశ్వతమైన, నాశనం లేని పదాన్ని పొందుతాడు.",
+  hi: "सदा सब कर्म करते हुए भी, जो मेरा आश्रय लेता है, वह मेरी कृपा से शाश्वत, अविनाशी पद पा लेता है।"
+},
+"gita_ch18_v57": {
+  en: "Mentally offering all actions to Me, holding Me as the highest, relying on the yoga of understanding, keep your mind always fixed on Me.",
+  te: "మనసులో అన్ని కర్మలనూ నాకు అర్పించి, నన్నే పరమగతిగా భావించి, బుద్ధియోగాన్ని ఆశ్రయించి, ఎల్లప్పుడూ నీ మనసును నాపైనే నిలుపు.",
+  hi: "मन से सारे कर्म मुझे अर्पित करके, मुझे ही परम मानकर, बुद्धियोग का सहारा लेकर, अपना चित्त सदा मुझमें लगाए रखो।"
+},
+"gita_ch18_v58": {
+  en: "With your mind on Me, you will cross every difficulty by My grace. But if, out of ego, you will not listen, you will be lost.",
+  te: "నీ మనసు నాపై ఉంటే, నా అనుగ్రహంతో అన్ని కష్టాలనూ దాటుతావు. కానీ అహంకారంతో నా మాట వినకపోతే నశిస్తావు.",
+  hi: "मुझमें चित्त लगाकर तुम मेरी कृपा से सब कठिनाइयों को पार कर जाओगे। पर अगर अहंकार के कारण नहीं सुनोगे, तो नष्ट हो जाओगे।"
+},
+"gita_ch18_v59": {
+  en: "If, relying on ego, you think 'I will not fight', that resolve of yours is false; your own nature will compel you.",
+  te: "అహంకారాన్ని ఆశ్రయించి 'నేను యుద్ధం చేయను' అని అనుకుంటే, నీ ఆ నిర్ణయం వ్యర్థం; నీ స్వభావమే నిన్ను యుద్ధంలోకి నడిపిస్తుంది.",
+  hi: "अगर अहंकार का सहारा लेकर तुम सोचते हो 'मैं नहीं लड़ूँगा', तो तुम्हारा यह निश्चय झूठा है; तुम्हारा स्वभाव ही तुम्हें लगा देगा।"
+},
+"gita_ch18_v60": {
+  en: "Kaunteya, bound by your own work born of your nature, what you do not wish to do out of delusion, you will do even against your will.",
+  te: "కౌంతేయా, నీ స్వభావం నుండి పుట్టిన నీ కర్మతో బంధింపబడి, మోహం వల్ల ఏది చేయకూడదనుకుంటున్నావో, అదే నీ ఇష్టం లేకపోయినా చేస్తావు.",
+  hi: "हे कौंतेय, अपने स्वभाव से उत्पन्न कर्म से बँधे हुए, जो तुम मोह के कारण नहीं करना चाहते, वह तुम विवश होकर भी करोगे।"
+},
+"gita_ch18_v61": {
+  en: "Arjuna, the Lord dwells in the heart of all beings, moving them all by His māyā as if they were mounted on a machine.",
+  te: "అర్జునా, ఈశ్వరుడు అన్ని ప్రాణుల హృదయంలో నివసిస్తూ, యంత్రంపై ఎక్కించినట్లు తన మాయతో వారందరినీ తిప్పుతూ ఉంటాడు.",
+  hi: "हे अर्जुन, ईश्वर सब प्राणियों के हृदय में रहता है और अपनी माया से उन सबको ऐसे घुमाता है मानो वे किसी यंत्र पर चढ़े हों।"
+},
+"gita_ch18_v62": {
+  en: "Take refuge in Him alone with your whole being, Bhārata. By His grace you will reach supreme peace and the eternal abode.",
+  te: "భారతా, నీ సర్వస్వంతో ఆయననే శరణు వేడు. ఆయన అనుగ్రహం వల్ల పరమ శాంతినీ, శాశ్వత స్థానాన్నీ పొందుతావు.",
+  hi: "हे भारत, पूरे मन-प्राण से उसी की शरण में जाओ। उसकी कृपा से तुम परम शांति और शाश्वत धाम पाओगे।"
+},
+"gita_ch18_v63": {
+  en: "Thus I have given you this wisdom, more secret than all secrets. Reflect on it fully, and then do as you wish.",
+  te: "ఈ విధంగా రహస్యాలన్నిటికంటే రహస్యమైన జ్ఞానాన్ని నీకు చెప్పాను. దీనిని పూర్తిగా ఆలోచించి, ఆ తర్వాత నీకు ఎలా తోస్తే అలా చెయ్యి.",
+  hi: "इस प्रकार मैंने तुम्हें गुप्त से भी गुप्त यह ज्ञान बताया। इस पर पूरी तरह विचार करो, फिर जैसा चाहो वैसा करो।"
+},
+"gita_ch18_v64": {
+  en: "Hear again My supreme word, the most secret of all. You are dearly loved by Me, so I will tell you what is for your good.",
+  te: "అన్నిటికంటే అత్యంత రహస్యమైన నా పరమ వాక్యాన్ని మళ్ళీ విను. నువ్వు నాకు ఎంతో ప్రియుడివి, అందుకే నీకు మేలు చేసేది చెబుతున్నాను.",
+  hi: "सबसे गुप्त मेरा परम वचन फिर से सुनो। तुम मुझे अत्यंत प्रिय हो, इसलिए मैं तुम्हारे हित की बात कहूँगा।"
+},
+"gita_ch18_v65": {
+  en: "Fix your mind on Me, be devoted to Me, worship Me, bow down to Me. You will surely come to Me — I promise you truly, for you are dear to Me.",
+  te: "నీ మనసును నాపై నిలుపు, నా భక్తుడివి కా, నన్ను పూజించు, నాకు నమస్కరించు. నువ్వు తప్పక నన్నే చేరుతావు — నువ్వు నాకు ప్రియుడివి కాబట్టి నీకు సత్యంగా వాగ్దానం చేస్తున్నాను.",
+  hi: "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो, मुझे नमस्कार करो। तुम निश्चय ही मुझे पाओगे — मैं तुमसे सच्चा वचन देता हूँ, क्योंकि तुम मुझे प्रिय हो।"
+},
+"gita_ch18_v66": {
+  en: "Setting aside all dharmas, take refuge in Me alone. I will free you from all sins; do not grieve.",
+  te: "అన్ని ధర్మాలనూ విడిచిపెట్టి నన్ను ఒక్కడినే శరణు పొందు. నిన్ను అన్ని పాపాల నుండీ నేను విడిపిస్తాను; దుఃఖించకు.",
+  hi: "सब धर्मों को छोड़कर केवल मेरी शरण में आ जाओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा; शोक मत करो।"
+},
+"gita_ch18_v67": {
+  en: "This should never be spoken to one without discipline, without devotion, without the wish to listen, or to one who finds fault with Me.",
+  te: "తపస్సు లేనివాడికి, భక్తి లేనివాడికి, వినాలనే కోరిక లేనివాడికి, నాపై దోషం వెతికేవాడికి ఇది ఎప్పుడూ చెప్పకూడదు.",
+  hi: "यह ज्ञान कभी भी तपरहित, भक्तिहीन, सुनने की इच्छा न रखने वाले, या मुझमें दोष देखने वाले को नहीं कहना चाहिए।"
+},
+"gita_ch18_v68": {
+  en: "Whoever shares this supreme secret with My devotees, showing the highest devotion to Me, will without doubt come to Me.",
+  te: "నాపై పరమ భక్తితో ఈ పరమ రహస్యాన్ని నా భక్తులకు చెప్పేవాడు నిస్సందేహంగా నన్నే చేరుతాడు.",
+  hi: "जो मुझमें परम भक्ति रखकर यह परम रहस्य मेरे भक्तों को सुनाएगा, वह निःसंदेह मुझे ही प्राप्त होगा।"
+},
+"gita_ch18_v69": {
+  en: "No one among people does Me a dearer service than he, and no one on earth will ever be dearer to Me than he.",
+  te: "మనుషులలో అతనికంటే నాకు ప్రియమైన సేవ చేసేవాడు మరొకడు లేడు; భూమిపై అతనికంటే నాకు ప్రియమైనవాడు ఇంకెవరూ ఉండబోరు.",
+  hi: "मनुष्यों में उससे बढ़कर मेरा प्रिय कार्य करने वाला कोई नहीं, और पृथ्वी पर उससे अधिक प्रिय मुझे कोई और नहीं होगा।"
+},
+"gita_ch18_v70": {
+  en: "And whoever studies this sacred dialogue of ours — by that one I consider Myself worshipped through the sacrifice of knowledge.",
+  te: "మన ఇద్దరి ఈ ధర్మబద్ధమైన సంవాదాన్ని ఎవరు అధ్యయనం చేస్తారో, వారు జ్ఞానయజ్ఞంతో నన్ను పూజించినట్లే అని నా అభిప్రాయం.",
+  hi: "और जो हमारे इस धर्ममय संवाद का अध्ययन करेगा, उसके द्वारा मैं ज्ञानयज्ञ से पूजित हुआ — ऐसा मेरा मत है।"
+},
+"gita_ch18_v71": {
+  en: "Even one who simply listens to it with faith and without cavilling will be freed and reach the auspicious worlds of those who do good deeds.",
+  te: "శ్రద్ధతో, అసూయ లేకుండా దీనిని కేవలం విన్నవాడు కూడా విముక్తుడై, పుణ్యాత్ములు చేరే శుభలోకాలను పొందుతాడు.",
+  hi: "जो मनुष्य श्रद्धा से और बिना दोष-दृष्टि के इसे केवल सुनता भी है, वह भी मुक्त होकर पुण्यात्माओं के शुभ लोकों को पाता है।"
+},
+"gita_ch18_v72": {
+  en: "Pārtha, have you heard this with a focused mind? Dhanañjaya, has your confusion born of ignorance been destroyed?",
+  te: "పార్థా, దీనిని ఏకాగ్రమైన మనసుతో విన్నావా? ధనంజయా, అజ్ఞానం వల్ల కలిగిన నీ మోహం తొలగిపోయిందా?",
+  hi: "हे पार्थ, क्या तुमने इसे एकाग्र मन से सुना? हे धनंजय, क्या अज्ञान से उपजा तुम्हारा मोह नष्ट हो गया?"
+},
+"gita_ch18_v73": {
+  en: "Arjuna said: My delusion is gone and I have regained my true understanding, Acyuta, by Your grace. I stand firm, my doubts are gone; I will do as You say.",
+  te: "అర్జునుడు అన్నాడు: అచ్యుతా, నీ అనుగ్రహం వల్ల నా మోహం నశించింది, నా స్మృతి తిరిగి వచ్చింది. సందేహాలు తొలగి స్థిరంగా నిలబడ్డాను; నీ మాట ప్రకారమే చేస్తాను.",
+  hi: "अर्जुन ने कहा: हे अच्युत, आपकी कृपा से मेरा मोह नष्ट हो गया और मुझे स्मृति वापस मिल गई। मैं संदेह-रहित होकर स्थिर हूँ; आपका कहा करूँगा।"
+},
+"gita_ch18_v74": {
+  en: "Sañjaya said: Thus I heard this wondrous dialogue between Vāsudeva and the great-souled Pārtha, which makes my hair stand on end.",
+  te: "సంజయుడు అన్నాడు: ఈ విధంగా వాసుదేవునికీ మహాత్ముడైన పార్థునికీ మధ్య జరిగిన, ఒళ్ళు గగుర్పొడిచే ఈ అద్భుతమైన సంవాదాన్ని నేను విన్నాను.",
+  hi: "संजय ने कहा: इस प्रकार मैंने वासुदेव और महात्मा पार्थ का यह अद्भुत, रोमांचित कर देने वाला संवाद सुना।"
+},
+"gita_ch18_v75": {
+  en: "By the grace of Vyāsa I heard this supreme and most secret yoga directly from Kṛṣṇa, the Lord of yoga, as He Himself was speaking it.",
+  te: "వ్యాసుని అనుగ్రహం వల్ల, యోగేశ్వరుడైన శ్రీకృష్ణుడే స్వయంగా చెబుతుండగా, ఈ పరమ రహస్యమైన యోగాన్ని నేరుగా విన్నాను.",
+  hi: "व्यासजी की कृपा से मैंने यह परम गुप्त योग स्वयं योगेश्वर श्रीकृष्ण के मुख से, जब वे कह रहे थे, सीधे सुना।"
+},
+"gita_ch18_v76": {
+  en: "O King, as I recall again and again this wondrous and holy dialogue between Keśava and Arjuna, I rejoice over and over.",
+  te: "రాజా, కేశవునికీ అర్జునునికీ మధ్య జరిగిన ఈ అద్భుతమైన, పవిత్రమైన సంవాదాన్ని మళ్ళీ మళ్ళీ తలచుకుంటూ, నేను మాటిమాటికీ ఆనందిస్తున్నాను.",
+  hi: "हे राजन, केशव और अर्जुन के इस अद्भुत और पवित्र संवाद को बार-बार याद करके मैं बार-बार हर्षित हो रहा हूँ।"
+},
+"gita_ch18_v77": {
+  en: "And as I recall again and again that most wondrous form of Hari, great is my amazement, O King, and I rejoice again and again.",
+  te: "రాజా, హరి యొక్క ఆ అత్యద్భుతమైన రూపాన్ని మళ్ళీ మళ్ళీ తలచుకుంటుంటే నాకు మహా విస్మయం కలుగుతోంది; మళ్ళీ మళ్ళీ ఆనందిస్తున్నాను.",
+  hi: "हे राजन, हरि के उस अत्यंत अद्भुत रूप को बार-बार याद करके मुझे महान विस्मय होता है, और मैं बार-बार हर्षित होता हूँ।"
+},
+"gita_ch18_v78": {
+  en: "Wherever there is Kṛṣṇa, the Lord of yoga, and wherever there is Pārtha, the archer, there will surely be prosperity, victory, well-being and right conduct — this is my conviction.",
+  te: "ఎక్కడ యోగేశ్వరుడైన శ్రీకృష్ణుడు ఉంటాడో, ఎక్కడ ధనుర్ధారి అయిన పార్థుడు ఉంటాడో, అక్కడ సంపద, విజయం, అభ్యుదయం, స్థిరమైన నీతి తప్పక ఉంటాయి — ఇది నా నమ్మకం.",
+  hi: "जहाँ योगेश्वर श्रीकृष्ण हैं और जहाँ धनुर्धर पार्थ हैं, वहाँ निश्चय ही समृद्धि, विजय, उन्नति और अटल नीति है — यह मेरा मत है।"
 }
 
 });

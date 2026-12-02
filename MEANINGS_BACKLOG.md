@@ -31,11 +31,11 @@ when it has a meaning. Tapping it opens the verse with its meaning over the page
 
 ## Gītā — Next (in this order)
 
-- [ ] Chapter 18
 - [ ] Gītā Dhyānam (keys `gita_dhyana_<n>` — add a meaning button to renderDhyanaPractice the same way as renderGitaPractice)
 
 ## Done
 
+- [x] Gītā Chapter 18 — 78 verses (meaning + simple words) — 2026-12-02
 - [x] Gītā Chapter 17 — 28 verses (meaning + simple words) — 2026-12-01
 - [x] Gītā Chapter 16 — 24 verses (meaning + simple words) — 2026-11-30
 - [x] Gītā Chapter 15 — 20 verses (meaning + simple words) — 2026-11-30

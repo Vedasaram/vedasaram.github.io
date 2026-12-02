@@ -3145,6 +3145,397 @@ window.SIMPLE = Object.assign(window.SIMPLE || {}, {
   en: "Kṛṣṇa ends the chapter with a strong point: anything done without faith — even good things like charity or prayer — is hollow and brings no real benefit, now or later. Faith is the life inside our actions. Do less if you must, but do it with your heart.",
   te: "శ్రీకృష్ణుడు ఈ అధ్యాయాన్ని గట్టి మాటతో ముగిస్తాడు: శ్రద్ధ లేకుండా చేసే ఏ పనైనా — దానం, ప్రార్థన వంటి మంచి పనులైనా — శూన్యమే; ఇప్పుడూ, తర్వాతా నిజమైన మేలు చేయదు. శ్రద్ధే మన పనులకు ప్రాణం. అవసరమైతే తక్కువ చెయ్యి, కానీ మనస్ఫూర్తిగా చెయ్యి.",
   hi: "श्रीकृष्ण अध्याय को एक ज़ोरदार बात से समाप्त करते हैं: बिना श्रद्धा के किया गया कोई भी काम — दान या प्रार्थना जैसे अच्छे काम भी — खोखला है, न अभी कोई सच्चा लाभ देता है, न बाद में। श्रद्धा ही हमारे कामों की जान है। ज़रूरत हो तो कम कीजिए, पर दिल से कीजिए।"
+},
+// ── Chapter 18 · Mokṣa Sannyāsa Yoga ──
+"gita_ch18_v1": {
+  en: "In this last chapter Arjuna asks Kṛṣṇa to clear up one big confusion: is the spiritual life about quitting everything, or about letting go inside? It's the question many of us have — do I need to run away from my life to find peace?",
+  te: "ఈ చివరి అధ్యాయంలో అర్జునుడు ఒక పెద్ద సందేహాన్ని తీర్చమని శ్రీకృష్ణుణ్ణి అడుగుతాడు: ఆధ్యాత్మిక జీవితం అంటే అన్నీ వదిలేయడమా, లేక లోపల వదులుకోవడమా? మనలో చాలామందికీ ఇదే ప్రశ్న — శాంతి కావాలంటే నా జీవితం నుండి పారిపోవాలా?",
+  hi: "इस आख़िरी अध्याय में अर्जुन कृष्ण से एक बड़ी उलझन सुलझाने को कहते हैं: क्या आध्यात्मिक जीवन का मतलब सब कुछ छोड़ देना है, या भीतर से छोड़ना? हममें से कई लोगों का भी यही सवाल है — क्या शांति पाने के लिए मुझे अपनी ज़िंदगी से भागना होगा?"
+},
+"gita_ch18_v2": {
+  en: "Kṛṣṇa gives two simple definitions. Dropping the things you do only to satisfy wants is one kind of giving up; but the deeper kind is to keep doing your work while letting go of 'what's in it for me'. The second one you can practise anywhere — at home, at school, at the office.",
+  te: "శ్రీకృష్ణుడు రెండు సరళమైన నిర్వచనాలు ఇస్తాడు. కేవలం కోరికలు తీర్చుకోవడానికి చేసే పనులను వదలడం ఒక రకమైన త్యాగం; కానీ అసలైన లోతైన త్యాగం — పని చేస్తూనే 'నాకేం వస్తుంది' అనే ఆలోచనను వదలడం. ఈ రెండోది ఎక్కడైనా సాధన చేయవచ్చు — ఇంట్లో, బడిలో, ఆఫీసులో.",
+  hi: "कृष्ण दो सीधी परिभाषाएँ देते हैं। केवल इच्छाएँ पूरी करने के लिए किए जाने वाले काम छोड़ना एक तरह का त्याग है; पर गहरा त्याग है — काम करते रहना और 'मुझे इससे क्या मिलेगा' को छोड़ देना। यह दूसरा त्याग कहीं भी किया जा सकता है — घर में, स्कूल में, दफ़्तर में।"
+},
+"gita_ch18_v3": {
+  en: "Kṛṣṇa first lays out the debate fairly: some say all work is messy and should be dropped, others say good work like prayer, charity and discipline should never be dropped. Like a good teacher, He shows both sides before giving His answer.",
+  te: "శ్రీకృష్ణుడు ముందుగా ఈ చర్చను న్యాయంగా చెబుతాడు: కొందరు ప్రతి పనిలోనూ ఏదో లోపం ఉంటుంది కాబట్టి అన్నీ వదిలేయాలంటారు; మరికొందరు పూజ, దానం, నియమం లాంటి మంచి పనులను ఎప్పుడూ వదలకూడదంటారు. మంచి గురువులా, తన సమాధానం చెప్పే ముందు రెండు వైపులా చూపిస్తాడు.",
+  hi: "कृष्ण पहले इस बहस को ईमानदारी से रखते हैं: कुछ कहते हैं हर काम में कोई न कोई गड़बड़ है, इसलिए सब छोड़ दो; दूसरे कहते हैं पूजा, दान और संयम जैसे अच्छे काम कभी नहीं छोड़ने चाहिए। एक अच्छे शिक्षक की तरह वे अपना उत्तर देने से पहले दोनों पक्ष दिखाते हैं।"
+},
+"gita_ch18_v4": {
+  en: "Now Kṛṣṇa says, 'Here is what I really think.' He explains that letting go itself comes in three types. Just as food or faith can be good, so-so or harmful, so can our way of giving things up.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు 'నా అసలు అభిప్రాయం ఇది' అంటాడు. త్యాగం కూడా మూడు రకాలని వివరిస్తాడు. ఆహారం, శ్రద్ధ మంచివిగా, మధ్యస్థంగా, హానికరంగా ఉన్నట్లే, మనం వదులుకునే విధానం కూడా అలాగే ఉంటుంది.",
+  hi: "अब कृष्ण कहते हैं, 'मेरा असली मत यह है।' वे समझाते हैं कि त्याग भी तीन प्रकार का होता है। जैसे भोजन या श्रद्धा अच्छी, मध्यम या हानिकारक हो सकती है, वैसे ही चीज़ें छोड़ने का हमारा तरीका भी।"
+},
+"gita_ch18_v5": {
+  en: "Kṛṣṇa is clear: don't give up the good habits — prayer, helping others, self-discipline. They're not just for beginners; they keep cleaning the heart even for wise people. Like brushing your teeth, you never 'graduate' from them.",
+  te: "శ్రీకృష్ణుడు స్పష్టంగా చెబుతాడు: మంచి అలవాట్లను — పూజ, ఇతరులకు సహాయం, నియమం — వదలొద్దు. అవి కేవలం మొదలుపెట్టేవారికి మాత్రమే కాదు; జ్ఞానుల మనసును కూడా శుభ్రం చేస్తూనే ఉంటాయి. పళ్ళు తోముకోవడం లాగే, వీటి నుండి ఎప్పుడూ 'పాస్ అయిపోం'.",
+  hi: "कृष्ण साफ़ कहते हैं: अच्छी आदतें मत छोड़ो — प्रार्थना, दूसरों की मदद, आत्म-संयम। ये सिर्फ़ शुरुआत करने वालों के लिए नहीं हैं; ये ज्ञानियों के मन को भी साफ़ करती रहती हैं। जैसे दाँत साफ़ करना, इनसे कभी 'पास' होकर छुट्टी नहीं मिलती।"
+},
+"gita_ch18_v6": {
+  en: "But even good deeds can get stuck on 'look what I did' or 'what will I get'. Kṛṣṇa says do them anyway — just do them freely, without clinging. That's His final word on the matter.",
+  te: "కానీ మంచి పనులు కూడా 'నేను ఏం చేశానో చూడండి' లేదా 'నాకేం దక్కుతుంది' అనే ఆలోచనలో చిక్కుకుపోవచ్చు. అయినా వాటిని చేయమంటాడు శ్రీకృష్ణుడు — కాకపోతే పట్టుకోకుండా, స్వేచ్ఛగా చేయమంటాడు. ఈ విషయంలో ఇదే ఆయన చివరి మాట.",
+  hi: "पर अच्छे काम भी 'देखो मैंने क्या किया' या 'मुझे क्या मिलेगा' में अटक सकते हैं। कृष्ण कहते हैं फिर भी उन्हें करो — बस बिना चिपके, खुले मन से। इस विषय पर यही उनका अंतिम वचन है।"
+},
+"gita_ch18_v7": {
+  en: "Walking away from your real responsibilities because you're confused or can't see clearly is the lowest kind of 'giving up'. A parent who stops caring for the family and calls it detachment isn't being spiritual — just lost.",
+  te: "అయోమయంలో, స్పష్టత లేక నీ నిజమైన బాధ్యతల నుండి తప్పుకోవడం అత్యంత తక్కువ స్థాయి 'త్యాగం'. కుటుంబాన్ని పట్టించుకోవడం మానేసి దానిని వైరాగ్యం అనుకునే తల్లిదండ్రులు ఆధ్యాత్మికంగా ఉన్నట్లు కాదు — దారి తప్పినట్లు.",
+  hi: "उलझन में या साफ़ न देख पाने के कारण अपनी असली ज़िम्मेदारियों से भाग जाना 'त्याग' का सबसे निचला रूप है। जो माता-पिता परिवार की देखभाल छोड़कर इसे वैराग्य कहें, वे आध्यात्मिक नहीं — बस भटके हुए हैं।"
+},
+"gita_ch18_v8": {
+  en: "Quitting something just because it's hard or tiring isn't real letting go — it's just avoiding discomfort. Dropping the gym, a hard subject or a difficult duty because 'it's too much' doesn't bring peace. True letting go never comes from running from effort.",
+  te: "కష్టంగా ఉందని, అలసటగా ఉందని ఒక పనిని వదిలేయడం నిజమైన త్యాగం కాదు — అది కేవలం శ్రమ నుండి తప్పించుకోవడం. 'చాలా కష్టం' అని వ్యాయామాన్నో, కఠినమైన సబ్జెక్టునో, బాధ్యతనో వదిలేస్తే శాంతి రాదు. శ్రమ నుండి పారిపోవడం వల్ల నిజమైన త్యాగం ఎప్పుడూ రాదు.",
+  hi: "किसी काम को सिर्फ़ इसलिए छोड़ देना कि वह कठिन या थकाने वाला है, असली त्याग नहीं — यह बस तकलीफ़ से बचना है। 'बहुत भारी है' कहकर व्यायाम, कठिन विषय या मुश्किल ज़िम्मेदारी छोड़ने से शांति नहीं मिलती। मेहनत से भागने से सच्चा त्याग कभी नहीं आता।"
+},
+"gita_ch18_v9": {
+  en: "The best kind of letting go looks very ordinary: you do what needs doing because it's right, and you let go of clinging and of the reward. You still study, cook, work and care — but your heart is light and free.",
+  te: "అత్యుత్తమమైన త్యాగం చాలా సాధారణంగా కనిపిస్తుంది: చేయవలసిన పని సరైనది కాబట్టి చేస్తావు, దానిపై మమకారాన్నీ ప్రతిఫలాన్నీ వదిలేస్తావు. చదువుతావు, వండుతావు, పనిచేస్తావు, చూసుకుంటావు — కానీ నీ మనసు తేలికగా, స్వేచ్ఛగా ఉంటుంది.",
+  hi: "सबसे अच्छा त्याग बहुत साधारण दिखता है: जो करना ज़रूरी है वह इसलिए करते हो क्योंकि वह सही है, और उससे चिपकना और इनाम की चाह छोड़ देते हो। तुम पढ़ते, पकाते, काम करते और देखभाल करते रहते हो — पर मन हल्का और आज़ाद रहता है।"
+},
+"gita_ch18_v10": {
+  en: "A truly free person doesn't sulk over boring or unpleasant jobs, and doesn't get hooked on the fun ones either. Washing dishes or giving a big speech — both are done with the same calm, clear mind.",
+  te: "నిజంగా స్వేచ్ఛగా ఉన్న మనిషి విసుగు పుట్టించే, ఇష్టంలేని పనులకు మూతి ముడుచుకోడు; సరదా పనులకు అతుక్కుపోడు కూడా. గిన్నెలు కడగడమైనా, పెద్ద ఉపన్యాసం ఇవ్వడమైనా — రెండూ అదే ప్రశాంతమైన, స్పష్టమైన మనసుతో చేస్తాడు.",
+  hi: "सच में आज़ाद इंसान उबाऊ या अप्रिय कामों पर मुँह नहीं फुलाता, और मज़ेदार कामों में अटकता भी नहीं। बर्तन धोना हो या बड़ा भाषण देना — दोनों उसी शांत, साफ़ मन से होते हैं।"
+},
+"gita_ch18_v11": {
+  en: "As long as we have a body, we can't stop acting — even breathing and eating are actions. So the real renouncer isn't the one who does nothing, but the one who stops chasing the results. That's freedom anyone can have.",
+  te: "శరీరం ఉన్నంత కాలం మనం పని చేయకుండా ఉండలేం — ఊపిరి తీయడం, తినడం కూడా పనులే. కాబట్టి నిజమైన త్యాగి ఏమీ చేయనివాడు కాదు; ఫలితాల వెంట పరుగెత్తడం మానినవాడు. ఆ స్వేచ్ఛ ఎవరికైనా సాధ్యమే.",
+  hi: "जब तक शरीर है, हम कर्म करना बंद नहीं कर सकते — साँस लेना और खाना भी कर्म हैं। इसलिए सच्चा त्यागी वह नहीं जो कुछ न करे, बल्कि वह जो फल के पीछे भागना छोड़ दे। यह आज़ादी किसी के भी लिए संभव है।"
+},
+"gita_ch18_v12": {
+  en: "When we act with 'I want this out of it', the results — good, bad or mixed — keep following us and pulling us into more cycles. When we let go of that grasping, the results lose their grip on us. That's what makes the heart free.",
+  te: "'దీని నుండి నాకు ఇది కావాలి' అనే భావంతో పని చేస్తే, ఫలితాలు — మంచివైనా, చెడ్డవైనా, మిశ్రమమైనా — మన వెంటే వస్తూ మరిన్ని చక్రాల్లోకి లాగుతాయి. ఆ పట్టును వదిలేస్తే, ఫలితాలు మనల్ని బంధించలేవు. అదే మనసుకు స్వేచ్ఛ.",
+  hi: "जब हम 'मुझे इससे यह चाहिए' के भाव से काम करते हैं, तो नतीजे — अच्छे, बुरे या मिले-जुले — हमारा पीछा करते हैं और हमें और चक्रों में खींचते हैं। जब यह पकड़ छूट जाती है, तो नतीजों की पकड़ भी हम पर नहीं रहती। यही मन की आज़ादी है।"
+},
+"gita_ch18_v13": {
+  en: "Kṛṣṇa now explains what actually goes into any action. It's a bit like taking apart a clock to see how it works — once you see all the parts, you stop thinking 'I alone did it all'.",
+  te: "ఏ పనైనా జరగడానికి అసలు ఏమేమి కావాలో శ్రీకృష్ణుడు ఇప్పుడు వివరిస్తాడు. గడియారం ఎలా పనిచేస్తుందో చూడడానికి దానిని విప్పినట్లు — అన్ని భాగాలూ చూశాక 'అంతా నేనొక్కడినే చేశాను' అనే ఆలోచన పోతుంది.",
+  hi: "अब कृष्ण समझाते हैं कि किसी भी काम के पीछे असल में क्या-क्या होता है। यह घड़ी खोलकर देखने जैसा है कि वह कैसे चलती है — जब सारे पुर्ज़े दिख जाते हैं, तो 'सब कुछ अकेले मैंने किया' वाली सोच छूट जाती है।"
+},
+"gita_ch18_v14": {
+  en: "Every action needs five things: a body to act from, someone who acts, tools like hands and eyes, the actual effort, and a fifth part beyond our control — call it grace, luck or the divine. Think of a cricket match: you can bat well, but the weather still has a say.",
+  te: "ప్రతి పనికీ ఐదు కావాలి: పని చేయడానికి శరీరం, చేసేవాడు, చేతులు, కళ్ళు లాంటి సాధనాలు, అసలైన ప్రయత్నం, మన చేతుల్లో లేని ఐదవ అంశం — దానిని దైవం, అదృష్టం, అనుగ్రహం అనండి. క్రికెట్ మ్యాచ్‌లా: నువ్వు బాగా ఆడవచ్చు, కానీ వాతావరణం కూడా తన పాత్ర పోషిస్తుంది.",
+  hi: "हर कर्म को पाँच चीज़ें चाहिए: करने के लिए शरीर, करने वाला, हाथ-आँख जैसे साधन, असली प्रयास, और पाँचवीं चीज़ जो हमारे बस में नहीं — उसे दैव, भाग्य या कृपा कहिए। क्रिकेट मैच की तरह: तुम अच्छी बल्लेबाज़ी कर सकते हो, पर मौसम का भी अपना हाथ होता है।"
+},
+"gita_ch18_v15": {
+  en: "Whatever we do — with our hands, our words or our thoughts — these same five factors are at work, whether the deed is good or bad. No action happens because of just one person's will.",
+  te: "మనం ఏం చేసినా — చేతులతో, మాటలతో, ఆలోచనలతో — ఆ పని మంచిదైనా చెడ్డదైనా, ఇవే ఐదు అంశాలు పనిచేస్తాయి. ఏ పనీ కేవలం ఒక్క మనిషి సంకల్పంతోనే జరగదు.",
+  hi: "हम जो भी करें — हाथों से, शब्दों से या विचारों से — काम अच्छा हो या बुरा, यही पाँच कारण काम करते हैं। कोई भी कर्म सिर्फ़ एक इंसान की इच्छा से नहीं होता।"
+},
+"gita_ch18_v16": {
+  en: "So anyone who says 'I alone made this happen' is not seeing the full picture. Pride in success and crushing guilt in failure both come from this narrow view.",
+  te: "కాబట్టి 'ఇదంతా నేనొక్కడినే చేశాను' అనేవాడు పూర్తి చిత్రాన్ని చూడడం లేదు. గెలుపులో గర్వమూ, ఓటమిలో కుంగిపోయే అపరాధభావమూ — రెండూ ఈ సంకుచిత దృష్టి నుండే వస్తాయి.",
+  hi: "इसलिए जो कहता है 'यह सब अकेले मैंने किया', वह पूरी तस्वीर नहीं देख रहा। सफलता में घमंड और असफलता में कुचल देने वाला अपराध-बोध — दोनों इसी संकीर्ण नज़र से आते हैं।"
+},
+"gita_ch18_v17": {
+  en: "When the 'I, me, mine' is gone and the mind is clean, a person can do even very hard things — like Arjuna's duty in this war — without being stained by them. It isn't permission to do wrong; it's describing someone whose actions come from a pure place, not from ego.",
+  te: "'నేను, నాది' అనే భావం పోయి, మనసు శుభ్రంగా ఉన్నప్పుడు, మనిషి ఎంతో కఠినమైన పనులు కూడా — ఈ యుద్ధంలో అర్జునుడి కర్తవ్యం లాంటివి — వాటి మరక అంటకుండా చేయగలడు. ఇది తప్పు చేయడానికి అనుమతి కాదు; అహంకారం నుండి కాక, స్వచ్ఛమైన చోటు నుండి పనిచేసే మనిషి గురించిన వర్ణన.",
+  hi: "जब 'मैं, मेरा' का भाव चला जाता है और मन साफ़ होता है, तो इंसान बहुत कठिन काम भी — जैसे इस युद्ध में अर्जुन का कर्तव्य — बिना उससे दाग़ लगे कर सकता है। यह गलत करने की छूट नहीं है; यह उस इंसान का वर्णन है जिसके काम अहंकार से नहीं, शुद्ध भाव से आते हैं।"
+},
+"gita_ch18_v18": {
+  en: "Behind every action there's knowing something, the thing known, and the one who knows; and in doing it there's the tool, the deed and the doer. It's Kṛṣṇa's way of breaking action into small pieces so we can look at each one clearly.",
+  te: "ప్రతి పని వెనుక — తెలుసుకోవడం, తెలిసిన విషయం, తెలుసుకునేవాడు ఉంటారు; పని చేయడంలో — సాధనం, పని, చేసేవాడు ఉంటారు. ప్రతి భాగాన్నీ స్పష్టంగా చూడడానికి శ్రీకృష్ణుడు పనిని చిన్న చిన్న ముక్కలుగా విడదీస్తున్నాడు.",
+  hi: "हर कर्म के पीछे जानना, जानी गई चीज़ और जानने वाला होता है; और करने में साधन, काम और करने वाला होता है। यह कृष्ण का तरीका है कर्म को छोटे टुकड़ों में बाँटने का, ताकि हम हर एक को साफ़ देख सकें।"
+},
+"gita_ch18_v19": {
+  en: "Now comes a practical mirror: how we know, how we act and what kind of person we are each come in three shades — clear, restless or dull. Kṛṣṇa is about to help us see which shade we're living in.",
+  te: "ఇప్పుడు ఒక ఆచరణాత్మక అద్దం వస్తుంది: మనం ఎలా తెలుసుకుంటాం, ఎలా పని చేస్తాం, ఎలాంటి మనుషులం — ఒక్కొక్కటీ మూడు ఛాయలలో ఉంటాయి: స్పష్టమైనది, చంచలమైనది, మందమైనది. మనం ఏ ఛాయలో బతుకుతున్నామో చూడడానికి శ్రీకృష్ణుడు సహాయం చేయబోతున్నాడు.",
+  hi: "अब आता है एक व्यावहारिक आईना: हम कैसे जानते हैं, कैसे काम करते हैं और कैसे इंसान हैं — हर एक के तीन रंग होते हैं: साफ़, बेचैन या सुस्त। कृष्ण हमें यह देखने में मदद करने वाले हैं कि हम किस रंग में जी रहे हैं।"
+},
+"gita_ch18_v20": {
+  en: "The best kind of understanding sees the same life, the same divine spark, in everyone — rich or poor, friend or stranger, human or animal. Underneath all our differences, it sees one family.",
+  te: "అత్యుత్తమమైన అవగాహన అందరిలోనూ — ధనికుడైనా పేదవాడైనా, స్నేహితుడైనా అపరిచితుడైనా, మనిషైనా జంతువైనా — ఒకే ప్రాణాన్ని, ఒకే దైవ కాంతిని చూస్తుంది. మన భేదాలన్నిటి కింద ఒకే కుటుంబాన్ని చూస్తుంది.",
+  hi: "सबसे अच्छी समझ हर किसी में — अमीर हो या ग़रीब, दोस्त हो या अजनबी, इंसान हो या जानवर — वही जीवन, वही ईश्वरीय चिंगारी देखती है। हमारे सारे भेदों के नीचे उसे एक ही परिवार दिखता है।"
+},
+"gita_ch18_v21": {
+  en: "The middle kind sees only differences — 'us' and 'them', 'mine' and 'theirs'. It's clever and busy, but it keeps people apart and makes life a competition.",
+  te: "మధ్య రకం అవగాహన కేవలం భేదాలనే చూస్తుంది — 'మనం', 'వాళ్ళు'; 'నాది', 'వాళ్ళది'. అది తెలివిగా, హడావిడిగా ఉంటుంది, కానీ మనుషులను దూరం చేసి జీవితాన్ని ఒక పోటీగా మారుస్తుంది.",
+  hi: "बीच वाली समझ केवल भेद देखती है — 'हम' और 'वे', 'मेरा' और 'उनका'। वह चतुर और व्यस्त होती है, पर लोगों को अलग रखती है और ज़िंदगी को एक होड़ बना देती है।"
+},
+"gita_ch18_v22": {
+  en: "The lowest kind grabs one small thing and treats it as everything — one opinion, one habit, one obsession — without asking why. It's like staring at a single tree and insisting there is no forest.",
+  te: "అత్యంత తక్కువ రకం ఒక చిన్న విషయాన్ని పట్టుకుని దానినే సర్వస్వంగా భావిస్తుంది — ఒక అభిప్రాయం, ఒక అలవాటు, ఒక పిచ్చి — ఎందుకని ప్రశ్నించకుండా. ఒక్క చెట్టునే చూస్తూ అడవే లేదని వాదించడం లాంటిది.",
+  hi: "सबसे निचली समझ एक छोटी सी चीज़ पकड़कर उसे ही सब कुछ मान लेती है — एक राय, एक आदत, एक सनक — बिना पूछे कि क्यों। यह एक पेड़ को घूरते हुए ज़िद करने जैसा है कि जंगल है ही नहीं।"
+},
+"gita_ch18_v23": {
+  en: "The best way to work: do what's right, without fuss, without 'I love this' or 'I hate this', and without being hungry for reward. Think of a nurse calmly caring for every patient the same way — that's sattvic action.",
+  te: "పని చేయడానికి ఉత్తమ మార్గం: సరైనది చెయ్యి — హడావిడి లేకుండా, 'ఇది నాకిష్టం', 'ఇది నాకిష్టం లేదు' అనకుండా, ప్రతిఫలం కోసం ఆరాటపడకుండా. ప్రతి రోగినీ ఒకేలా ప్రశాంతంగా చూసుకునే నర్సును ఊహించుకో — అదే సాత్త్విక కర్మ.",
+  hi: "काम करने का सबसे अच्छा तरीका: जो सही है वह करो — बिना हंगामे के, बिना 'यह मुझे पसंद है' या 'यह नापसंद है' कहे, और बिना इनाम की भूख के। सोचिए एक नर्स जो हर मरीज़ की उसी शांति से देखभाल करती है — यही सात्त्विक कर्म है।"
+},
+"gita_ch18_v24": {
+  en: "Work done to grab what we want, or to show how great we are, usually comes with stress and exhaustion. It's the 'always busy, never satisfied' kind of life many people know well.",
+  te: "మనకు కావలసినది దక్కించుకోవడానికో, మనం ఎంత గొప్పవాళ్ళమో చూపించుకోవడానికో చేసే పని సాధారణంగా ఒత్తిడితో, అలసటతో వస్తుంది. 'ఎప్పుడూ బిజీ, ఎప్పుడూ అసంతృప్తి' అనే జీవితం — చాలామందికి ఇది బాగా తెలుసు.",
+  hi: "जो काम मनचाही चीज़ पाने के लिए, या यह दिखाने के लिए किया जाए कि हम कितने बड़े हैं, उसके साथ अक्सर तनाव और थकान आती है। यह 'हमेशा व्यस्त, कभी संतुष्ट नहीं' वाली ज़िंदगी है जिसे बहुत लोग अच्छी तरह जानते हैं।"
+},
+"gita_ch18_v25": {
+  en: "The worst kind of action is done blindly — without thinking about what happens next, who gets hurt, or whether we can even handle it. A reckless, angry decision is a perfect example.",
+  te: "అత్యంత చెడ్డ రకం పని గుడ్డిగా చేసేది — తర్వాత ఏమవుతుందో, ఎవరికి బాధ కలుగుతుందో, మనం దానిని తట్టుకోగలమో లేదో ఆలోచించకుండా. ఆవేశంలో తీసుకునే దుందుడుకు నిర్ణయం దీనికి సరైన ఉదాహరణ.",
+  hi: "सबसे बुरा कर्म आँख मूँदकर किया जाता है — बिना सोचे कि आगे क्या होगा, किसे चोट पहुँचेगी, या हम उसे संभाल भी पाएँगे या नहीं। गुस्से में लिया गया लापरवाह फ़ैसला इसका सटीक उदाहरण है।"
+},
+"gita_ch18_v26": {
+  en: "Here's a lovely picture of a good worker: no clinging, no bragging, steady and cheerful, and the same whether things go well or badly. This is the kind of person everyone loves to work with.",
+  te: "మంచి పనివాడి అందమైన చిత్రం ఇది: పట్టుకోవడం లేదు, గొప్పలు చెప్పుకోవడం లేదు, స్థిరంగా, ఉత్సాహంగా ఉంటాడు, పని బాగా జరిగినా జరగకపోయినా ఒకేలా ఉంటాడు. ఇలాంటి మనిషితో పనిచేయడం అందరికీ ఇష్టం.",
+  hi: "यह एक अच्छे कर्मी की सुंदर तस्वीर है: न चिपकना, न डींग मारना, स्थिर और उत्साही, और चीज़ें अच्छी जाएँ या बुरी — एक जैसा। ऐसे इंसान के साथ हर कोई काम करना पसंद करता है।"
+},
+"gita_ch18_v27": {
+  en: "The restless worker is driven by wanting: greedy for results, willing to hurt others to get ahead, and riding a rollercoaster of highs and lows. Lots of energy, but very little peace.",
+  te: "చంచలమైన పనివాడు కోరికతో నడుస్తాడు: ఫలితాల కోసం ఆశ, ముందుకు వెళ్ళడానికి ఇతరులను బాధపెట్టడానికి కూడా సిద్ధం, సంతోషం-దుఃఖాల రోలర్‌కోస్టర్ మీద ప్రయాణం. శక్తి చాలా ఉంటుంది, కానీ శాంతి చాలా తక్కువ.",
+  hi: "बेचैन कर्मी चाहत से चलता है: नतीजों का लालची, आगे बढ़ने के लिए दूसरों को चोट पहुँचाने को तैयार, और ख़ुशी-ग़म के झूले पर सवार। ऊर्जा बहुत, पर शांति बहुत कम।"
+},
+"gita_ch18_v28": {
+  en: "The dull worker is careless, stubborn, sneaky, lazy, gloomy and always says 'I'll do it tomorrow'. We all have a bit of this in us some days — the trick is to notice it and not let it run our lives.",
+  te: "మందమైన పనివాడు అజాగ్రత్తగా, మొండిగా, కుటిలంగా, సోమరిగా, దిగులుగా ఉంటాడు, ఎప్పుడూ 'రేపు చేస్తాను' అంటాడు. కొన్ని రోజుల్లో మనందరిలోనూ ఇది కొంచెం ఉంటుంది — దానిని గమనించి, అది మన జీవితాన్ని నడపకుండా చూసుకోవడమే అసలు నేర్పు.",
+  hi: "सुस्त कर्मी लापरवाह, ज़िद्दी, चालाक, आलसी, उदास होता है और हमेशा कहता है 'कल कर दूँगा'। कुछ दिनों में यह थोड़ा-बहुत हम सबमें होता है — असली बात है इसे पहचानना और इसे अपनी ज़िंदगी न चलाने देना।"
+},
+"gita_ch18_v29": {
+  en: "Next Kṛṣṇa looks at two more things that shape our lives: how we judge right from wrong, and how we hold on to things. Our judgement and our willpower also come in three shades.",
+  te: "తర్వాత శ్రీకృష్ణుడు మన జీవితాన్ని తీర్చిదిద్దే మరో రెండు విషయాలను చూస్తాడు: మంచి-చెడులను మనం ఎలా గుర్తిస్తాం, దేనిని ఎలా పట్టుకుని ఉంటాం. మన వివేకం, మన సంకల్పబలం కూడా మూడు ఛాయలలో ఉంటాయి.",
+  hi: "इसके बाद कृष्ण दो और चीज़ें देखते हैं जो हमारी ज़िंदगी गढ़ती हैं: हम सही-गलत कैसे परखते हैं, और चीज़ों को कैसे पकड़े रहते हैं। हमारा विवेक और हमारी इच्छाशक्ति भी तीन रंगों में आते हैं।"
+},
+"gita_ch18_v30": {
+  en: "A clear mind knows when to go ahead and when to stop, what to do and what to avoid, what's truly dangerous and what isn't, and what traps us versus what sets us free. That kind of judgement is a real treasure.",
+  te: "స్పష్టమైన మనసుకు ఎప్పుడు ముందుకు వెళ్ళాలో, ఎప్పుడు ఆగాలో, ఏం చేయాలో, దేనికి దూరంగా ఉండాలో, ఏది నిజంగా ప్రమాదమో, ఏది కాదో, ఏది బంధిస్తుందో, ఏది విడిపిస్తుందో తెలుసు. అలాంటి వివేకం నిజమైన సంపద.",
+  hi: "साफ़ मन जानता है कि कब आगे बढ़ना है और कब रुकना है, क्या करना है और किससे बचना है, क्या सच में ख़तरनाक है और क्या नहीं, और क्या हमें फँसाता है और क्या आज़ाद करता है। ऐसा विवेक सच्चा ख़ज़ाना है।"
+},
+"gita_ch18_v31": {
+  en: "A restless mind gets right and wrong mixed up — it knows the rules roughly, but its wants keep bending the answer. 'It's okay just this once' is often this kind of thinking.",
+  te: "చంచలమైన మనసు మంచి-చెడులను కలగలుపుతుంది — నియమాలు సుమారుగా తెలుసు, కానీ కోరికలు సమాధానాన్ని వంచుతూ ఉంటాయి. 'ఈ ఒక్కసారికి పర్వాలేదు' అనే ఆలోచన తరచూ ఇదే.",
+  hi: "बेचैन मन सही और गलत को गड्डमड्ड कर देता है — नियम मोटे तौर पर जानता है, पर उसकी इच्छाएँ जवाब को मोड़ती रहती हैं। 'बस इस बार चलता है' अक्सर ऐसी ही सोच होती है।"
+},
+"gita_ch18_v32": {
+  en: "A darkened mind gets everything backwards — it calls wrong right and right wrong. This is the most dangerous state, because the person feels sure they're correct.",
+  te: "చీకటి కమ్మిన మనసు ప్రతిదాన్నీ తలకిందులుగా చూస్తుంది — తప్పును ఒప్పు అంటుంది, ఒప్పును తప్పు అంటుంది. ఇది అత్యంత ప్రమాదకరమైన స్థితి, ఎందుకంటే ఆ మనిషి తానే సరైనవాడినని గట్టిగా నమ్ముతాడు.",
+  hi: "अंधकार से ढका मन सब कुछ उल्टा देखता है — गलत को सही और सही को गलत कहता है। यह सबसे ख़तरनाक हालत है, क्योंकि इंसान को पक्का यक़ीन होता है कि वही सही है।"
+},
+"gita_ch18_v33": {
+  en: "The best kind of willpower is quiet and steady: it keeps your mind, breath and senses on track, day after day, without wobbling. Think of someone who meditates or exercises every morning, rain or shine.",
+  te: "అత్యుత్తమమైన సంకల్పబలం నిశ్శబ్దంగా, స్థిరంగా ఉంటుంది: రోజూ, తడబడకుండా నీ మనసునూ, శ్వాసనూ, ఇంద్రియాలనూ సరైన దారిలో ఉంచుతుంది. వాన వచ్చినా ఎండ కాసినా ప్రతి ఉదయం ధ్యానమో, వ్యాయామమో చేసే వ్యక్తిని ఊహించుకో.",
+  hi: "सबसे अच्छी इच्छाशक्ति शांत और स्थिर होती है: वह दिन-ब-दिन, बिना डगमगाए, तुम्हारे मन, साँस और इंद्रियों को सही रास्ते पर रखती है। सोचिए कोई जो हर सुबह, बारिश हो या धूप, ध्यान या व्यायाम करता है।"
+},
+"gita_ch18_v34": {
+  en: "Another kind of determination holds on to duty, money and pleasure — but always with an eye on 'what will I get'. It's strong, but it's driven by the reward, so it rises and falls with it.",
+  te: "మరో రకమైన పట్టుదల ధర్మం, డబ్బు, సుఖాలను పట్టుకుని ఉంటుంది — కానీ ఎప్పుడూ 'నాకేం వస్తుంది' అనే దృష్టితోనే. అది బలంగానే ఉంటుంది, కానీ ప్రతిఫలంతో నడుస్తుంది కాబట్టి దానితో పాటే పెరుగుతూ తరుగుతూ ఉంటుంది.",
+  hi: "एक और तरह का संकल्प धर्म, धन और सुख को पकड़े रहता है — पर हमेशा 'मुझे क्या मिलेगा' पर नज़र रखकर। वह मज़बूत होता है, पर इनाम से चलता है, इसलिए उसी के साथ चढ़ता-उतरता है।"
+},
+"gita_ch18_v35": {
+  en: "And then there's the 'stubbornness' of the dull mind — clinging to oversleeping, fears, sadness and pride, and refusing to let them go. Sometimes being stuck is also a kind of 'determination', just pointed the wrong way.",
+  te: "ఇక మందబుద్ధి యొక్క 'మొండితనం' — అతి నిద్ర, భయాలు, దుఃఖం, గర్వం — వీటిని పట్టుకుని వదలకపోవడం. ఒక్కోసారి ఇరుక్కుపోవడం కూడా ఒక రకమైన 'పట్టుదలే', కాకపోతే తప్పు దిశలో.",
+  hi: "और फिर है सुस्त मन की 'ज़िद' — ज़्यादा सोना, डर, उदासी और घमंड से चिपके रहना और उन्हें न छोड़ना। कभी-कभी अटके रहना भी एक तरह का 'संकल्प' ही होता है, बस गलत दिशा में।"
+},
+"gita_ch18_v36": {
+  en: "Now Kṛṣṇa talks about happiness — the thing everyone is chasing. He says there are three kinds, and the best one is something you grow into with practice, until sorrow slowly fades away.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు సుఖం గురించి మాట్లాడతాడు — అందరూ వెంటపడేది అదే. అది మూడు రకాలని, అత్యుత్తమమైనది సాధనతో నెమ్మదిగా అలవడుతుందని, అప్పుడు దుఃఖం మెల్లగా మాయమవుతుందని చెబుతాడు.",
+  hi: "अब कृष्ण सुख की बात करते हैं — वही चीज़ जिसके पीछे सब भाग रहे हैं। वे कहते हैं सुख तीन प्रकार का है, और सबसे अच्छा सुख अभ्यास से धीरे-धीरे मिलता है, जब तक दुख धीरे-धीरे मिट न जाए।"
+},
+"gita_ch18_v37": {
+  en: "The best happiness tastes bitter at first and sweet later — like studying hard, exercising, or learning to control your temper. It comes from a calm, clear mind, and it lasts.",
+  te: "అత్యుత్తమమైన సుఖం మొదట చేదుగా, తర్వాత తీయగా ఉంటుంది — కష్టపడి చదవడం, వ్యాయామం, కోపాన్ని అదుపు చేసుకోవడం నేర్చుకోవడం లాగ. అది ప్రశాంతమైన, స్పష్టమైన మనసు నుండి వస్తుంది, ఎక్కువ కాలం నిలుస్తుంది.",
+  hi: "सबसे अच्छा सुख पहले कड़वा और बाद में मीठा लगता है — जैसे मेहनत से पढ़ना, व्यायाम करना, या अपने गुस्से पर काबू सीखना। यह शांत, साफ़ मन से आता है, और टिकता है।"
+},
+"gita_ch18_v38": {
+  en: "The middle kind is the opposite: sweet at first, bitter later — junk food, endless scrolling, a shopping spree. It feels great in the moment and leaves us worse off afterwards.",
+  te: "మధ్య రకం దీనికి వ్యతిరేకం: మొదట తీయగా, తర్వాత చేదుగా — జంక్ ఫుడ్, అంతులేని స్క్రోలింగ్, విచ్చలవిడిగా షాపింగ్. ఆ క్షణంలో చాలా బాగుంటుంది, తర్వాత మనల్ని మరింత దిగజారుస్తుంది.",
+  hi: "बीच वाला सुख इसका उल्टा है: पहले मीठा, बाद में कड़वा — जंक फ़ूड, अंतहीन स्क्रॉलिंग, बेहिसाब ख़रीदारी। उस पल बहुत अच्छा लगता है और बाद में हमें और बुरी हालत में छोड़ जाता है।"
+},
+"gita_ch18_v39": {
+  en: "The lowest kind isn't even really happiness — it's the 'comfort' of oversleeping, laziness and not caring. It fogs the mind from start to finish and quietly steals our life away.",
+  te: "అత్యంత తక్కువ రకం నిజానికి సుఖమే కాదు — అతి నిద్ర, సోమరితనం, పట్టించుకోకపోవడం వల్ల వచ్చే 'సౌఖ్యం'. అది మొదటి నుండి చివరి వరకు మనసును మసకబారుస్తుంది, నిశ్శబ్దంగా మన జీవితాన్ని దొంగిలిస్తుంది.",
+  hi: "सबसे निचला सुख असल में सुख है ही नहीं — यह ज़्यादा सोने, आलस और लापरवाही का 'आराम' है। यह शुरू से अंत तक मन पर धुंध छाए रखता है और चुपचाप हमारी ज़िंदगी चुरा लेता है।"
+},
+"gita_ch18_v40": {
+  en: "Nobody — not humans, not even the gods — is free from these three qualities. So there's no need to feel ashamed when we notice laziness or restlessness in ourselves; it's part of being alive. The point is to keep moving towards clarity.",
+  te: "ఎవరూ — మనుషులు గానీ, దేవతలు కూడా గానీ — ఈ మూడు గుణాల నుండి విముక్తులు కారు. కాబట్టి మనలో సోమరితనమో, చంచలత్వమో కనిపిస్తే సిగ్గుపడాల్సిన అవసరం లేదు; అది జీవించడంలో భాగమే. స్పష్టత వైపు నడుస్తూ ఉండడమే ముఖ్యం.",
+  hi: "कोई भी — न इंसान, न देवता भी — इन तीन गुणों से मुक्त नहीं है। इसलिए जब हमें अपने अंदर आलस या बेचैनी दिखे तो शर्मिंदा होने की ज़रूरत नहीं; यह जीवित होने का हिस्सा है। असली बात है स्पष्टता की ओर बढ़ते रहना।"
+},
+"gita_ch18_v41": {
+  en: "Kṛṣṇa says society works best when people do work that fits their inner nature and qualities. Some are thinkers and teachers, some are protectors and leaders, some are builders of wealth, some are helpers and makers. Each role grows out of who a person really is inside.",
+  te: "మనుషులు తమ అంతఃస్వభావానికీ, గుణాలకూ తగిన పని చేసినప్పుడే సమాజం బాగా నడుస్తుందని శ్రీకృష్ణుడు చెబుతాడు. కొందరు ఆలోచనాపరులు, గురువులు; కొందరు రక్షకులు, నాయకులు; కొందరు సంపదను సృష్టించేవారు; కొందరు సహాయకులు, నిర్మాతలు. ప్రతి పాత్రా మనిషి లోపల నిజంగా ఎవరో దాని నుండే పుడుతుంది.",
+  hi: "कृष्ण कहते हैं कि समाज तब सबसे अच्छा चलता है जब लोग अपने भीतरी स्वभाव और गुणों के अनुसार काम करते हैं। कुछ विचारक और शिक्षक होते हैं, कुछ रक्षक और नेता, कुछ धन पैदा करने वाले, कुछ सहायक और निर्माता। हर भूमिका इस बात से निकलती है कि इंसान भीतर से असल में कौन है।"
+},
+"gita_ch18_v42": {
+  en: "Here are the qualities of a natural teacher or spiritual guide: calm, self-controlled, clean, patient, honest, wise and full of faith. Anyone who has these qualities — whatever their job — is carrying this light.",
+  te: "సహజమైన గురువు లేదా ఆధ్యాత్మిక మార్గదర్శి లక్షణాలు ఇవి: ప్రశాంతత, నిగ్రహం, శుచి, ఓర్పు, నిజాయితీ, జ్ఞానం, విశ్వాసం. ఈ గుణాలు ఉన్న ఎవరైనా — వారు ఏ పని చేసినా — ఈ వెలుగును మోస్తున్నట్లే.",
+  hi: "एक स्वाभाविक शिक्षक या आध्यात्मिक मार्गदर्शक के गुण ये हैं: शांत, संयमी, पवित्र, धैर्यवान, ईमानदार, ज्ञानी और आस्था से भरा। जिसमें भी ये गुण हैं — काम चाहे जो हो — वह यह रोशनी लिए चल रहा है।"
+},
+"gita_ch18_v43": {
+  en: "A natural protector or leader has courage, energy, grit and skill, doesn't run from a fight for what's right, is generous, and can take charge. Good soldiers, police officers and leaders shine with these qualities.",
+  te: "సహజమైన రక్షకుడికి, నాయకుడికి ధైర్యం, శక్తి, పట్టుదల, నేర్పు ఉంటాయి; న్యాయం కోసం పోరాటం నుండి పారిపోడు, ఉదారంగా ఉంటాడు, బాధ్యత తీసుకోగలడు. మంచి సైనికులు, పోలీసులు, నాయకులు ఈ గుణాలతోనే మెరుస్తారు.",
+  hi: "एक स्वाभाविक रक्षक या नेता में साहस, ऊर्जा, जुझारूपन और कौशल होता है, वह सही के लिए लड़ाई से नहीं भागता, उदार होता है और ज़िम्मेदारी ले सकता है। अच्छे सैनिक, पुलिसकर्मी और नेता इन्हीं गुणों से चमकते हैं।"
+},
+"gita_ch18_v44": {
+  en: "Some people are natural farmers, caretakers and business people; others find their calling in serving and supporting. None of these is 'lower' — the whole world would stop without farmers and helpers. What matters is doing your part well and with a good heart.",
+  te: "కొందరు సహజంగా రైతులు, పశుపోషకులు, వ్యాపారులు; మరికొందరు సేవ చేయడంలో, అండగా నిలవడంలో తమ పిలుపును కనుగొంటారు. వీటిలో ఏదీ 'తక్కువ' కాదు — రైతులు, సహాయకులు లేకపోతే లోకమే ఆగిపోతుంది. నీ వంతు పనిని బాగా, మంచి మనసుతో చేయడమే ముఖ్యం.",
+  hi: "कुछ लोग स्वाभाविक रूप से किसान, पशुपालक और व्यापारी होते हैं; दूसरे सेवा और सहयोग में अपनी पुकार पाते हैं। इनमें से कोई 'छोटा' नहीं — किसानों और सहायकों के बिना पूरी दुनिया रुक जाएगी। ज़रूरी यह है कि अपना हिस्सा अच्छी तरह और अच्छे मन से करो।"
+},
+"gita_ch18_v45": {
+  en: "This is a beautiful promise: you don't need someone else's job or life to reach the highest. By putting your heart into your own work, you can reach perfection. Kṛṣṇa now explains how.",
+  te: "ఇది ఒక అందమైన వాగ్దానం: అత్యున్నత స్థితిని చేరడానికి వేరొకరి ఉద్యోగమో, జీవితమో అక్కర్లేదు. నీ సొంత పనిలో మనసు పెడితే, నువ్వు సిద్ధిని చేరగలవు. అది ఎలాగో శ్రీకృష్ణుడు ఇప్పుడు వివరిస్తాడు.",
+  hi: "यह एक सुंदर वादा है: सबसे ऊँचे तक पहुँचने के लिए तुम्हें किसी और का काम या ज़िंदगी नहीं चाहिए। अपने ही काम में दिल लगाकर तुम सिद्धि पा सकते हो। अब कृष्ण बताते हैं कैसे।"
+},
+"gita_ch18_v46": {
+  en: "Here's the secret: your work itself can be your worship. The same God who made everything and lives in everything is honoured when a teacher teaches well, a cook cooks with love, or a student studies sincerely. You don't have to leave your work to pray — your work can become the prayer.",
+  te: "అసలు రహస్యం ఇదే: నీ పనే నీ పూజ కావచ్చు. అన్నిటినీ సృష్టించి, అన్నిటిలో నివసించే అదే దేవుడు — ఒక టీచర్ బాగా బోధించినప్పుడు, ఒక వంటవాడు ప్రేమతో వండినప్పుడు, ఒక విద్యార్థి శ్రద్ధగా చదివినప్పుడు — గౌరవింపబడతాడు. ప్రార్థన కోసం పనిని వదలనక్కర్లేదు — పనే ప్రార్థన అవుతుంది.",
+  hi: "राज़ यही है: तुम्हारा काम ही तुम्हारी पूजा हो सकता है। वही ईश्वर जिसने सब बनाया और जो सबमें बसता है, तब पूजित होता है जब शिक्षक अच्छे से पढ़ाता है, रसोइया प्रेम से पकाता है, या विद्यार्थी लगन से पढ़ता है। प्रार्थना के लिए काम छोड़ने की ज़रूरत नहीं — काम ही प्रार्थना बन सकता है।"
+},
+"gita_ch18_v47": {
+  en: "Being yourself, even imperfectly, is better than being a perfect copy of someone else. Trying to live someone else's life — because it looks easier or more glamorous — only brings inner trouble. Your own path, done honestly, is clean.",
+  te: "లోపాలతో ఉన్నా నువ్వు నువ్వుగా ఉండడం, వేరొకరికి పరిపూర్ణమైన నకలుగా ఉండడం కంటే మేలు. సులువుగానో, ఆకర్షణీయంగానో కనిపిస్తుందని వేరొకరి జీవితాన్ని బతకడానికి ప్రయత్నిస్తే లోపల గందరగోళమే మిగులుతుంది. నిజాయితీగా నడిచే నీ సొంత దారి స్వచ్ఛమైనది.",
+  hi: "कमियों के साथ भी ख़ुद जैसा होना, किसी और की बढ़िया नकल होने से बेहतर है। किसी और की ज़िंदगी जीने की कोशिश — क्योंकि वह आसान या चमकदार लगती है — केवल भीतर उलझन लाती है। ईमानदारी से चला गया तुम्हारा अपना रास्ता साफ़ है।"
+},
+"gita_ch18_v48": {
+  en: "No work is perfect — every job has some downside, just as every fire has some smoke. So don't quit the path that suits you just because it has flaws. Every path has them; the grass isn't greener elsewhere.",
+  te: "ఏ పనీ పరిపూర్ణం కాదు — ప్రతి అగ్నికీ కొంచెం పొగ ఉన్నట్లే, ప్రతి పనిలోనూ ఏదో లోటు ఉంటుంది. కాబట్టి నీకు తగిన దారిలో లోపాలు ఉన్నాయని దానిని వదలొద్దు. ప్రతి దారిలోనూ అవి ఉంటాయి; అవతలి వైపు గడ్డి పచ్చగా ఉండదు.",
+  hi: "कोई भी काम पूर्ण नहीं — हर काम में कोई कमी होती है, जैसे हर आग के साथ कुछ धुआँ। इसलिए जो रास्ता तुम्हारे लिए सही है, उसे सिर्फ़ कमियों के कारण मत छोड़ो। हर रास्ते में वे होती हैं; दूसरी तरफ़ की घास ज़्यादा हरी नहीं है।"
+},
+"gita_ch18_v49": {
+  en: "When you stop clinging to everything, master yourself and stop craving, you reach a wonderful freedom: you are still doing things, but nothing binds you. That's the highest kind of 'giving up'.",
+  te: "దేనినీ పట్టుకోకుండా, నిన్ను నువ్వు జయించి, ఆశలు మానినప్పుడు ఒక అద్భుతమైన స్వేచ్ఛ కలుగుతుంది: పనులు చేస్తూనే ఉంటావు, కానీ ఏదీ నిన్ను బంధించదు. అదే అత్యున్నతమైన 'త్యాగం'.",
+  hi: "जब तुम हर चीज़ से चिपकना छोड़ देते हो, स्वयं पर काबू पा लेते हो और लालसा छोड़ देते हो, तो एक अद्भुत आज़ादी मिलती है: तुम काम करते रहते हो, पर कुछ भी तुम्हें बाँधता नहीं। यही सबसे ऊँचा 'त्याग' है।"
+},
+"gita_ch18_v50": {
+  en: "Kṛṣṇa now gives a short summary of the whole journey — how a person who has reached inner freedom goes on to become one with the Divine. It's the final step of the spiritual path, explained simply.",
+  te: "ఇప్పుడు శ్రీకృష్ణుడు మొత్తం ప్రయాణాన్ని క్లుప్తంగా చెబుతాడు — లోపలి స్వేచ్ఛను పొందినవాడు దైవంతో ఎలా ఒక్కటవుతాడో. ఆధ్యాత్మిక మార్గంలో చివరి మెట్టు, సరళంగా వివరించబడింది.",
+  hi: "अब कृष्ण पूरी यात्रा का छोटा सा सार देते हैं — भीतरी आज़ादी पा चुका इंसान आगे कैसे ईश्वर से एक हो जाता है। आध्यात्मिक मार्ग का आख़िरी कदम, सरल शब्दों में।"
+},
+"gita_ch18_v51": {
+  en: "It starts with a clean mind and steady self-control: not being pulled around by every sight and sound, and dropping the constant 'I like this, I hate that'. It's like clearing the noise so you can finally hear the music.",
+  te: "ఇది శుభ్రమైన మనసుతో, స్థిరమైన నిగ్రహంతో మొదలవుతుంది: ప్రతి దృశ్యం, ప్రతి శబ్దం వెంట లాగబడకుండా, 'ఇది నాకిష్టం, అది నాకిష్టం లేదు' అనే నిరంతర గోలను వదిలేయడం. చివరికి సంగీతం వినబడేలా శబ్దాన్ని తొలగించడం లాంటిది.",
+  hi: "शुरुआत होती है साफ़ मन और स्थिर संयम से: हर दृश्य और आवाज़ के पीछे न खिंचना, और लगातार 'यह पसंद है, वह नापसंद है' को छोड़ देना। यह शोर हटाने जैसा है ताकि आख़िरकार संगीत सुनाई दे।"
+},
+"gita_ch18_v52": {
+  en: "Then come simple habits: some quiet time alone, eating moderately, watching your words, body and thoughts, and making meditation a daily friend. Not running away from the world — just not being ruled by it.",
+  te: "తర్వాత సరళమైన అలవాట్లు: కొంత సమయం ఒంటరిగా నిశ్శబ్దంగా గడపడం, మితంగా తినడం, మాటలనూ శరీరాన్నీ ఆలోచనలనూ గమనించుకోవడం, ధ్యానాన్ని రోజువారీ స్నేహితుడిగా చేసుకోవడం. లోకం నుండి పారిపోవడం కాదు — దానికి లొంగిపోకుండా ఉండడం.",
+  hi: "फिर आती हैं सरल आदतें: कुछ समय अकेले में शांति, संयम से भोजन, अपने शब्दों, शरीर और विचारों पर ध्यान, और ध्यान को रोज़ का साथी बनाना। दुनिया से भागना नहीं — बस उसके वश में न होना।"
+},
+"gita_ch18_v53": {
+  en: "Finally you let go of the heavy bags we all carry: ego, showing off our strength, pride, wanting, anger and the urge to own more and more. When 'mine, mine, mine' quietens down, a deep peace opens up — and you're ready to feel one with the Divine.",
+  te: "చివరికి మనందరం మోసే బరువైన సంచులను దించేస్తావు: అహంకారం, బలప్రదర్శన, గర్వం, కోరిక, కోపం, ఇంకా ఇంకా సంపాదించాలనే తపన. 'నాది, నాది, నాది' అనే గోల తగ్గినప్పుడు లోతైన శాంతి తెరుచుకుంటుంది — దైవంతో ఒక్కటిగా అనుభూతి చెందడానికి సిద్ధమవుతావు.",
+  hi: "आख़िर में तुम वे भारी थैले उतार देते हो जो हम सब ढोते हैं: अहंकार, ताकत का दिखावा, घमंड, चाहत, गुस्सा और और-और पाने की ललक। जब 'मेरा, मेरा, मेरा' शांत होता है, तो एक गहरी शांति खुलती है — और तुम ईश्वर से एक होने के लिए तैयार हो जाते हो।"
+},
+"gita_ch18_v54": {
+  en: "Such a person is calm and content — not crying over the past or craving the future. They look at everyone with the same kindness. And from that peaceful place, the deepest love for God naturally blossoms.",
+  te: "అలాంటి మనిషి ప్రశాంతంగా, తృప్తిగా ఉంటాడు — గతం గురించి ఏడవడు, భవిష్యత్తు కోసం ఆరాటపడడు. అందరినీ ఒకే దయతో చూస్తాడు. ఆ ప్రశాంత స్థితి నుండి దేవుడిపై లోతైన ప్రేమ సహజంగా వికసిస్తుంది.",
+  hi: "ऐसा इंसान शांत और संतुष्ट रहता है — न बीते पर रोता है, न आने वाले के लिए तरसता है। वह सबको एक जैसी करुणा से देखता है। और उसी शांत अवस्था से ईश्वर के प्रति गहरा प्रेम अपने आप खिल उठता है।"
+},
+"gita_ch18_v55": {
+  en: "Love is how we truly know God — not just facts about Him, but who He really is. Just as you only really know your mother through love, not through a list of facts, devotion lets us know the Divine from the inside — and then we become one with Him.",
+  te: "ప్రేమ ద్వారానే మనం దేవుణ్ణి నిజంగా తెలుసుకుంటాం — ఆయన గురించిన విషయాలు మాత్రమే కాదు, ఆయన నిజంగా ఎవరో. అమ్మను ఒక జాబితాతో కాక ప్రేమతోనే నిజంగా తెలుసుకున్నట్లు, భక్తి దైవాన్ని లోపలి నుండి తెలియజేస్తుంది — ఆ తర్వాత మనం ఆయనతో ఒక్కటవుతాం.",
+  hi: "प्रेम ही वह तरीका है जिससे हम ईश्वर को सच में जानते हैं — केवल उनके बारे में बातें नहीं, बल्कि वे असल में कौन हैं। जैसे माँ को हम तथ्यों की सूची से नहीं, प्रेम से ही सच में जानते हैं, वैसे ही भक्ति हमें ईश्वर को भीतर से जानने देती है — और फिर हम उनसे एक हो जाते हैं।"
+},
+"gita_ch18_v56": {
+  en: "Wonderful news for busy people: you don't have to stop working to reach God. Even while doing all your daily duties, if you lean on Him, His grace will carry you home. The office, the kitchen and the classroom can all be on the path.",
+  te: "బిజీగా ఉండేవారికి అద్భుతమైన శుభవార్త: దేవుణ్ణి చేరడానికి పని ఆపనక్కర్లేదు. నీ రోజువారీ బాధ్యతలన్నీ చేస్తూనే ఆయనపై ఆధారపడితే, ఆయన అనుగ్రహం నిన్ను గమ్యానికి చేరుస్తుంది. ఆఫీసు, వంటిల్లు, తరగతి గది — అన్నీ ఆ దారిలోనే ఉండగలవు.",
+  hi: "व्यस्त लोगों के लिए अद्भुत ख़बर: ईश्वर तक पहुँचने के लिए काम रोकना ज़रूरी नहीं। अपने सारे रोज़ के कर्तव्य करते हुए भी अगर तुम उन पर भरोसा रखो, तो उनकी कृपा तुम्हें घर पहुँचा देगी। दफ़्तर, रसोई और कक्षा — सब उसी रास्ते पर हो सकते हैं।"
+},
+"gita_ch18_v57": {
+  en: "So Kṛṣṇa says: in your heart, hand over everything you do to Me. Keep Me as your goal, use your good sense, and let your thoughts keep returning to Me. It's like doing everything for someone you love.",
+  te: "కాబట్టి శ్రీకృష్ణుడు అంటాడు: నీ మనసులో నువ్వు చేసే ప్రతిదాన్నీ నాకు అప్పగించు. నన్నే లక్ష్యంగా పెట్టుకో, నీ వివేకాన్ని ఉపయోగించు, నీ ఆలోచనలు మళ్ళీ మళ్ళీ నా వైపే తిరగనివ్వు. ప్రేమించిన వారి కోసం అన్నీ చేసినట్లే ఇది.",
+  hi: "इसलिए कृष्ण कहते हैं: मन ही मन जो कुछ करते हो, सब मुझे सौंप दो। मुझे अपना लक्ष्य बनाओ, अपनी समझ का उपयोग करो, और अपने विचारों को बार-बार मुझ पर लौटने दो। यह वैसा ही है जैसे किसी प्रिय के लिए सब कुछ करना।"
+},
+"gita_ch18_v58": {
+  en: "A loving warning: if you keep your heart with God, you'll get through every hard time with His help. But if pride makes you think 'I don't need anyone's advice', you'll end up hurting yourself. Like a child who lets go of a parent's hand in a crowd.",
+  te: "ప్రేమతో కూడిన హెచ్చరిక: నీ మనసును దేవుడిపై నిలిపితే, ఆయన సహాయంతో ప్రతి కష్టకాలాన్నీ దాటుతావు. కానీ గర్వంతో 'నాకెవరి సలహా అక్కర్లేదు' అనుకుంటే, నిన్ను నువ్వే బాధపెట్టుకుంటావు. జనసమూహంలో అమ్మానాన్నల చేయి వదిలేసిన పిల్లవాడిలా.",
+  hi: "एक प्रेम भरी चेतावनी: अगर तुम अपना मन ईश्वर में रखोगे, तो उनकी मदद से हर मुश्किल वक़्त पार कर लोगे। पर अगर घमंड तुमसे कहलवाए 'मुझे किसी की सलाह नहीं चाहिए', तो तुम ख़ुद को ही चोट पहुँचाओगे। जैसे भीड़ में माता-पिता का हाथ छोड़ देने वाला बच्चा।"
+},
+"gita_ch18_v59": {
+  en: "Kṛṣṇa tells Arjuna honestly: 'You say you won't fight, but that's your ego talking. You're a warrior by nature — sooner or later, you'll fight anyway.' We can't escape who we really are by simply deciding not to be.",
+  te: "శ్రీకృష్ణుడు అర్జునుడికి నిజాయితీగా చెబుతాడు: 'నువ్వు యుద్ధం చేయనంటున్నావు, కానీ అది నీ అహంకారం మాట్లాడుతోంది. నువ్వు స్వభావంతోనే యోధుడివి — త్వరలోనో ఆలస్యంగానో యుద్ధం చేస్తావు.' కేవలం నిర్ణయించుకున్నంత మాత్రాన మనం నిజంగా ఎవరమో దాని నుండి తప్పించుకోలేం.",
+  hi: "कृष्ण अर्जुन से ईमानदारी से कहते हैं: 'तुम कहते हो कि नहीं लड़ोगे, पर यह तुम्हारा अहंकार बोल रहा है। तुम स्वभाव से योद्धा हो — देर-सवेर तुम लड़ोगे ही।' सिर्फ़ तय कर लेने से हम उससे नहीं बच सकते जो हम असल में हैं।"
+},
+"gita_ch18_v60": {
+  en: "Our nature is like a river's current: we can't simply wish it away. Kṛṣṇa says it's better to understand your nature and use it well, rather than fight it out of confusion and get dragged along anyway.",
+  te: "మన స్వభావం నదీ ప్రవాహం లాంటిది: కోరుకున్నంత మాత్రాన దానిని తొలగించలేం. అయోమయంతో దానితో పోరాడి చివరికి ఎలాగూ దానితో కొట్టుకుపోవడం కంటే, నీ స్వభావాన్ని అర్థం చేసుకుని దానిని బాగా ఉపయోగించుకోవడమే మేలని శ్రీకృష్ణుడు చెబుతాడు.",
+  hi: "हमारा स्वभाव नदी की धारा जैसा है: उसे सिर्फ़ चाहने से हटाया नहीं जा सकता। कृष्ण कहते हैं कि उलझन में उससे लड़कर आख़िर उसी में बह जाने से बेहतर है, अपने स्वभाव को समझो और उसका अच्छा उपयोग करो।"
+},
+"gita_ch18_v61": {
+  en: "God lives in every heart, quietly guiding everything — like the person who runs a giant merry-go-round we're all riding. We think we're in full control, but there's a deeper hand behind it all.",
+  te: "దేవుడు ప్రతి హృదయంలో నివసిస్తూ, అన్నిటినీ నిశ్శబ్దంగా నడిపిస్తున్నాడు — మనమంతా ఎక్కిన పెద్ద రంగులరాట్నాన్ని తిప్పే వ్యక్తిలా. అంతా మన అదుపులోనే ఉందని అనుకుంటాం, కానీ వీటన్నిటి వెనుక ఒక లోతైన హస్తం ఉంది.",
+  hi: "ईश्वर हर दिल में रहता है और चुपचाप सब कुछ चलाता है — जैसे वह व्यक्ति जो एक विशाल झूला चलाता है जिस पर हम सब बैठे हैं। हमें लगता है कि सब हमारे नियंत्रण में है, पर इन सबके पीछे एक गहरा हाथ है।"
+},
+"gita_ch18_v62": {
+  en: "So the wisest thing is to lean on that God within, with all your heart. Like a tired child resting on a parent's shoulder, you'll find a peace that doesn't go away.",
+  te: "కాబట్టి అత్యంత వివేకమైన పని — నీ మనసంతా పెట్టి లోపల ఉన్న ఆ దేవుడిపై ఆధారపడడం. అలసిన పిల్లవాడు అమ్మానాన్నల భుజంపై వాలినట్లు, ఎప్పటికీ పోని శాంతిని పొందుతావు.",
+  hi: "इसलिए सबसे समझदारी की बात है पूरे दिल से उस भीतर बसे ईश्वर पर भरोसा करना। जैसे थका हुआ बच्चा माता-पिता के कंधे पर सिर रख देता है, वैसे ही तुम्हें ऐसी शांति मिलेगी जो कभी नहीं जाती।"
+},
+"gita_ch18_v63": {
+  en: "After teaching so much, Kṛṣṇa does something remarkable: He doesn't force Arjuna. He says, 'Think it all over carefully, then choose for yourself.' True wisdom respects our freedom to decide.",
+  te: "ఇంత బోధించిన తర్వాత శ్రీకృష్ణుడు ఒక విశేషమైన పని చేస్తాడు: అర్జునుణ్ణి బలవంతపెట్టడు. 'అంతా జాగ్రత్తగా ఆలోచించు, తర్వాత నువ్వే ఎంచుకో' అంటాడు. నిజమైన జ్ఞానం నిర్ణయించుకునే మన స్వేచ్ఛను గౌరవిస్తుంది.",
+  hi: "इतना सिखाने के बाद कृष्ण कुछ अद्भुत करते हैं: वे अर्जुन पर ज़ोर नहीं डालते। वे कहते हैं, 'सब पर ध्यान से विचार करो, फिर ख़ुद चुनो।' सच्चा ज्ञान निर्णय लेने की हमारी आज़ादी का सम्मान करता है।"
+},
+"gita_ch18_v64": {
+  en: "Then, like a parent sharing the most important thing at the end, Kṛṣṇa says, 'You are so dear to Me — listen once more, for your own good.' What follows is the heart of the whole Gītā.",
+  te: "తర్వాత, చివర్లో అత్యంత ముఖ్యమైన విషయం చెప్పే తల్లిదండ్రుల్లా, శ్రీకృష్ణుడు అంటాడు: 'నువ్వు నాకెంతో ప్రియుడివి — నీ మేలు కోసం మళ్ళీ ఒక్కసారి విను.' తర్వాత వచ్చేదే మొత్తం గీతకు హృదయం.",
+  hi: "फिर, जैसे माता-पिता अंत में सबसे ज़रूरी बात कहते हैं, कृष्ण कहते हैं, 'तुम मुझे बहुत प्रिय हो — अपनी भलाई के लिए एक बार फिर सुनो।' आगे जो आता है वह पूरी गीता का हृदय है।"
+},
+"gita_ch18_v65": {
+  en: "The simplest instruction of all: think of Me, love Me, offer things to Me, bow to Me — and you will surely come to Me. Kṛṣṇa even makes a promise, because Arjuna is dear to Him. God isn't asking for perfection, just for our heart.",
+  te: "అన్నిటికంటే సరళమైన ఉపదేశం: నన్ను తలచుకో, నన్ను ప్రేమించు, నాకు అర్పించు, నాకు నమస్కరించు — తప్పకుండా నన్నే చేరుతావు. అర్జునుడు తనకు ప్రియుడు కాబట్టి శ్రీకృష్ణుడు వాగ్దానం కూడా చేస్తాడు. దేవుడు పరిపూర్ణతను కాదు, మన హృదయాన్నే అడుగుతున్నాడు.",
+  hi: "सबसे सरल उपदेश: मुझे याद करो, मुझसे प्रेम करो, मुझे अर्पित करो, मुझे नमन करो — और तुम निश्चय ही मुझ तक पहुँचोगे। कृष्ण वचन भी देते हैं, क्योंकि अर्जुन उन्हें प्रिय हैं। ईश्वर पूर्णता नहीं माँग रहे, बस हमारा दिल।"
+},
+"gita_ch18_v66": {
+  en: "This is the Gītā's most loved verse. After all the rules and paths, Kṛṣṇa says: 'If it all feels too much, just come to Me. I'll take care of the rest — don't worry.' It's like a mother telling a frightened child, 'I've got you.'",
+  te: "ఇది గీతలో అత్యంత ప్రియమైన శ్లోకం. ఇన్ని నియమాలు, మార్గాలు చెప్పిన తర్వాత శ్రీకృష్ణుడు అంటాడు: 'అంతా భారంగా అనిపిస్తే, నా దగ్గరికి రా. మిగతాది నేను చూసుకుంటాను — బెంగపడకు.' భయపడిన బిడ్డతో అమ్మ 'నేనున్నాను' అన్నట్లు.",
+  hi: "यह गीता का सबसे प्रिय श्लोक है। इतने सारे नियमों और रास्तों के बाद कृष्ण कहते हैं: 'अगर सब बहुत भारी लगे, तो बस मेरे पास आ जाओ। बाकी मैं संभाल लूँगा — चिंता मत करो।' जैसे डरे हुए बच्चे से माँ कहती है, 'मैं हूँ ना।'"
+},
+"gita_ch18_v67": {
+  en: "Kṛṣṇa says this precious teaching shouldn't be forced on people who don't care, don't want to listen or only want to mock. Wisdom is like a seed — it grows only in soil that's ready for it.",
+  te: "ఈ అమూల్యమైన బోధనను పట్టించుకోనివారిపై, వినాలనుకోనివారిపై, ఎగతాళి చేయాలనుకునేవారిపై బలవంతంగా రుద్దకూడదని శ్రీకృష్ణుడు చెబుతాడు. జ్ఞానం విత్తనం లాంటిది — సిద్ధంగా ఉన్న నేలలోనే మొలకెత్తుతుంది.",
+  hi: "कृष्ण कहते हैं कि यह अनमोल शिक्षा उन पर नहीं थोपनी चाहिए जिन्हें परवाह नहीं, जो सुनना नहीं चाहते या केवल मज़ाक उड़ाना चाहते हैं। ज्ञान बीज जैसा है — वह उसी मिट्टी में उगता है जो उसके लिए तैयार हो।"
+},
+"gita_ch18_v68": {
+  en: "But sharing the Gītā lovingly with those who are seeking is itself a beautiful act of devotion. Teaching a child a verse, or explaining it to a friend who's struggling, brings you closer to God.",
+  te: "కానీ వెతుకుతున్నవారితో గీతను ప్రేమగా పంచుకోవడమే ఒక అందమైన భక్తి. పిల్లలకు ఒక శ్లోకం నేర్పడం, కష్టంలో ఉన్న స్నేహితుడికి దానిని వివరించడం — నిన్ను దేవుడికి దగ్గర చేస్తాయి.",
+  hi: "पर खोजने वालों के साथ प्रेम से गीता बाँटना अपने आप में भक्ति का सुंदर रूप है। किसी बच्चे को एक श्लोक सिखाना, या मुश्किल में पड़े दोस्त को उसे समझाना, तुम्हें ईश्वर के और क़रीब ले जाता है।"
+},
+"gita_ch18_v69": {
+  en: "Kṛṣṇa says nobody is dearer to Him than someone who shares this wisdom with others. Passing on goodness is one of the most loving things we can do — for God and for people.",
+  te: "ఈ జ్ఞానాన్ని ఇతరులతో పంచుకునేవాడి కంటే తనకు ప్రియమైనవాడు ఎవరూ లేరని శ్రీకృష్ణుడు చెబుతాడు. మంచితనాన్ని ముందుకు అందించడం మనం చేయగలిగే అత్యంత ప్రేమపూర్వకమైన పనుల్లో ఒకటి — దేవుడి కోసమూ, మనుషుల కోసమూ.",
+  hi: "कृष्ण कहते हैं कि इस ज्ञान को दूसरों से बाँटने वाले से बढ़कर उन्हें कोई प्रिय नहीं। अच्छाई को आगे बढ़ाना सबसे प्रेमपूर्ण कामों में से एक है — ईश्वर के लिए भी और लोगों के लिए भी।"
+},
+"gita_ch18_v70": {
+  en: "Simply studying this conversation — reading and thinking about the Gītā — is itself a form of worship. Every time you open these verses with sincerity, it's like lighting a lamp for God.",
+  te: "ఈ సంవాదాన్ని అధ్యయనం చేయడమే — గీతను చదివి ఆలోచించడమే — ఒక రకమైన పూజ. మనస్ఫూర్తిగా ఈ శ్లోకాలను తెరిచిన ప్రతిసారీ దేవుడికి దీపం వెలిగించినట్లే.",
+  hi: "बस इस संवाद का अध्ययन करना — गीता को पढ़ना और उस पर विचार करना — अपने आप में पूजा है। हर बार जब तुम सच्चे मन से ये श्लोक खोलते हो, तो जैसे ईश्वर के लिए दीया जलाते हो।"
+},
+"gita_ch18_v71": {
+  en: "Even if you can't study deeply, just listening to the Gītā with faith and an open heart brings great blessings. You don't have to be a scholar — sincere listening is enough to begin.",
+  te: "లోతుగా అధ్యయనం చేయలేకపోయినా, శ్రద్ధతో, తెరిచిన మనసుతో గీతను వినడమే గొప్ప ఆశీర్వాదాలను తెస్తుంది. పండితుడివి కానక్కర్లేదు — మొదలుపెట్టడానికి మనస్ఫూర్తిగా వినడం చాలు.",
+  hi: "अगर तुम गहराई से अध्ययन नहीं कर सकते, तो भी श्रद्धा और खुले मन से गीता सुनना बड़े आशीर्वाद लाता है। विद्वान होना ज़रूरी नहीं — शुरुआत के लिए सच्चे मन से सुनना काफ़ी है।"
+},
+"gita_ch18_v72": {
+  en: "Like a caring teacher at the end of a class, Kṛṣṇa checks in: 'Did you really listen? Is your confusion gone?' It's a good question to ask ourselves after reading the Gītā too.",
+  te: "తరగతి చివర్లో శ్రద్ధగల గురువులా శ్రీకృష్ణుడు అడుగుతాడు: 'నిజంగా విన్నావా? నీ అయోమయం తొలగిపోయిందా?' గీత చదివిన తర్వాత మనల్ని మనం కూడా అడుక్కోవలసిన మంచి ప్రశ్న ఇది.",
+  hi: "कक्षा के अंत में एक परवाह करने वाले शिक्षक की तरह, कृष्ण पूछते हैं: 'क्या तुमने सच में सुना? क्या तुम्हारी उलझन दूर हुई?' गीता पढ़ने के बाद यह सवाल हमें ख़ुद से भी पूछना चाहिए।"
+},
+"gita_ch18_v73": {
+  en: "Arjuna, who began the Gītā shaking and in tears, now stands strong and clear: 'My confusion is gone. I remember who I am. I'll do what You say.' That's what real guidance does — it gives us back to ourselves.",
+  te: "వణుకుతూ, కన్నీళ్ళతో గీతను మొదలుపెట్టిన అర్జునుడు ఇప్పుడు దృఢంగా, స్పష్టంగా నిలబడ్డాడు: 'నా అయోమయం పోయింది. నేనెవరో గుర్తొచ్చింది. నువ్వు చెప్పినట్లే చేస్తాను.' నిజమైన మార్గదర్శనం చేసేది ఇదే — మనల్ని మనకే తిరిగి అందిస్తుంది.",
+  hi: "जो अर्जुन गीता की शुरुआत में काँप रहे थे और रो रहे थे, अब मज़बूती और स्पष्टता से खड़े हैं: 'मेरी उलझन चली गई। मुझे याद आ गया कि मैं कौन हूँ। मैं वही करूँगा जो आप कहेंगे।' सच्चा मार्गदर्शन यही करता है — हमें हमसे फिर मिला देता है।"
+},
+"gita_ch18_v74": {
+  en: "Sañjaya, who has been narrating the whole conversation to the blind king, says it gave him goosebumps. Some words are so true and beautiful that they move us physically.",
+  te: "అంధుడైన రాజుకు ఈ సంవాదమంతా వినిపిస్తున్న సంజయుడు, అది తనకు ఒళ్ళు గగుర్పొడిచేలా చేసిందని చెబుతాడు. కొన్ని మాటలు ఎంత సత్యంగా, ఎంత అందంగా ఉంటాయంటే అవి మన శరీరాన్నే కదిలిస్తాయి.",
+  hi: "संजय, जो अंधे राजा को यह पूरा संवाद सुना रहे थे, कहते हैं कि इसे सुनकर उनके रोंगटे खड़े हो गए। कुछ शब्द इतने सच्चे और सुंदर होते हैं कि वे हमें शरीर तक हिला देते हैं।"
+},
+"gita_ch18_v75": {
+  en: "Sañjaya feels deeply grateful to his teacher Vyāsa, whose blessing let him hear Kṛṣṇa's words directly. It reminds us to thank those who open the door to wisdom for us — our teachers, parents and elders.",
+  te: "శ్రీకృష్ణుడి మాటలను నేరుగా వినే అవకాశం ఇచ్చిన తన గురువు వ్యాసుడికి సంజయుడు లోతైన కృతజ్ఞత చెబుతాడు. జ్ఞానానికి మనకు తలుపు తెరిచేవారికి — గురువులకు, తల్లిదండ్రులకు, పెద్దలకు — కృతజ్ఞతలు చెప్పాలని ఇది గుర్తుచేస్తుంది.",
+  hi: "संजय अपने गुरु व्यासजी के प्रति गहरी कृतज्ञता महसूस करते हैं, जिनके आशीर्वाद से उन्होंने कृष्ण के वचन सीधे सुने। यह हमें याद दिलाता है कि जो हमारे लिए ज्ञान का द्वार खोलते हैं — शिक्षक, माता-पिता, बड़े — उनका धन्यवाद करें।"
+},
+"gita_ch18_v76": {
+  en: "Sañjaya can't stop thinking about the conversation — every time he remembers it, he feels joy again. That's how great wisdom works: the more you return to it, the more it gives.",
+  te: "సంజయుడు ఆ సంవాదం గురించి ఆలోచించడం ఆపలేకపోతున్నాడు — తలచుకున్న ప్రతిసారీ మళ్ళీ ఆనందం కలుగుతోంది. గొప్ప జ్ఞానం అలాగే పనిచేస్తుంది: ఎంత ఎక్కువసార్లు దాని దగ్గరికి వెళితే, అంత ఎక్కువ ఇస్తుంది.",
+  hi: "संजय इस संवाद के बारे में सोचना बंद नहीं कर पा रहे — हर बार याद करने पर उन्हें फिर से आनंद मिलता है। महान ज्ञान ऐसे ही काम करता है: जितनी बार उसके पास लौटो, उतना ही ज़्यादा देता है।"
+},
+"gita_ch18_v77": {
+  en: "He also keeps remembering the amazing cosmic form of Kṛṣṇa he witnessed, and is filled with wonder again and again. Some experiences of the divine stay with us for a lifetime.",
+  te: "తాను చూసిన శ్రీకృష్ణుడి అద్భుతమైన విశ్వరూపాన్ని కూడా అతను మళ్ళీ మళ్ళీ తలచుకుంటూ, మళ్ళీ మళ్ళీ ఆశ్చర్యంతో నిండిపోతున్నాడు. దైవానికి సంబంధించిన కొన్ని అనుభవాలు జీవితాంతం మనతోనే ఉంటాయి.",
+  hi: "वे कृष्ण के उस अद्भुत विराट रूप को भी बार-बार याद करते हैं जो उन्होंने देखा, और बार-बार विस्मय से भर जाते हैं। ईश्वर के कुछ अनुभव जीवन भर हमारे साथ रहते हैं।"
+},
+"gita_ch18_v78": {
+  en: "The Gītā ends with a hopeful promise: wherever God's wisdom (Kṛṣṇa) and sincere effort (Arjuna) come together, there will be success, prosperity and goodness. Faith plus effort — that's the winning combination in any life.",
+  te: "గీత ఒక ఆశాజనకమైన వాగ్దానంతో ముగుస్తుంది: దేవుడి జ్ఞానం (శ్రీకృష్ణుడు), నిజాయితీగల ప్రయత్నం (అర్జునుడు) ఎక్కడ కలుస్తాయో, అక్కడ విజయం, సంపద, మంచితనం తప్పక ఉంటాయి. విశ్వాసం, ప్రయత్నం — ఏ జీవితంలోనైనా గెలిపించే జోడీ ఇదే.",
+  hi: "गीता एक आशा भरे वादे के साथ समाप्त होती है: जहाँ ईश्वर का ज्ञान (कृष्ण) और सच्चा प्रयास (अर्जुन) मिलते हैं, वहाँ सफलता, समृद्धि और भलाई निश्चित है। श्रद्धा और प्रयास — किसी भी ज़िंदगी में जीत की यही जोड़ी है।"
 }
 
 });
