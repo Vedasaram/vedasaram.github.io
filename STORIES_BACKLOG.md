@@ -167,11 +167,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Bhīma and the Demon Kirmīra (Mahābhārata) — bhima-and-the-demon-kirmira
 - [x] Rāma Shoots Through the Seven Sāla Trees (Rāmāyaṇa) — rama-and-the-seven-sala-trees
 - [x] Arjuna Saves Droṇa from the Crocodile (Mahābhārata) — arjuna-saves-drona-from-the-crocodile
+- [x] Vāli and the Buffalo Demon Dundubhi (Rāmāyaṇa) — vali-and-the-buffalo-demon-dundubhi
+- [x] Arjuna and the Gandharva Citraratha (Mahābhārata) — arjuna-and-the-gandharva-chitraratha
+- [x] Hanumān and Laṅkinī, the Guardian of the Gate (Rāmāyaṇa) — hanuman-and-lankini
 
 ## Next
-- [ ] Vāli and the Buffalo Demon Dundubhi (Rāmāyaṇa) — Vāli, Dundubhi, Mataṅga
-- [ ] Arjuna and the Gandharva Citraratha (Mahābhārata) — Arjuna, Citraratha, Kuntī
-- [ ] Hanumān and Laṅkinī, the Guardian of the Gate (Rāmāyaṇa) — Hanumān, Laṅkinī
 - [ ] Mudgala and the Handful of Grain (Mahābhārata) — Mudgala, Durvāsa
 - [ ] Trijaṭā's Dream (Rāmāyaṇa) — Trijaṭā, Sītā
 - [ ] Indra and the Parrot Who Loved Its Tree (Mahābhārata) — Indra, the Parrot

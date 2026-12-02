@@ -4147,4 +4147,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'vali-and-the-buffalo-demon-dundubhi',
+    added: '2026-12-02',
+    epic: 'Ramayana',
+    chars: ['Vāli', 'Dundubhi', 'Mataṅga', 'Sugrīva', 'Rāma'],
+    title: { en: 'Vāli and the Buffalo Demon Dundubhi', te: 'వాలి, దున్నపోతు రాక్షసుడు దుందుభి' },
+    moral: { en: 'Pride in your strength brings trouble; use strength with care.', te: 'బలం ఉందని గర్వపడితే కష్టాలు తప్పవు; బలాన్ని జాగ్రత్తగా వాడాలి.' },
+    cover: { bg: 'night', props: [['moon', 60, 70, 0.9], ['buffalo', 260, 198, 1.4, { flip: true }], ['monkey', 110, 198, 1.7, { color: '#b8862a' }]] },
+    pages: [
+      {
+        scene: { bg: 'shore', props: [['sun', 350, 50, 0.8], ['cloud', 220, 45, 0.9], ['buffalo', 130, 200, 1.3], ['rock', 330, 200, 1.2]] },
+        en: 'Long ago there lived a mighty demon named Dundubhi. He had the shape of a huge black buffalo, with horns as sharp as spears, and he was as strong as a thousand elephants. But Dundubhi had one big fault — he was terribly proud. "Who in the world dares to fight me?" he roared. First he went to the Ocean and challenged him. The Ocean rose up politely and said, "I cannot fight you. Go to Himavān, the king of mountains." But Himavān only sighed. "I am a quiet mountain where sages pray. If you want a fight, go to Kiṣkindhā. Vāli, the monkey king, will give you one!"',
+        te: 'చాలా కాలం క్రితం దుందుభి అనే మహా బలవంతుడైన రాక్షసుడు ఉండేవాడు. వాడు పెద్ద నల్లని దున్నపోతు రూపంలో ఉండేవాడు. వాడి కొమ్ములు ఈటెల్లా వాడిగా ఉండేవి, వాడికి వెయ్యి ఏనుగుల బలం ఉండేది. కానీ దుందుభికి ఒక పెద్ద లోపం ఉంది — వాడికి విపరీతమైన గర్వం. "నాతో యుద్ధం చేసే ధైర్యం ఈ లోకంలో ఎవరికి ఉంది?" అని గర్జించాడు. ముందుగా సముద్రుడి దగ్గరకు వెళ్ళి యుద్ధానికి పిలిచాడు. సముద్రుడు మర్యాదగా పైకి లేచి, "నేను నీతో పోరాడలేను. పర్వతరాజు హిమవంతుడి దగ్గరకు వెళ్ళు," అన్నాడు. కానీ హిమవంతుడు నిట్టూర్చాడు. "నేను ఋషులు తపస్సు చేసుకునే ప్రశాంతమైన పర్వతాన్ని. నీకు యుద్ధమే కావాలంటే కిష్కింధకు వెళ్ళు. వానర రాజు వాలి నీ కోరిక తీరుస్తాడు!"',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 350, 65, 0.8], ['buffalo', 270, 200, 1.3, { flip: true }], ['monkey', 130, 200, 1.6, { color: '#b8862a' }], ['necklace', 130, 160, 0.45], ['rock', 200, 205, 0.5]] },
+        en: 'Dundubhi thundered all the way to Kiṣkindhā. It was night, and he stood at the city gate, bellowing and tearing up the earth with his hooves. Inside, Vāli woke up angry. He strode out wearing his shining golden necklace — a gift from his father Indra. "Why are you shouting at my door?" he demanded. "Fight me if you dare!" snorted the buffalo. The two crashed together like two mountains. Trees shook and rocks rolled. At last Vāli grabbed Dundubhi by the horns, whirled him round and round over his head, and flung him far, far away. The great demon fell and never rose again.',
+        te: 'దుందుభి ఉరుముతూ కిష్కింధకు వచ్చాడు. అది రాత్రి సమయం. వాడు నగర ద్వారం దగ్గర నిలబడి, రంకెలు వేస్తూ, గిట్టలతో నేలను తవ్వసాగాడు. లోపల వాలి కోపంగా నిద్ర లేచాడు. తన తండ్రి ఇంద్రుడు ఇచ్చిన మెరిసే బంగారు హారం ధరించి బయటకు వచ్చాడు. "నా ఇంటి ముందు ఎందుకు అరుస్తున్నావు?" అని గద్దించాడు. "ధైర్యం ఉంటే నాతో పోరాడు!" అని బుసకొట్టింది ఆ దున్నపోతు. రెండు కొండలు ఢీకొన్నట్టు ఇద్దరూ తలపడ్డారు. చెట్లు ఊగిపోయాయి, రాళ్ళు దొర్లిపోయాయి. చివరకు వాలి దుందుభి కొమ్ములు పట్టుకుని, తల మీదుగా గిరగిరా తిప్పి, దూరంగా విసిరేశాడు. ఆ మహా రాక్షసుడు కింద పడి మళ్ళీ లేవలేదు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['hut', 320, 196, 0.9], ['person', 250, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['person', 80, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['monkey', 140, 198, 1.1, { color: '#c9952a' }], ['stones', 190, 200, 0.6]] },
+        en: 'The giant body flew through the sky and landed near Ṛṣyamūka hill, right beside the peaceful āśrama of the great sage Mataṅga. Dust and broken branches spoiled the holy grove. The sage looked up in anger. "Whoever threw this has no respect for a place of prayer," he said. "If he ever sets foot on this hill, he will lose his life!" Because of this curse, Vāli could never come near Ṛṣyamūka. That is why, years later, his brother Sugrīva could hide there safely. And when Rāma came, he flicked Dundubhi\'s huge dry bones far away with just his big toe — and Sugrīva began to believe that Rāma could help him.',
+        te: 'ఆ పెద్ద శరీరం ఆకాశంలో ఎగిరి, ఋష్యమూక పర్వతం దగ్గర, మహర్షి మతంగుడి ప్రశాంతమైన ఆశ్రమం పక్కనే పడింది. దుమ్ము, విరిగిన కొమ్మలతో ఆ పవిత్రమైన తోట అంతా పాడైపోయింది. ముని కోపంగా తలెత్తి చూశాడు. "ఇది విసిరినవాడికి తపస్సు చేసుకునే చోటు అంటే గౌరవం లేదు," అన్నాడు. "వాడు ఎప్పుడైనా ఈ కొండ మీద కాలు పెడితే, ప్రాణాలు కోల్పోతాడు!" ఈ శాపం వల్లే వాలి ఎప్పుడూ ఋష్యమూకం దగ్గరకు రాలేకపోయాడు. అందుకే చాలా ఏళ్ళ తరువాత అతని తమ్ముడు సుగ్రీవుడు అక్కడ సురక్షితంగా దాక్కోగలిగాడు. రాముడు వచ్చినప్పుడు, దుందుభి ఎండిపోయిన పెద్ద ఎముకల గూడును కాలి బొటనవేలితో అలవోకగా చాలా దూరం విసిరేశాడు. అది చూసి, రాముడు తనకు సహాయం చేయగలడని సుగ్రీవుడికి నమ్మకం కలగసాగింది.',
+      },
+    ],
+  },
+  {
+    id: 'arjuna-and-the-gandharva-chitraratha',
+    added: '2026-12-02',
+    epic: 'Mahabharata',
+    chars: ['Arjuna', 'Citraratha', 'Kuntī', 'Yudhiṣṭhira'],
+    title: { en: 'Arjuna and the Gandharva Citraratha', te: 'అర్జునుడు, గంధర్వరాజు చిత్రరథుడు' },
+    moral: { en: 'Be brave, but be kind to a beaten enemy — he may become your friend.', te: 'ధైర్యంగా ఉండు, కానీ ఓడిన శత్రువు మీద దయ చూపు — అతడే నీ మిత్రుడు కావచ్చు.' },
+    cover: { bg: 'night', props: [['moon', 350, 60, 0.8], ['pool', 270, 205, 1.3], ['person', 270, 200, 1.2, { cloth: '#7a5ab0', crown: true, raise: true, flip: true }], ['archer', 100, 200, 1.4], ['fire', 75, 140, 0.5]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 360, 55, 0.7], ['fire', 70, 135, 0.5], ['person', 80, 200, 1.2, { cloth: '#3a6ab0' }], ['person', 125, 200, 1.15, { female: true, cloth: '#f4ead2', pallu: '#c0392b', hair: '#aaa' }], ['person', 160, 200, 1.1, { cloth: '#a8392a' }], ['pool', 300, 205, 1.2], ['person', 300, 200, 1.1, { cloth: '#7a5ab0', crown: true, raise: true, flip: true }]] },
+        en: 'After the Pāṇḍavas left the town of Ekacakrā, they set out with their mother Kuntī for the kingdom of Pāñcāla. They walked day and night. One dark night they reached the banks of the holy river Gaṅgā. Arjuna walked in front, holding a burning torch to light the path. Suddenly a proud voice rang out from the water. It was Citraratha, king of the Gandharvas — the heavenly singers — who was playing in the river with his queens. "Stop, humans!" he cried. "The night belongs to Gandharvas and Yakṣas. No one may come to the river now. Go away, or face my arrows!"',
+        te: 'ఏకచక్రపురం విడిచిన తరువాత పాండవులు తమ తల్లి కుంతితో కలిసి పాంచాల రాజ్యానికి బయలుదేరారు. పగలూ రాత్రీ నడిచారు. ఒక చీకటి రాత్రి పవిత్రమైన గంగా నది ఒడ్డుకు చేరుకున్నారు. దారి కనిపించేలా అర్జునుడు మండుతున్న కాగడా పట్టుకుని ముందు నడుస్తున్నాడు. అకస్మాత్తుగా నీళ్ళలోంచి గర్వంగా ఒక గొంతు వినిపించింది. అతడు దేవగాయకులైన గంధర్వుల రాజు చిత్రరథుడు. తన రాణులతో కలిసి నదిలో జలక్రీడలు ఆడుతున్నాడు. "ఆగండి, మనుషులారా!" అని అరిచాడు. "రాత్రి సమయం గంధర్వులది, యక్షులది. ఇప్పుడు ఎవరూ నది దగ్గరకు రాకూడదు. వెళ్ళిపోండి, లేకపోతే నా బాణాలను ఎదుర్కోండి!"',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 55, 0.7], ['archer', 110, 200, 1.4], ['fire', 230, 196, 0.9], ['chariot', 300, 200, 1.2, { flip: true }], ['fire', 290, 170, 0.7], ['arrow', 200, 120, 0.8, { flip: true }]] },
+        en: 'Arjuna was not afraid. "The Gaṅgā belongs to everyone," he answered calmly. "Day or night, anyone may come to her banks. We will not turn back." Angry, the Gandharva shot a shower of shining arrows. Arjuna whirled his torch and his shield and knocked every arrow aside. Then he said, "Gandharva, you know many magic tricks. But I know a weapon my guru Droṇa gave me." He called upon the Āgneya, the fire weapon. With a flash, the Gandharva\'s beautiful painted chariot burst into flames, and the proud king tumbled from it onto the sand, dazed. Arjuna caught hold of him and led him to Yudhiṣṭhira.',
+        te: 'అర్జునుడు భయపడలేదు. "గంగమ్మ అందరిదీ," అని ప్రశాంతంగా జవాబిచ్చాడు. "పగలైనా, రాత్రైనా ఎవరైనా ఆమె ఒడ్డుకు రావచ్చు. మేం వెనక్కి తిరగం." కోపంతో ఆ గంధర్వుడు మెరిసే బాణాల వర్షం కురిపించాడు. అర్జునుడు తన కాగడాను, డాలును గిరగిరా తిప్పుతూ ప్రతి బాణాన్నీ పక్కకు తోసేశాడు. తరువాత, "గంధర్వా, నీకు ఎన్నో మాయలు తెలుసు. కానీ నా గురువు ద్రోణుడు నాకు ఇచ్చిన ఒక అస్త్రం నా దగ్గర ఉంది," అన్నాడు. అతను ఆగ్నేయాస్త్రాన్ని ప్రయోగించాడు. ఒక్కసారిగా మెరుపు మెరిసింది. గంధర్వుడి అందమైన రంగురంగుల రథం మంటల్లో చిక్కుకుంది. గర్వం నిండిన ఆ రాజు రథం మీంచి ఇసుకలోకి దొర్లిపడి, తల తిరిగి అలాగే ఉండిపోయాడు. అర్జునుడు అతన్ని పట్టుకుని ధర్మరాజు దగ్గరకు తీసుకెళ్ళాడు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 350, 55, 0.7], ['person', 70, 200, 1.3, { cloth: '#f0c040', crown: true }], ['archer', 140, 200, 1.25], ['glow', 250, 200, 1], ['person', 250, 200, 1.2, { cloth: '#7a5ab0', crown: true, flip: true }], ['person', 310, 200, 1.1, { female: true, cloth: '#e07ab0', pallu: '#7a5ab0', raise: true, flip: true }]] },
+        en: 'The Gandharva\'s queen ran up with folded hands. "Please spare my husband!" she begged. Yudhiṣṭhira said gently, "Arjuna, an enemy who has lost and asks for mercy should be set free." Arjuna let him go at once. The Gandharva bowed and smiled sheepishly. "They called me Citraratha — the one with the painted chariot. Now you may call me Dagdharatha — the one with the burnt chariot!" Then he said, "You beat me fairly and spared me kindly. Let us be friends." He taught Arjuna a magic power to see anything in the three worlds, and Arjuna gave him the fire weapon in return. The Gandharva also advised the brothers to find a wise family priest, and so they chose the sage Dhaumya.',
+        te: 'గంధర్వుడి రాణి చేతులు జోడించి పరుగెత్తుకుంటూ వచ్చింది. "దయచేసి నా భర్తను వదిలిపెట్టండి!" అని వేడుకుంది. ధర్మరాజు మృదువుగా అన్నాడు, "అర్జునా, ఓడిపోయి శరణు కోరిన శత్రువును విడిచిపెట్టాలి." అర్జునుడు వెంటనే అతన్ని వదిలేశాడు. గంధర్వుడు తల వంచి, సిగ్గుగా నవ్వాడు. "అందరూ నన్ను చిత్రరథుడు — రంగురంగుల రథం ఉన్నవాడు — అని పిలిచేవారు. ఇకనుంచి నన్ను దగ్ధరథుడు — కాలిపోయిన రథం ఉన్నవాడు — అని పిలవండి!" తరువాత, "మీరు నన్ను న్యాయంగా ఓడించారు, దయతో విడిచిపెట్టారు. మనం స్నేహితులమవుదాం," అన్నాడు. మూడు లోకాల్లో ఏదైనా చూడగలిగే ఒక అద్భుత విద్యను అర్జునుడికి నేర్పాడు. బదులుగా అర్జునుడు అతనికి ఆగ్నేయాస్త్రాన్ని ఇచ్చాడు. మంచి కుల పురోహితుడిని ఎంచుకోమని కూడా గంధర్వుడు సలహా ఇచ్చాడు. అలా పాండవులు ధౌమ్య మహర్షిని తమ పురోహితుడిగా ఎంచుకున్నారు.',
+      },
+    ],
+  },
+  {
+    id: 'hanuman-and-lankini',
+    added: '2026-12-02',
+    epic: 'Ramayana',
+    chars: ['Hanumān', 'Laṅkinī'],
+    title: { en: 'Hanumān and Laṅkinī, the Guardian of the Gate', te: 'హనుమంతుడు, లంకా ద్వారపాలిక లంకిణి' },
+    moral: { en: 'Courage joined with good sense opens every gate.', te: 'ధైర్యానికి తెలివి తోడైతే ఏ ద్వారమైనా తెరుచుకుంటుంది.' },
+    cover: { bg: 'night', props: [['moon', 60, 60, 0.8], ['lanka', 320, 200, 1], ['demon', 210, 205, 1.5, { color: '#7a3a5a', cloth: '#c0392b', raise: true }], ['monkey', 100, 200, 0.8, { color: '#d9772a' }]] },
+    pages: [
+      {
+        scene: { bg: 'mountain', props: [['monkey', 90, 200, 1.6, { color: '#d9772a' }], ['lanka', 290, 200, 1.2], ['sun', 360, 50, 0.7], ['cloud', 180, 45, 0.8]] },
+        en: 'Hanumān had leapt across the great ocean and landed on a hill in Laṅkā. Before him stood the golden city of Rāvaṇa, with high walls, tall towers and fierce guards everywhere. "If I go in as a big monkey, they will catch me," thought Hanumān wisely. "I will wait until dark, and then I will make myself small." When the moon rose, Hanumān shrank to the size of a cat. Quietly he crept towards the city gate. But just as he reached it, a terrible figure stepped out of the shadows and blocked his way. She was as tall as a palm tree, her eyes blazed like fire, and her laugh boomed like thunder.',
+        te: 'హనుమంతుడు మహాసముద్రాన్ని దాటి లంకలోని ఒక కొండ మీద దిగాడు. ఎదురుగా రావణుడి బంగారు నగరం కనిపించింది. ఎత్తైన ప్రాకారాలు, పొడవైన గోపురాలు, ఎక్కడ చూసినా భయంకరమైన కాపలాదారులు. "ఇంత పెద్ద వానరంగా లోపలికి వెళ్తే వాళ్ళు నన్ను పట్టేసుకుంటారు," అని హనుమంతుడు తెలివిగా ఆలోచించాడు. "చీకటి పడే వరకు ఆగి, తరువాత చిన్నగా మారిపోతాను." చంద్రుడు ఉదయించగానే హనుమంతుడు పిల్లి అంత చిన్నగా మారిపోయాడు. మెల్లగా నగర ద్వారం వైపు వెళ్ళాడు. కానీ ద్వారం దగ్గరకు చేరగానే, చీకట్లోంచి ఒక భయంకరమైన ఆకారం బయటకు వచ్చి అతనికి దారి అడ్డగించింది. ఆమె తాటిచెట్టంత పొడవుగా ఉంది. కళ్ళు నిప్పుల్లా మండుతున్నాయి. ఆమె నవ్వు ఉరుములా మోగింది.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 350, 55, 0.7], ['lanka', 330, 200, 0.7], ['demon', 230, 205, 1.6, { color: '#7a3a5a', cloth: '#c0392b', raise: true, flip: true }], ['monkey', 110, 200, 0.9, { color: '#d9772a' }]] },
+        en: '"Who are you, little monkey, and why are you sneaking into my city?" she roared. "I am Laṅkinī, the guardian of Laṅkā. Nobody enters without my permission!" Hanumān answered politely, "I only wish to see this beautiful city, and then I will go." "You will not see it at all!" shouted Laṅkinī, and she struck Hanumān hard with her hand. Hanumān gave a mighty roar. He did not want to hurt a woman badly, so he made a fist with his left hand — the weaker one — and gave her just one tap. Even that was enough. Down went Laṅkinī with a thump, her eyes spinning!',
+        te: '"ఓ చిట్టి కోతీ, నువ్వెవరు? నా నగరంలోకి దొంగచాటుగా ఎందుకు వస్తున్నావు?" అని గర్జించింది ఆమె. "నేను లంకిణిని, లంకానగరానికి కాపలాదారును. నా అనుమతి లేకుండా ఎవరూ లోపలికి రాలేరు!" హనుమంతుడు వినయంగా జవాబిచ్చాడు, "ఈ అందమైన నగరాన్ని ఒక్కసారి చూడాలని ఉంది. చూసి వెళ్ళిపోతాను." "నువ్వు అసలు చూడనే చూడలేవు!" అని అరిచి లంకిణి హనుమంతుడిని చేత్తో గట్టిగా కొట్టింది. హనుమంతుడు పెద్దగా గర్జించాడు. ఒక స్త్రీని ఎక్కువగా బాధపెట్టడం అతనికి ఇష్టం లేదు. అందుకే బలం తక్కువగా ఉండే ఎడమ చేతితో పిడికిలి బిగించి ఒక్క దెబ్బ మాత్రమే వేశాడు. అదే చాలు! లంకిణి దబ్బున కింద పడిపోయింది, ఆమె కళ్ళు గిర్రున తిరిగాయి.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 55, 0.7], ['lanka', 320, 200, 1], ['lying', 170, 200, 1.3, { color: '#7a3a5a', cloth: '#c0392b' }], ['glow', 80, 200, 0.6], ['monkey', 80, 200, 0.9, { color: '#d9772a' }]] },
+        en: 'Laṅkinī sat up slowly. All her anger was gone, and she looked at Hanumān with wonder. "Mighty one, now I remember," she said softly. "Long ago, Lord Brahmā told me: \'One day a monkey will knock you down. When that happens, know that the end of the rākṣasas is near.\' That day has come! Rāvaṇa has stolen Sītā, and now his kingdom will fall. Go in, brave messenger. Find Sītā, and may all your wishes come true." Hanumān bowed to her, thanked her, and slipped into the sleeping city of Laṅkā, ready to begin his great search.',
+        te: 'లంకిణి మెల్లగా లేచి కూర్చుంది. ఆమె కోపమంతా పోయింది. ఆశ్చర్యంగా హనుమంతుడి వైపు చూసింది. "మహాబలా, ఇప్పుడు నాకు గుర్తొచ్చింది," అని మెల్లగా అంది. "చాలా కాలం క్రితం బ్రహ్మదేవుడు నాతో, \'ఒక రోజు ఒక వానరుడు నిన్ను దెబ్బ కొట్టి పడగొడతాడు. అలా జరిగినప్పుడు రాక్షసులకు అంతం దగ్గరపడిందని తెలుసుకో,\' అని చెప్పాడు. ఆ రోజు వచ్చేసింది! రావణుడు సీతాదేవిని ఎత్తుకొచ్చాడు. ఇప్పుడు అతని రాజ్యం కూలిపోతుంది. లోపలికి వెళ్ళు, ధీరుడైన దూతా! సీతమ్మను వెతుకు. నీ కోరికలన్నీ నెరవేరుగాక." హనుమంతుడు ఆమెకు నమస్కరించి, కృతజ్ఞతలు చెప్పి, నిద్రపోతున్న లంకానగరంలోకి మెల్లగా ప్రవేశించాడు. సీతమ్మ కోసం తన గొప్ప వెతుకులాట మొదలుపెట్టాడు.',
+      },
+    ],
+  },
 ];
