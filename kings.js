@@ -49,6 +49,7 @@
     ['ranjit', 'Ranjīt Siṃh', 'రంజిత్ సింగ్', 'Sher-e-Panjāb · Lahore, Kashmir and Peshawar', 'షేర్-ఎ-పంజాబ్ · లాహోర్, కాశ్మీరం, పెషావర్', '🦁', 'linear-gradient(160deg,#0a1a2a,#d0a030)'],
     ['shashanka', 'Śaśāṅka', 'శశాంకుడు', 'Gauḍa · Karṇasuvarṇa · rival of Harṣa', 'గౌడ · కర్ణసువర్ణం · హర్షుని ప్రత్యర్థి', '🌙', 'linear-gradient(160deg,#0a0a2a,#8a7ab0)'],
     ['kannara', 'Kṛṣṇa III', 'మూడవ కృష్ణుడు', 'Rāṣṭrakūṭa · Takkōlam and Kāñci', 'రాష్ట్రకూట · తక్కోలం, కంచి', '🐘', 'linear-gradient(160deg,#1a1a3a,#a0702a)'],
+    ['kumaragupta', 'Kumāragupta', 'కుమారగుప్తుడు', 'Kumāragupta I · Gupta · peacock coins and Nālandā', 'మొదటి కుమారగుప్తుడు · గుప్త · నెమలి నాణేలు, నలంద', '🦚', 'linear-gradient(160deg,#0a1a2a,#3a8a6a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
