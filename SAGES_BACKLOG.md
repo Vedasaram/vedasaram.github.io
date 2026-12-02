@@ -42,11 +42,15 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Satyakāma Jābāla (satyakama) — the boy who told the truth about not knowing his father, Gautama Hāridrumata's acceptance, four hundred cows that became a thousand, lessons from the bull, fire, swan and diver-bird, and his own pupil Upakosala (Chāndogya Upaniṣad 4; Bṛhadāraṇyaka 4).
 - [ ] Kauśika and the Dharmavyādha (kaushika) — the angry ascetic who burnt a crane with a glance, the housewife who made him wait, and the meat-seller of Mithilā who taught him dharma (MBh Vana, Pativratā and Vyādha-gītā sections).
 - [ ] Ṛṣabha (rishabha) — Nābhi's son, the king who ruled well, taught his hundred sons, then left the throne to wander as a silent avadhūta, father of Bharata (Bhāgavata 5; Viṣṇu Purāṇa 2).
 - [ ] Gṛtsamada (gritsamada) — seer of the second maṇḍala of the Ṛgveda, the “sa janāsa indraḥ” hymn, born in Aṅgiras' line and adopted among the Bhṛgus, and his stories in the Mahābhārata (Ṛgveda 2; Bṛhaddevatā; MBh Anuśāsana).
 - [ ] Śaunaka (shaunaka) — kulapati of the twelve-year sacrifice in the Naimiṣa forest, the questioner of the Mahābhārata and Bhāgavata, and the Ṛgveda teacher of the Anukramaṇīs (MBh Ādi; Bhāgavata 1; Bṛhaddevatā).
+- [ ] Dattātreya (dattatreya) — son of Atri and Anasūyā, the avadhūta who learned from twenty-four teachers in nature, his teaching to King Yadu, boons to Kārtavīrya Arjuna, and his instruction to Alarka (Bhāgavata 11; Mārkaṇḍeya Purāṇa; Viṣṇu Purāṇa).
+- [ ] Vaiśampāyana (vaishampayana) — Vyāsa's pupil and keeper of the Black Yajurveda, his quarrel with Yājñavalkya, the sin of killing his nephew, and the Mahābhārata told at Janamejaya's snake sacrifice (MBh Ādi; Viṣṇu Purāṇa 3; Bhāgavata 12).
+- [ ] Aurva (aurva) — the Bhārgava born from his mother's thigh whose blaze blinded the Haihaya kings, the fire of his anger placed in the ocean as the mare's-mouth fire, and teacher of King Sagara (MBh Ādi; Viṣṇu Purāṇa 4; Bhāgavata 9).
+- [ ] Kakṣīvān (kakshivan) — son of Dīrghatamas and Uśij, Ṛgveda seer of hymns to the Aśvins, the gifts of King Svanaya, and his daughter Ghoṣā (Ṛgveda 1; Bṛhaddevatā).
+- [ ] Yavakrīta (yavakrita) — the impatient son of Bharadvāja who tried to win the Vedas by tapas alone, Indra's sand-dam lesson, his wrong to Raibhya's daughter-in-law and his death, and Arvāvasu and Parāvasu (MBh Vana, Lomaśa's tīrtha tales).
 
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
@@ -113,3 +117,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Śvetaketu (shvetaketu) — 10 chapters — 2026-11-29
 - [x] Nāciketas (naciketas) — 11 chapters — 2026-11-30
 - [x] Trita Āptya, with Ekata and Dvita (trita) — 12 chapters — 2026-12-01
+- [x] Satyakāma Jābāla (satyakama) — 11 chapters — 2026-12-02
