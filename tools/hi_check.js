@@ -7,7 +7,11 @@ const errs = [], warns = [];
 const W = L.fresh(); L.loadContent();
 // Map every Telugu string (non-sloka) to its hash, to find overlays that match nothing
 const src = {};
-const collect = e => HI.slots(e).filter(x => !x.sloka).forEach(x => { src[HI.hash(x.s)] = x.s; });
+const collect = e => HI.slots(e).filter(x => !x.sloka).forEach(x => {
+  const h = HI.hash(x.s);
+  if (src[h] !== undefined && src[h] !== x.s) errs.push(`hash collision ${h}: "${src[h].slice(0, 40)}…" vs "${x.s.slice(0, 40)}…" — reword one of them slightly`);
+  src[h] = x.s;
+});
 for (const g of [...HI.BOOKS, 'KIDS_STORIES']) (W[g] || []).forEach(collect);
 for (const g of ['RMY_WHO', 'MBH_WHO']) Object.values(W[g] || {}).forEach(collect);
 // Load the overlays one by one, so each file's own entries can be checked
