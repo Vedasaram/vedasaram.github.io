@@ -4225,4 +4225,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'mudgala-and-the-handful-of-grain',
+    added: '2026-12-03',
+    epic: 'Mahabharata',
+    chars: ['Mudgala', 'Durvāsa'],
+    title: { en: 'Mudgala and the Handful of Grain', te: 'ముద్గలుడి గుప్పెడు గింజలు' },
+    moral: { en: 'A heart that stays calm and generous, even when tested again and again, is truly great.', te: 'ఎన్నిసార్లు పరీక్షించినా శాంతంగా, ఉదారంగా ఉండే మనసే నిజమైన గొప్పతనం.' },
+    cover: { bg: 'village', props: [['person', 160, 198, 1.5, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['pot', 215, 200, 1.1], ['person', 270, 198, 1.3, { cloth: '#c9a26b', hair: '#555', raise: true }], ['sun', 350, 50, 0.9], ['cloud', 70, 45, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'village', props: [['sun', 350, 50, 0.9], ['person', 150, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['pot', 200, 200, 1], ['person', 245, 198, 1.3, { female: true, cloth: '#e0b070', pallu: '#a8723a' }], ['person', 285, 198, 0.85, { cloth: '#e8a23a' }], ['bird', 60, 196, 0.9]] },
+        en: 'Long ago, in the land of Kurukṣetra, lived a gentle sage named Mudgala with his wife and little son. They were very poor. They had no fields and no cows. After the farmers had harvested their crops, Mudgala walked through the empty fields and picked up the grains that had fallen on the ground, one by one, like a pigeon. In fifteen days he gathered only a small pot of grain. Yet on every full-moon and new-moon day, Mudgala cooked that grain and first fed any guest who came to his door. The family ate only what was left. And it is said that, somehow, there was always enough for every guest.',
+        te: 'చాలా కాలం క్రితం కురుక్షేత్రంలో ముద్గలుడు అనే సాధువైన ముని తన భార్యతో, చిన్న కొడుకుతో కలిసి ఉండేవాడు. వాళ్ళు చాలా పేదవాళ్ళు. వాళ్ళకు పొలాలు లేవు, ఆవులు లేవు. రైతులు పంట కోసుకుని వెళ్ళిపోయాక, ముద్గలుడు ఖాళీ పొలాల్లో తిరుగుతూ నేల మీద రాలిన గింజలను పావురంలా ఒక్కొక్కటిగా ఏరుకునేవాడు. పదిహేను రోజులకు ఒక చిన్న కుండెడు గింజలు మాత్రమే దొరికేవి. అయినా ప్రతి పౌర్ణమికీ, అమావాస్యకీ ముద్గలుడు ఆ గింజలు వండి, ముందుగా తన ఇంటికి వచ్చిన అతిథికి పెట్టేవాడు. మిగిలినదే ఆ కుటుంబం తినేది. ఎంతమంది అతిథులు వచ్చినా ఆ అన్నం ఎప్పుడూ తక్కువ కాలేదని అంటారు.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 110, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['pot', 165, 200, 1], ['person', 230, 198, 1.5, { cloth: '#c9a26b', hair: '#555', raise: true, beard: true }], ['cloud', 80, 45, 0.9], ['cloud', 220, 35, 0.8]] },
+        en: 'News of Mudgala\'s kindness reached the sage Durvāsa, who was famous for his short temper. "Let me see how patient this man really is," he thought. On the next festival day, Durvāsa burst into the little hut, wild-haired and shouting like a madman. "Food! I am hungry!" Mudgala bowed, gave him water to wash his feet and welcomed him. Then he served him all the rice his family had. Durvāsa gobbled up every grain. He smeared the leftovers on his body and walked off without a word of thanks. Mudgala\'s family went hungry for fifteen more days. Yet Mudgala only smiled. "Our guest is satisfied," he said.',
+        te: 'ముద్గలుడి దాతృత్వం గురించిన వార్త కోపానికి పేరుపొందిన దుర్వాస మహర్షి చెవిన పడింది. "ఇతనికి ఎంత ఓపిక ఉందో చూస్తాను," అనుకున్నాడు ఆయన. తరువాతి పండుగ రోజు, దుర్వాసుడు చెదిరిన జుట్టుతో, పిచ్చివాడిలా అరుస్తూ ఆ చిన్న గుడిసెలోకి దూసుకొచ్చాడు. "అన్నం! నాకు ఆకలిగా ఉంది!" ముద్గలుడు నమస్కరించి, కాళ్ళు కడుక్కోవడానికి నీళ్ళిచ్చి ఆయనను ఆహ్వానించాడు. తరువాత తన కుటుంబానికి ఉన్న అన్నమంతా ఆయనకు వడ్డించాడు. దుర్వాసుడు ఒక్క మెతుకు కూడా మిగల్చకుండా తినేశాడు. మిగిలిన ఎంగిలిని ఒంటికి పూసుకుని, కృతజ్ఞత కూడా చెప్పకుండా వెళ్ళిపోయాడు. ముద్గలుడి కుటుంబం మళ్ళీ పదిహేను రోజులు పస్తులున్నారు. అయినా ముద్గలుడు చిరునవ్వు నవ్వి, "మన అతిథి తృప్తి పడ్డారు," అన్నాడు.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['glow', 200, 120, 1.1], ['chariot', 205, 100, 1.2], ['cloud', 150, 105, 0.9], ['cloud', 260, 108, 0.8], ['person', 95, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 200, 198, 1.3, { cloth: '#f0c040', crown: true, skin: 'fair' }], ['person', 255, 198, 1.2, { cloth: '#c9a26b', hair: '#555', beard: true }]] },
+        en: 'Six times Durvāsa came, and six times he ate everything. Six times Mudgala served him with a calm face and a kind heart. At last Durvāsa laughed with joy. "No anger, no complaint, not even a frown! You are the greatest giver in the world. You shall go to heaven in this very body!" At once a shining chariot came down from the sky, and a messenger of the gods invited Mudgala in. But Mudgala asked, "Tell me, is heaven forever?" "No," said the messenger. "When your good deeds are used up, you must come back." Mudgala bowed. "Then I will stay here and seek the joy that never ends." And he lived on, wiser and more peaceful than ever.',
+        te: 'ఆరుసార్లు దుర్వాసుడు వచ్చాడు, ఆరుసార్లూ అంతా తినేశాడు. ఆరుసార్లూ ముద్గలుడు ప్రశాంతమైన ముఖంతో, దయగల మనసుతో వడ్డించాడు. చివరకు దుర్వాసుడు సంతోషంగా నవ్వాడు. "కోపం లేదు, ఫిర్యాదు లేదు, కనుబొమ్మ కూడా ముడవలేదు! లోకంలో నీ అంత గొప్ప దాత లేడు. నువ్వు ఈ శరీరంతోనే స్వర్గానికి వెళ్తావు!" వెంటనే ఆకాశం నుంచి మెరిసిపోయే ఒక విమానం దిగి వచ్చింది. దేవదూత ముద్గలుడిని లోపలికి రమ్మని పిలిచాడు. కానీ ముద్గలుడు, "చెప్పండి, స్వర్గసుఖం శాశ్వతమేనా?" అని అడిగాడు. "కాదు," అన్నాడు దేవదూత. "పుణ్యం అయిపోగానే తిరిగి రావలసిందే." ముద్గలుడు నమస్కరించి, "అయితే ఎప్పటికీ తరగని ఆనందం కోసం నేను ఇక్కడే తపస్సు చేసుకుంటాను," అన్నాడు. అలా ఆయన మునుపటి కంటే మరింత జ్ఞానిగా, ప్రశాంతంగా జీవించాడు.',
+      },
+    ],
+  },
+  {
+    id: 'trijatas-dream',
+    added: '2026-12-03',
+    epic: 'Ramayana',
+    chars: ['Trijaṭā', 'Sītā'],
+    title: { en: 'Trijaṭā\'s Dream', te: 'త్రిజట కల' },
+    moral: { en: 'A wise heart takes the side of goodness, wherever it lives.', te: 'ఎక్కడ ఉన్నా, మంచి మనసు ధర్మం వైపే నిలుస్తుంది.' },
+    cover: { bg: 'night', props: [['moon', 350, 70, 1], ['tree', 80, 198, 1.4], ['person', 150, 198, 1.4, { female: true, skin: 'fair', cloth: '#f0c040', pallu: '#e8a23a' }], ['person', 250, 198, 1.4, { female: true, skin: 'dark', cloth: '#6a5a9a', hair: '#ddd', pallu: '#8a7ab0', raise: true }], ['demon', 335, 198, 0.9, { color: '#5a7a5a' }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 360, 60, 0.9], ['tree', 70, 198, 1.4], ['person', 140, 198, 1.4, { female: true, skin: 'fair', cloth: '#f0c040', pallu: '#e8a23a' }], ['demon', 240, 198, 1, { raise: true }], ['demon', 320, 198, 1.05, { color: '#5a7a5a', raise: true }]] },
+        en: 'In the Aśoka garden of Laṅkā, Sītā sat beneath a tree, sad and alone. Rāvaṇa had just stormed away in anger. As soon as he left, the rākṣasī guards crowded around her with fierce faces. "Why don\'t you obey our king?" they growled. "Marry Rāvaṇa, or we will make you sorry!" They waved their weapons and stamped their feet. Sītā trembled and wept, but she would not give in. "I belong only to Rāma," she said softly. "Nothing you say can change that." The guards grew angrier and came closer and closer.',
+        te: 'లంకలోని అశోకవనంలో సీతాదేవి ఒక చెట్టు కింద దిగులుగా, ఒంటరిగా కూర్చుని ఉంది. రావణుడు అప్పుడే కోపంగా వెళ్ళిపోయాడు. అతను వెళ్ళగానే కాపలా రాక్షస స్త్రీలు భయంకరమైన ముఖాలతో ఆమె చుట్టూ గుమిగూడారు. "మా రాజు మాట ఎందుకు వినవు?" అని గర్జించారు. "రావణుడిని పెళ్ళి చేసుకో, లేకపోతే నీ పని చెబుతాం!" ఆయుధాలు ఊపుతూ, కాళ్ళు నేలకేసి కొడుతూ బెదిరించారు. సీతాదేవి వణికిపోయి కన్నీళ్ళు పెట్టుకుంది, కానీ లొంగలేదు. "నేను రాముడికి మాత్రమే చెందినదాన్ని," అని మెల్లగా అంది. "మీరు ఏమన్నా అది మారదు." కాపలాదారులకు ఇంకా కోపం వచ్చి, ఆమెకు మరింత దగ్గరగా వచ్చారు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 60, 0.9], ['cloud', 280, 50, 0.9], ['person', 100, 198, 1.3, { female: true, skin: 'fair', cloth: '#f0c040', pallu: '#e8a23a' }], ['person', 200, 198, 1.5, { female: true, skin: 'dark', cloth: '#6a5a9a', hair: '#ddd', pallu: '#8a7ab0', raise: true }], ['demon', 300, 198, 0.95], ['demon', 360, 198, 0.9, { color: '#5a7a5a' }]] },
+        en: 'Just then, an old rākṣasī named Trijaṭā woke from her sleep. "Stop!" she cried. "Leave her alone! Listen to the dream I just had." The guards turned in surprise. "I saw Rāma, dressed in shining white, riding through the sky with Lakṣmaṇa on a carriage drawn by a thousand horses. I saw Sītā in white, sitting on a white mountain in the middle of the sea, and Rāma came to take her home. And I saw Rāvaṇa riding a cart pulled by donkeys, going south, and tumbling off into the mud!" The guards gasped. Everyone knew such dreams were signs of what was to come.',
+        te: 'అప్పుడే త్రిజట అనే ముసలి రాక్షస స్త్రీ నిద్ర నుంచి లేచింది. "ఆగండి!" అని అరిచింది. "ఆమె జోలికి వెళ్ళకండి! నేను ఇప్పుడే కన్న కల వినండి." కాపలాదారులు ఆశ్చర్యంగా వెనక్కి తిరిగారు. "తెల్లని వస్త్రాలతో మెరిసిపోతున్న రాముడు, లక్ష్మణుడితో కలిసి వెయ్యి గుర్రాలు లాగే రథం మీద ఆకాశంలో వస్తున్నట్టు చూశాను. తెల్లని చీరలో సీతాదేవి సముద్రం మధ్యలో ఒక తెల్లని కొండ మీద కూర్చుని ఉంది. రాముడు వచ్చి ఆమెను ఇంటికి తీసుకెళ్ళాడు. ఇంకా, రావణుడు గాడిదలు లాగే బండి మీద దక్షిణ దిక్కుగా వెళ్తూ, బురదలో పడిపోవడం చూశాను!" కాపలాదారులు ఉలిక్కిపడ్డారు. అలాంటి కలలు రాబోయేదానికి సూచనలని అందరికీ తెలుసు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 360, 55, 0.8], ['tree', 300, 198, 1.6], ['monkey', 305, 108, 0.6, { color: '#d9772a' }], ['glow', 150, 198, 0.9], ['person', 150, 198, 1.4, { female: true, skin: 'fair', cloth: '#f0c040', pallu: '#e8a23a' }], ['person', 70, 198, 1.3, { female: true, skin: 'dark', cloth: '#6a5a9a', hair: '#ddd', pallu: '#8a7ab0' }]] },
+        en: '"I also saw a great monkey set Laṅkā on fire," Trijaṭā went on. "This city will fall, and Rāma will win. So do not frighten this lady. Fold your hands and ask her forgiveness. When that day comes, she alone can protect us." The guards fell silent, and one by one they went off to sleep. Sītā wiped her tears. Just then her left eye and left arm began to throb — a good sign for a woman, the elders said. Hope filled her heart like the first light of morning. And high in the tree above, hidden among the leaves, a certain monkey was listening to every word…',
+        te: '"ఒక పెద్ద వానరుడు లంకకు నిప్పు పెట్టడం కూడా చూశాను," అని త్రిజట కొనసాగించింది. "ఈ నగరం కూలిపోతుంది, రాముడు గెలుస్తాడు. కాబట్టి ఈ తల్లిని భయపెట్టకండి. చేతులు జోడించి ఆమెను క్షమించమని అడగండి. ఆ రోజు వచ్చినప్పుడు ఆమె ఒక్కతే మనల్ని కాపాడగలదు." కాపలాదారులు మౌనంగా అయిపోయారు. ఒక్కొక్కరుగా నిద్రకు వెళ్ళిపోయారు. సీతాదేవి కన్నీళ్ళు తుడుచుకుంది. అప్పుడే ఆమె ఎడమ కన్ను, ఎడమ భుజం అదరసాగాయి — స్త్రీకి అది శుభసూచకమని పెద్దలు చెబుతారు. ఉదయపు తొలి వెలుగులా ఆశ ఆమె మనసును నింపింది. పైన చెట్టు ఆకుల మధ్య దాక్కుని, ఒక వానరుడు ప్రతి మాటా వింటున్నాడు…',
+      },
+    ],
+  },
+  {
+    id: 'indra-and-the-loyal-parrot',
+    added: '2026-12-03',
+    epic: 'Mahabharata',
+    chars: ['Indra', 'The Parrot', 'Bhīṣma', 'Yudhiṣṭhira'],
+    title: { en: 'Indra and the Parrot Who Loved Its Tree', te: 'చెట్టును ప్రేమించిన చిలుక' },
+    moral: { en: 'Stand by those who stood by you, in good times and in bad.', te: 'మంచి రోజుల్లోనూ, కష్టకాలంలోనూ మనకు అండగా ఉన్నవారికి మనమూ అండగా ఉండాలి.' },
+    cover: { bg: 'forest', props: [['sun', 60, 50, 0.9], ['tree', 260, 198, 1.6], ['bird', 262, 112, 1.2, { color: '#3a9a4a', wing: '#7acc6a' }], ['glow', 140, 198, 0.9], ['person', 140, 198, 1.5, { cloth: '#f0c040', crown: true, skin: 'fair', raise: true }], ['flowers', 340, 200, 1]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['tree', 300, 198, 1.5], ['bird', 300, 118, 1, { color: '#3a9a4a', wing: '#7acc6a' }], ['archer', 70, 198, 1.2, { cloth: '#7a5a3a' }], ['deer', 190, 198, 1], ['arrow', 250, 140, 1]] },
+        en: 'One day Yudhiṣṭhira asked his grandfather Bhīṣma, "What is the reward of true loyalty?" Bhīṣma smiled and told him this story. In a great forest stood a tall, leafy tree. In a hollow of its trunk lived a little green parrot. He had hatched from his egg right there. When he was a chick, the branches rocked him to sleep, and the leaves kept off the rain and the hot sun. He loved that tree like a mother. One day a hunter shot a poisoned arrow at a deer. The deer leapt away, and the arrow struck the tree instead.',
+        te: 'ఒక రోజు ధర్మరాజు తన తాతగారైన భీష్ముడిని, "నిజమైన విశ్వాసానికి ఫలితం ఏమిటి?" అని అడిగాడు. భీష్ముడు చిరునవ్వుతో ఈ కథ చెప్పాడు. ఒక పెద్ద అడవిలో ఆకులతో నిండిన ఒక ఎత్తైన చెట్టు ఉండేది. దాని కాండంలోని ఒక తొర్రలో ఒక చిన్న పచ్చని చిలుక ఉండేది. అది అక్కడే గుడ్డు నుంచి బయటకు వచ్చింది. పిల్లగా ఉన్నప్పుడు ఆ చెట్టు కొమ్మలు దాన్ని ఊపి నిద్రపుచ్చాయి. దాని ఆకులు వానా ఎండా తగలకుండా కాపాడాయి. ఆ చిలుక ఆ చెట్టును తల్లిలా ప్రేమించింది. ఒక రోజు ఒక వేటగాడు ఒక జింక మీదకు విషం పూసిన బాణం వేశాడు. జింక దూకి తప్పించుకుంది, బాణం ఆ చెట్టుకు గుచ్చుకుంది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['bareTree', 280, 198, 1.4], ['bird', 245, 76, 0.9, { color: '#3a9a4a', wing: '#7acc6a' }], ['person', 140, 198, 1.4, { cloth: '#f4ead2', hair: '#555' }], ['bird', 70, 60, 0.6], ['bird', 100, 45, 0.5], ['cloud', 360, 40, 0.8]] },
+        en: 'The poison spread through the tree. Its leaves turned yellow and fell. Its fruits dried up. Its branches became bare and grey. All the other birds flew away to find new homes. But the little parrot would not leave. With no fruit left to eat, he grew thin and weak, yet he stayed in his hollow. Indra, the king of the gods, saw this and was amazed. "Can a bird be so loyal?" he wondered. So Indra came down to the forest dressed as a brahmin. "Little parrot," he said, "this tree has dried up. The forest is full of green trees. Why don\'t you fly away?"',
+        te: 'విషం చెట్టంతా పాకింది. దాని ఆకులు పసుపు రంగుకు మారి రాలిపోయాయి. పండ్లు ఎండిపోయాయి. కొమ్మలు బోసిపోయి బూడిద రంగుకు మారాయి. మిగతా పక్షులన్నీ కొత్త ఇళ్ళు వెతుక్కుంటూ ఎగిరిపోయాయి. కానీ ఆ చిన్న చిలుక మాత్రం వెళ్ళలేదు. తినడానికి ఒక్క పండు కూడా లేక సన్నబడి, బలహీనమైనా, తన తొర్రలోనే ఉండిపోయింది. దేవతల రాజైన ఇంద్రుడు ఇది చూసి ఆశ్చర్యపోయాడు. "ఒక పక్షికి ఇంత విశ్వాసమా?" అనుకున్నాడు. అందుకే ఇంద్రుడు ఒక బ్రాహ్మణుడి వేషంలో అడవికి దిగి వచ్చాడు. "చిట్టి చిలుకా," అన్నాడు ఆయన, "ఈ చెట్టు ఎండిపోయింది. అడవి నిండా పచ్చని చెట్లు ఉన్నాయి. నువ్వు ఎందుకు ఎగిరిపోవు?"',
+      },
+      {
+        scene: { bg: 'forest', props: [['rain', 290, 105, 1], ['tree', 290, 198, 1.5], ['bird', 292, 118, 1, { color: '#3a9a4a', wing: '#7acc6a' }], ['flowers', 345, 200, 0.9], ['glow', 140, 198, 1], ['person', 140, 198, 1.5, { cloth: '#f0c040', crown: true, skin: 'fair', raise: true }]] },
+        en: 'The parrot bowed his head. "Good sir, I was born in this tree. It fed me and sheltered me when I was small. Now that it is suffering, how can I leave it? That would be ungrateful." Indra\'s eyes filled with joy, and he showed his true, shining form. "Your loyalty has won my heart. Ask for any boon!" The parrot asked nothing for himself. "Please, lord, make my tree green again." Indra sprinkled heavenly nectar on the tree. At once fresh leaves burst out, flowers bloomed and sweet fruits hung from every branch. "So you see," said Bhīṣma, "loyalty is never wasted."',
+        te: 'చిలుక తల వంచి నమస్కరించింది. "అయ్యా, నేను ఈ చెట్టులోనే పుట్టాను. నేను చిన్నగా ఉన్నప్పుడు ఇది నాకు ఆహారం ఇచ్చింది, నీడ ఇచ్చింది. ఇప్పుడు ఇది కష్టంలో ఉంటే దీన్ని వదిలి ఎలా వెళ్ళగలను? అది కృతఘ్నత అవుతుంది." ఇంద్రుడి కళ్ళు ఆనందంతో నిండిపోయాయి. ఆయన తన నిజమైన, తేజోమయమైన రూపంలో కనిపించాడు. "నీ విశ్వాసం నా మనసును గెలుచుకుంది. ఏ వరం కావాలో కోరుకో!" చిలుక తన కోసం ఏమీ అడగలేదు. "స్వామీ, దయచేసి నా చెట్టును మళ్ళీ పచ్చగా చేయండి." ఇంద్రుడు ఆ చెట్టు మీద అమృతం చిలకరించాడు. వెంటనే కొత్త చిగుళ్ళు వచ్చాయి, పూలు పూశాయి, ప్రతి కొమ్మకూ తియ్యని పండ్లు వేలాడాయి. "చూశావా," అన్నాడు భీష్ముడు, "విశ్వాసం ఎప్పుడూ వృథా కాదు."',
+      },
+    ],
+  },
 ];

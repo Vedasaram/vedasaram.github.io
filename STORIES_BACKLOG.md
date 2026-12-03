@@ -170,11 +170,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Vāli and the Buffalo Demon Dundubhi (Rāmāyaṇa) — vali-and-the-buffalo-demon-dundubhi
 - [x] Arjuna and the Gandharva Citraratha (Mahābhārata) — arjuna-and-the-gandharva-chitraratha
 - [x] Hanumān and Laṅkinī, the Guardian of the Gate (Rāmāyaṇa) — hanuman-and-lankini
+- [x] Mudgala and the Handful of Grain (Mahābhārata) — mudgala-and-the-handful-of-grain
+- [x] Trijaṭā's Dream (Rāmāyaṇa) — trijatas-dream
+- [x] Indra and the Parrot Who Loved Its Tree (Mahābhārata) — indra-and-the-loyal-parrot
 
 ## Next
-- [ ] Mudgala and the Handful of Grain (Mahābhārata) — Mudgala, Durvāsa
-- [ ] Trijaṭā's Dream (Rāmāyaṇa) — Trijaṭā, Sītā
-- [ ] Indra and the Parrot Who Loved Its Tree (Mahābhārata) — Indra, the Parrot
 - [ ] Rāma Fights Khara and Dūṣaṇa (Rāmāyaṇa) — Rāma, Khara, Dūṣaṇa, Sītā
 - [ ] Draupadī's Advice to Satyabhāmā (Mahābhārata) — Draupadī, Satyabhāmā, Kṛṣṇa
 - [ ] King Nimi, Who Lives in the Blink of an Eye (Rāmāyaṇa) — Nimi, Vasiṣṭha
