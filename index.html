@@ -4594,6 +4594,7 @@ function renderDhyanaPractice(el) {
     html += `<div class="verse-block${isDone?' done':''}${isExpanded?' expanded':''}" data-key="${key}" onclick="toggleVerse('${key}')">
       <span class="verse-done-mark">✓</span>
       <div class="verse-text">${linesHtml}<span class="verse-num">॥ ${s.n} ॥</span></div>
+      ${meanBtn(key)}
     </div>`;
   }
   el.innerHTML = html;

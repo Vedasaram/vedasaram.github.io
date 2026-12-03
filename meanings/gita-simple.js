@@ -3,6 +3,78 @@
 // Key = the verse's key in the app: gita_ch<C>_v<N>.
 window.SIMPLE = Object.assign(window.SIMPLE || {}, {
 
+// ── Gītā Dhyānam · Invocation Verses ──
+"gita_dhyana_1": {
+  en: "Before reading the Gītā, we greet it like a loving mother. It came straight from Kṛṣṇa, Vyāsa wrote it down inside the Mahābhārata, and it teaches us that we are all one with God. Treating a book as a mother means we come to it with respect and trust, ready to learn.",
+  te: "గీత చదవడానికి ముందు దాన్ని ప్రేమగల అమ్మలా పలకరిస్తాం. అది నేరుగా శ్రీకృష్ణుని నోటి నుండి వచ్చింది, వ్యాసుడు దాన్ని మహాభారతంలో రాశాడు, మనమందరం దేవునితో ఒక్కటే అని నేర్పుతుంది. ఒక గ్రంథాన్ని అమ్మలా చూడటం అంటే గౌరవంతో, నమ్మకంతో, నేర్చుకోవాలనే మనసుతో దాని దగ్గరకు వెళ్ళడం.",
+  hi: "गीता पढ़ने से पहले हम उसे एक प्यारी माँ की तरह प्रणाम करते हैं। यह सीधे कृष्ण से आई, व्यासजी ने इसे महाभारत के भीतर लिखा, और यह सिखाती है कि हम सब ईश्वर से एक हैं। किसी ग्रंथ को माँ मानने का मतलब है उसके पास आदर, भरोसे और सीखने की तैयारी के साथ जाना।"
+},
+"gita_dhyana_2": {
+  en: "Here we thank Vyāsa, the great sage who gave us the Mahābhārata. He is pictured as someone who lit a lamp of wisdom using the whole epic as its oil. Whenever we learn something good, it's right to remember and thank the teacher who made it possible.",
+  te: "ఇక్కడ మనకు మహాభారతాన్ని ఇచ్చిన మహర్షి వ్యాసునికి కృతజ్ఞతలు చెబుతాం. మొత్తం ఇతిహాసాన్నే నూనెగా పోసి జ్ఞానదీపం వెలిగించినవాడిగా ఆయనను వర్ణిస్తారు. ఏదైనా మంచి నేర్చుకున్నప్పుడు, దాన్ని మనకు అందించిన గురువును తలచుకుని కృతజ్ఞత చెప్పడం సరైనది.",
+  hi: "यहाँ हम महर्षि व्यास को धन्यवाद देते हैं, जिन्होंने हमें महाभारत दिया। उन्हें ऐसे व्यक्ति के रूप में देखा गया है जिसने पूरे महाकाव्य को तेल बनाकर ज्ञान का दीपक जलाया। जब भी हम कुछ अच्छा सीखें, तो उस गुरु को याद करना और धन्यवाद देना उचित है जिसने यह संभव बनाया।"
+},
+"gita_dhyana_3": {
+  en: "This paints a lovely picture of Kṛṣṇa on the chariot: one hand holds the reins and whip, the other is raised in the gesture of teaching. He is both a practical helper and a wise teacher. Like a wish-granting tree, He never turns away anyone who comes to Him for help.",
+  te: "ఈ శ్లోకం రథంపై ఉన్న శ్రీకృష్ణుని అందమైన చిత్రాన్ని చూపిస్తుంది: ఒక చేతిలో పగ్గాలు, కొరడా; మరో చేయి బోధించే ముద్రలో. ఆయన పనిలో సాయం చేసే సారథీ, జ్ఞానం నేర్పే గురువూ రెండూ. కల్పవృక్షంలా, సాయం కోసం తన దగ్గరకు వచ్చిన ఎవరినీ ఆయన వెనక్కి పంపడు.",
+  hi: "यह रथ पर बैठे कृष्ण का सुंदर चित्र है: एक हाथ में लगाम और चाबुक, दूसरा हाथ उपदेश की मुद्रा में। वे काम में मदद करने वाले सारथी भी हैं और ज्ञान देने वाले गुरु भी। कल्पवृक्ष की तरह, वे मदद माँगने आए किसी को भी खाली हाथ नहीं लौटाते।"
+},
+"gita_dhyana_4": {
+  en: "We remember who Kṛṣṇa is: Vasudeva and Devakī's beloved son, the hero who defeated the cruel Kaṃsa, and the teacher of the whole world. The same Kṛṣṇa who fought evil also teaches us how to live — strength and wisdom go together.",
+  te: "శ్రీకృష్ణుడు ఎవరో గుర్తు చేసుకుంటాం: వసుదేవ దేవకీల ముద్దుల కొడుకు, క్రూరుడైన కంసుణ్ణి ఓడించిన వీరుడు, లోకమంతటికీ గురువు. చెడుతో పోరాడిన అదే శ్రీకృష్ణుడు మనం ఎలా బతకాలో కూడా నేర్పుతాడు — బలం, జ్ఞానం కలిసే ఉంటాయి.",
+  hi: "हम याद करते हैं कि कृष्ण कौन हैं: वसुदेव और देवकी के प्यारे पुत्र, क्रूर कंस को हराने वाले वीर, और पूरे जगत के गुरु। जिस कृष्ण ने बुराई से लड़ाई की, वही हमें जीना भी सिखाते हैं — शक्ति और ज्ञान साथ-साथ चलते हैं।"
+},
+"gita_dhyana_5": {
+  en: "The great war is pictured as a terrifying river full of sharks, crocodiles, huge waves and whirlpools — each one a mighty warrior on the other side. The Pāṇḍavas could never have crossed it alone, but with Kṛṣṇa steering their boat, they made it. Life's dangerous rivers can be crossed too, if we let God be our boatman.",
+  te: "మహాయుద్ధాన్ని మొసళ్ళు, మకరాలు, పెద్ద అలలు, సుడిగుండాలతో నిండిన భయంకరమైన నదిగా చూపిస్తారు — అవన్నీ అవతలి పక్షంలోని మహావీరులే. పాండవులు ఒంటరిగా ఆ నదిని ఎప్పటికీ దాటలేరు, కానీ శ్రీకృష్ణుడు వారి పడవ నడిపాడు కాబట్టి దాటారు. దేవుణ్ణి మన పడవ నడిపేవాడిగా ఉండనిస్తే, జీవితంలోని ప్రమాదకరమైన నదులను కూడా దాటగలం.",
+  hi: "महायुद्ध को एक डरावनी नदी के रूप में दिखाया गया है, जो मगरों, ग्राहों, ऊँची लहरों और भँवरों से भरी है — हर एक दूसरे पक्ष का कोई महावीर है। पांडव अकेले इसे कभी पार नहीं कर सकते थे, पर कृष्ण उनकी नाव खे रहे थे, इसलिए पार हो गए। अगर हम ईश्वर को अपना नाविक बनने दें, तो जीवन की खतरनाक नदियाँ भी पार हो सकती हैं।"
+},
+"gita_dhyana_6": {
+  en: "The Mahābhārata is described as a beautiful lotus: its fragrance is the Gītā, its many stories are its petals and threads, and good people keep coming back to it like bees to honey. The prayer is that this lotus will clean away the negativity of our times. Good stories, read again and again, quietly make our minds purer.",
+  te: "మహాభారతాన్ని అందమైన తామరపువ్వుగా వర్ణిస్తారు: దాని సువాసన గీత, దాని అనేక కథలు రేకులూ కేసరాలూ, మంచివాళ్ళు తుమ్మెదలు తేనె కోసం వచ్చినట్లు మళ్ళీ మళ్ళీ దాని దగ్గరకు వస్తారు. ఈ పద్మం మన కాలంలోని చెడును కడిగేయాలని ఇక్కడ ప్రార్థిస్తాం. మంచి కథలను మళ్ళీ మళ్ళీ చదివితే మన మనసు నిశ్శబ్దంగా స్వచ్ఛమవుతుంది.",
+  hi: "महाभारत को एक सुंदर कमल बताया गया है: उसकी सुगंध गीता है, उसकी अनेक कथाएँ उसकी पंखुड़ियाँ और केसर हैं, और अच्छे लोग भौंरों की तरह बार-बार उसके पास आते हैं। प्रार्थना यह है कि यह कमल हमारे समय की बुराई को धो दे। अच्छी कथाएँ बार-बार पढ़ने से मन चुपचाप निर्मल होता जाता है।"
+},
+"gita_dhyana_7": {
+  en: "This famous verse says God's grace can do the impossible — help someone who cannot speak become a great speaker, and someone who cannot walk climb a mountain. Whatever our weakness, we should never think we are too small for God to lift us up.",
+  te: "దేవుని కృప అసాధ్యాన్ని కూడా సాధ్యం చేస్తుందని ఈ ప్రసిద్ధ శ్లోకం చెబుతుంది — మాట్లాడలేనివాడు గొప్ప వక్త అవుతాడు, నడవలేనివాడు కొండ ఎక్కుతాడు. మనలో ఏ బలహీనత ఉన్నా, దేవుడు మనల్ని పైకి లేపలేనంత చిన్నవాళ్ళం అని ఎప్పుడూ అనుకోకూడదు.",
+  hi: "यह प्रसिद्ध श्लोक कहता है कि ईश्वर की कृपा असंभव को भी संभव कर देती है — जो बोल नहीं सकता वह अच्छा वक्ता बन जाता है, और जो चल नहीं सकता वह पहाड़ चढ़ जाता है। हमारी कमज़ोरी चाहे जो हो, कभी यह न सोचें कि हम इतने छोटे हैं कि ईश्वर हमें उठा नहीं सकते।"
+},
+"gita_dhyana_8": {
+  en: "Many families say this verse every day. It draws a calm, beautiful picture of Lord Viṣṇu resting on the great serpent — peaceful, vast as the sky, dark as a rain cloud, holding the whole universe. Just picturing Him this way calms the mind and takes away fear.",
+  te: "చాలా కుటుంబాలు ఈ శ్లోకాన్ని రోజూ చదువుతాయి. శేషుడిపై పవళించిన విష్ణువు యొక్క ప్రశాంతమైన, అందమైన రూపాన్ని ఇది చిత్రిస్తుంది — శాంతంగా, ఆకాశమంత విశాలంగా, వర్షమేఘంలా నల్లగా, విశ్వమంతటినీ మోస్తూ. ఆయనను ఇలా మనసులో ఊహించుకుంటేనే మనసు శాంతిస్తుంది, భయం పోతుంది.",
+  hi: "कई परिवार यह श्लोक रोज़ बोलते हैं। यह शेषनाग पर लेटे भगवान विष्णु का शांत, सुंदर चित्र बनाता है — शांत, आकाश जैसे विशाल, बादल जैसे श्याम, पूरे ब्रह्मांड को सँभाले हुए। उन्हें इस रूप में मन में देखने भर से मन शांत होता है और डर दूर हो जाता है।"
+},
+"gita_dhyana_9": {
+  en: "Everyone praises this God — the great gods with hymns, the Vedic singers with their chants, the yogis in deep meditation. Yet no one, not even the gods, has ever found His limit. It reminds us to stay humble: however much we learn, God is always greater.",
+  te: "అందరూ ఈ దేవుణ్ణే స్తుతిస్తారు — మహాదేవతలు స్తోత్రాలతో, వేద గాయకులు మంత్రాలతో, యోగులు లోతైన ధ్యానంతో. అయినా దేవతలతో సహా ఎవరూ ఆయన అంతాన్ని కనుక్కోలేదు. ఇది మనకు వినయం నేర్పుతుంది: మనం ఎంత నేర్చుకున్నా, దేవుడు ఎప్పుడూ అంతకంటే గొప్పవాడే.",
+  hi: "सब इसी ईश्वर की स्तुति करते हैं — बड़े देवता स्तोत्रों से, वेद गाने वाले मंत्रों से, योगी गहरे ध्यान से। फिर भी देवताओं समेत कोई भी उनका अंत नहीं पा सका। यह हमें विनम्र रहना सिखाता है: हम कितना भी सीख लें, ईश्वर हमेशा उससे बड़े हैं।"
+},
+"gita_dhyana_10": {
+  en: "Before starting the Mahābhārata, we bow to Nārāyaṇa and Nara (Kṛṣṇa and Arjuna), to Sarasvatī, the goddess of learning, and to Vyāsa, the author. It's a good habit: before any study, pause and remember those who make learning possible.",
+  te: "మహాభారతం మొదలుపెట్టే ముందు నారాయణునికీ నరునికీ (శ్రీకృష్ణార్జునులకు), విద్యాదేవత సరస్వతికీ, రచయిత వ్యాసునికీ నమస్కరిస్తాం. ఇది మంచి అలవాటు: ఏదైనా చదువు మొదలుపెట్టే ముందు, ఆ విద్యను మనకు అందించేవారిని ఒక్క క్షణం తలచుకోవాలి.",
+  hi: "महाभारत शुरू करने से पहले हम नारायण और नर (कृष्ण और अर्जुन), विद्या की देवी सरस्वती, और रचयिता व्यासजी को प्रणाम करते हैं। यह अच्छी आदत है: कोई भी पढ़ाई शुरू करने से पहले, उन्हें एक पल याद करें जो सीखना संभव बनाते हैं।"
+},
+"gita_dhyana_11": {
+  en: "Kṛṣṇa is described as pure being, pure awareness and pure joy. He does great things effortlessly, He is the real teacher, and He silently watches over every thought in our minds. Knowing that God sees our heart encourages us to keep our thoughts clean.",
+  te: "శ్రీకృష్ణుడు స్వచ్ఛమైన ఉనికి, స్వచ్ఛమైన చైతన్యం, స్వచ్ఛమైన ఆనందం అని ఇక్కడ వర్ణిస్తారు. గొప్ప పనులను ఆయన అలవోకగా చేస్తాడు, ఆయనే నిజమైన గురువు, మన మనసులోని ప్రతి ఆలోచననూ ఆయన మౌనంగా చూస్తుంటాడు. దేవుడు మన హృదయాన్ని చూస్తున్నాడని తెలిస్తే, మన ఆలోచనలను మంచిగా ఉంచుకోవాలనిపిస్తుంది.",
+  hi: "कृष्ण को शुद्ध अस्तित्व, शुद्ध चेतना और शुद्ध आनंद बताया गया है। वे बड़े काम सहज ही कर देते हैं, वही सच्चे गुरु हैं, और हमारे मन के हर विचार को चुपचाप देखते रहते हैं। यह जानकर कि ईश्वर हमारा दिल देखते हैं, हमें अपने विचार साफ़ रखने की प्रेरणा मिलती है।"
+},
+"gita_dhyana_12": {
+  en: "A sweet, simple picture: the Upaniṣads are cows, Kṛṣṇa milks them, Arjuna is the calf for whose sake the milk flows, and the Gītā is the milk itself — which all of us can drink. In other words, the Gītā gives us the best of all the ancient wisdom in one easy-to-take form.",
+  te: "ఒక తీయని, సరళమైన చిత్రం: ఉపనిషత్తులు ఆవులు, శ్రీకృష్ణుడు వాటిని పితుకుతాడు, అర్జునుడు దూడ — అతని కోసమే పాలు వస్తాయి, ఆ పాలే గీత — మనమందరం తాగవచ్చు. అంటే, ప్రాచీన జ్ఞానంలోని సారమంతటినీ గీత ఒకేచోట, సులభంగా తీసుకోగలిగే రూపంలో మనకిస్తుంది.",
+  hi: "एक मीठा, सरल चित्र: उपनिषद गायें हैं, कृष्ण उन्हें दुहते हैं, अर्जुन बछड़ा है जिसके लिए दूध उतरता है, और गीता वही दूध है — जिसे हम सब पी सकते हैं। यानी गीता सारे प्राचीन ज्ञान का सार एक ही जगह, आसानी से लेने लायक रूप में देती है।"
+},
+"gita_dhyana_13": {
+  en: "This is the promise of reading the Gītā sincerely: fear and sorrow fall away, and we come close to God. The key word is 'sincerely' — not rushing through it, but reading with an open, careful mind.",
+  te: "గీతను మనస్ఫూర్తిగా చదివితే దక్కే వాగ్దానం ఇది: భయం, దుఃఖం దూరమవుతాయి, మనం దేవునికి దగ్గరవుతాం. ఇక్కడ ముఖ్యమైన మాట 'మనస్ఫూర్తిగా' — హడావుడిగా కాకుండా, తెరిచిన మనసుతో, శ్రద్ధగా చదవడం.",
+  hi: "गीता को सच्चे मन से पढ़ने का यही वादा है: डर और दुख दूर हो जाते हैं, और हम ईश्वर के पास पहुँचते हैं। मुख्य शब्द है 'सच्चे मन से' — जल्दबाज़ी में नहीं, बल्कि खुले और ध्यान भरे मन से पढ़ना।"
+},
+"gita_dhyana_14": {
+  en: "The final verse keeps it simple: one book to guide us, one God to love, His names as our prayer, and serving Him as our work. When life feels complicated and confusing, coming back to this one focus brings clarity and peace.",
+  te: "చివరి శ్లోకం విషయాన్ని చాలా సరళంగా చెబుతుంది: మనల్ని నడిపించే ఒకే గ్రంథం, ప్రేమించే ఒకే దైవం, ఆయన నామాలే మన ప్రార్థన, ఆయన సేవే మన పని. జీవితం గందరగోళంగా అనిపించినప్పుడు, ఈ ఒక్క లక్ష్యానికి తిరిగి వస్తే స్పష్టత, శాంతి కలుగుతాయి.",
+  hi: "आखिरी श्लोक बात को सरल रखता है: राह दिखाने वाला एक ग्रंथ, प्रेम करने के लिए एक ईश्वर, उनके नाम ही हमारी प्रार्थना, और उनकी सेवा ही हमारा काम। जब जीवन उलझा हुआ लगे, तो इसी एक लक्ष्य पर लौटने से स्पष्टता और शांति मिलती है।"
+},
+
 // ── Chapter 1 · Arjuna Viṣāda Yoga ──
 "gita_ch1_v1": {
   en: "The Gītā opens with a worried old king. Dhṛtarāṣṭra is blind, and his trusted helper Sañjaya can see the battlefield from far away. Notice the words ‘my sons’ and ‘Pāṇḍu’s sons’ — even though they are all one family, he divides them. That small ‘mine versus theirs’ is where the whole war began.",

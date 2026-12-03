@@ -2,6 +2,78 @@
 // Written fresh in plain words (English, Telugu, Hindi). Key = the verse's key in the app: gita_ch<C>_v<N>.
 window.MEANINGS = Object.assign(window.MEANINGS || {}, {
 
+// ── Gītā Dhyānam · Invocation Verses ──
+"gita_dhyana_1": {
+  en: "Om. O Mother Bhagavad Gītā — taught to Pārtha by Lord Nārāyaṇa Himself, set by the ancient sage Vyāsa in the middle of the Mahābhārata, divine, in eighteen chapters, showering the nectar of non-duality and ending the cycle of birth and death — on you, O Mother, I meditate again and again.",
+  te: "ఓం. అమ్మా భగవద్గీతా! స్వయంగా నారాయణుడే పార్థునికి బోధించినదానవు, ప్రాచీన ముని వ్యాసుడు మహాభారతం మధ్యలో కూర్చినదానవు, అద్వైతామృతాన్ని వర్షించేదానవు, పద్దెనిమిది అధ్యాయాల దివ్యమైనదానవు, జనన మరణాల చక్రాన్ని తొలగించేదానవు — అమ్మా, నిన్నే నేను మళ్ళీ మళ్ళీ ధ్యానిస్తున్నాను.",
+  hi: "ॐ। हे माँ भगवद्गीता! तुम्हें स्वयं भगवान नारायण ने पार्थ को सिखाया, प्राचीन मुनि व्यास ने महाभारत के बीच में पिरोया; तुम दिव्य हो, अठारह अध्यायों वाली हो, अद्वैत का अमृत बरसाती हो और जन्म-मरण के चक्र को मिटाती हो — हे माँ, मैं बार-बार तुम्हारा ही ध्यान करता हूँ।"
+},
+"gita_dhyana_2": {
+  en: "Salutations to you, O Vyāsa of vast intellect, whose eyes are long like the petals of a full-blown lotus — by you the lamp of knowledge was lit, filled with the oil of the Mahābhārata.",
+  te: "విశాలమైన బుద్ధి కలవాడా, వికసించిన తామర రేకుల వంటి పొడవైన కన్నులు కలవాడా, వ్యాసమహర్షీ, నీకు నమస్కారం — మహాభారతమనే నూనెతో నింపి జ్ఞానమనే దీపాన్ని వెలిగించినది నువ్వే.",
+  hi: "हे विशाल बुद्धि वाले व्यासजी, खिले हुए कमल की पंखुड़ियों जैसे लंबे नेत्रों वाले, आपको नमस्कार — आपने ही महाभारत रूपी तेल से भरकर ज्ञान का दीपक जलाया।"
+},
+"gita_dhyana_3": {
+  en: "Salutations to Kṛṣṇa — the wish-fulfilling tree for all who take refuge in Him, who holds the charioteer's whip in one hand and shows the sign of knowledge with the other, and who milks out the nectar of the Gītā.",
+  te: "శరణు కోరినవారికి కల్పవృక్షం వంటివాడు, ఒక చేతిలో రథసారథి కొరడా పట్టుకుని, మరో చేతితో జ్ఞానముద్ర చూపేవాడు, గీతామృతాన్ని పితికి ఇచ్చినవాడు అయిన శ్రీకృష్ణునికి నమస్కారం.",
+  hi: "उन श्रीकृष्ण को नमस्कार — जो शरण में आने वालों के लिए कल्पवृक्ष हैं, जिनके एक हाथ में सारथी का चाबुक है और दूसरे हाथ में ज्ञानमुद्रा है, और जिन्होंने गीता रूपी अमृत दुहकर दिया।"
+},
+"gita_dhyana_4": {
+  en: "I bow to Kṛṣṇa, the teacher of the whole world — the divine son of Vasudeva, the destroyer of Kaṃsa and Cāṇūra, and the supreme joy of Devakī.",
+  te: "వసుదేవుని కుమారుడు, దివ్యుడు, కంసుణ్ణీ చాణూరుణ్ణీ సంహరించినవాడు, దేవకీదేవికి పరమానందం అయినవాడు, జగద్గురువు అయిన శ్రీకృష్ణునికి నేను నమస్కరిస్తున్నాను.",
+  hi: "मैं जगद्गुरु श्रीकृष्ण को प्रणाम करता हूँ — जो वसुदेव के दिव्य पुत्र हैं, कंस और चाणूर का संहार करने वाले हैं, और देवकी के परम आनंद हैं।"
+},
+"gita_dhyana_5": {
+  en: "The river of the Kurukṣetra war — its banks were Bhīṣma and Droṇa, its water Jayadratha, its blue lotus the king of Gāndhāra, its shark Śalya, its current Kṛpa, its rolling waves Karṇa, its fierce crocodiles Aśvatthāmā and Vikarṇa, its whirlpool Duryodhana — that river the Pāṇḍavas truly crossed, with Keśava as their boatman.",
+  te: "కురుక్షేత్ర యుద్ధమనే నదికి భీష్మద్రోణులు గట్లు, జయద్రథుడు నీరు, గాంధార రాజు నల్ల కలువ, శల్యుడు మొసలి, కృపుడు ప్రవాహం, కర్ణుడు ఎగసిపడే అలలు, అశ్వత్థామ వికర్ణులు భయంకరమైన మకరాలు, దుర్యోధనుడు సుడిగుండం — అలాంటి నదిని పాండవులు నిజంగా దాటారు; వారి పడవ నడిపినవాడు కేశవుడే.",
+  hi: "कुरुक्षेत्र युद्ध रूपी नदी — जिसके किनारे भीष्म और द्रोण थे, जल जयद्रथ, नील कमल गांधार नरेश, ग्राह शल्य, धारा कृप, उफनती लहरें कर्ण, भयानक मगर अश्वत्थामा और विकर्ण, और भँवर दुर्योधन था — उस नदी को पांडवों ने सचमुच पार किया, क्योंकि उनके नाविक केशव थे।"
+},
+"gita_dhyana_6": {
+  en: "May the spotless lotus of the Mahābhārata — born from the words of Vyāsa, son of Parāśara, rich with the fragrance of the Gītā's meaning, its filaments the many stories, opened wide by the stories of Hari, and drunk with joy day after day by good people as bees drink honey — destroy the stains of the Kali age and bring us the highest good.",
+  te: "పరాశర పుత్రుడైన వ్యాసుని వాక్కుల నుండి పుట్టిన నిర్మలమైన మహాభారత పద్మం — గీతార్థమనే సుగంధంతో ఘుమఘుమలాడేది, అనేక ఉపకథలే దాని కేసరాలు, హరికథలతో పూర్తిగా వికసించినది, సజ్జనులనే తుమ్మెదలు రోజూ ఆనందంగా తేనె తాగేది — కలియుగ మాలిన్యాన్ని పోగొట్టి మనకు పరమ శ్రేయస్సును ఇచ్చుగాక.",
+  hi: "पराशर-पुत्र व्यास की वाणी से जन्मा महाभारत रूपी निर्मल कमल — जो गीता के अर्थ की सुगंध से भरा है, अनेक कथाएँ जिसके केसर हैं, हरि-कथाओं से जो पूरा खिला है, और जिसका रस सज्जन रूपी भौंरे प्रतिदिन आनंद से पीते हैं — कलियुग के मैल को मिटाकर हमारा परम कल्याण करे।"
+},
+"gita_dhyana_7": {
+  en: "I bow to Mādhava, the embodiment of supreme bliss, whose grace makes the mute speak eloquently and the lame cross over mountains.",
+  te: "ఎవరి కృప మూగవాణ్ణి వాక్చాతుర్యం కలవాణ్ణిగా చేస్తుందో, కుంటివాణ్ణి కొండలు దాటేలా చేస్తుందో, ఆ పరమానంద స్వరూపుడైన మాధవునికి నేను నమస్కరిస్తున్నాను.",
+  hi: "जिनकी कृपा गूँगे को वाचाल बना देती है और लंगड़े को पर्वत लाँघने योग्य बना देती है, उन परमानंद स्वरूप माधव को मैं प्रणाम करता हूँ।"
+},
+"gita_dhyana_8": {
+  en: "I bow to Viṣṇu — peaceful in form, resting on the serpent, with a lotus at His navel, Lord of the gods, support of the universe, vast like the sky, dark as a rain cloud, beautiful in every limb, beloved of Lakṣmī, lotus-eyed, reached by yogis through meditation in the heart, remover of the fear of worldly life, the one Lord of all the worlds.",
+  te: "ప్రశాంతమైన ఆకారం కలవాడు, శేషశయనుడు, నాభిలో పద్మం కలవాడు, దేవతలకు ప్రభువు, విశ్వానికి ఆధారం, ఆకాశంలా అనంతుడు, మేఘం వంటి నల్లని వర్ణం కలవాడు, మంగళకరమైన శరీరం కలవాడు, లక్ష్మీదేవికి ప్రియుడు, తామర కన్నులవాడు, యోగులు హృదయంలో ధ్యానం ద్వారా చేరుకునేవాడు, సంసార భయాన్ని పోగొట్టేవాడు, సర్వలోకాలకూ ఏకైక నాథుడు అయిన విష్ణువుకు నేను నమస్కరిస్తున్నాను.",
+  hi: "मैं विष्णु को प्रणाम करता हूँ — जिनका स्वरूप शांत है, जो शेषनाग पर शयन करते हैं, जिनकी नाभि में कमल है, जो देवताओं के स्वामी, जगत के आधार, आकाश जैसे व्यापक, मेघ जैसे श्याम वर्ण और सुंदर अंगों वाले हैं, लक्ष्मीपति, कमलनयन, योगियों के हृदय में ध्यान से प्राप्त होने वाले, संसार के भय को हरने वाले और सब लोकों के एकमात्र नाथ हैं।"
+},
+"gita_dhyana_9": {
+  en: "Salutations to that God whom Brahmā, Varuṇa, Indra, Rudra and the Maruts praise with divine hymns; whom the Sāma singers sing through the Vedas with their limbs, their pada and krama recitations and the Upaniṣads; whom yogis see with minds settled in meditation and absorbed in Him; and whose limit neither gods nor demons know.",
+  te: "బ్రహ్మ, వరుణుడు, ఇంద్రుడు, రుద్రుడు, మరుత్తులు దివ్య స్తోత్రాలతో ఎవరిని స్తుతిస్తారో; సామగానం చేసేవారు అంగాలతో, పద-క్రమ పాఠాలతో, ఉపనిషత్తులతో కూడిన వేదాల ద్వారా ఎవరిని గానం చేస్తారో; యోగులు ధ్యానంలో నిలిచి, ఆయనలోనే లీనమైన మనస్సుతో ఎవరిని దర్శిస్తారో; దేవతలకూ రాక్షసులకూ ఎవరి అంతం తెలియదో — ఆ దేవునికి నమస్కారం.",
+  hi: "उस देव को नमस्कार — जिनकी स्तुति ब्रह्मा, वरुण, इंद्र, रुद्र और मरुद्गण दिव्य स्तोत्रों से करते हैं; सामगान करने वाले अंगों, पद-क्रम पाठ और उपनिषदों सहित वेदों से जिनका गान करते हैं; योगी ध्यान में स्थित, उन्हीं में लीन मन से जिनका दर्शन करते हैं; और जिनका अंत न देवता जानते हैं न असुर।"
+},
+"gita_dhyana_10": {
+  en: "Having bowed to Nārāyaṇa, to Nara, the best of men, to the goddess Sarasvatī and to Vyāsa, one should then recite the 'Jaya' — the Mahābhārata.",
+  te: "నారాయణునికీ, నరులలో ఉత్తముడైన నరునికీ, సరస్వతీదేవికీ, వ్యాసునికీ నమస్కరించిన తరువాతే 'జయ' అనే మహాభారతాన్ని పఠించాలి.",
+  hi: "नारायण को, नरों में श्रेष्ठ नर को, देवी सरस्वती को और व्यासजी को नमस्कार करके ही फिर 'जय' — यानी महाभारत — का पाठ करना चाहिए।"
+},
+"gita_dhyana_11": {
+  en: "Salutations to Kṛṣṇa — whose nature is existence, consciousness and bliss, who does everything without strain, who is known through Vedānta, the true teacher, and the witness of our minds.",
+  te: "సచ్చిదానంద స్వరూపుడు, శ్రమ లేకుండానే అన్ని పనులూ చేసేవాడు, వేదాంతం ద్వారా తెలుసుకోదగినవాడు, గురువు, మన బుద్ధికి సాక్షి అయిన శ్రీకృష్ణునికి నమస్కారం.",
+  hi: "उन श्रीकृष्ण को नमस्कार — जिनका स्वरूप सत्, चित् और आनंद है, जो बिना किसी कष्ट के सब कुछ करते हैं, जो वेदांत से जाने जाते हैं, जो गुरु हैं और हमारी बुद्धि के साक्षी हैं।"
+},
+"gita_dhyana_12": {
+  en: "All the Upaniṣads are the cows; the one who milks them is Kṛṣṇa, the cowherd's son; Pārtha is the calf; the wise are the ones who drink; and the milk is the great nectar of the Gītā.",
+  te: "ఉపనిషత్తులన్నీ ఆవులు; వాటిని పితికేవాడు గోపాలనందనుడైన శ్రీకృష్ణుడు; పార్థుడు దూడ; జ్ఞానులు ఆ పాలను తాగేవారు; ఆ పాలు గొప్పదైన గీతామృతం.",
+  hi: "सारे उपनिषद गायें हैं; उन्हें दुहने वाले ग्वाले के पुत्र श्रीकृष्ण हैं; पार्थ बछड़ा है; ज्ञानी जन उसे पीने वाले हैं; और वह दूध गीता का महान अमृत है।"
+},
+"gita_dhyana_13": {
+  en: "Whoever reads this holy scripture, the Gītā, with care and a disciplined mind reaches the abode of Viṣṇu, free from fear, sorrow and the like.",
+  te: "పవిత్రమైన ఈ గీతాశాస్త్రాన్ని శ్రద్ధగా, నియమంతో పఠించే మనిషి భయం, శోకం మొదలైనవి లేకుండా విష్ణుపదాన్ని పొందుతాడు.",
+  hi: "जो मनुष्य इस पवित्र गीता-शास्त्र को संयम और श्रद्धा से पढ़ता है, वह भय, शोक आदि से मुक्त होकर विष्णु के परम धाम को प्राप्त करता है।"
+},
+"gita_dhyana_14": {
+  en: "Let there be one scripture — the song sung by Devakī's son; one God — Devakī's son alone; one mantra — His names; and one work — service to that God.",
+  te: "ఒకే శాస్త్రం — దేవకీపుత్రుడు గానం చేసిన గీత; ఒకే దైవం — ఆ దేవకీపుత్రుడే; ఒకే మంత్రం — ఆయన నామాలు; ఒకే కర్మ — ఆ దేవుని సేవ.",
+  hi: "एक ही शास्त्र — देवकीपुत्र का गाया हुआ गीत; एक ही देव — केवल देवकीपुत्र; एक ही मंत्र — उनके नाम; और एक ही कर्म — उस देव की सेवा।"
+},
+
 // ── Chapter 1 · Arjuna Viṣāda Yoga ──
 "gita_ch1_v1": {
   en: "Dhṛtarāṣṭra said: Sañjaya, on the holy field of Kurukṣetra, the field of dharma, my sons and the sons of Pāṇḍu gathered together, eager to fight — what did they do?",
