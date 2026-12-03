@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Hemu (hemu) — from Rewari to Delhi; minister of Ādil Shāh Sūr; twenty-two battles; crowned Vikramāditya in Delhi (1556); the second battle of Pānipat
 - [ ] Rāṇī Durgāvatī (durgavati) — Candela princess, Gond queen of Garha-Katanga; her reservoirs; wars with Bāz Bahādur of Malwa; the Mughal invasion under Āsaf Khān and her last stand (1564)
 - [ ] Rājā Mān Siṃh I (mansingh) — Kachhwāhā of Amber; Akbar's general; Haldīghāṭī from the other side; Kabul, Bihar, Bengal and Odisha; the Govinddevjī temple at Vrindavan and his building at Rohtās and Amber
 - [ ] Pratāparudra (prataparudra) — last Kākatīya of Orugallu; the Nāyaka system; the Delhi invasions of 1303–1323; the fall of Orugallu; the Pratāparudrīya and later Telugu memory
@@ -101,3 +100,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Śaśāṅka (shashanka) — 8 chapters — 2026-11-30
 - [x] Kṛṣṇa III (kannara) — 8 chapters — 2026-12-01
 - [x] Kumāragupta I (kumaragupta) — 8 chapters — 2026-12-02
+- [x] Hemu (hemu) — 8 chapters — 2026-12-03
