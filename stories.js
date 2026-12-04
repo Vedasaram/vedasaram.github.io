@@ -4303,4 +4303,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'rama-fights-khara-and-dushana',
+    added: '2026-12-04',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Khara', 'Dūṣaṇa', 'Lakṣmaṇa', 'Sītā', 'Śūrpaṇakhā'],
+    title: { en: 'Rāma Fights Khara and Dūṣaṇa', te: 'ఖరదూషణులతో రాముడి యుద్ధం' },
+    moral: { en: 'A calm and brave heart can stand firm against a whole army.', te: 'ప్రశాంతమైన, ధైర్యమైన మనసు ఉంటే ఒక్కరైనా సైన్యమంతటినీ ఎదిరించవచ్చు.' },
+    cover: { bg: 'forest', props: [['sun', 50, 50, 0.8], ['archer', 110, 198, 1.5, { skin: 'blue', cloth: '#f0c040', crown: true }], ['arrow', 210, 120, 1], ['demon', 265, 198, 0.95, { color: '#5a7a5a', raise: true }], ['demon', 340, 198, 1.1, { color: '#7a3a3a', raise: true }]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['person', 80, 198, 1.3, { female: true, skin: 'dark', cloth: '#8a3a6a', pallu: '#5a2a4a', raise: true }], ['demon', 190, 198, 1.15, { color: '#7a3a3a', raise: true }], ['demon', 280, 198, 0.85], ['demon', 345, 198, 0.85, { color: '#5a7a5a' }], ['cloud', 250, 35, 0.8]] },
+        en: 'Crying and furious, Śūrpaṇakhā ran to the forest of Janasthāna, where her brother Khara led a great band of rākṣasas. "Look what those two princes in Pañcavaṭī have done to me!" she wailed. Khara\'s eyes burned red. "Who dares to hurt my sister?" he roared. He sent fourteen of his fiercest rākṣasas to drag the princes back. They came rushing to Rāma\'s hut, waving spears and clubs. Rāma calmly lifted his bow. "We live here in peace, protecting the sages," he said. "Go back, or face my arrows." But they charged anyway. Fourteen arrows flew from Rāma\'s bow — and not one of those fourteen rākṣasas ever troubled anyone again.',
+        te: 'ఏడుస్తూ, కోపంతో రగిలిపోతూ శూర్పణఖ జనస్థానానికి పరుగెత్తింది. అక్కడ ఆమె అన్న ఖరుడు ఒక పెద్ద రాక్షస సైన్యానికి నాయకుడు. "పంచవటిలో ఉన్న ఆ ఇద్దరు రాకుమారులు నన్ను ఏం చేశారో చూడు!" అని గోల పెట్టింది. ఖరుడి కళ్ళు ఎర్రబడ్డాయి. "నా చెల్లెలిని బాధపెట్టే ధైర్యం ఎవరికుంది?" అని గర్జించాడు. ఆ రాకుమారులను పట్టుకురమ్మని పద్నాలుగు మంది భయంకరమైన రాక్షసులను పంపాడు. వాళ్ళు శూలాలు, గదలు ఊపుకుంటూ రాముడి పర్ణశాల దగ్గరకు దూసుకొచ్చారు. రాముడు ప్రశాంతంగా విల్లు ఎత్తాడు. "మేము మునులను కాపాడుతూ ఇక్కడ శాంతంగా ఉంటున్నాం," అన్నాడు. "వెనక్కి వెళ్ళండి, లేకపోతే నా బాణాలను ఎదుర్కోవాలి." అయినా వాళ్ళు మీదికి దూకారు. రాముడి విల్లు నుంచి పద్నాలుగు బాణాలు దూసుకెళ్ళాయి — ఆ పద్నాలుగు మందిలో ఒక్కడు కూడా మళ్ళీ ఎవరినీ బాధపెట్టలేదు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['cave', 80, 198, 1], ['person', 150, 198, 1.2, { skin: 'fair', cloth: '#e8a23a' }], ['person', 185, 198, 1.15, { female: true, skin: 'fair', cloth: '#f0c040', pallu: '#e8a23a' }], ['archer', 270, 198, 1.35, { skin: 'blue', cloth: '#f0c040', crown: true }], ['drum', 365, 198, 0.9]] },
+        en: 'Śūrpaṇakhā ran back screaming, and now Khara was truly enraged. He gathered his whole army — fourteen thousand rākṣasas — with his commander Dūṣaṇa and the three-headed Triśiras. Drums boomed, dust rose to the sky, and the ground shook under their feet. Rāma heard the noise and turned to his brother. "Lakṣmaṇa, take Sītā to the cave on the mountain and guard her well. Do not argue — I will face them alone." Lakṣmaṇa bowed, took Sītā by the hand and led her away. Rāma put on his armour, tied on his quiver of arrows and stood waiting in front of the hut. High above, the gods and sages gathered in the sky to watch.',
+        te: 'శూర్పణఖ మళ్ళీ అరుస్తూ వెనక్కి పరుగెత్తింది. ఈసారి ఖరుడికి కోపం నషాళానికి అంటింది. తన సైన్యమంతటినీ — పద్నాలుగు వేల మంది రాక్షసులను — సేనాపతి దూషణుడినీ, మూడు తలల త్రిశిరుడినీ వెంటబెట్టుకుని బయలుదేరాడు. డప్పులు మోగాయి, దుమ్ము ఆకాశానికి లేచింది, వాళ్ళ అడుగులకు నేల వణికింది. ఆ చప్పుడు విని రాముడు తమ్ముడి వైపు తిరిగాడు. "లక్ష్మణా, సీతను కొండ మీది గుహలోకి తీసుకువెళ్ళి జాగ్రత్తగా కాపాడు. ఎదురు చెప్పకు — వాళ్ళను నేనొక్కడినే ఎదుర్కొంటాను." లక్ష్మణుడు నమస్కరించి, సీతాదేవి చేయి పట్టుకుని తీసుకువెళ్ళాడు. రాముడు కవచం ధరించి, అమ్ముల పొది కట్టుకుని, పర్ణశాల ముందు నిలబడ్డాడు. పైన ఆకాశంలో దేవతలు, మునులు ఆ యుద్ధం చూడటానికి గుమిగూడారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 360, 40, 0.7], ['archer', 90, 198, 1.45, { skin: 'blue', cloth: '#f0c040', crown: true }], ['arrow', 180, 135, 1], ['arrow', 200, 108, 0.9], ['demon', 270, 198, 0.95, { color: '#5a7a5a' }], ['demon', 340, 198, 1.15, { color: '#7a3a3a', raise: true }], ['flowers', 30, 200, 0.8]] },
+        en: 'The rākṣasas surrounded Rāma like dark clouds around the sun. Spears, rocks and arrows rained down on him, but he did not step back even once. He shot so fast that no one could see him take an arrow from his quiver — they saw only his bow, bent round like the full moon, and arrows pouring out like rain. Rank after rank of the rākṣasa army fell. Dūṣaṇa charged, and Rāma stopped him. Triśiras came roaring with his three heads, and he was beaten too. At last only Khara was left. They fought long and hard, until Rāma\'s shining arrow ended Khara\'s wicked deeds for ever. The gods showered flowers, and Sītā came running back to hug her brave husband.',
+        te: 'సూర్యుడిని నల్లని మేఘాలు చుట్టుముట్టినట్టు రాక్షసులు రాముడిని చుట్టుముట్టారు. శూలాలు, రాళ్ళు, బాణాలు వాన లాగా ఆయన మీద పడ్డాయి. కానీ రాముడు ఒక్క అడుగు కూడా వెనక్కి వేయలేదు. ఆయన ఎంత వేగంగా బాణాలు వేశాడంటే, పొదిలోంచి బాణం తీయడం ఎవరికీ కనిపించలేదు — పున్నమి చంద్రుడిలా గుండ్రంగా వంగిన విల్లు, దాని నుంచి వానలా కురుస్తున్న బాణాలు మాత్రమే కనిపించాయి. రాక్షస సైన్యం వరుసలు వరుసలుగా కూలిపోయింది. దూషణుడు మీదికి దూకాడు, రాముడు వాడిని ఆపేశాడు. మూడు తలలతో గర్జిస్తూ త్రిశిరుడు వచ్చాడు, వాడూ ఓడిపోయాడు. చివరకు ఖరుడు ఒక్కడే మిగిలాడు. ఇద్దరూ చాలా సేపు భీకరంగా పోరాడారు. చివరకు రాముడి మెరిసే బాణం ఖరుడి దుష్టత్వానికి శాశ్వతంగా ముగింపు పలికింది. దేవతలు పూల వాన కురిపించారు. సీతాదేవి పరుగున వచ్చి తన వీర భర్తను ఆనందంగా కౌగిలించుకుంది.',
+      },
+    ],
+  },
+  {
+    id: 'draupadis-advice-to-satyabhama',
+    added: '2026-12-04',
+    epic: 'Mahabharata',
+    chars: ['Draupadī', 'Satyabhāmā', 'Kṛṣṇa'],
+    title: { en: 'Draupadī\'s Advice to Satyabhāmā', te: 'సత్యభామకు ద్రౌపది చెప్పిన మాట' },
+    moral: { en: 'Kindness and honest hard work win hearts — not tricks.', te: 'హృదయాలను గెలిచేది మాయలు కాదు — మంచితనం, నిజాయితీతో చేసే కష్టం.' },
+    cover: { bg: 'forest', props: [['sun', 360, 45, 0.8], ['tree', 200, 198, 1.6], ['person', 150, 198, 1.4, { female: true, skin: 'dark', cloth: '#c0392b', pallu: '#f0c040' }], ['person', 250, 198, 1.4, { female: true, skin: 'fair', cloth: '#3a9a8a', pallu: '#f0c040' }], ['flowers', 60, 200, 1], ['flowers', 340, 200, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['person', 60, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true }], ['person', 105, 198, 1.2, { cloth: '#3a6ab0' }], ['tree', 250, 198, 1.5], ['person', 220, 198, 1.3, { female: true, skin: 'dark', cloth: '#c0392b', pallu: '#f0c040' }], ['person', 290, 198, 1.3, { female: true, skin: 'fair', cloth: '#3a9a8a', pallu: '#f0c040', raise: true }]] },
+        en: 'During their years in the forest, the Pāṇḍavas lived in the Kāmyaka woods. One day Kṛṣṇa came to visit them, and with him came his queen, the lively and lovely Satyabhāmā. While Kṛṣṇa sat talking with the five brothers, the two queens went to sit together under a shady tree. Satyabhāmā leaned close and whispered, "Draupadī, tell me your secret! Your husbands are such mighty heroes, yet they are never cross with you and always listen to you. Do you use a magic spell? A special herb? A secret mantra? Tell me, so that Kṛṣṇa will always do what I say too!"',
+        te: 'అరణ్యవాసం చేస్తున్న రోజుల్లో పాండవులు కామ్యకవనంలో ఉన్నారు. ఒక రోజు శ్రీకృష్ణుడు వాళ్ళను చూడటానికి వచ్చాడు. ఆయనతో పాటు చలాకీగా, అందంగా ఉండే ఆయన రాణి సత్యభామ కూడా వచ్చింది. కృష్ణుడు పాండవులు ఐదుగురితో మాట్లాడుతూ కూర్చున్నప్పుడు, ఇద్దరు రాణులూ ఒక చల్లని చెట్టు నీడలో కూర్చున్నారు. సత్యభామ దగ్గరకు వంగి గుసగుసగా అడిగింది, "ద్రౌపదీ, నీ రహస్యం ఏమిటో చెప్పు! నీ భర్తలు అంత గొప్ప వీరులు, అయినా నీ మీద ఎప్పుడూ కోపం తెచ్చుకోరు, నువ్వు చెప్పిందల్లా వింటారు. ఏదైనా మంత్రం వేశావా? ఏదైనా మూలిక పెట్టావా? ఏదైనా రహస్య జపం చేస్తావా? చెప్పు, కృష్ణుడు కూడా నేను చెప్పినట్టే వినాలి!"',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 200, 198, 1.6], ['person', 150, 198, 1.4, { female: true, skin: 'dark', cloth: '#c0392b', pallu: '#f0c040', raise: true }], ['person', 250, 198, 1.35, { female: true, skin: 'fair', cloth: '#3a9a8a', pallu: '#f0c040' }], ['pot', 60, 198, 1.1], ['basket', 340, 198, 0.9, { glow: false }]] },
+        en: 'Draupadī laughed softly, then grew serious. "Dear Satyabhāmā, spells and potions are only tricks. When someone finds out he has been tricked, he becomes afraid, and love runs out like water from a cracked pot. My secret is no secret at all. I leave my pride behind. I wake before everyone and rest after everyone. I speak kindly, never harshly. I care for Mother Kuntī with respect. When Yudhiṣṭhira ruled in Indraprastha, I knew the name of every servant, the meal for every guest and every coin in the treasury. My husbands could rest easy, because I happily carried my share of the work."',
+        te: 'ద్రౌపది మెల్లగా నవ్వింది, తరువాత గంభీరంగా అంది, "సత్యభామా, మంత్రాలు, మందులు కేవలం మాయలు. తనను మోసం చేశారని తెలిస్తే ఎవరికైనా భయం పుడుతుంది. పగిలిన కుండలోంచి నీళ్ళు కారిపోయినట్టు ప్రేమ కారిపోతుంది. నా రహస్యం అసలు రహస్యమే కాదు. నేను గర్వాన్ని వదిలేస్తాను. అందరికంటే ముందు లేస్తాను, అందరి తరువాత విశ్రాంతి తీసుకుంటాను. కఠినంగా కాకుండా, మెత్తగా మాట్లాడతాను. అత్తగారైన కుంతీదేవిని గౌరవంగా చూసుకుంటాను. ధర్మరాజు ఇంద్రప్రస్థాన్ని పాలించినప్పుడు, ప్రతి సేవకుడి పేరూ, ప్రతి అతిథికి వడ్డించవలసిన భోజనమూ, ఖజానాలోని ప్రతి నాణెమూ నాకు తెలుసు. నా వంతు పనిని నేను సంతోషంగా చేశాను, అందుకే నా భర్తలు నిశ్చింతగా ఉండగలిగారు."',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 50, 45, 0.8], ['glow', 160, 198, 0.9], ['person', 145, 198, 1.4, { female: true, skin: 'dark', cloth: '#c0392b', pallu: '#f0c040' }], ['person', 178, 198, 1.4, { female: true, skin: 'fair', cloth: '#3a9a8a', pallu: '#f0c040' }], ['chariot', 300, 198, 1.3], ['person', 285, 168, 0.9, { skin: 'blue', cloth: '#f0c040', crown: true }]] },
+        en: '"Do the same with Kṛṣṇa," Draupadī went on. "Greet him with a smile when he comes home. Be kind to the people he loves. Love that is given freely is the strongest magic there is." Satyabhāmā\'s cheeks turned pink. "Forgive my silly question, dear sister," she said, hugging Draupadī tight. "I only asked in fun, but you have taught me something better than any spell." When it was time to leave, Satyabhāmā held Draupadī\'s hands. "Your hard days will end soon," she said. "You will be a queen in your own palace again." Then she climbed into Kṛṣṇa\'s chariot and rode home to Dvārakā.',
+        te: '"కృష్ణుడితో నువ్వూ అలాగే ఉండు," అని ద్రౌపది చెప్పింది. "ఆయన ఇంటికి రాగానే చిరునవ్వుతో ఎదురెళ్ళు. ఆయన ప్రేమించేవాళ్ళతో దయగా ఉండు. మనస్ఫూర్తిగా ఇచ్చే ప్రేమే అన్నిటికంటే గొప్ప మంత్రం." సత్యభామ బుగ్గలు సిగ్గుతో ఎర్రబడ్డాయి. "అక్కా, నా తెలివితక్కువ ప్రశ్నను క్షమించు," అంటూ ద్రౌపదిని గట్టిగా కౌగిలించుకుంది. "సరదాకి అడిగాను, కానీ నువ్వు ఏ మంత్రం కంటే గొప్ప విషయం నేర్పించావు." బయలుదేరే సమయం వచ్చినప్పుడు సత్యభామ ద్రౌపది చేతులు పట్టుకుంది. "నీ కష్టాలు త్వరలోనే తీరిపోతాయి," అంది. "నువ్వు మళ్ళీ నీ రాజభవనంలో మహారాణిగా ఉంటావు." తరువాత ఆమె కృష్ణుడి రథం ఎక్కి ద్వారకకు తిరిగి వెళ్ళిపోయింది.',
+      },
+    ],
+  },
+  {
+    id: 'king-nimi-and-the-blink-of-an-eye',
+    added: '2026-12-04',
+    epic: 'Ramayana',
+    chars: ['Nimi', 'Vasiṣṭha', 'Mithi', 'Rāma', 'Lakṣmaṇa'],
+    title: { en: 'King Nimi, Who Lives in the Blink of an Eye', te: 'రెప్పపాటులో నివసించే నిమి చక్రవర్తి' },
+    moral: { en: 'Anger hurts the angry one too — patience is always wiser.', te: 'కోపం ఎదుటివాళ్ళనే కాదు, కోపగించుకున్నవాళ్ళనూ బాధపెడుతుంది — ఓపికే ఎప్పుడూ మేలు.' },
+    cover: { bg: 'court', props: [['glow', 200, 198, 1.2], ['throne', 200, 198, 1.1], ['person', 200, 198, 1.4, { skin: 'fair', cloth: '#3a6ab0', crown: true }], ['person', 320, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['fire', 80, 198, 1]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['throne', 120, 198, 1], ['person', 120, 198, 1.35, { skin: 'fair', cloth: '#3a6ab0', crown: true, raise: true }], ['person', 270, 198, 1.35, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['fire', 350, 198, 0.8]] },
+        en: 'One evening in Ayodhyā, Lakṣmaṇa asked Rāma for a story, and Rāma told him about King Nimi. Nimi was the twelfth son of Ikṣvāku, the first king of their family. He built a fine city and ruled it well. One day Nimi decided to hold a great yajña that would last many years. He went to the family guru, Sage Vasiṣṭha. "Please be my chief priest," he said. Vasiṣṭha replied, "I have already promised Indra to lead his yajña first. Wait until I return." But Nimi did not want to wait. He invited Sage Gautama and other sages instead, and the sacred fire was lit.',
+        te: 'ఒక రోజు సాయంత్రం అయోధ్యలో లక్ష్మణుడు కథ చెప్పమని అడిగితే, రాముడు నిమి చక్రవర్తి కథ చెప్పాడు. వాళ్ళ వంశంలో మొదటి రాజైన ఇక్ష్వాకు మహారాజుకి నిమి పన్నెండవ కొడుకు. ఆయన ఒక అందమైన నగరాన్ని కట్టించి చక్కగా పాలించాడు. ఒక రోజు నిమి చాలా సంవత్సరాలు సాగే ఒక గొప్ప యజ్ఞం చేయాలని నిర్ణయించుకున్నాడు. కులగురువైన వసిష్ఠ మహర్షి దగ్గరకు వెళ్ళి, "దయచేసి నా యజ్ఞానికి ప్రధాన పురోహితులుగా ఉండండి," అని అడిగాడు. వసిష్ఠుడు, "ముందుగా ఇంద్రుడి యజ్ఞం చేయిస్తానని మాట ఇచ్చాను. నేను తిరిగి వచ్చే వరకు ఆగు," అన్నాడు. కానీ నిమికి ఆగడం ఇష్టం లేదు. గౌతమ మహర్షినీ, ఇతర మునులనూ పిలిచి యజ్ఞం మొదలుపెట్టేశాడు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 60, 0.9], ['lying', 170, 196, 1.3, { skin: 'fair', cloth: '#3a6ab0', crown: true }], ['person', 310, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }]] },
+        en: 'When Indra\'s yajña was over, Vasiṣṭha hurried to Nimi\'s palace. But the king was fast asleep, and no one woke him. Vasiṣṭha waited and waited, and his anger grew and grew. "Nimi did not wait for me, and now he will not even see me!" he cried. "Let his body fall away from him!" When Nimi woke and heard this, he grew angry too. "My guru spoke against me while I slept, without even hearing me," he said. "Let his body fall away as well!" And so, it is told, both the king and the sage lost their bodies — like two lamps blown out by the same wind of anger.',
+        te: 'ఇంద్రుడి యజ్ఞం పూర్తి కాగానే వసిష్ఠుడు గబగబా నిమి రాజభవనానికి వచ్చాడు. కానీ రాజు గాఢంగా నిద్రపోతున్నాడు, ఎవరూ ఆయనను లేపలేదు. వసిష్ఠుడు ఎదురుచూస్తూనే ఉన్నాడు, ఆయన కోపం పెరుగుతూనే ఉంది. "నిమి నా కోసం ఆగలేదు, ఇప్పుడు కనీసం నన్ను చూడటానికి కూడా రావడం లేదు!" అని అరిచాడు. "వీడి శరీరం వీడి నుంచి రాలిపోవుగాక!" నిమి నిద్ర లేచి ఈ మాట విని, ఆయనకూ కోపం వచ్చింది. "నేను నిద్రపోతుండగా, నా మాట కూడా వినకుండా గురువుగారు నన్ను శపించారు," అన్నాడు. "ఆయన శరీరం కూడా రాలిపోవుగాక!" అలా రాజూ, మునీ ఇద్దరూ తమ శరీరాలను కోల్పోయారని చెబుతారు — ఒకే కోపపు గాలికి ఆరిపోయిన రెండు దీపాల్లాగా.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['sun', 60, 45, 0.8], ['fire', 200, 198, 1.1], ['person', 130, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 300, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#888' }], ['glow', 200, 150, 0.7], ['person', 248, 198, 0.6, { skin: 'fair', cloth: '#f0c040' }]] },
+        en: 'The gods came to Nimi and said, "We will give you back your body. Just ask!" But Nimi answered, "I don\'t want a body again. Let me live in the eyes of every living creature." The gods granted his wish. Since then, it is said, Nimi rests in our eyelids — and that is why we blink! In Sanskrit a blink is called a nimeṣa. Then, by the power of their prayers, the sages brought forth a baby boy from King Nimi\'s body. They named him Mithi. He built the city of Mithilā and became the first Janaka — the forefather of Sītā herself! Vasiṣṭha, too, was born again, and became the wise guru of Rāma\'s family once more.',
+        te: 'దేవతలు నిమి దగ్గరకు వచ్చి, "నీ శరీరాన్ని నీకు మళ్ళీ ఇస్తాం. అడుగు చాలు!" అన్నారు. కానీ నిమి, "నాకు మళ్ళీ శరీరం వద్దు. ప్రతి ప్రాణి కళ్ళలో నన్ను నివసించనివ్వండి," అని జవాబిచ్చాడు. దేవతలు ఆ వరం ఇచ్చారు. అప్పటి నుంచి నిమి మన కనురెప్పల్లో ఉంటాడని, అందుకే మనం రెప్ప వేస్తామని చెబుతారు! సంస్కృతంలో రెప్పపాటును "నిమేషం" అంటారు. తరువాత మునులు తమ మంత్రశక్తితో నిమి మహారాజు శరీరం నుంచి ఒక పసి బాలుడిని పుట్టించారు. వాడికి మిథి అని పేరు పెట్టారు. అతను మిథిలా నగరాన్ని కట్టించి, మొదటి జనక మహారాజు అయ్యాడు — సీతాదేవి వంశానికి మూలపురుషుడు అతనే! వసిష్ఠుడు కూడా మళ్ళీ జన్మించి, తిరిగి రాముడి వంశానికి జ్ఞానవంతుడైన కులగురువు అయ్యాడు.',
+      },
+    ],
+  },
 ];

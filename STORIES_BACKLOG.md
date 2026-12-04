@@ -173,11 +173,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Mudgala and the Handful of Grain (Mahābhārata) — mudgala-and-the-handful-of-grain
 - [x] Trijaṭā's Dream (Rāmāyaṇa) — trijatas-dream
 - [x] Indra and the Parrot Who Loved Its Tree (Mahābhārata) — indra-and-the-loyal-parrot
+- [x] Rāma Fights Khara and Dūṣaṇa (Rāmāyaṇa) — rama-fights-khara-and-dushana
+- [x] Draupadī's Advice to Satyabhāmā (Mahābhārata) — draupadis-advice-to-satyabhama
+- [x] King Nimi, Who Lives in the Blink of an Eye (Rāmāyaṇa) — king-nimi-and-the-blink-of-an-eye
 
 ## Next
-- [ ] Rāma Fights Khara and Dūṣaṇa (Rāmāyaṇa) — Rāma, Khara, Dūṣaṇa, Sītā
-- [ ] Draupadī's Advice to Satyabhāmā (Mahābhārata) — Draupadī, Satyabhāmā, Kṛṣṇa
-- [ ] King Nimi, Who Lives in the Blink of an Eye (Rāmāyaṇa) — Nimi, Vasiṣṭha
 - [ ] Bhīṣma and His Guru Paraśurāma (Mahābhārata) — Bhīṣma, Paraśurāma, Ambā
 - [ ] Vedavatī's Vow (Rāmāyaṇa) — Vedavatī, Rāvaṇa
 - [ ] Yavakrīta, Who Wanted Learning Without Study (Mahābhārata) — Yavakrīta, Indra
@@ -195,3 +195,33 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [ ] Abhimanyu and Uttarā's Wedding (Mahābhārata) — Abhimanyu, Uttarā, Virāṭa, Kṛṣṇa
 - [ ] Kuśa and the Serpent Princess Kumudvatī (Rāmāyaṇa tradition) — Kuśa, Kumudvatī
 - [ ] Vidura's Night of Good Advice (Mahābhārata) — Vidura, Dhṛtarāṣṭra
+- [ ] Kaikeyī Drives Daśaratha's Chariot in the War of the Gods (Rāmāyaṇa) — Kaikeyī, Daśaratha
+- [ ] Arjuna Captures Drupada for His Guru (Mahābhārata) — Arjuna, Droṇa, Drupada
+- [ ] Viśvāmitra Teaches Bala and Atibala (Rāmāyaṇa) — Viśvāmitra, Rāma, Lakṣmaṇa
+- [ ] Arjuna Learns to Shoot in the Dark (Mahābhārata) — Arjuna, Droṇa, Bhīma
+- [ ] Mārīca Remembers Rāma's Arrow (Rāmāyaṇa) — Mārīca, Rāvaṇa, Rāma
+- [ ] Mandapāla and the Baby Birds of the Khāṇḍava Forest (Mahābhārata) — Mandapāla, Jaritā, Agni
+- [ ] Lakṣmaṇa Builds the Hut at Pañcavaṭī (Rāmāyaṇa) — Lakṣmaṇa, Rāma, Sītā
+- [ ] The Four Brothers Ride to the Four Directions (Mahābhārata) — Bhīma, Arjuna, Nakula, Sahadeva, Yudhiṣṭhira
+- [ ] Agastya and the Tricky Demons Vātāpi and Ilvala (Rāmāyaṇa) — Agastya, Vātāpi, Ilvala
+- [ ] Vikarṇa Speaks Up in the Dice Hall (Mahābhārata) — Vikarṇa, Draupadī, Karṇa
+- [ ] The Brahmin Trijaṭa Throws His Staff for Rāma's Cows (Rāmāyaṇa) — Trijaṭa, Rāma
+- [ ] Duryodhana Captured by the Gandharvas (Mahābhārata) — Duryodhana, Citrasena, Arjuna, Yudhiṣṭhira
+- [ ] Bharata Rules from Nandigrāma (Rāmāyaṇa) — Bharata, Śatrughna
+- [ ] Sukanyā and the Old Sage Cyavana (Mahābhārata) — Sukanyā, Cyavana, the Aśvins
+- [ ] Sugrīva Sends the Monkeys to the Four Corners of the Earth (Rāmāyaṇa) — Sugrīva, Aṅgada, Hanumān
+- [ ] Upamanyu and the Twin Healers (Mahābhārata) — Upamanyu, Dhaumya, the Aśvins
+- [ ] Sītā Gives Hanumān Her Hair-Jewel (Rāmāyaṇa) — Sītā, Hanumān
+- [ ] Ruru Gives Half His Life to Pramadvarā (Mahābhārata) — Ruru, Pramadvarā
+- [ ] Nīla and Prahasta, Rāvaṇa's General (Rāmāyaṇa) — Nīla, Prahasta
+- [ ] Mārkaṇḍeya and the Baby on the Banyan Leaf (Mahābhārata) — Mārkaṇḍeya, Yudhiṣṭhira
+- [ ] Lakṣmaṇa and Atikāya, the Giant Prince (Rāmāyaṇa) — Lakṣmaṇa, Atikāya, Vāyu
+- [ ] Śalya Joins the Wrong Side (Mahābhārata) — Śalya, Duryodhana, Yudhiṣṭhira
+- [ ] Lakṣmaṇa's Last Battle with Indrajit (Rāmāyaṇa) — Lakṣmaṇa, Indrajit, Vibhīṣaṇa
+- [ ] Irāvān, Arjuna's Brave Son (Mahābhārata) — Irāvān, Ulūpī, Arjuna
+- [ ] Vibhīṣaṇa Is Crowned King of Laṅkā (Rāmāyaṇa) — Vibhīṣaṇa, Lakṣmaṇa, Rāma
+- [ ] Kṛṣṇa and the Iron Statue of Bhīma (Mahābhārata) — Kṛṣṇa, Dhṛtarāṣṭra, Bhīma
+- [ ] Daśaratha Visits from Heaven (Rāmāyaṇa) — Daśaratha, Rāma, Sītā, Lakṣmaṇa
+- [ ] Arjuna and the Brahmin's Lost Babies (Mahābhārata) — Arjuna, Kṛṣṇa
+- [ ] Indra Brings the Fallen Monkeys Back to Life (Rāmāyaṇa) — Indra, Rāma
+- [ ] The Elders Go to Live in the Forest (Mahābhārata) — Dhṛtarāṣṭra, Gāndhārī, Kuntī, Vidura
