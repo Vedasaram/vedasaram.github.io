@@ -51,6 +51,7 @@
     ['kannara', 'Kṛṣṇa III', 'మూడవ కృష్ణుడు', 'Rāṣṭrakūṭa · Takkōlam and Kāñci', 'రాష్ట్రకూట · తక్కోలం, కంచి', '🐘', 'linear-gradient(160deg,#1a1a3a,#a0702a)'],
     ['kumaragupta', 'Kumāragupta', 'కుమారగుప్తుడు', 'Kumāragupta I · Gupta · peacock coins and Nālandā', 'మొదటి కుమారగుప్తుడు · గుప్త · నెమలి నాణేలు, నలంద', '🦚', 'linear-gradient(160deg,#0a1a2a,#3a8a6a)'],
     ['hemu', 'Hemu', 'హేము', 'Rājā Vikramāditya · Delhi and Pānīpat, 1556', 'రాజా విక్రమాదిత్య · ఢిల్లీ, పానిపట్, 1556', '🐘', 'linear-gradient(160deg,#1a0a06,#b0702a)'],
+    ['durgavati', 'Durgāvatī', 'రాణి దుర్గావతి', 'Gond queen of Gaṛhā · Narhī, 1564', 'గఢా గోండు రాణి · నర్హీ, 1564', '🏹', 'linear-gradient(160deg,#1a0a1a,#b04a3a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js

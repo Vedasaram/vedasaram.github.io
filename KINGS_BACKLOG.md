@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Rāṇī Durgāvatī (durgavati) — Candela princess, Gond queen of Garha-Katanga; her reservoirs; wars with Bāz Bahādur of Malwa; the Mughal invasion under Āsaf Khān and her last stand (1564)
 - [ ] Rājā Mān Siṃh I (mansingh) — Kachhwāhā of Amber; Akbar's general; Haldīghāṭī from the other side; Kabul, Bihar, Bengal and Odisha; the Govinddevjī temple at Vrindavan and his building at Rohtās and Amber
 - [ ] Pratāparudra (prataparudra) — last Kākatīya of Orugallu; the Nāyaka system; the Delhi invasions of 1303–1323; the fall of Orugallu; the Pratāparudrīya and later Telugu memory
 - [ ] Rāṇī Abbakka Cauṭa (abbakka) — Tuḷu queen of Ullāḷ; refusing Portuguese tribute; the fights of the 1550s–1570s; alliances with Calicut and Bijapur; folk songs and the Yakṣagāna memory
@@ -101,3 +100,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Kṛṣṇa III (kannara) — 8 chapters — 2026-12-01
 - [x] Kumāragupta I (kumaragupta) — 8 chapters — 2026-12-02
 - [x] Hemu (hemu) — 8 chapters — 2026-12-03
+- [x] Rāṇī Durgāvatī (durgavati) — 8 chapters — 2026-12-04
