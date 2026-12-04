@@ -172,4 +172,5 @@ window.HI_FILES = [
   'hi/kings/shivaji.js',
   'hi/kings/kumbha.js',
   'hi/ramayana/bala.js',
+  'hi/ramayana/ayodhya.js',
 ];

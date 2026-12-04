@@ -83,8 +83,7 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] ramayana/bala.js — chapters bala-1…bala-3 done (2026-12-03); next bala-4
-- [ ] ramayana/ayodhya.js
+- [ ] ramayana/ayodhya.js — chapters ayodhya-1…ayodhya-9 done (2026-12-04); next ayodhya-10
 - [ ] ramayana/aranya.js
 - [ ] ramayana/kishkindha.js
 - [ ] ramayana/sundara.js
@@ -206,6 +205,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: hanuman-and-lankini
 - [ ] sages/satyakama.js
 - [ ] kings/kumaragupta.js
+- [ ] story: mudgala-and-the-handful-of-grain
+- [ ] story: trijatas-dream
+- [ ] story: indra-and-the-loyal-parrot
+- [ ] sages/kaushika.js
+- [ ] kings/hemu.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -381,3 +385,5 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] kings/shivaji.js — 2026-12-03
 - [x] kings/kumbha.js — 2026-12-03
 - [x] ramayana/bala.js bala-1…bala-3 — 2026-12-03
+- [x] ramayana/bala.js (bala-4…bala-14, complete) — 2026-12-04
+- [x] ramayana/ayodhya.js ayodhya-1…ayodhya-9 — 2026-12-04
