@@ -69,6 +69,7 @@
     ['trita', 'Trita Āptya', 'త్రిత ఆప్త్యుడు', 'Left in a well, he called the gods from below', 'బావిలో నుండి దేవతలను పిలిచిన ఋషి', '🪣', 'linear-gradient(160deg,#06202a,#4a8a9a)'],
     ['satyakama', 'Satyakāma Jābāla', 'సత్యకామ జాబాలి', 'The boy who told the truth and was taught by a bull', 'నిజం చెప్పి ఎద్దు నుండి ఉపదేశం పొందిన బాలుడు', '🐂', 'linear-gradient(160deg,#1a2a0a,#a0903a)'],
     ['kaushika', 'Kauśika & the Dharmavyādha', 'కౌశికుడు, ధర్మవ్యాధుడు', 'The angry ascetic taught by a housewife and a meat-seller', 'గృహిణి, మాంస విక్రేత నుండి ధర్మం నేర్చుకున్న కోపిష్ఠి తపస్వి', '🕊️', 'linear-gradient(160deg,#2a1a0a,#a06a4a)'],
+    ['rishabha', 'Ṛṣabha', 'ఋషభుడు', 'The king who walked away as a silent sage', 'రాజ్యం వదిలి మౌన అవధూతగా నడిచిన రాజు', '🐂', 'linear-gradient(160deg,#2a1a06,#b08a4a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
