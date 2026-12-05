@@ -4381,4 +4381,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'bhishma-and-his-guru-parashurama',
+    added: '2026-12-05',
+    epic: 'Mahabharata',
+    chars: ['Bhīṣma', 'Paraśurāma', 'Ambā'],
+    title: { en: 'Bhīṣma and His Guru Paraśurāma', te: 'భీష్ముడు, ఆయన గురువు పరశురాముడు' },
+    moral: { en: 'Respect your teachers, but never break a promise you have made.', te: 'గురువులను గౌరవించాలి, కానీ ఇచ్చిన మాటను ఎప్పుడూ తప్పకూడదు.' },
+    cover: { bg: 'mountain', props: [['sun', 350, 50, 0.8], ['archer', 110, 198, 1.4, { crown: true, beard: true, hair: '#ddd', cloth: '#f4ead2' }], ['person', 285, 198, 1.5, { flip: true, raise: true, cloth: '#d9772a', beard: true, hair: '#6a4a2a' }], ['axe', 257, 198, 1.1], ['cloud', 200, 45, 1]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 80, 198, 1.35, { female: true, skin: 'fair', cloth: '#c0392b', pallu: '#f0c040' }], ['person', 150, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 250, 198, 1.5, { flip: true, cloth: '#d9772a', beard: true, hair: '#6a4a2a' }], ['axe', 222, 198, 1.1], ['cloud', 120, 40, 0.9]] },
+        en: 'After King Śālva turned her away, Princess Ambā had nowhere to go. She could not go back to Hastināpura, and she was ashamed to go home to Kāśī. Sad and alone, she walked into the forest and reached a hermitage of kind sages. "Who can help me?" she wept. An old sage said, "Paraśurāma, the warrior-sage with the axe, is Bhīṣma\'s own teacher. Bhīṣma will surely listen to his guru." Soon Paraśurāma himself arrived. He listened to Ambā\'s whole story, and his eyes grew stern. "Do not cry, child," he said. "I will speak to Bhīṣma. He must marry you."',
+        te: 'శాల్వ రాజు కాదన్న తరువాత అంబకు ఎక్కడికి వెళ్ళాలో తెలియలేదు. హస్తినాపురానికి తిరిగి వెళ్ళలేదు, కాశీలోని పుట్టింటికి వెళ్ళడానికి సిగ్గుపడింది. ఒంటరిగా, దుఃఖంతో అడవిలోకి నడిచి, కొందరు దయగల మునుల ఆశ్రమానికి చేరుకుంది. "నాకు ఎవరు సహాయం చేస్తారు?" అని ఏడ్చింది. ఒక వృద్ధ ముని ఇలా అన్నాడు: "గొడ్డలి ధరించే వీర ముని పరశురాముడు భీష్ముడికి స్వయంగా గురువు. గురువు మాటను భీష్ముడు తప్పక వింటాడు." కొద్ది రోజుల్లోనే పరశురాముడే అక్కడికి వచ్చాడు. అంబ కథంతా విని, ఆయన కళ్ళు కఠినంగా మారాయి. "ఏడవకమ్మా," అన్నాడు ఆయన. "నేను భీష్ముడితో మాట్లాడతాను. అతడు నిన్ను పెళ్ళి చేసుకోవాలి."',
+      },
+      {
+        scene: { bg: 'river', props: [['chariot', 60, 198, 1.1], ['person', 145, 198, 1.4, { crown: true, beard: true, hair: '#ddd', cloth: '#f4ead2' }], ['person', 280, 198, 1.5, { flip: true, raise: true, cloth: '#d9772a', beard: true, hair: '#6a4a2a' }], ['axe', 252, 198, 1.1], ['sun', 360, 45, 0.8]] },
+        en: 'Paraśurāma went to the field of Kurukṣetra and sent for Bhīṣma. Bhīṣma came at once and bowed down to touch his teacher\'s feet. "Bhīṣma," said Paraśurāma, "you carried Ambā away from her home. Now no one will marry her. You must marry her yourself." Bhīṣma folded his hands. "Gurudeva, I would give my life for you. But long ago I promised my father that I would never marry. I cannot break that promise — not even for you." Paraśurāma\'s face turned red. "Then you must fight me!" Bhīṣma bowed his head sadly. "If my guru wishes it, I will fight. But I will not break my word."',
+        te: 'పరశురాముడు కురుక్షేత్రానికి వెళ్ళి భీష్ముడికి కబురు పంపాడు. భీష్ముడు వెంటనే వచ్చి, గురువు పాదాలకు నమస్కరించాడు. "భీష్మా," అన్నాడు పరశురాముడు, "నువ్వు అంబను ఆమె ఇంటి నుండి తీసుకువచ్చావు. ఇప్పుడు ఆమెను ఎవరూ పెళ్ళి చేసుకోవడం లేదు. కాబట్టి నువ్వే ఆమెను పెళ్ళి చేసుకోవాలి." భీష్ముడు చేతులు జోడించాడు. "గురుదేవా, మీ కోసం నా ప్రాణమైనా ఇస్తాను. కానీ జీవితంలో ఎప్పుడూ పెళ్ళి చేసుకోనని చాలా కాలం క్రితం మా నాన్నగారికి మాట ఇచ్చాను. ఆ మాట తప్పలేను — మీ కోసం కూడా." పరశురాముడి ముఖం కోపంతో ఎర్రబడింది. "అయితే నాతో యుద్ధం చెయ్యి!" భీష్ముడు బాధగా తల వంచాడు. "గురువు ఆజ్ఞాపిస్తే యుద్ధం చేస్తాను. కానీ ఇచ్చిన మాట మాత్రం తప్పను."',
+      },
+      {
+        scene: { bg: 'mountain', props: [['archer', 80, 198, 1.35, { crown: true, beard: true, hair: '#ddd', cloth: '#f4ead2' }], ['arrow', 200, 95, 1.1], ['arrow', 210, 60, 1, { flip: true }], ['archer', 320, 198, 1.35, { flip: true, cloth: '#d9772a', beard: true, hair: '#6a4a2a' }], ['cloud', 120, 40, 0.9], ['cloud', 300, 35, 0.8]] },
+        en: 'So the teacher and the student fought. Their chariots thundered across Kurukṣetra, and their arrows filled the sky like flocks of birds. One day passed, then ten, then twenty — and still neither could win! On the twenty-third day, Bhīṣma was about to use a powerful weapon that would put his guru to sleep. But voices called from the sky: "Stop, Bhīṣma! Do not use it on your teacher." Paraśurāma\'s own ancestors appeared and told him, "Lay down your weapons, son. This fight has gone on long enough." Paraśurāma lowered his bow and embraced his student. "No warrior on earth can defeat you, Bhīṣma," he said proudly. Then he turned to Ambā. "Child, I did all I could." Ambā bowed and walked away into the forest to pray — and that is where the story of Śikhaṇḍī begins.',
+        te: 'అలా గురువూ శిష్యుడూ యుద్ధం చేశారు. వారి రథాలు కురుక్షేత్రం అంతటా ఉరుముల్లా పరుగెత్తాయి, వారి బాణాలు పక్షుల గుంపుల్లా ఆకాశాన్ని కప్పేశాయి. ఒక రోజు గడిచింది, పది రోజులు, ఇరవై రోజులు — అయినా ఎవరూ గెలవలేదు! ఇరవై మూడవ రోజు, గురువును నిద్రపుచ్చే ఒక శక్తివంతమైన అస్త్రాన్ని భీష్ముడు ప్రయోగించబోయాడు. అప్పుడు ఆకాశం నుండి మాటలు వినిపించాయి: "ఆగు భీష్మా! దాన్ని నీ గురువు మీద ప్రయోగించవద్దు." పరశురాముడి పితృదేవతలు కూడా ప్రత్యక్షమై, "నాయనా, ఆయుధాలు కింద పెట్టు. ఈ యుద్ధం ఇక చాలు," అన్నారు. పరశురాముడు విల్లు దించి, శిష్యుడిని కౌగిలించుకున్నాడు. "భీష్మా, భూమి మీద నిన్ను ఓడించగల వీరుడు లేడు," అని గర్వంగా అన్నాడు. తరువాత అంబ వైపు తిరిగి, "అమ్మా, నేను చేయగలిగినదంతా చేశాను," అన్నాడు. అంబ నమస్కరించి, తపస్సు చేయడానికి అడవిలోకి వెళ్ళిపోయింది — శిఖండి కథ అక్కడే మొదలవుతుంది.',
+      },
+    ],
+  },
+  {
+    id: 'vedavatis-vow',
+    added: '2026-12-05',
+    epic: 'Ramayana',
+    chars: ['Vedavatī', 'Rāvaṇa', 'Sītā'],
+    title: { en: 'Vedavatī\'s Vow', te: 'వేదవతి ప్రతిజ్ఞ' },
+    moral: { en: 'Never insult someone who is doing good — pride brings its own downfall.', te: 'మంచి పని చేసేవారిని ఎన్నడూ అవమానించకూడదు — గర్వమే పతనానికి దారి.' },
+    cover: { bg: 'mountain', props: [['glow', 200, 198, 1.2], ['person', 200, 198, 1.5, { female: true, skin: 'fair', cloth: '#c9a26b', pallu: '#8a5a2a' }], ['lotus', 120, 198, 1], ['lotus', 285, 198, 0.9], ['sun', 350, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'mountain', props: [['sun', 350, 50, 0.8], ['tree', 80, 196, 1], ['glow', 210, 198, 1.1], ['person', 210, 198, 1.45, { female: true, skin: 'fair', cloth: '#c9a26b', pallu: '#8a5a2a' }], ['berries', 300, 198, 1], ['cloud', 140, 40, 0.9]] },
+        en: 'High in the snowy Himālayas, a young woman sat alone in prayer. Her hair was tied up like a sage\'s, and she wore simple clothes of bark. Her name was Vedavatī. She was the daughter of the wise sage Kuśadhvaja, who chanted the Vedas every day — and it is said she was born from the sound of his chanting. Her father had always said, "My daughter will marry no one but Lord Viṣṇu himself." Many kings and even gods asked for her hand, but he refused them all. When her father passed away, Vedavatī went to the forest. Day after day she prayed to Viṣṇu, eating only fruits and roots.',
+        te: 'మంచు కొండలైన హిమాలయాల మీద ఒక యువతి ఒంటరిగా కూర్చుని తపస్సు చేస్తోంది. ఆమె జుట్టును మునుల్లా ముడి వేసుకుంది, నార చీర కట్టుకుంది. ఆమె పేరు వేదవతి. ఆమె కుశధ్వజుడు అనే జ్ఞాని అయిన ముని కూతురు. ఆయన ప్రతి రోజూ వేదాలు పఠించేవాడు — ఆ వేదనాదం నుండే ఆమె పుట్టిందని అంటారు. "నా కూతురు శ్రీమహావిష్ణువును తప్ప ఎవరినీ పెళ్ళి చేసుకోదు," అని ఆయన ఎప్పుడూ అనేవాడు. ఎంతో మంది రాజులు, దేవతలు కూడా ఆమెను అడిగారు, కానీ ఆయన అందరినీ కాదన్నాడు. తండ్రి చనిపోయిన తరువాత వేదవతి అడవికి వెళ్ళింది. పండ్లు, దుంపలు మాత్రమే తింటూ రోజూ విష్ణువును ప్రార్థిస్తూ ఉంది.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['ravana', 120, 198, 1.1, { raise: true }], ['glow', 290, 198, 0.9], ['person', 290, 198, 1.45, { flip: true, female: true, skin: 'fair', cloth: '#c9a26b', pallu: '#8a5a2a' }], ['cloud', 230, 40, 0.9], ['cloud', 360, 55, 0.7]] },
+        en: 'One day Rāvaṇa, the ten-headed king of Laṅkā, was flying over the mountains in his magic chariot. He saw Vedavatī shining with the glow of her prayers, and he came down. "Lovely lady, why do you live such a hard life in the forest?" he asked. "Come with me to Laṅkā and be my queen!" Vedavatī answered calmly, "I am praying to Lord Viṣṇu. Only he will be my husband." Rāvaṇa laughed loudly. "Viṣṇu? I have beaten the gods themselves! Who is he compared to me?" And the proud king rudely reached out and grabbed her by the hair.',
+        te: 'ఒక రోజు పది తలల లంకాధిపతి రావణుడు తన మాయా విమానంలో ఆ కొండల మీదుగా ఎగురుతూ వెళ్తున్నాడు. తపస్సు తేజస్సుతో వెలిగిపోతున్న వేదవతిని చూసి కిందకు దిగాడు. "సుందరీ, ఈ అడవిలో ఇంత కష్టమైన జీవితం ఎందుకు గడుపుతున్నావు?" అని అడిగాడు. "నాతో లంకకు రా, నా రాణివి అవ్వు!" వేదవతి ప్రశాంతంగా జవాబిచ్చింది: "నేను శ్రీమహావిష్ణువును ప్రార్థిస్తున్నాను. ఆయనే నా భర్త." రావణుడు బిగ్గరగా నవ్వాడు. "విష్ణువా? నేను దేవతలనే ఓడించాను! నా ముందు వాడెంత?" అంటూ ఆ గర్విష్ఠి రాజు మర్యాద లేకుండా చేయి చాచి ఆమె జుట్టు పట్టుకున్నాడు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['person', 135, 198, 1.45, { female: true, skin: 'fair', cloth: '#c9a26b', pallu: '#8a5a2a', raise: true }], ['glow', 220, 198, 1], ['fire', 220, 198, 1.2], ['ravana', 342, 198, 0.9, { flip: true }], ['cloud', 80, 40, 0.9]] },
+        en: 'Vedavatī\'s eyes blazed like fire. With one swift stroke of her hand, sharp as a sword, she cut off the hair Rāvaṇa was holding. "You have insulted a woman at prayer," she said. "I will not stay in this body that you have touched. But listen, Rāvaṇa — I will be born again, and I will be the reason for your fall." Then she lit a sacred fire, stepped into it, and was gone in a flash of light. Rāvaṇa flew away, a little afraid. Years later, King Janaka of Mithilā found a baby girl in a furrow of the earth. He named her Sītā. The Rāmāyaṇa tells that Sītā was Vedavatī, born again — and Rāma, who married her, was Lord Viṣṇu himself.',
+        te: 'వేదవతి కళ్ళు నిప్పుల్లా మెరిశాయి. కత్తిలా పదునైన తన చేతితో ఒక్క వేటుకు రావణుడు పట్టుకున్న జుట్టును తెంపేసింది. "తపస్సు చేసుకుంటున్న స్త్రీని అవమానించావు," అంది ఆమె. "నువ్వు తాకిన ఈ శరీరంలో నేను ఉండను. కానీ విను రావణా — నేను మళ్ళీ పుడతాను. నీ పతనానికి నేనే కారణం అవుతాను." తరువాత ఆమె పవిత్రమైన అగ్నిని వెలిగించి, అందులోకి అడుగుపెట్టి, ఒక వెలుగులా మాయమైపోయింది. రావణుడు కొంచెం భయపడుతూ ఎగిరిపోయాడు. చాలా సంవత్సరాల తరువాత, మిథిలా రాజు జనక మహారాజుకు నాగలి చాలులో భూమిలో ఒక పసిపాప దొరికింది. ఆయన ఆమెకు సీత అని పేరు పెట్టాడు. ఆ సీతాదేవే మళ్ళీ పుట్టిన వేదవతి అని రామాయణం చెబుతుంది — ఆమెను పెళ్ళాడిన రాముడు సాక్షాత్తూ శ్రీమహావిష్ణువే.',
+      },
+    ],
+  },
+  {
+    id: 'yavakrita-learning-without-study',
+    added: '2026-12-05',
+    epic: 'Mahabharata',
+    chars: ['Yavakrīta', 'Indra', 'Bharadvāja'],
+    title: { en: 'Yavakrīta, Who Wanted Learning Without Study', te: 'చదవకుండానే విద్య కోరిన యవక్రీతుడు' },
+    moral: { en: 'There is no shortcut to learning — study is the only way.', te: 'చదువుకు అడ్డదారి లేదు — కష్టపడి నేర్చుకోవడమే మార్గం.' },
+    cover: { bg: 'river', props: [['sun', 60, 50, 0.8], ['person', 140, 198, 1.4, { cloth: '#e8a23a' }], ['person', 270, 198, 1.4, { flip: true, raise: true, cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['cloud', 330, 45, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 60, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 120, 198, 1.3, { cloth: '#d9c8a0', beard: true, hair: '#ddd' }], ['person', 205, 198, 1.35, { cloth: '#e8a23a' }], ['fire', 260, 198, 1.1], ['cloud', 200, 40, 0.9]] },
+        en: 'Long ago, two sages lived as good friends in a forest beside a river: Bharadvāja and Raibhya. Raibhya and his two sons were very learned, and people came from far away to honour them. Bharadvāja\'s son, Yavakrīta, watched this and felt jealous. "Everyone praises them," he grumbled. "But learning the Vedas from a teacher takes years and years. Why should I sit and study for so long? I will get all the knowledge at once — straight from the gods!" So Yavakrīta sat beside a blazing fire and began a hard tapas, praying to Indra, the king of the gods.',
+        te: 'చాలా కాలం క్రితం, ఒక నది ఒడ్డున అడవిలో భరద్వాజుడు, రైభ్యుడు అనే ఇద్దరు మునులు మంచి స్నేహితులుగా ఉండేవారు. రైభ్యుడు, ఆయన ఇద్దరు కొడుకులు గొప్ప పండితులు. దూర దూరాల నుండి ప్రజలు వచ్చి వారిని గౌరవించేవారు. భరద్వాజుడి కొడుకు యవక్రీతుడు ఇది చూసి అసూయపడ్డాడు. "అందరూ వాళ్ళనే పొగుడుతారు," అని గొణిగాడు. "గురువు దగ్గర వేదాలు నేర్చుకోవాలంటే ఏళ్ళకు ఏళ్ళు పడుతుంది. నేను అంత కాలం ఎందుకు కూర్చుని చదవాలి? విద్యంతా ఒక్కసారిగా — నేరుగా దేవతల నుండే — పొందుతాను!" అలా యవక్రీతుడు మండుతున్న అగ్ని పక్కన కూర్చుని, దేవతల రాజైన ఇంద్రుడిని ప్రార్థిస్తూ కఠినమైన తపస్సు మొదలుపెట్టాడు.',
+      },
+      {
+        scene: { bg: 'river', props: [['sun', 360, 45, 0.8], ['tree', 50, 196, 0.9], ['person', 130, 198, 1.4, { cloth: '#e8a23a' }], ['person', 265, 198, 1.4, { flip: true, raise: true, cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['cloud', 200, 40, 0.9]] },
+        en: 'Indra appeared before him. "Why are you doing this hard tapas, child?" "Lord, give me and my father the knowledge of all the Vedas — without any study!" Indra shook his head. "That is not the way. Knowledge comes from learning at a teacher\'s feet. Go and study." But Yavakrīta did not listen. He made his tapas even harder. One morning, on the banks of the Gaṅgā, he saw a thin old brāhmaṇa throwing handfuls of sand into the rushing river. "Grandfather, what are you doing?" asked Yavakrīta. "I am building a dam across the Gaṅgā," said the old man, "so people can cross easily." Yavakrīta burst out laughing. "Silly old man! The river will wash your sand away. You can never build a dam like that!"',
+        te: 'ఇంద్రుడు అతడి ముందు ప్రత్యక్షమయ్యాడు. "నాయనా, ఇంత కఠినమైన తపస్సు ఎందుకు చేస్తున్నావు?" "స్వామీ, ఏమీ చదవకుండానే నాకూ, మా నాన్నగారికీ వేదాలన్నీ వచ్చేలా వరం ఇవ్వండి!" ఇంద్రుడు తల అడ్డంగా ఊపాడు. "అది సరైన దారి కాదు. గురువు దగ్గర నేర్చుకుంటేనే విద్య వస్తుంది. వెళ్ళి చదువుకో." కానీ యవక్రీతుడు వినలేదు. తపస్సును ఇంకా కఠినం చేశాడు. ఒక రోజు ఉదయం గంగా నది ఒడ్డున, బక్కపలచని ఒక ముసలి బ్రాహ్మణుడు వేగంగా ప్రవహించే నదిలోకి గుప్పెళ్ళతో ఇసుక విసురుతూ కనిపించాడు. "తాతగారూ, ఏం చేస్తున్నారు?" అని అడిగాడు యవక్రీతుడు. "అందరూ సులభంగా దాటడానికి గంగ మీద ఆనకట్ట కడుతున్నాను," అన్నాడు ఆ ముసలాయన. యవక్రీతుడు పగలబడి నవ్వాడు. "పిచ్చి తాతా! నది మీ ఇసుకను కొట్టుకుపోతుంది. అలా ఎప్పటికీ ఆనకట్ట కట్టలేరు!"',
+      },
+      {
+        scene: { bg: 'river', props: [['person', 120, 198, 1.4, { cloth: '#e8a23a' }], ['glow', 270, 198, 1.2], ['person', 270, 198, 1.5, { flip: true, skin: 'fair', cloth: '#f0c040', crown: true, raise: true }], ['cloud', 60, 45, 0.8], ['cloud', 360, 40, 0.9]] },
+        en: 'The old man smiled — and in a flash of light he became Indra again! "You are right, Yavakrīta," said the king of the gods. "Sand thrown into a river can never make a dam. And tapas can never take the place of study. Your plan is just like my dam of sand." Yavakrīta\'s face turned red with shame, and he bowed low. Indra was kind. "Because you prayed so hard, you and your father shall know the Vedas. But remember: knowledge that comes without effort can make a person proud." Sadly, Yavakrīta did not remember. His pride later brought him great sorrow — but that is another story. For every student, the lesson stays: there is no shortcut to learning.',
+        te: 'ఆ ముసలాయన చిరునవ్వు నవ్వాడు — ఒక్క వెలుగులో మళ్ళీ ఇంద్రుడిగా మారిపోయాడు! "యవక్రీతా, నువ్వు అన్నది నిజమే," అన్నాడు దేవేంద్రుడు. "నదిలో విసిరిన ఇసుకతో ఆనకట్ట ఎప్పటికీ కట్టలేం. అలాగే తపస్సు చదువుకు బదులు కాదు. నీ ఆలోచన కూడా నా ఇసుక ఆనకట్ట లాంటిదే." యవక్రీతుడి ముఖం సిగ్గుతో ఎర్రబడింది, అతడు వంగి నమస్కరించాడు. ఇంద్రుడు దయతో అన్నాడు: "నువ్వు ఇంత పట్టుదలగా ప్రార్థించావు కాబట్టి, నీకూ నీ తండ్రికీ వేదాలు వస్తాయి. కానీ గుర్తుంచుకో: కష్టపడకుండా వచ్చిన విద్య మనిషికి గర్వం తెస్తుంది." పాపం, యవక్రీతుడు ఆ మాట గుర్తుంచుకోలేదు. తరువాత ఆ గర్వమే అతడికి చాలా దుఃఖం తెచ్చింది — అది వేరే కథ. ప్రతి విద్యార్థికీ ఈ పాఠం మాత్రం నిలిచిపోతుంది: చదువుకు అడ్డదారి లేదు.',
+      },
+    ],
+  },
 ];

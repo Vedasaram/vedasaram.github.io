@@ -176,11 +176,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Rāma Fights Khara and Dūṣaṇa (Rāmāyaṇa) — rama-fights-khara-and-dushana
 - [x] Draupadī's Advice to Satyabhāmā (Mahābhārata) — draupadis-advice-to-satyabhama
 - [x] King Nimi, Who Lives in the Blink of an Eye (Rāmāyaṇa) — king-nimi-and-the-blink-of-an-eye
+- [x] Bhīṣma and His Guru Paraśurāma (Mahābhārata) — bhishma-and-his-guru-parashurama
+- [x] Vedavatī's Vow (Rāmāyaṇa) — vedavatis-vow
+- [x] Yavakrīta, Who Wanted Learning Without Study (Mahābhārata) — yavakrita-learning-without-study
 
 ## Next
-- [ ] Bhīṣma and His Guru Paraśurāma (Mahābhārata) — Bhīṣma, Paraśurāma, Ambā
-- [ ] Vedavatī's Vow (Rāmāyaṇa) — Vedavatī, Rāvaṇa
-- [ ] Yavakrīta, Who Wanted Learning Without Study (Mahābhārata) — Yavakrīta, Indra
 - [ ] Rāma Gives Hanumān His Ring (Rāmāyaṇa) — Rāma, Hanumān, Sugrīva
 - [ ] Mātali Finds a Bridegroom for His Daughter (Mahābhārata) — Mātali, Nārada, Sumukha
 - [ ] Bharata Meets Guha (Rāmāyaṇa) — Bharata, Guha, Śatrughna
