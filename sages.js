@@ -70,6 +70,7 @@
     ['satyakama', 'Satyakāma Jābāla', 'సత్యకామ జాబాలి', 'The boy who told the truth and was taught by a bull', 'నిజం చెప్పి ఎద్దు నుండి ఉపదేశం పొందిన బాలుడు', '🐂', 'linear-gradient(160deg,#1a2a0a,#a0903a)'],
     ['kaushika', 'Kauśika & the Dharmavyādha', 'కౌశికుడు, ధర్మవ్యాధుడు', 'The angry ascetic taught by a housewife and a meat-seller', 'గృహిణి, మాంస విక్రేత నుండి ధర్మం నేర్చుకున్న కోపిష్ఠి తపస్వి', '🕊️', 'linear-gradient(160deg,#2a1a0a,#a06a4a)'],
     ['rishabha', 'Ṛṣabha', 'ఋషభుడు', 'The king who walked away as a silent sage', 'రాజ్యం వదిలి మౌన అవధూతగా నడిచిన రాజు', '🐂', 'linear-gradient(160deg,#2a1a06,#b08a4a)'],
+    ['gritsamada', 'Gṛtsamada', 'గృత్సమదుడు', 'Seer of “He, O people, is Indra” and “gaṇānāṃ tvā”', '“స జనాస ఇంద్రః”, “గణానాం త్వా” దర్శించిన ద్రష్ట', '⚡', 'linear-gradient(160deg,#1a1a3a,#c0a03a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js

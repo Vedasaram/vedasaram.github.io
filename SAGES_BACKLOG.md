@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Gṛtsamada (gritsamada) — seer of the second maṇḍala of the Ṛgveda, the “sa janāsa indraḥ” hymn, born in Aṅgiras' line and adopted among the Bhṛgus, and his stories in the Mahābhārata (Ṛgveda 2; Bṛhaddevatā; MBh Anuśāsana).
 - [ ] Śaunaka (shaunaka) — kulapati of the twelve-year sacrifice in the Naimiṣa forest, the questioner of the Mahābhārata and Bhāgavata, and the Ṛgveda teacher of the Anukramaṇīs (MBh Ādi; Bhāgavata 1; Bṛhaddevatā).
 - [ ] Dattātreya (dattatreya) — son of Atri and Anasūyā, the avadhūta who learned from twenty-four teachers in nature, his teaching to King Yadu, boons to Kārtavīrya Arjuna, and his instruction to Alarka (Bhāgavata 11; Mārkaṇḍeya Purāṇa; Viṣṇu Purāṇa).
 - [ ] Vaiśampāyana (vaishampayana) — Vyāsa's pupil and keeper of the Black Yajurveda, his quarrel with Yājñavalkya, the sin of killing his nephew, and the Mahābhārata told at Janamejaya's snake sacrifice (MBh Ādi; Viṣṇu Purāṇa 3; Bhāgavata 12).
@@ -118,3 +117,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Satyakāma Jābāla (satyakama) — 11 chapters — 2026-12-02
 - [x] Kauśika and the Dharmavyādha (kaushika) — 11 chapters — 2026-12-03
 - [x] Ṛṣabha (rishabha) — 9 chapters — 2026-12-04
+- [x] Gṛtsamada (gritsamada) — 10 chapters — 2026-12-05
