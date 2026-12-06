@@ -179,11 +179,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Bhīṣma and His Guru Paraśurāma (Mahābhārata) — bhishma-and-his-guru-parashurama
 - [x] Vedavatī's Vow (Rāmāyaṇa) — vedavatis-vow
 - [x] Yavakrīta, Who Wanted Learning Without Study (Mahābhārata) — yavakrita-learning-without-study
+- [x] Rāma Gives Hanumān His Ring (Rāmāyaṇa) — rama-gives-hanuman-his-ring
+- [x] Mātali Finds a Bridegroom for His Daughter (Mahābhārata) — matali-finds-a-bridegroom
+- [x] Bharata Meets Guha (Rāmāyaṇa) — bharata-meets-guha
 
 ## Next
-- [ ] Rāma Gives Hanumān His Ring (Rāmāyaṇa) — Rāma, Hanumān, Sugrīva
-- [ ] Mātali Finds a Bridegroom for His Daughter (Mahābhārata) — Mātali, Nārada, Sumukha
-- [ ] Bharata Meets Guha (Rāmāyaṇa) — Bharata, Guha, Śatrughna
 - [ ] Jayadratha Tries to Carry Off Draupadī (Mahābhārata) — Jayadratha, Draupadī, Bhīma, Arjuna
 - [ ] Hanumān and Ahirāvaṇa in the Underworld (Rāmāyaṇa folk tradition) — Hanumān, Ahirāvaṇa, Makaradhvaja
 - [ ] Arjuna Keeps His Word for a Brahmin's Cows (Mahābhārata) — Arjuna, Yudhiṣṭhira
