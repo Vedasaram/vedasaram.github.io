@@ -174,4 +174,6 @@ window.HI_FILES = [
   'hi/ramayana/bala.js',
   'hi/ramayana/ayodhya.js',
   'hi/ramayana/aranya.js',
+  'hi/ramayana/kishkindha.js',
+  'hi/ramayana/sundara.js',
 ];
