@@ -42,13 +42,11 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Śaunaka (shaunaka) — kulapati of the twelve-year sacrifice in the Naimiṣa forest, the questioner of the Mahābhārata and Bhāgavata, and the Ṛgveda teacher of the Anukramaṇīs (MBh Ādi; Bhāgavata 1; Bṛhaddevatā).
 - [ ] Dattātreya (dattatreya) — son of Atri and Anasūyā, the avadhūta who learned from twenty-four teachers in nature, his teaching to King Yadu, boons to Kārtavīrya Arjuna, and his instruction to Alarka (Bhāgavata 11; Mārkaṇḍeya Purāṇa; Viṣṇu Purāṇa).
 - [ ] Vaiśampāyana (vaishampayana) — Vyāsa's pupil and keeper of the Black Yajurveda, his quarrel with Yājñavalkya, the sin of killing his nephew, and the Mahābhārata told at Janamejaya's snake sacrifice (MBh Ādi; Viṣṇu Purāṇa 3; Bhāgavata 12).
 - [ ] Aurva (aurva) — the Bhārgava born from his mother's thigh whose blaze blinded the Haihaya kings, the fire of his anger placed in the ocean as the mare's-mouth fire, and teacher of King Sagara (MBh Ādi; Viṣṇu Purāṇa 4; Bhāgavata 9).
 - [ ] Kakṣīvān (kakshivan) — son of Dīrghatamas and Uśij, Ṛgveda seer of hymns to the Aśvins, the gifts of King Svanaya, and his daughter Ghoṣā (Ṛgveda 1; Bṛhaddevatā).
 - [ ] Yavakrīta (yavakrita) — the impatient son of Bharadvāja who tried to win the Vedas by tapas alone, Indra's sand-dam lesson, his wrong to Raibhya's daughter-in-law and his death, and Arvāvasu and Parāvasu (MBh Vana, Lomaśa's tīrtha tales).
-
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
 Śuka, Jaimini, Vālakhilyas, the four Kumāras, Upamanyu, Āruṇi, Sāndīpani, Garga, Śāṇḍilya, Cyavana.
@@ -118,3 +116,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Kauśika and the Dharmavyādha (kaushika) — 11 chapters — 2026-12-03
 - [x] Ṛṣabha (rishabha) — 9 chapters — 2026-12-04
 - [x] Gṛtsamada (gritsamada) — 10 chapters — 2026-12-05
+- [x] Śaunaka (shaunaka) — 12 chapters — 2026-12-06
