@@ -72,6 +72,7 @@
     ['rishabha', 'Ṛṣabha', 'ఋషభుడు', 'The king who walked away as a silent sage', 'రాజ్యం వదిలి మౌన అవధూతగా నడిచిన రాజు', '🐂', 'linear-gradient(160deg,#2a1a06,#b08a4a)'],
     ['gritsamada', 'Gṛtsamada', 'గృత్సమదుడు', 'Seer of “He, O people, is Indra” and “gaṇānāṃ tvā”', '“స జనాస ఇంద్రః”, “గణానాం త్వా” దర్శించిన ద్రష్ట', '⚡', 'linear-gradient(160deg,#1a1a3a,#c0a03a)'],
     ['shaunaka', 'Śaunaka', 'శౌనకుడు', 'The listener of Naimiṣa, to whom the epics were told', 'మహాభారత భాగవతాలు విన్న నైమిశ కులపతి', '🪔', 'linear-gradient(160deg,#1a2a1a,#c89a4a)'],
+    ['dattatreya', 'Dattātreya', 'దత్తాత్రేయుడు', 'The avadhūta who learned from twenty-four teachers', 'ఇరవై నలుగురు గురువుల నుండి నేర్చిన అవధూత', '🐕', 'linear-gradient(160deg,#2a1406,#d0904a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
