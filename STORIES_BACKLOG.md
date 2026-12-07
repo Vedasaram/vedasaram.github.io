@@ -182,12 +182,12 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Rāma Gives Hanumān His Ring (Rāmāyaṇa) — rama-gives-hanuman-his-ring
 - [x] Mātali Finds a Bridegroom for His Daughter (Mahābhārata) — matali-finds-a-bridegroom
 - [x] Bharata Meets Guha (Rāmāyaṇa) — bharata-meets-guha
+- [x] Arjuna Keeps His Word for a Brahmin's Cows (Mahābhārata) — already told in ulupi-and-arjunas-journey
+- [x] Jayadratha Tries to Carry Off Draupadī (Mahābhārata) — jayadratha-and-draupadi
+- [x] Hanumān and Ahirāvaṇa in the Underworld (Rāmāyaṇa) — hanuman-and-ahiravana
+- [x] Sugrīva Leaps at Rāvaṇa (Rāmāyaṇa) — sugriva-leaps-at-ravana
 
 ## Next
-- [ ] Jayadratha Tries to Carry Off Draupadī (Mahābhārata) — Jayadratha, Draupadī, Bhīma, Arjuna
-- [ ] Hanumān and Ahirāvaṇa in the Underworld (Rāmāyaṇa folk tradition) — Hanumān, Ahirāvaṇa, Makaradhvaja
-- [ ] Arjuna Keeps His Word for a Brahmin's Cows (Mahābhārata) — Arjuna, Yudhiṣṭhira
-- [ ] Sugrīva Leaps at Rāvaṇa (Rāmāyaṇa) — Sugrīva, Rāvaṇa, Rāma
 - [ ] Yudhiṣṭhira Asks His Elders' Blessings Before the War (Mahābhārata) — Yudhiṣṭhira, Bhīṣma, Droṇa, Kṛpa
 - [ ] Hanumān Brings Bharata the Good News (Rāmāyaṇa) — Hanumān, Bharata
 - [ ] Karṇa and the Sandalwood Door (Mahābhārata folk tradition) — Karṇa, Kṛṣṇa, Arjuna
