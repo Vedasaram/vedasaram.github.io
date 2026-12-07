@@ -54,6 +54,7 @@
     ['durgavati', 'Durgāvatī', 'రాణి దుర్గావతి', 'Gond queen of Gaṛhā · Narhī, 1564', 'గఢా గోండు రాణి · నర్హీ, 1564', '🏹', 'linear-gradient(160deg,#1a0a1a,#b04a3a)'],
     ['mansingh', 'Mān Siṃh', 'రాజా మాన్ సింగ్', 'Amber · Akbar\'s general · Govindadeva', 'ఆంబేర్ · అక్బర్ సేనాని · గోవిందదేవ ఆలయం', '🐘', 'linear-gradient(160deg,#2a0a14,#c06a3a)'],
     ['prataparudra', 'Pratāparudra', 'ప్రతాపరుద్రుడు', 'Last Kākatīya of Orugallu · 1289–1323', 'ఓరుగల్లు చివరి కాకతీయ రాజు · 1289–1323', '🏯', 'linear-gradient(160deg,#1a0a1a,#b0803a)'],
+    ['abbakka', 'Abbakka', 'రాణి అబ్బక్క', 'Rāṇī of Ullāḷ · against the Portuguese', 'ఉళ్ళాల్ రాణి · పోర్చుగీసువారిని ఎదిరించింది', '🔥', 'linear-gradient(160deg,#06202a,#c0602a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js

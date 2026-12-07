@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Rāṇī Abbakka Cauṭa (abbakka) — Tuḷu queen of Ullāḷ; refusing Portuguese tribute; the fights of the 1550s–1570s; alliances with Calicut and Bijapur; folk songs and the Yakṣagāna memory
 - [ ] Kittūr Rāṇī Cennamma (chennamma) — Kittūr in Karnataka; the East India Company's refusal of her adopted son (1824); the first battle and the death of Thackeray; capture and Bailhoṅgal; Rāyaṇṇa
 - [ ] Mārtāṇḍa Varma (marthandavarma) — maker of Travancore; Colachel (1741) against the Dutch; De Lannoy; the Tṛppaṭidānam to Padmanābha (1750); the Padmanābhaswāmy temple
 - [ ] Rājarāja Narendra (rajarajanarendra) — Eastern Cāḷukya king of Vēṅgi at Rājamahēndravaram (1022–1061); the Cōḷa marriage alliance; family wars over the throne; Nannaya's Telugu Mahābhārata begun at his court
@@ -106,3 +105,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Rāṇī Durgāvatī (durgavati) — 8 chapters — 2026-12-04
 - [x] Rājā Mān Siṃh I (mansingh) — 9 chapters — 2026-12-05
 - [x] Pratāparudra (prataparudra) — 9 chapters — 2026-12-06
+- [x] Rāṇī Abbakka Cauṭa (abbakka) — 8 chapters — 2026-12-07
