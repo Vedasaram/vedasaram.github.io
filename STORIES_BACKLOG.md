@@ -186,11 +186,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Jayadratha Tries to Carry Off Draupadī (Mahābhārata) — jayadratha-and-draupadi
 - [x] Hanumān and Ahirāvaṇa in the Underworld (Rāmāyaṇa) — hanuman-and-ahiravana
 - [x] Sugrīva Leaps at Rāvaṇa (Rāmāyaṇa) — sugriva-leaps-at-ravana
+- [x] Yudhiṣṭhira Asks His Elders' Blessings (Mahābhārata) — yudhishthira-asks-elders-blessings
+- [x] Hanumān Brings Bharata the Good News (Rāmāyaṇa) — hanuman-brings-bharata-the-good-news
+- [x] Karṇa and the Sandalwood Door (Mahābhārata) — karna-and-the-sandalwood-door
 
 ## Next
-- [ ] Yudhiṣṭhira Asks His Elders' Blessings Before the War (Mahābhārata) — Yudhiṣṭhira, Bhīṣma, Droṇa, Kṛpa
-- [ ] Hanumān Brings Bharata the Good News (Rāmāyaṇa) — Hanumān, Bharata
-- [ ] Karṇa and the Sandalwood Door (Mahābhārata folk tradition) — Karṇa, Kṛṣṇa, Arjuna
 - [ ] Rāma Asks Bharata How He Rules (Rāmāyaṇa) — Rāma, Bharata
 - [ ] Abhimanyu and Uttarā's Wedding (Mahābhārata) — Abhimanyu, Uttarā, Virāṭa, Kṛṣṇa
 - [ ] Kuśa and the Serpent Princess Kumudvatī (Rāmāyaṇa tradition) — Kuśa, Kumudvatī
