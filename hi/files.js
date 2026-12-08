@@ -178,4 +178,5 @@ window.HI_FILES = [
   'hi/ramayana/sundara.js',
   'hi/ramayana/yuddha.js',
   'hi/ramayana/uttara.js',
+  'hi/mahabharata/adi.js',
 ];
