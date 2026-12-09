@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Mārtāṇḍa Varma (marthandavarma) — maker of Travancore; Colachel (1741) against the Dutch; De Lannoy; the Tṛppaṭidānam to Padmanābha (1750); the Padmanābhaswāmy temple
 - [ ] Rājarāja Narendra (rajarajanarendra) — Eastern Cāḷukya king of Vēṅgi at Rājamahēndravaram (1022–1061); the Cōḷa marriage alliance; family wars over the throne; Nannaya's Telugu Mahābhārata begun at his court
 - [ ] Gautamī Balaśrī and Vāsiṣṭhīputra Puḷumāvi (pulumavi) — the Nāsik cave inscription of the queen-mother; Puḷumāvi's rule from Paiṭhan and Amarāvatī; Sātavāhana coins with ships; the Telugu-land heartland of the later Sātavāhanas
 - [ ] Rāṇī Cennabhairādevī (chennabhairadevi) — Pepper Queen of Gerusoppa; the pepper trade with the Portuguese; long rule (c. 1552–1606); Jain basadis at Gerusoppa; war and the end of her reign
@@ -106,3 +105,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Pratāparudra (prataparudra) — 9 chapters — 2026-12-06
 - [x] Rāṇī Abbakka Cauṭa (abbakka) — 8 chapters — 2026-12-07
 - [x] Kittūr Rāṇī Cennamma (chennamma) — 8 chapters — 2026-12-08
+- [x] Mārtāṇḍa Varma (marthandavarma) — 8 chapters — 2026-12-09

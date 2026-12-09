@@ -56,6 +56,7 @@
     ['prataparudra', 'Pratāparudra', 'ప్రతాపరుద్రుడు', 'Last Kākatīya of Orugallu · 1289–1323', 'ఓరుగల్లు చివరి కాకతీయ రాజు · 1289–1323', '🏯', 'linear-gradient(160deg,#1a0a1a,#b0803a)'],
     ['abbakka', 'Abbakka', 'రాణి అబ్బక్క', 'Rāṇī of Ullāḷ · against the Portuguese', 'ఉళ్ళాల్ రాణి · పోర్చుగీసువారిని ఎదిరించింది', '🔥', 'linear-gradient(160deg,#06202a,#c0602a)'],
     ['chennamma', 'Kittūr Cennamma', 'కిత్తూరు చెన్నమ్మ', 'Rāṇī of Kittūr · against the Company, 1824', 'కిత్తూరు రాణి · కంపెనీని ఎదిరించింది, 1824', '👑', 'linear-gradient(160deg,#1a0a14,#c0703a)'],
+    ['marthandavarma', 'Mārtāṇḍa Varma', 'మార్తాండ వర్మ', 'Travancore · Colachel, 1741 · Padmanābha', 'తిరువితాంకూరు · కొలచెల్, 1741 · పద్మనాభుడు', '🐚', 'linear-gradient(160deg,#06201a,#c09a3a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
