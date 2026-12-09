@@ -83,8 +83,7 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] mahabharata/adi.js (adi-1…19 done 2026-12-08; next: adi-20)
-- [ ] mahabharata/sabha.js
+- [ ] mahabharata/sabha.js (sabha-1…3 done 2026-12-09; next: sabha-4)
 - [ ] mahabharata/vana.js
 - [ ] mahabharata/virata.js
 - [ ] mahabharata/udyoga.js
@@ -224,6 +223,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: sugriva-leaps-at-ravana
 - [ ] sages/dattatreya.js
 - [ ] kings/abbakka.js
+- [ ] story: yudhishthira-asks-elders-blessings
+- [ ] story: hanuman-brings-bharata-the-good-news
+- [ ] story: karna-and-the-sandalwood-door
+- [ ] sages/vaishampayana.js
+- [ ] kings/chennamma.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -408,3 +412,5 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] ramayana/yuddha.js (complete) — 2026-12-07
 - [x] ramayana/uttara.js (uttara-7…16, complete) — 2026-12-08
 - [x] mahabharata/adi.js adi-1…adi-19 — 2026-12-08
+- [x] mahabharata/adi.js adi-20…adi-43 (complete) — 2026-12-09
+- [x] mahabharata/sabha.js sabha-1…sabha-3 — 2026-12-09
