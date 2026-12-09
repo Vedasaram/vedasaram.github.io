@@ -189,11 +189,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Yudhiṣṭhira Asks His Elders' Blessings (Mahābhārata) — yudhishthira-asks-elders-blessings
 - [x] Hanumān Brings Bharata the Good News (Rāmāyaṇa) — hanuman-brings-bharata-the-good-news
 - [x] Karṇa and the Sandalwood Door (Mahābhārata) — karna-and-the-sandalwood-door
+- [x] Rāma Asks Bharata How He Rules (Rāmāyaṇa) — rama-asks-bharata-how-he-rules
+- [x] Abhimanyu and Uttarā's Wedding (Mahābhārata) — abhimanyu-and-uttaras-wedding
+- [x] Kuśa and the Serpent Princess Kumudvatī (Rāmāyaṇa tradition) — kusha-and-the-serpent-princess
 
 ## Next
-- [ ] Rāma Asks Bharata How He Rules (Rāmāyaṇa) — Rāma, Bharata
-- [ ] Abhimanyu and Uttarā's Wedding (Mahābhārata) — Abhimanyu, Uttarā, Virāṭa, Kṛṣṇa
-- [ ] Kuśa and the Serpent Princess Kumudvatī (Rāmāyaṇa tradition) — Kuśa, Kumudvatī
 - [ ] Vidura's Night of Good Advice (Mahābhārata) — Vidura, Dhṛtarāṣṭra
 - [ ] Kaikeyī Drives Daśaratha's Chariot in the War of the Gods (Rāmāyaṇa) — Kaikeyī, Daśaratha
 - [ ] Arjuna Captures Drupada for His Guru (Mahābhārata) — Arjuna, Droṇa, Drupada

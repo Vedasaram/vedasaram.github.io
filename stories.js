@@ -4703,4 +4703,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'rama-asks-bharata-how-he-rules',
+    added: '2026-12-09',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Bharata'],
+    title: { en: 'Rāma Asks Bharata How He Rules', te: 'భరతుడికి రాముడి రాజధర్మ ప్రశ్నలు' },
+    moral: { en: 'A good leader thinks first of the happiness of the people.', te: 'మంచి నాయకుడు ఎప్పుడూ ముందుగా ప్రజల సంతోషం గురించే ఆలోచిస్తాడు.' },
+    cover: { bg: 'mountain', props: [['tree', 50, 196, 1], ['hut', 320, 192, 1.1], ['person', 170, 198, 1.5, { skin: 'blue', cloth: '#c9a26b', tilak: true, raise: true }], ['person', 240, 198, 1.4, { cloth: '#f4ead2', top: '#c98a5a', flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['cloud', 200, 45, 0.9], ['tree', 50, 196, 0.9], ['hut', 310, 192, 1], ['person', 140, 198, 1.4, { cloth: '#f4ead2', top: '#c98a5a', raise: true }], ['person', 230, 198, 1.5, { skin: 'blue', cloth: '#c9a26b', tilak: true, flip: true }]] },
+        en: 'Bharata had walked all the way from Ayodhyā to the hill of Citrakūṭa with a heavy heart. At last he saw a little hut of leaves, and in front of it sat Rāma, dressed in bark like a forest sage. Bharata ran forward and fell at his brother\'s feet, weeping. "Brother!" was all he could say. Rāma lifted him up and held him close. He saw how thin and tired Bharata looked. Then, like a loving elder brother who also cared for the kingdom, Rāma sat him down gently and began to ask him questions — not about palaces or treasure, but about how he was looking after the people.',
+        te: 'భరతుడు బరువెక్కిన మనసుతో అయోధ్య నుండి చిత్రకూట పర్వతం దాకా నడిచి వచ్చాడు. చివరకు అతడికి ఆకులతో కట్టిన ఒక చిన్న పర్ణశాల కనిపించింది. దాని ముందు నార బట్టలు కట్టుకుని ఒక ముని లాగా రాముడు కూర్చుని ఉన్నాడు. భరతుడు పరుగెత్తుకుంటూ వెళ్ళి అన్నగారి పాదాల మీద పడి ఏడ్చాడు. "అన్నయ్యా!" అని మాత్రమే అనగలిగాడు. రాముడు అతడిని లేపి గుండెలకు హత్తుకున్నాడు. భరతుడు ఎంత చిక్కిపోయాడో, ఎంత అలసిపోయాడో రాముడు గమనించాడు. ఆ తరువాత, రాజ్యాన్ని కూడా ప్రేమించే పెద్దన్నగా, తమ్ముడిని ప్రేమగా పక్కన కూర్చోబెట్టుకుని ప్రశ్నలు అడగడం మొదలుపెట్టాడు — భవనాల గురించో, ధనం గురించో కాదు, ప్రజలను ఎలా చూసుకుంటున్నాడో అని.',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 350, 45, 0.8], ['person', 130, 198, 1.5, { skin: 'blue', cloth: '#c9a26b', tilak: true, raise: true }], ['person', 215, 198, 1.4, { cloth: '#f4ead2', top: '#c98a5a', flip: true }], ['cow', 320, 198, 0.9], ['flowers', 50, 196, 0.9]] },
+        en: '"Tell me, Bharata," said Rāma. "Do you honour our mothers, our teachers and the old people? Do you wake up early and think about the day\'s work? When you make an important plan, do you talk it over with a few wise ministers — and keep it secret until it is done? Remember, one wise adviser is worth more than a thousand foolish ones. Are the soldiers paid on time, so that they never go hungry? Are the farmers and cowherds happy? Do you protect the forests and the rivers? And when good food is served, do you share it with your friends instead of eating it alone?"',
+        te: '"చెప్పు భరతా," అన్నాడు రాముడు. "మన తల్లులను, గురువులను, పెద్దవాళ్ళను గౌరవిస్తున్నావా? తెల్లవారుజామునే లేచి ఆ రోజు చేయాల్సిన పనుల గురించి ఆలోచిస్తున్నావా? ఏదైనా ముఖ్యమైన పని తలపెట్టినప్పుడు కొద్దిమంది తెలివైన మంత్రులతో మాట్లాడుతున్నావా? ఆ పని పూర్తయ్యే వరకు దాన్ని రహస్యంగా ఉంచుతున్నావా? గుర్తుంచుకో — వెయ్యి మంది మూర్ఖుల కంటే ఒక్క తెలివైన సలహాదారుడు మేలు. సైనికులకు సమయానికి జీతాలు అందుతున్నాయా? వాళ్ళు ఎప్పుడూ ఆకలితో ఉండకూడదు. రైతులు, గోపాలకులు సంతోషంగా ఉన్నారా? అడవులను, నదులను కాపాడుతున్నావా? రుచికరమైన భోజనం వచ్చినప్పుడు ఒక్కడివే తినకుండా మిత్రులతో పంచుకుంటున్నావా?"',
+      },
+      {
+        scene: { bg: 'forest', props: [['cloud', 90, 45, 0.9], ['hut', 330, 192, 0.9], ['person', 130, 198, 1.5, { skin: 'blue', cloth: '#c9a26b', tilak: true }], ['sandals', 190, 200, 0.5], ['person', 250, 198, 1.4, { cloth: '#f4ead2', top: '#c98a5a', flip: true }]] },
+        en: 'Bharata listened with folded hands, tears shining in his eyes. "Brother, how can I be king when the true king sits here in the forest?" he said softly. Then he gave Rāma the sad news that their father, King Daśaratha, had passed away, longing for his son. Rāma wept, and the brothers comforted each other. Later Bharata carried Rāma\'s sandals back to Ayodhyā and ruled in his name, and he remembered every one of those questions. It is said that wise kings ever since have asked themselves the same things: "Are my people safe? Are they happy? Am I listening to good advice?"',
+        te: 'భరతుడు చేతులు జోడించి వింటున్నాడు. అతడి కళ్ళలో నీళ్ళు మెరుస్తున్నాయి. "అన్నయ్యా, అసలైన రాజు ఇక్కడ అడవిలో ఉంటే నేను రాజును ఎలా అవుతాను?" అని మెల్లగా అన్నాడు. తరువాత, కొడుకు కోసం తపిస్తూ తండ్రి దశరథ మహారాజు స్వర్గస్థులయ్యారనే బాధాకరమైన వార్తను రాముడికి చెప్పాడు. రాముడు కన్నీరు పెట్టుకున్నాడు. అన్నదమ్ములు ఒకరినొకరు ఓదార్చుకున్నారు. ఆ తరువాత భరతుడు రాముడి పాదుకలను అయోధ్యకు తీసుకువెళ్ళి ఆయన పేరు మీదే రాజ్యం పాలించాడు. రాముడు అడిగిన ప్రతి ప్రశ్ననూ అతడు గుర్తుంచుకున్నాడు. అప్పటి నుండి మంచి రాజులందరూ తమను తాము ఇవే ప్రశ్నలు వేసుకుంటారని చెబుతారు: "నా ప్రజలు క్షేమంగా ఉన్నారా? సంతోషంగా ఉన్నారా? నేను మంచి సలహాలు వింటున్నానా?"',
+      },
+    ],
+  },
+  {
+    id: 'abhimanyu-and-uttaras-wedding',
+    added: '2026-12-09',
+    epic: 'Mahabharata',
+    chars: ['Abhimanyu', 'Uttarā', 'Virāṭa', 'Arjuna', 'Kṛṣṇa'],
+    title: { en: 'Abhimanyu and Uttarā\'s Wedding', te: 'అభిమన్యుడు, ఉత్తరల పెళ్ళి' },
+    moral: { en: 'The bond between a teacher and a student is precious — always honour it.', te: 'గురుశిష్యుల బంధం ఎంతో పవిత్రమైనది — దాన్ని ఎప్పుడూ గౌరవించాలి.' },
+    cover: { bg: 'palace', props: [['flowers', 50, 196, 1], ['flowers', 350, 196, 1], ['person', 145, 198, 1.45, { cloth: '#3a6ab0', crown: true }], ['fire', 200, 198, 0.8], ['person', 255, 198, 1.35, { female: true, cloth: '#f0c040', pallu: '#c0392b', flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['throne', 320, 196, 1], ['person', 90, 198, 1.1, { female: true, cloth: '#f0c040', pallu: '#c0392b' }], ['person', 160, 198, 1.45, { cloth: '#3a6ab0' }], ['person', 250, 198, 1.45, { cloth: '#7a5ab0', crown: true, beard: true, hair: '#ddd', raise: true, flip: true }]] },
+        en: 'For a whole year the five Pāṇḍavas had lived in disguise in King Virāṭa\'s palace. Arjuna had been Bṛhannalā, the dance teacher of the young princess Uttarā. Now the year was over, and the brothers showed everyone who they really were. King Virāṭa was amazed — and a little embarrassed, for he had treated these great heroes as servants! To show his love and thanks, he turned to Arjuna. "Mighty Arjuna, you have saved my kingdom. Please marry my daughter Uttarā, and let our two families become one."',
+        te: 'ఒక సంవత్సరం పాటు పాండవులు ఐదుగురూ మారువేషాల్లో విరాట మహారాజు కోటలో నివసించారు. అర్జునుడు బృహన్నల అనే పేరుతో యువరాణి ఉత్తరకు నాట్యం నేర్పే గురువుగా ఉన్నాడు. ఇప్పుడు ఆ సంవత్సరం ముగిసింది. అన్నదమ్ములు తాము నిజంగా ఎవరో అందరికీ తెలియజేశారు. విరాట రాజు ఆశ్చర్యపోయాడు — ఇంత గొప్ప వీరులను సేవకుల్లా చూశానే అని కొంచెం సిగ్గుపడ్డాడు కూడా! తన ప్రేమను, కృతజ్ఞతను చూపించాలని అర్జునుడి వైపు తిరిగాడు. "మహావీరా అర్జునా, నువ్వు నా రాజ్యాన్ని కాపాడావు. నా కూతురు ఉత్తరను పెళ్ళి చేసుకో. మన రెండు కుటుంబాలూ ఒక్కటవుతాయి."',
+      },
+      {
+        scene: { bg: 'court', props: [['person', 140, 198, 1.45, { cloth: '#3a6ab0', raise: true }], ['person', 240, 198, 1.45, { cloth: '#7a5ab0', crown: true, beard: true, hair: '#ddd', flip: true }], ['person', 330, 198, 1.1, { female: true, cloth: '#f0c040', pallu: '#c0392b', flip: true }], ['drum', 50, 198, 0.8]] },
+        en: 'Everyone waited for Arjuna\'s answer. He bowed politely to the king. "Your Majesty, for a whole year I taught Uttarā to dance and sing," he said. "She trusted me as her teacher, and I have loved her like my own daughter. A teacher should not become his student\'s husband. But I have a son, Abhimanyu — brave, kind, and the nephew of Kṛṣṇa himself. Let Uttarā marry my son. Then she will be my daughter forever." King Virāṭa\'s eyes filled with happy tears. "Arjuna, your words are as noble as your arrows are true!"',
+        te: 'అర్జునుడు ఏం చెబుతాడో అని అందరూ ఎదురు చూశారు. అతడు రాజుకు వినయంగా నమస్కరించాడు. "మహారాజా, ఒక సంవత్సరం పాటు నేను ఉత్తరకు నాట్యం, సంగీతం నేర్పాను," అన్నాడు. "ఆమె నన్ను గురువుగా నమ్మింది. నేను ఆమెను నా సొంత కూతురిలా ప్రేమించాను. గురువు తన శిష్యురాలికి భర్త కాకూడదు. కానీ నాకు అభిమన్యుడు అనే కొడుకు ఉన్నాడు — ధైర్యవంతుడు, మంచివాడు, స్వయంగా శ్రీకృష్ణుడి మేనల్లుడు. ఉత్తర నా కోడలు అవుతుంది. అప్పుడు ఆమె ఎప్పటికీ నాకు కూతురిలాగే ఉంటుంది." విరాట రాజు కళ్ళు ఆనందబాష్పాలతో నిండిపోయాయి. "అర్జునా, నీ బాణాలు ఎంత సూటిగా ఉంటాయో, నీ మాటలు అంత గొప్పగా ఉన్నాయి!"',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 60, 198, 1.4, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 145, 198, 1.4, { cloth: '#3a6ab0', crown: true }], ['fire', 200, 198, 0.8], ['person', 255, 198, 1.3, { female: true, cloth: '#f0c040', pallu: '#c0392b', flip: true }], ['person', 340, 198, 1.4, { cloth: '#7a3a3a', raise: true, flip: true }]] },
+        en: 'Messengers raced to Dvārakā with the happy news. Soon Kṛṣṇa and his brother Balarāma arrived with Abhimanyu and his mother Subhadrā, bringing chariots, horses, elephants and treasures as wedding gifts. Kings and friends came from far and wide, King Drupada among them. Conches blew, drums boomed, and the town of Upaplavya was decorated with flowers. The ladies of the palace dressed the shy bride in shining jewels. With the sacred fire as their witness, Abhimanyu and Uttarā walked around it hand in hand, while Kṛṣṇa and Arjuna smiled side by side. For a little while, the whole family forgot all their troubles and simply rejoiced.',
+        te: 'ఈ శుభవార్తతో దూతలు ద్వారకకు పరుగెత్తారు. త్వరలోనే శ్రీకృష్ణుడు, ఆయన అన్న బలరాముడు, అభిమన్యుడిని, అతడి తల్లి సుభద్రను వెంటబెట్టుకుని వచ్చారు. పెళ్ళి కానుకలుగా రథాలు, గుర్రాలు, ఏనుగులు, ఎన్నో సంపదలు తెచ్చారు. ద్రుపద మహారాజుతో సహా ఎన్నో దేశాల రాజులు, మిత్రులు వచ్చారు. శంఖాలు మోగాయి, డప్పులు దద్దరిల్లాయి, ఉపప్లావ్య నగరమంతా పూలతో కళకళలాడింది. అంతఃపుర స్త్రీలు సిగ్గుపడుతున్న పెళ్ళికూతురిని మెరిసే నగలతో అలంకరించారు. అగ్నిసాక్షిగా అభిమన్యుడు, ఉత్తర చేయి చేయి పట్టుకుని అగ్ని చుట్టూ ప్రదక్షిణ చేశారు. శ్రీకృష్ణుడు, అర్జునుడు పక్కపక్కనే నిలబడి చిరునవ్వులు చిందించారు. కొంత సేపు ఆ కుటుంబమంతా తమ కష్టాలన్నీ మరచిపోయి ఆనందంలో మునిగిపోయింది.',
+      },
+    ],
+  },
+  {
+    id: 'kusha-and-the-serpent-princess',
+    added: '2026-12-09',
+    epic: 'Ramayana',
+    chars: ['Kuśa', 'Kumudvatī', 'Kumuda'],
+    title: { en: 'Kuśa and the Serpent Princess', te: 'కుశుడు, నాగకన్య కుముద్వతి' },
+    moral: { en: 'Honest words can turn an angry moment into a lasting friendship.', te: 'నిజాయితీగా మాట్లాడితే కోపం పోయి స్నేహం పుడుతుంది.' },
+    cover: { bg: 'river', props: [['sun', 350, 45, 0.8], ['archer', 110, 198, 1.4, { cloth: '#a8392a', crown: true }], ['ring', 230, 150, 0.6], ['person', 270, 198, 1.3, { female: true, cloth: '#7ab0d0', pallu: '#3f8a5a', crown: true, flip: true }], ['snake', 335, 200, 1.1, { flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 340, 60, 1], ['glow', 150, 198, 1.3], ['person', 150, 198, 1.4, { female: true, cloth: '#f4ead2', pallu: '#f0c040', crown: true }], ['person', 260, 198, 1.45, { cloth: '#a8392a', crown: true, flip: true }]] },
+        en: 'This story is told by the great poet Kālidāsa. After Rāma\'s time on earth was over, his son Kuśa ruled from a new city called Kuśāvatī. Old Ayodhyā stood empty and silent. One night, as Kuśa lay awake, a glowing lady appeared in his room. "I am the goddess of Ayodhyā," she said sadly. "Since your family left, weeds grow in my streets, and wild animals roam where kings once walked. Come home, Kuśa!" The very next morning Kuśa gathered his people and marched back. Soon Ayodhyā was bright and busy once more, like a lotus pond after the rain.',
+        te: 'ఈ కథను మహాకవి కాళిదాసు చెప్పాడు. శ్రీరాముడు ఈ లోకాన్ని విడిచి వెళ్ళిన తరువాత, ఆయన కొడుకు కుశుడు కుశావతి అనే కొత్త నగరం నుండి రాజ్యం ఏలుతున్నాడు. పాత అయోధ్య ఖాళీగా, నిశ్శబ్దంగా పడి ఉంది. ఒక రాత్రి కుశుడు నిద్ర పట్టక మేలుకుని ఉండగా, అతడి గదిలో వెలుగులు చిమ్ముతూ ఒక స్త్రీ ప్రత్యక్షమైంది. "నేను అయోధ్య నగర దేవతను," అని బాధగా అంది. "మీ వంశం వెళ్ళిపోయినప్పటి నుండి నా వీధుల్లో పిచ్చి మొక్కలు మొలిచాయి. ఒకప్పుడు రాజులు నడిచిన చోట అడవి జంతువులు తిరుగుతున్నాయి. ఇంటికి తిరిగి రా, కుశా!" మరుసటి రోజు ఉదయమే కుశుడు తన ప్రజలందరినీ వెంటబెట్టుకుని అయోధ్యకు తిరిగి వచ్చాడు. త్వరలోనే వాన పడిన తరువాత తామరకొలనులా అయోధ్య మళ్ళీ కళకళలాడింది.',
+      },
+      {
+        scene: { bg: 'river', props: [['sun', 60, 45, 0.9], ['person', 130, 198, 1.45, { cloth: '#a8392a', crown: true, raise: true }], ['ring', 200, 205, 0.45], ['boat', 310, 190, 0.9], ['person', 310, 178, 0.8, { skin: 'dark', cloth: '#e8a23a', flip: true }]] },
+        en: 'One hot summer day, Kuśa went to splash in the cool waters of the Sarayū river with his family. As he swam and played, a precious bracelet slipped from his arm and sank. It was no ordinary bracelet — the sage Agastya had given it to Rāma, and Rāma had given it to Kuśa. It was said to bring victory. Divers searched the riverbed all day. "Your Majesty," they said at last, "it is not here. We think Kumuda, the serpent king who lives under the river, has taken it." Kuśa frowned. He fitted an arrow to his bow and called upon the mighty Garuḍa weapon.',
+        te: 'ఒక వేసవి రోజు ఎండ బాగా కాస్తుండగా కుశుడు తన కుటుంబంతో కలిసి చల్లని సరయూ నదిలో జలకాలాడడానికి వెళ్ళాడు. అతడు నీళ్ళలో ఈదుతూ ఆడుకుంటుండగా, అతడి చేతి నుండి విలువైన కంకణం జారి నీళ్ళలో మునిగిపోయింది. అది మామూలు కంకణం కాదు — అగస్త్య మహర్షి దాన్ని శ్రీరాముడికి ఇచ్చాడు, రాముడు దాన్ని కుశుడికి ఇచ్చాడు. అది విజయాన్ని తెస్తుందని చెబుతారు. గజ ఈతగాళ్ళు రోజంతా నది అడుగున వెతికారు. "మహారాజా, అది ఇక్కడ లేదు," అని చివరకు అన్నారు. "నది అడుగున నివసించే నాగరాజు కుముదుడు దాన్ని తీసుకుని ఉంటాడు." కుశుడు కనుబొమలు ముడివేశాడు. విల్లుకు బాణం సంధించి, శక్తివంతమైన గరుడాస్త్రాన్ని ప్రయోగించడానికి సిద్ధమయ్యాడు.',
+      },
+      {
+        scene: { bg: 'river', props: [['person', 90, 198, 1.4, { cloth: '#a8392a', crown: true }], ['bow', 125, 198, 0.9], ['ring', 215, 150, 0.5], ['person', 250, 198, 1.3, { female: true, cloth: '#7ab0d0', pallu: '#3f8a5a', crown: true, raise: true, flip: true }], ['snake', 330, 200, 1.3, { flip: true }]] },
+        en: 'Serpents are terribly afraid of Garuḍa, the king of birds. At once the river began to churn and bubble. Up from the water rose Kumuda, the serpent king, with folded hands, and beside him stood a lovely princess holding the shining bracelet. "Forgive us, O King!" said Kumuda. "My sister Kumudvatī was playing with her ball when she saw your bracelet falling like a star. She picked it up only to admire it." Kumudvatī shyly gave it back. Kuśa lowered his bow and smiled. Then Kumuda offered his sister in marriage, and Kuśa gladly agreed. From that day, the serpents of the Sarayū and the family of Rāma lived as friends.',
+        te: 'పాములకు పక్షిరాజు గరుత్మంతుడంటే చాలా భయం. వెంటనే నది అల్లకల్లోలమై నీళ్ళు పొంగిపొర్లాయి. నీళ్ళలోంచి నాగరాజు కుముదుడు చేతులు జోడించి పైకి వచ్చాడు. అతడి పక్కన మెరిసే కంకణాన్ని పట్టుకుని ఒక అందమైన యువరాణి నిలబడి ఉంది. "మహారాజా, మమ్మల్ని క్షమించండి!" అన్నాడు కుముదుడు. "నా చెల్లెలు కుముద్వతి బంతాట ఆడుకుంటుండగా, మీ కంకణం ఒక నక్షత్రంలా జారి పడటం చూసింది. ముచ్చటపడి చూద్దామని మాత్రమే దాన్ని తీసుకుంది." కుముద్వతి సిగ్గుపడుతూ కంకణాన్ని తిరిగి ఇచ్చింది. కుశుడు విల్లు దించి చిరునవ్వు నవ్వాడు. తరువాత కుముదుడు తన చెల్లెలిని కుశుడికి ఇచ్చి పెళ్ళి చేస్తానన్నాడు. కుశుడు సంతోషంగా ఒప్పుకున్నాడు. ఆ రోజు నుండి సరయూ నదిలోని నాగులు, శ్రీరాముడి వంశం మిత్రులుగా కలిసిమెలిసి జీవించారు.',
+      },
+    ],
+  },
 ];
