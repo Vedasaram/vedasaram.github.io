@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Aurva (aurva) — the Bhārgava born from his mother's thigh whose blaze blinded the Haihaya kings, the fire of his anger placed in the ocean as the mare's-mouth fire, and teacher of King Sagara (MBh Ādi; Viṣṇu Purāṇa 4; Bhāgavata 9).
 - [ ] Kakṣīvān (kakshivan) — son of Dīrghatamas and Uśij, Ṛgveda seer of hymns to the Aśvins, the gifts of King Svanaya, and his daughter Ghoṣā (Ṛgveda 1; Bṛhaddevatā).
 - [ ] Yavakrīta (yavakrita) — the impatient son of Bharadvāja who tried to win the Vedas by tapas alone, Indra's sand-dam lesson, his wrong to Raibhya's daughter-in-law and his death, and Arvāvasu and Parāvasu (MBh Vana, Lomaśa's tīrtha tales).
 - [ ] Kardama (kardama) — Brahmā's son who did tapas by the Sarasvatī, Viṣṇu's tear that made Bindusaras, his marriage to Devahūti, the flying palace, nine daughters and the birth of Kapila (Bhāgavata 3.21–3.24).
@@ -122,3 +121,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Śaunaka (shaunaka) — 12 chapters — 2026-12-06
 - [x] Dattātreya (dattatreya) — 11 chapters — 2026-12-07
 - [x] Vaiśampāyana (vaishampayana) — 11 chapters — 2026-12-08
+- [x] Aurva (aurva) — 10 chapters — 2026-12-09

@@ -74,6 +74,7 @@
     ['shaunaka', 'Śaunaka', 'శౌనకుడు', 'The listener of Naimiṣa, to whom the epics were told', 'మహాభారత భాగవతాలు విన్న నైమిశ కులపతి', '🪔', 'linear-gradient(160deg,#1a2a1a,#c89a4a)'],
     ['dattatreya', 'Dattātreya', 'దత్తాత్రేయుడు', 'The avadhūta who learned from twenty-four teachers', 'ఇరవై నలుగురు గురువుల నుండి నేర్చిన అవధూత', '🐕', 'linear-gradient(160deg,#2a1406,#d0904a)'],
     ['vaishampayana', 'Vaiśampāyana', 'వైశంపాయనుడు', 'Who first told the Mahābhārata', 'మహాభారతాన్ని మొదట చెప్పిన ముని', '🎙️', 'linear-gradient(160deg,#1a0e2a,#a0703a)'],
+    ['aurva', 'Aurva', 'ఔర్వుడు', 'Born from the thigh, whose anger became the fire under the sea', 'తొడ నుండి పుట్టి, కోపాన్ని బడబాగ్నిగా మార్చిన ముని', '🌊', 'linear-gradient(160deg,#0a1a2a,#d0502a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
