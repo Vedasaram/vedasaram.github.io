@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Kakṣīvān (kakshivan) — son of Dīrghatamas and Uśij, Ṛgveda seer of hymns to the Aśvins, the gifts of King Svanaya, and his daughter Ghoṣā (Ṛgveda 1; Bṛhaddevatā).
 - [ ] Yavakrīta (yavakrita) — the impatient son of Bharadvāja who tried to win the Vedas by tapas alone, Indra's sand-dam lesson, his wrong to Raibhya's daughter-in-law and his death, and Arvāvasu and Parāvasu (MBh Vana, Lomaśa's tīrtha tales).
 - [ ] Kardama (kardama) — Brahmā's son who did tapas by the Sarasvatī, Viṣṇu's tear that made Bindusaras, his marriage to Devahūti, the flying palace, nine daughters and the birth of Kapila (Bhāgavata 3.21–3.24).
 - [ ] Nara and Nārāyaṇa (naranarayana) — the twin sages of Badarī, Urvaśī born from Nārāyaṇa's thigh to shame Indra's apsarases, the humbling of King Dambhodbhava, and their return as Arjuna and Kṛṣṇa (MBh Udyoga and Śānti; Bhāgavata 11.4).
@@ -122,3 +121,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Dattātreya (dattatreya) — 11 chapters — 2026-12-07
 - [x] Vaiśampāyana (vaishampayana) — 11 chapters — 2026-12-08
 - [x] Aurva (aurva) — 10 chapters — 2026-12-09
+- [x] Kakṣīvān (kakshivan) — 8 chapters — 2026-12-10
