@@ -4781,4 +4781,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'viduras-night-of-good-advice',
+    added: '2026-12-10',
+    epic: 'Mahabharata',
+    chars: ['Vidura', 'Dhṛtarāṣṭra', 'Sañjaya'],
+    title: { en: 'Vidura\'s Night of Good Advice', te: 'విదురుడు చెప్పిన మంచి మాటలు' },
+    moral: { en: 'Together we fly; quarrelling, we all fall.', te: 'ఐకమత్యంగా ఉంటే పైకి ఎగురుతాం; గొడవపడితే అందరం కింద పడతాం.' },
+    cover: { bg: 'night', props: [['moon', 340, 70, 1], ['glow', 200, 190, 1.1], ['person', 150, 198, 1.45, { skin: 'fair', cloth: '#7a5ab0', crown: true, beard: true, hair: '#ddd' }], ['person', 250, 198, 1.4, { cloth: '#f4ead2', hair: '#555', raise: true, flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 70, 70, 1], ['glow', 150, 196, 0.9], ['person', 150, 198, 1.45, { skin: 'fair', cloth: '#7a5ab0', crown: true, beard: true, hair: '#ddd' }], ['person', 300, 198, 1.2, { cloth: '#c9a26b', flip: true }]] },
+        en: 'Sañjaya had just come back from visiting the Pāṇḍavas. "Tomorrow, in the royal hall, I will tell you their message," he told blind King Dhṛtarāṣṭra, and went home. But that night the king could not sleep. He tossed and turned. What would the Pāṇḍavas say? Would there be a war? Would his son Duryodhana be safe? At last he called a servant. "Bring my brother Vidura, at once!" Wise Vidura came through the dark palace and bowed. "Brother, why are you awake so late?" The king sighed. "My heart is burning with worry, Vidura. Tell me something good, something wise, to give me peace."',
+        te: 'సంజయుడు అప్పుడే పాండవుల దగ్గర నుండి తిరిగి వచ్చాడు. "రేపు సభలో వాళ్ళ సందేశం మీకు చెబుతాను," అని అంధుడైన ధృతరాష్ట్ర మహారాజుతో చెప్పి ఇంటికి వెళ్ళిపోయాడు. కానీ ఆ రాత్రి రాజుకు నిద్ర పట్టలేదు. అటూ ఇటూ దొర్లుతూనే ఉన్నాడు. పాండవులు ఏం చెబుతారో? యుద్ధం వస్తుందేమో? తన కొడుకు దుర్యోధనుడికి ఏమవుతుందో? చివరకు ఒక సేవకుడిని పిలిచాడు. "నా తమ్ముడు విదురుడిని వెంటనే తీసుకురా!" జ్ఞాని అయిన విదురుడు చీకటిలో రాజభవనం దాటి వచ్చి నమస్కరించాడు. "అన్నయ్యా, ఇంత రాత్రి వరకు ఎందుకు మేలుకుని ఉన్నారు?" రాజు నిట్టూర్చాడు. "విదురా, నా మనసు ఆందోళనతో కాలిపోతోంది. నాకు శాంతి కలిగేలా ఏదైనా మంచి మాట, జ్ఞానం ఉన్న మాట చెప్పు."',
+      },
+      {
+        scene: { bg: 'court', props: [['glow', 200, 198, 1], ['person', 140, 198, 1.45, { skin: 'fair', cloth: '#7a5ab0', crown: true, beard: true, hair: '#ddd' }], ['person', 255, 198, 1.4, { cloth: '#f4ead2', hair: '#555', raise: true, flip: true }], ['scroll', 330, 200, 0.6]] },
+        en: 'Vidura sat beside his brother. "Sleep runs away from some people," he said gently. "From the weak one who is afraid of the strong, from one who has lost everything, from a thief — and from one whose heart is full of greed for what belongs to others." The king was silent, for he knew Vidura meant the Pāṇḍavas\' kingdom. Then Vidura spoke of the truly wise. "A wise person is not puffed up when praised, nor angry when insulted. He stays calm, like a deep lake. He speaks kindly, forgives easily, and listens before he acts. Anger, greed and jealousy are a king\'s real enemies. Win over them, brother, and you will sleep in peace."',
+        te: 'విదురుడు అన్నగారి పక్కన కూర్చున్నాడు. "కొంతమంది దగ్గర నుండి నిద్ర పారిపోతుంది," అని మెల్లగా చెప్పాడు. "బలవంతుడికి భయపడే బలహీనుడి నుండి, అన్నీ పోగొట్టుకున్నవాడి నుండి, దొంగ నుండి — ఇంకా ఇతరుల సొమ్ము మీద ఆశపడేవాడి నుండి." రాజు మౌనంగా ఉండిపోయాడు. విదురుడు పాండవుల రాజ్యం గురించే చెబుతున్నాడని ఆయనకు తెలుసు. తరువాత విదురుడు నిజమైన జ్ఞాని గురించి చెప్పాడు. "జ్ఞాని పొగిడితే పొంగిపోడు, తిడితే కోపపడడు. లోతైన సరస్సులా ప్రశాంతంగా ఉంటాడు. మంచిగా మాట్లాడతాడు, తేలికగా క్షమిస్తాడు, ఇతరుల మాట విన్న తరువాతే ఏ పనైనా చేస్తాడు. కోపం, దురాశ, అసూయ — ఇవే రాజుకు అసలైన శత్రువులు. అన్నయ్యా, వాటిని జయించండి. అప్పుడు మీకు హాయిగా నిద్ర పడుతుంది."',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 330, 190, 1.1], ['person', 90, 198, 1.3, { skin: 'dark', cloth: '#7a5a3a', raise: true }], ['bird', 180, 85, 1.2], ['bird', 205, 72, 1.2], ['bird', 230, 88, 1.2], ['bird', 210, 100, 1.1], ['bird', 245, 70, 1.1], ['cloud', 300, 40, 0.8]] },
+        en: 'Then Vidura told a story. "Once a hunter spread a net and caught many birds. But the birds flapped their wings together, lifted the net into the sky and flew away with it! The hunter ran after them. \'Why chase them?\' asked a sage. \'Now they work together,\' said the hunter. \'But soon they will quarrel.\' And so it happened. The birds began to fight over which way to fly, the net fell, and the hunter caught them all. Brother, the Kauravas and Pāṇḍavas are like those birds. Together you are strong. Fighting, you will fall." Dhṛtarāṣṭra listened all night and agreed with every word. But in the morning, his love for Duryodhana won again.',
+        te: 'తరువాత విదురుడు ఒక కథ చెప్పాడు. "ఒకసారి ఒక వేటగాడు వల పన్ని చాలా పక్షులను పట్టుకున్నాడు. కానీ ఆ పక్షులన్నీ కలిసి రెక్కలు ఆడించి, వలను పైకి ఎత్తి, దానితో సహా ఆకాశంలోకి ఎగిరిపోయాయి! వేటగాడు వాటి వెనకే పరుగెత్తాడు. \'ఎందుకు వాటి వెంట పడుతున్నావు?\' అని ఒక ముని అడిగాడు. \'ఇప్పుడు అవి కలిసికట్టుగా ఉన్నాయి,\' అన్నాడు వేటగాడు. \'కానీ కాసేపట్లో గొడవ పడతాయి.\' అలాగే జరిగింది. ఏ వైపు ఎగరాలా అని పక్షులు కొట్టుకోవడం మొదలుపెట్టాయి. వల కింద పడింది, వేటగాడు వాటన్నిటినీ పట్టుకున్నాడు. అన్నయ్యా, కౌరవులూ పాండవులూ ఆ పక్షుల లాంటివారే. కలిసి ఉంటే బలంగా ఉంటారు. గొడవ పడితే పడిపోతారు." ధృతరాష్ట్రుడు రాత్రంతా విదురుడి మాటలు విని, ప్రతి మాటా నిజమేనని ఒప్పుకున్నాడు. కానీ తెల్లవారగానే కొడుకు దుర్యోధనుడి మీద ఉన్న ప్రేమే మళ్ళీ గెలిచింది.',
+      },
+    ],
+  },
+  {
+    id: 'kaikeyi-drives-dasharathas-chariot',
+    added: '2026-12-10',
+    epic: 'Ramayana',
+    chars: ['Kaikeyī', 'Daśaratha', 'Indra'],
+    title: { en: 'Kaikeyī Drives Daśaratha\'s Chariot', te: 'దశరథుడి రథం నడిపిన కైకేయి' },
+    moral: { en: 'True courage is staying calm and helping when someone is in danger.', te: 'ఆపదలో భయపడకుండా ధైర్యంగా సహాయం చేయడమే నిజమైన వీరత్వం.' },
+    cover: { bg: 'mountain', props: [['cloud', 60, 45, 0.9], ['chariot', 170, 198, 1.6], ['person', 165, 160, 1, { female: true, skin: 'fair', cloth: '#7a5ab0', pallu: '#f0c040', raise: true }], ['horse', 270, 198, 1.3], ['arrow', 330, 90, 1, { flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['chariot', 70, 198, 1.2], ['horse', 140, 198, 1], ['person', 230, 198, 1.45, { skin: 'fair', cloth: '#a8392a', crown: true }], ['person', 300, 198, 1.35, { female: true, skin: 'fair', cloth: '#7a5ab0', pallu: '#f0c040', raise: true, flip: true }]] },
+        en: 'Long before Rāma was born, the gods were in trouble. A fierce demon named Śambara, also called Timidhvaja, ruled from a fort called Vaijayanta, and he was full of magic tricks. Indra, king of the gods, sent a message to King Daśaratha of Ayodhyā: "Help us, brave king!" Daśaratha got his chariot ready at once. His young queen Kaikeyī came to him. "I am coming too," she said. "In my father\'s land of Kekaya I learned to drive horses. I can hold the reins as well as any charioteer." It is said she was truly skilled. Daśaratha laughed and agreed, and together they rode off to the war of the gods.',
+        te: 'రాముడు పుట్టక ముందు ఎంతో కాలం క్రితం దేవతలకు ఒక పెద్ద కష్టం వచ్చింది. శంబరుడు అనే భయంకరమైన రాక్షసుడు — వాడిని తిమిధ్వజుడు అని కూడా అంటారు — వైజయంతం అనే కోట నుండి పాలిస్తున్నాడు. వాడి దగ్గర ఎన్నో మాయలు ఉన్నాయి. దేవతల రాజు ఇంద్రుడు అయోధ్య రాజు దశరథ మహారాజుకు కబురు పంపాడు: "వీరుడా, మాకు సహాయం చెయ్యి!" దశరథుడు వెంటనే తన రథాన్ని సిద్ధం చేయించాడు. ఆయన చిన్న రాణి కైకేయి ఆయన దగ్గరకు వచ్చింది. "నేనూ వస్తాను," అంది. "మా పుట్టిల్లు కేకయ దేశంలో గుర్రాలను తోలడం నేర్చుకున్నాను. ఏ సారథికీ తీసిపోకుండా పగ్గాలు పట్టగలను." ఆమె నిజంగానే గొప్ప నేర్పరి అని చెబుతారు. దశరథుడు నవ్వి ఒప్పుకున్నాడు. ఇద్దరూ కలిసి దేవతల యుద్ధానికి బయలుదేరారు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['chariot', 130, 198, 1.6], ['person', 125, 160, 1, { female: true, skin: 'fair', cloth: '#7a5ab0', pallu: '#f0c040', raise: true }], ['horse', 230, 198, 1.2], ['demon', 340, 198, 1, { raise: true, flip: true }], ['arrow', 230, 100, 1, { flip: true }], ['arrow', 180, 70, 0.9, { flip: true }]] },
+        en: 'The battle was terrible. Śambara\'s demons fought with magic, and at night they crept into the camp of the gods. Daśaratha fought like a lion, shooting arrow after arrow from his chariot, while Kaikeyī steered the horses this way and that. But arrows rained down on the king. He was badly hurt and fainted in the chariot. Then — crack! It is said the pin that held one wheel in place snapped, and the wheel began to wobble. Quick as lightning, Kaikeyī pushed her own finger into the hole to keep the wheel steady. With her other hand she gripped the reins, and she drove the chariot right out of the battle.',
+        te: 'యుద్ధం భయంకరంగా జరిగింది. శంబరుడి రాక్షసులు మాయలతో పోరాడారు, రాత్రిపూట దొంగచాటుగా దేవతల శిబిరంలోకి చొరబడ్డారు. దశరథుడు సింహంలా పోరాడాడు, రథం మీద నుండి బాణం మీద బాణం వేశాడు. కైకేయి గుర్రాలను అటూ ఇటూ నేర్పుగా నడిపింది. కానీ రాజు మీద బాణాల వర్షం కురిసింది. ఆయనకు గట్టి దెబ్బలు తగిలి రథంలోనే స్పృహ తప్పి పడిపోయాడు. అంతలో — టక్! చక్రం ఊడిపోకుండా పట్టి ఉంచే ఇరుసు చీల విరిగిపోయిందని, చక్రం ఊగిపోవడం మొదలైందని చెబుతారు. మెరుపు వేగంతో కైకేయి ఆ రంధ్రంలో తన వేలిని దూర్చి చక్రాన్ని కదలకుండా పట్టుకుంది. ఇంకో చేత్తో పగ్గాలు గట్టిగా పట్టుకుని రథాన్ని యుద్ధభూమి నుండి దూరంగా పరుగెత్తించింది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 340, 190, 1], ['chariot', 45, 198, 0.9], ['lying', 140, 196, 1.3, { skin: 'fair', cloth: '#a8392a', crown: true }], ['pot', 245, 198, 0.7], ['person', 285, 198, 1.4, { female: true, skin: 'fair', cloth: '#7a5ab0', pallu: '#f0c040', flip: true }]] },
+        en: 'Far from the fighting, Kaikeyī washed the king\'s wounds and cared for him day and night until he was strong again. When Daśaratha opened his eyes and learned what she had done, he was amazed. "Twice you have saved my life, brave Kaikeyī!" he said. "Ask me for two boons — anything you wish — and I promise I will grant them." Kaikeyī smiled. "I have everything I need, my king. Keep the boons for me. I will ask for them one day." Daśaratha gave his word. Neither of them knew then that, many years later, these two boons would change the whole story of Rāma.',
+        te: 'యుద్ధానికి దూరంగా, కైకేయి రాజు గాయాలను కడిగి, ఆయన మళ్ళీ బలం పుంజుకునే వరకు పగలూ రాత్రీ సేవ చేసింది. దశరథుడు కళ్ళు తెరిచి, ఆమె చేసిన పని తెలుసుకుని ఆశ్చర్యపోయాడు. "ధైర్యవంతురాలైన కైకేయీ, నువ్వు రెండుసార్లు నా ప్రాణాలు కాపాడావు!" అన్నాడు. "నన్ను రెండు వరాలు అడుగు — నీకు ఏది కావాలంటే అది. తప్పకుండా ఇస్తానని మాట ఇస్తున్నాను." కైకేయి చిరునవ్వు నవ్వింది. "మహారాజా, నాకు కావలసినవన్నీ ఉన్నాయి. ఆ వరాలు మీ దగ్గరే దాచి ఉంచండి. ఏదో ఒక రోజు అడుగుతాను." దశరథుడు మాట ఇచ్చాడు. చాలా ఏళ్ళ తరువాత ఈ రెండు వరాలే రాముడి కథనంతా మార్చేస్తాయని అప్పుడు వాళ్ళిద్దరికీ తెలియదు.',
+      },
+    ],
+  },
+  {
+    id: 'arjuna-captures-drupada',
+    added: '2026-12-10',
+    epic: 'Mahabharata',
+    chars: ['Arjuna', 'Droṇa', 'Drupada', 'Bhīma', 'Duryodhana'],
+    title: { en: 'Arjuna Captures Drupada for His Guru', te: 'గురువు కోసం ద్రుపదుడిని పట్టుకున్న అర్జునుడు' },
+    moral: { en: 'Win with skill, not cruelty — a true hero harms no one without need.', te: 'నైపుణ్యంతో గెలవాలి, క్రూరత్వంతో కాదు — నిజమైన వీరుడు అనవసరంగా ఎవరినీ బాధపెట్టడు.' },
+    cover: { bg: 'palace', props: [['sun', 360, 40, 0.8], ['archer', 110, 198, 1.45], ['chariot', 250, 198, 1.5], ['person', 240, 164, 0.95, { skin: 'fair', cloth: '#2a8a7a', crown: true, flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 70, 198, 1.45, { cloth: '#f4ead2', beard: true, hair: '#555' }], ['person', 160, 198, 1.3, { cloth: '#a83a3a', crown: true, raise: true, flip: true }], ['person', 205, 198, 1.25, { skin: 'fair', cloth: '#c9952a', flip: true }], ['archer', 300, 198, 1.3, { flip: true }]] },
+        en: 'The princes of Hastināpura had finished their training. They stood before Guru Droṇa with folded hands. "Teacher, what gift shall we give you as guru-dakṣiṇā?" Droṇa\'s eyes grew stern. "Bring me King Drupada of Pāñcāla — alive, as my prisoner." Long ago Drupada had insulted him, and Droṇa had never forgotten. Duryodhana sprang up first. "Leave it to us!" he cried, and the Kaurava brothers, with Karṇa beside them, rushed off in their chariots. Arjuna bowed to his teacher. "Guru, let them try first. If they fail, we Pāṇḍavas will go." And the five brothers waited quietly outside the city.',
+        te: 'హస్తినాపుర రాకుమారుల విద్య పూర్తయింది. వాళ్ళు చేతులు జోడించి ద్రోణాచార్యుల ముందు నిలబడ్డారు. "గురువుగారూ, మీకు గురుదక్షిణగా ఏమివ్వమంటారు?" ద్రోణుడి కళ్ళు కఠినంగా మారాయి. "పాంచాల దేశపు రాజు ద్రుపదుడిని ప్రాణాలతో బందీగా పట్టుకుని నా దగ్గరకు తీసుకురండి." చాలా కాలం క్రితం ద్రుపదుడు ఆయనను అవమానించాడు. ద్రోణుడు ఆ అవమానాన్ని ఎప్పుడూ మరచిపోలేదు. దుర్యోధనుడు అందరి కంటే ముందు లేచాడు. "ఆ పని మాకు వదిలెయ్యండి!" అని అరిచాడు. కౌరవ సోదరులు కర్ణుడిని వెంటబెట్టుకుని రథాల మీద దూసుకుపోయారు. అర్జునుడు గురువుకు నమస్కరించాడు. "గురువుగారూ, మొదట వాళ్ళను ప్రయత్నించనివ్వండి. వాళ్ళు గెలవలేకపోతే మేము పాండవులం వెళతాం." ఐదుగురు అన్నదమ్ములూ నగరం బయట నిశ్శబ్దంగా ఎదురుచూశారు.',
+      },
+      {
+        scene: { bg: 'palace', props: [['chariot', 260, 198, 1.5], ['person', 250, 164, 0.95, { skin: 'fair', cloth: '#2a8a7a', crown: true, raise: true, flip: true }], ['arrow', 170, 110, 1, { flip: true }], ['arrow', 140, 135, 0.9, { flip: true }], ['person', 70, 198, 1.3, { cloth: '#a83a3a', crown: true }], ['person', 345, 198, 1.1, { skin: 'dark', cloth: '#e2c49a', raise: true, flip: true }]] },
+        en: 'The Kauravas burst into Pāñcāla, shouting and blowing conches. But King Drupada was a mighty warrior. He rode out in his chariot and sent arrows flying like a storm. Even the people of the city joined in, rushing at the Kauravas with sticks and clubs! The Kauravas could not stand it. They turned their chariots around and fled back to Droṇa. Now it was the Pāṇḍavas\' turn. Arjuna said to Yudhiṣṭhira, "Eldest brother, you stay back." Nakula and Sahadeva guarded the wheels of Arjuna\'s chariot, and Bhīma ran ahead swinging his great mace. Into the city they charged, like a strong wind sweeping into a forest.',
+        te: 'కౌరవులు అరుపులతో, శంఖనాదాలతో పాంచాల నగరంలోకి దూసుకెళ్ళారు. కానీ ద్రుపద మహారాజు గొప్ప యోధుడు. రథం మీద బయటకు వచ్చి తుఫానులా బాణాలు కురిపించాడు. నగర ప్రజలు కూడా కర్రలు, దుడ్డుకర్రలు పట్టుకుని కౌరవుల మీదకు పరుగెత్తుకొచ్చారు! కౌరవులు తట్టుకోలేకపోయారు. రథాలు వెనక్కి తిప్పి ద్రోణుడి దగ్గరకు పారిపోయారు. ఇప్పుడు పాండవుల వంతు వచ్చింది. "అన్నయ్యా, మీరు ఇక్కడే ఉండండి," అని అర్జునుడు ధర్మరాజుతో అన్నాడు. నకులుడు, సహదేవుడు అర్జునుడి రథ చక్రాలకు కాపలాగా నిలిచారు. భీముడు తన పెద్ద గదను తిప్పుతూ ముందుకు పరుగెత్తాడు. అడవిలోకి వీచే పెనుగాలిలా వాళ్ళు నగరంలోకి దూసుకెళ్ళారు.',
+      },
+      {
+        scene: { bg: 'palace', props: [['chariot', 250, 198, 1.5], ['person', 225, 164, 0.95, { cloth: '#3a6ab0', raise: true }], ['person', 260, 164, 0.95, { skin: 'fair', cloth: '#2a8a7a', crown: true, flip: true }], ['person', 80, 198, 1.45, { skin: 'dark', cloth: '#7a3a3a', raise: true }], ['mace', 110, 160, 0.9], ['person', 355, 198, 1.2, { cloth: '#f4ead2', beard: true, hair: '#555', flip: true }]] },
+        en: 'Arjuna and Drupada faced each other, arrow against arrow. Then, in a flash, Arjuna leapt from his own chariot onto Drupada\'s and caught the king — as swiftly as Garuḍa, king of birds, catches a snake! Meanwhile Bhīma was knocking soldiers over left and right. "Stop, brother!" called Arjuna. "King Drupada is our guru\'s old friend. His people are not our enemies. We came only for the king." Bhīma lowered his mace at once. The Pāṇḍavas brought Drupada, unhurt, before Droṇa, whose face shone with pride. Droṇa gave his old friend back half his kingdom and set him free. But Drupada went home thinking hard — and that is the beginning of another story.',
+        te: 'అర్జునుడు, ద్రుపదుడు ఎదురెదురుగా నిలిచి బాణాలతో పోరాడారు. అంతలో రెప్పపాటులో అర్జునుడు తన రథం మీద నుండి ద్రుపదుడి రథం మీదికి దూకి రాజును పట్టుకున్నాడు — గరుత్మంతుడు పామును పట్టుకున్నంత వేగంగా! అదే సమయంలో భీముడు సైనికులను అటూ ఇటూ పడగొడుతున్నాడు. "ఆగు అన్నయ్యా!" అని అర్జునుడు పిలిచాడు. "ద్రుపద మహారాజు మన గురువుగారి పాత స్నేహితుడు. ఈ ప్రజలు మనకు శత్రువులు కారు. మనం రాజు కోసం మాత్రమే వచ్చాం." భీముడు వెంటనే గద దించాడు. పాండవులు ద్రుపదుడికి ఏ హానీ చేయకుండా ఆయనను ద్రోణుడి ముందుకు తీసుకొచ్చారు. గురువుగారి ముఖం గర్వంతో వెలిగిపోయింది. ద్రోణుడు తన పాత మిత్రుడికి సగం రాజ్యం తిరిగి ఇచ్చి విడిచిపెట్టాడు. కానీ ద్రుపదుడు లోతుగా ఆలోచిస్తూ ఇంటికి వెళ్ళాడు — అది ఇంకో కథకు మొదలు.',
+      },
+    ],
+  },
 ];

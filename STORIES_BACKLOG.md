@@ -192,11 +192,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Rāma Asks Bharata How He Rules (Rāmāyaṇa) — rama-asks-bharata-how-he-rules
 - [x] Abhimanyu and Uttarā's Wedding (Mahābhārata) — abhimanyu-and-uttaras-wedding
 - [x] Kuśa and the Serpent Princess Kumudvatī (Rāmāyaṇa tradition) — kusha-and-the-serpent-princess
+- [x] Vidura's Night of Good Advice (Mahābhārata) — viduras-night-of-good-advice
+- [x] Kaikeyī Drives Daśaratha's Chariot (Rāmāyaṇa) — kaikeyi-drives-dasharathas-chariot
+- [x] Arjuna Captures Drupada for His Guru (Mahābhārata) — arjuna-captures-drupada
 
 ## Next
-- [ ] Vidura's Night of Good Advice (Mahābhārata) — Vidura, Dhṛtarāṣṭra
-- [ ] Kaikeyī Drives Daśaratha's Chariot in the War of the Gods (Rāmāyaṇa) — Kaikeyī, Daśaratha
-- [ ] Arjuna Captures Drupada for His Guru (Mahābhārata) — Arjuna, Droṇa, Drupada
 - [ ] Viśvāmitra Teaches Bala and Atibala (Rāmāyaṇa) — Viśvāmitra, Rāma, Lakṣmaṇa
 - [ ] Arjuna Learns to Shoot in the Dark (Mahābhārata) — Arjuna, Droṇa, Bhīma
 - [ ] Mārīca Remembers Rāma's Arrow (Rāmāyaṇa) — Mārīca, Rāvaṇa, Rāma
