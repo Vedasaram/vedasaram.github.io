@@ -48,11 +48,15 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Rājarāja Narendra (rajarajanarendra) — Eastern Cāḷukya king of Vēṅgi at Rājamahēndravaram (1022–1061); the Cōḷa marriage alliance; family wars over the throne; Nannaya's Telugu Mahābhārata begun at his court
 - [ ] Gautamī Balaśrī and Vāsiṣṭhīputra Puḷumāvi (pulumavi) — the Nāsik cave inscription of the queen-mother; Puḷumāvi's rule from Paiṭhan and Amarāvatī; Sātavāhana coins with ships; the Telugu-land heartland of the later Sātavāhanas
 - [ ] Rāṇī Cennabhairādevī (chennabhairadevi) — Pepper Queen of Gerusoppa; the pepper trade with the Portuguese; long rule (c. 1552–1606); Jain basadis at Gerusoppa; war and the end of her reign
 - [ ] Kapilendra Deva (kapilendra) — founder of the Gajapati line of Odisha (1435); wars with the Bahmanīs, Vijayanagara and the Reddis of Koṇḍavīḍu; Gajapati rule over coastal Andhra; Jagannātha as the kingdom's lord
 - [ ] Rāṇī Maṅgammāḷ (mangammal) — Nāyaka queen-regent of Madurai (1689–1704); roads, choultries and tanks; dealing with Aurangzeb's Deccan armies; the Christian and Muslim grants; memory in Tamil and Telugu
+- [ ] Kulottuṅga I (kulottunga) — the Veṅgī prince who became Cōḷa emperor (1070–c. 1122); the Kaliṅga war and the Kaliṅgattupparaṇi; tolls removed (“Śuṅgam tavirtta Cōḻaṉ”); the loss of Laṅkā; Veṅgī ruled by his sons
+- [ ] Bhāskaravarman (bhaskaravarman) — king of Kāmarūpa (c. 600–650); alliance with Harṣa; Xuanzang's visit; the Nidhanpur copper plates; the Kanauj and Prayāga assemblies
+- [ ] Anantavarman Coḍagaṅga (anantavarman) — Eastern Gaṅga king of Kaliṅga (c. 1077–1147); Cōḷa and Veṅgī family ties; the conquest of Utkala; the Jagannātha temple at Puri; a reign of seventy years
+- [ ] Narasiṃhadeva I (narasimhadeva) — Eastern Gaṅga king (c. 1238–1264); wars with the Bengal sultanate and the march on Lakhnauti; the Sun temple at Koṇārka; Minhāj's account
+- [ ] Rāṇī Vēlu Nācciyār (velunachiyar) — queen of Sivagangai; her husband killed by the Nawab's and Company's forces (1772); exile at Virupachi; Hyder Ali's help; the recovery of Sivagangai (1780)
 
 Add more when fewer than five remain: e.g. Puṣyamitra Śuṅga, Rudradāman's rival kings, Kumāragupta,
 Yaśodharman, Śaśāṅka, Mihira Bhoja, Dharmapāla, Amoghavarṣa I, Kṛṣṇa III, Vikramāditya VI, Hoysaḷa
@@ -106,3 +110,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Rāṇī Abbakka Cauṭa (abbakka) — 8 chapters — 2026-12-07
 - [x] Kittūr Rāṇī Cennamma (chennamma) — 8 chapters — 2026-12-08
 - [x] Mārtāṇḍa Varma (marthandavarma) — 8 chapters — 2026-12-09
+- [x] Rājarāja Narendra (rajarajanarendra) — 8 chapters — 2026-12-10
