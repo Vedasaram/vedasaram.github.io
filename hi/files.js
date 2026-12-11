@@ -263,4 +263,8 @@ window.HI_FILES = [
   'hi/mahabharata/udyoga.js',
   'hi/mahabharata/bhishma.js',
   'hi/mahabharata/drona.js',
+  'hi/mahabharata/karna.js',
+  'hi/mahabharata/shalya.js',
+  'hi/mahabharata/sauptika.js',
+  'hi/mahabharata/stri.js',
 ];

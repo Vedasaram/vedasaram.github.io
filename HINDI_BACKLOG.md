@@ -83,15 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] mahabharata/vana.js (vana-1…20 done 2026-12-10; next: vana-21)
-- [ ] mahabharata/virata.js
-- [ ] mahabharata/udyoga.js
-- [ ] mahabharata/bhishma.js
-- [ ] mahabharata/drona.js
-- [ ] mahabharata/karna.js
-- [ ] mahabharata/shalya.js
-- [ ] mahabharata/sauptika.js
-- [ ] mahabharata/stri.js
 - [ ] mahabharata/shanti.js
 - [ ] mahabharata/anushasana.js
 - [ ] mahabharata/ashvamedhika.js
@@ -109,129 +100,56 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] vedas/vedanta.js
 - [ ] vedas/upanishads.js
 - [ ] vedas/acharyas.js
-- [ ] story: nala-and-damayanti
-- [ ] story: bhagiratha-brings-down-the-ganga
-- [ ] story: ganga-and-king-santanu
-- [ ] story: vishvamitra-becomes-brahmarshi
-- [ ] story: ashtavakra-wins-the-debate
-- [ ] story: mandavi-and-shrutakirti
 - [ ] sages/raikva.js
 - [ ] kings/ahilya.js
-- [ ] story: duryodhana-in-the-hall-of-illusions
-- [ ] story: the-crow-and-sita-at-chitrakuta
-- [ ] story: jarasandha-and-bhimas-great-wrestle
 - [ ] sages/saubhari.js
 - [ ] kings/amoghavarsha.js
-- [ ] story: rama-meets-parashurama
-- [ ] story: kichaka-and-the-brave-sairandhri
-- [ ] story: hanuman-in-the-ashoka-garden
 - [ ] sages/dirghatamas.js
 - [ ] kings/mihirabhoja.js
-- [ ] story: shishupalas-hundred-mistakes
-- [ ] story: lakshmana-learns-from-ravana
-- [ ] story: arjuna-and-the-five-crocodiles
 - [ ] sages/pippalada.js
 - [ ] kings/lakshmibai.js
-- [ ] story: sita-in-valmikis-ashrama
-- [ ] story: parikshit-the-baby-saved-by-krishna
-- [ ] story: rishyashringa-brings-the-rain
 - [ ] sages/devala.js
 - [ ] kings/vikramanka.js
-- [ ] story: garuda-brings-the-nectar
-- [ ] story: monkeys-raid-the-honey-garden
-- [ ] story: aruni-the-student-who-became-a-dam
 - [ ] sages/marici.js
 - [ ] kings/vishnuvardhana.js
-- [ ] story: trishankus-own-heaven
-- [ ] story: shakuntala-and-brave-little-bharata
-- [ ] story: shunahshepa-saved-by-vishvamitra
 - [ ] sages/galava.js
 - [ ] kings/musunuri.js
-- [ ] story: yayati-and-purus-gift
-- [ ] story: anasuya-blesses-sita
-- [ ] story: kaca-and-devayani
 - [ ] sages/ricika.js
 - [ ] kings/chhatrasal.js
-- [ ] story: sutikshna-waits-for-rama
-- [ ] story: pandu-and-the-deer-sages-curse
-- [ ] story: svayamprabhas-magic-cave
 - [ ] sages/shamika.js
 - [ ] kings/bajirao.js
-- [ ] story: gandharis-hundred-sons
-- [ ] story: mainaka-the-mountain-who-rose
-- [ ] story: karna-at-the-tournament
 - [ ] sages/matanga.js
 - [ ] kings/pushyamitra.js
 - [ ] sages/jaratkaru.js
 - [ ] kings/yashodharman.js
-- [ ] story: sarama-comforts-sita
-- [ ] story: arjuna-krishna-and-the-khandava-forest
-- [ ] story: how-vali-caught-ravana
 - [ ] sages/kandu.js
 - [ ] kings/dharmapala.js
-- [ ] story: maya-builds-the-magic-hall
-- [ ] story: ravana-meets-kartavirya-arjuna
-- [ ] story: subhadra-and-arjuna
 - [ ] sages/jadabharata.js
 - [ ] kings/mahadji.js
-- [ ] story: shatrughna-and-the-demon-lavana
-- [ ] story: ashvatthama-and-the-cup-of-rice-milk
-- [ ] story: lava-and-kusha-catch-the-royal-horse
-- [ ] story: nahusha-the-serpent
-- [ ] story: bharatas-bad-dream
-- [ ] story: king-shibi-and-the-dove
 - [ ] sages/shvetaketu.js
 - [ ] kings/ranjit.js
-- [ ] story: viradha-the-forest-giant
-- [ ] story: agastya-drinks-the-ocean
-- [ ] story: rama-promises-to-protect-the-sages
 - [ ] sages/naciketas.js
 - [ ] kings/shashanka.js
-- [ ] story: bhima-and-the-demon-kirmira
-- [ ] story: rama-and-the-seven-sala-trees
-- [ ] story: arjuna-saves-drona-from-the-crocodile
 - [ ] sages/trita.js
 - [ ] kings/kannara.js
-- [ ] story: vali-and-the-buffalo-demon-dundubhi
-- [ ] story: arjuna-and-the-gandharva-chitraratha
-- [ ] story: hanuman-and-lankini
 - [ ] sages/satyakama.js
 - [ ] kings/kumaragupta.js
-- [ ] story: mudgala-and-the-handful-of-grain
-- [ ] story: trijatas-dream
-- [ ] story: indra-and-the-loyal-parrot
 - [ ] sages/kaushika.js
 - [ ] kings/hemu.js
-- [ ] story: rama-fights-khara-and-dushana
-- [ ] story: draupadis-advice-to-satyabhama
-- [ ] story: king-nimi-and-the-blink-of-an-eye
 - [ ] sages/rishabha.js
 - [ ] kings/durgavati.js
-- [ ] story: bhishma-and-his-guru-parashurama
-- [ ] story: vedavatis-vow
-- [ ] story: yavakrita-learning-without-study
 - [ ] sages/gritsamada.js
 - [ ] kings/mansingh.js
-- [ ] story: rama-gives-hanuman-his-ring
-- [ ] story: matali-finds-a-bridegroom
-- [ ] story: bharata-meets-guha
 - [ ] sages/shaunaka.js
 - [ ] kings/prataparudra.js
-- [ ] story: jayadratha-and-draupadi
-- [ ] story: hanuman-and-ahiravana
-- [ ] story: sugriva-leaps-at-ravana
 - [ ] sages/dattatreya.js
 - [ ] kings/abbakka.js
-- [ ] story: yudhishthira-asks-elders-blessings
-- [ ] story: hanuman-brings-bharata-the-good-news
-- [ ] story: karna-and-the-sandalwood-door
 - [ ] sages/vaishampayana.js
 - [ ] kings/chennamma.js
-- [ ] story: rama-asks-bharata-how-he-rules
-- [ ] story: abhimanyu-and-uttaras-wedding
-- [ ] story: kusha-and-the-serpent-princess
 - [ ] sages/aurva.js
 - [ ] kings/marthandavarma.js
+- [ ] sages/kakshivan.js
+- [ ] kings/rajarajanarendra.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -420,3 +338,14 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] mahabharata/sabha.js sabha-1…sabha-3 — 2026-12-09
 - [x] mahabharata/sabha.js sabha-4…sabha-16 (complete) — 2026-12-10
 - [x] mahabharata/vana.js vana-1…vana-20 — 2026-12-10
+- [x] mahabharata/vana.js vana-21… (complete) — 2026-12-10
+- [x] mahabharata/virata.js (complete) — 2026-12-10
+- [x] mahabharata/udyoga.js (complete) — 2026-12-10
+- [x] mahabharata/bhishma.js (complete) — 2026-12-10
+- [x] mahabharata/drona.js drona-1…2 — 2026-12-10
+- [x] all remaining kids stories (185/185 complete, incl. the 3 added 2026-12-10) — 2026-12-10
+- [x] mahabharata/drona.js drona-3…14 (complete) — 2026-12-10
+- [x] mahabharata/karna.js (complete) — 2026-12-10
+- [x] mahabharata/shalya.js (complete) — 2026-12-10
+- [x] mahabharata/sauptika.js (complete) — 2026-12-10
+- [x] mahabharata/stri.js (complete) — 2026-12-10
