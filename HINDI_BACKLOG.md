@@ -344,8 +344,8 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] mahabharata/bhishma.js (complete) — 2026-12-10
 - [x] mahabharata/drona.js drona-1…2 — 2026-12-10
 - [x] all remaining kids stories (185/185 complete, incl. the 3 added 2026-12-10) — 2026-12-10
-- [x] mahabharata/drona.js drona-3…14 (complete) — 2026-12-10
-- [x] mahabharata/karna.js (complete) — 2026-12-10
-- [x] mahabharata/shalya.js (complete) — 2026-12-10
-- [x] mahabharata/sauptika.js (complete) — 2026-12-10
-- [x] mahabharata/stri.js (complete) — 2026-12-10
+- [x] mahabharata/drona.js drona-3…14 (complete) — 2026-12-11
+- [x] mahabharata/karna.js (complete) — 2026-12-11
+- [x] mahabharata/shalya.js (complete) — 2026-12-11
+- [x] mahabharata/sauptika.js (complete) — 2026-12-11
+- [x] mahabharata/stri.js (complete) — 2026-12-11
