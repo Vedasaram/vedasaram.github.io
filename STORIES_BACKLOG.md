@@ -195,11 +195,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Vidura's Night of Good Advice (Mahābhārata) — viduras-night-of-good-advice
 - [x] Kaikeyī Drives Daśaratha's Chariot (Rāmāyaṇa) — kaikeyi-drives-dasharathas-chariot
 - [x] Arjuna Captures Drupada for His Guru (Mahābhārata) — arjuna-captures-drupada
+- [x] Viśvāmitra Teaches Bala and Atibala (Rāmāyaṇa) — vishvamitra-teaches-bala-and-atibala
+- [x] Arjuna Learns to Shoot in the Dark (Mahābhārata) — arjuna-learns-to-shoot-in-the-dark
+- [x] Mārīca Remembers Rāma's Arrow (Rāmāyaṇa) — marica-remembers-ramas-arrow
 
 ## Next
-- [ ] Viśvāmitra Teaches Bala and Atibala (Rāmāyaṇa) — Viśvāmitra, Rāma, Lakṣmaṇa
-- [ ] Arjuna Learns to Shoot in the Dark (Mahābhārata) — Arjuna, Droṇa, Bhīma
-- [ ] Mārīca Remembers Rāma's Arrow (Rāmāyaṇa) — Mārīca, Rāvaṇa, Rāma
 - [ ] Mandapāla and the Baby Birds of the Khāṇḍava Forest (Mahābhārata) — Mandapāla, Jaritā, Agni
 - [ ] Lakṣmaṇa Builds the Hut at Pañcavaṭī (Rāmāyaṇa) — Lakṣmaṇa, Rāma, Sītā
 - [ ] The Four Brothers Ride to the Four Directions (Mahābhārata) — Bhīma, Arjuna, Nakula, Sahadeva, Yudhiṣṭhira

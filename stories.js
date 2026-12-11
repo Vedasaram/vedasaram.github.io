@@ -4859,4 +4859,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'vishvamitra-teaches-bala-and-atibala',
+    added: '2026-12-11',
+    epic: 'Ramayana',
+    chars: ['Viśvāmitra', 'Rāma', 'Lakṣmaṇa'],
+    title: { en: 'Viśvāmitra Teaches Bala and Atibala', te: 'బల, అతిబల నేర్పిన విశ్వామిత్రుడు' },
+    moral: { en: 'What a loving teacher gives us makes us strong for life.', te: 'ప్రేమగల గురువు ఇచ్చిన విద్య జీవితాంతం మనకు బలం.' },
+    cover: { bg: 'river', props: [['person', 110, 198, 1.45, { skin: 'wheat', cloth: '#e8a23a', beard: true, hair: '#ddd', raise: true }], ['archer', 200, 198, 1.1, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['archer', 270, 198, 1.05, { skin: 'fair', cloth: '#a8392a' }], ['sun', 360, 45, 0.8], ['cloud', 60, 45, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 90, 198, 1.45, { skin: 'wheat', cloth: '#e8a23a', beard: true, hair: '#ddd' }], ['archer', 175, 198, 1.1, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['archer', 245, 198, 1.05, { skin: 'fair', cloth: '#a8392a' }], ['flowers', 320, 198, 0.9], ['cloud', 300, 40, 0.8]] },
+        en: 'Sage Viśvāmitra had come to Ayodhyā with a request. "Demons keep spoiling my yajña. Let Rāma come and protect it." King Daśaratha was worried — Rāma was still a boy! But at last he agreed. So Rāma and his brother Lakṣmaṇa, with bows on their shoulders and swords at their sides, set off behind the great sage. Flowers fell from the sky, and conches and drums sounded as they left the city. The two princes walked happily, like two lion cubs following their leader. After walking a long way, they reached the southern bank of the river Sarayū. "Rāma, come here," called Viśvāmitra.',
+        te: 'విశ్వామిత్ర మహర్షి ఒక కోరికతో అయోధ్యకు వచ్చాడు. "రాక్షసులు నా యజ్ఞాన్ని పాడుచేస్తున్నారు. దాన్ని కాపాడటానికి రాముడిని నాతో పంపు." దశరథ మహారాజు భయపడ్డాడు — రాముడు ఇంకా చిన్న పిల్లవాడే! కానీ చివరకు ఒప్పుకున్నాడు. అలా రాముడు, ఆయన తమ్ముడు లక్ష్మణుడు భుజాల మీద విల్లులు, నడుముకు కత్తులు ధరించి మహర్షి వెనకే బయలుదేరారు. వారు నగరం విడిచి వెళ్తుంటే ఆకాశం నుండి పూలు కురిశాయి, శంఖాలు, దుందుభులు మోగాయి. ఇద్దరు రాకుమారులూ నాయకుడి వెంట నడిచే రెండు సింహపు పిల్లల్లా సంతోషంగా నడిచారు. చాలా దూరం నడిచాక వాళ్ళు సరయూ నది దక్షిణ ఒడ్డుకు చేరారు. "రామా, ఇలా రా," అని పిలిచాడు విశ్వామిత్రుడు.',
+      },
+      {
+        scene: { bg: 'river', props: [['person', 120, 198, 1.45, { skin: 'wheat', cloth: '#e8a23a', beard: true, hair: '#ddd', raise: true }], ['glow', 210, 198, 1.1], ['person', 210, 198, 1.15, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 290, 198, 1.05, { skin: 'fair', cloth: '#a8392a' }], ['sun', 360, 45, 0.8]] },
+        en: 'Viśvāmitra said, "First, sip some water from the river and make yourself pure. Then I will teach you two secret mantras called Bala and Atibala. They are the daughters of Brahmā himself." Rāma did as he was told, and the sage softly taught him the mantras. "With these," said Viśvāmitra, "you will never feel tired, hungry or thirsty. No fever will touch you. Even while you sleep, no demon will be able to harm you. No one in the three worlds will match you in strength and wisdom." As Rāma learned the mantras, his face began to shine like the autumn sun. Lakṣmaṇa looked at his brother with joy.',
+        te: 'విశ్వామిత్రుడు అన్నాడు, "ముందు నదిలోని నీళ్ళతో ఆచమనం చేసి శుచిగా రా. తర్వాత నీకు బల, అతిబల అనే రెండు రహస్య మంత్రాలు నేర్పుతాను. అవి సాక్షాత్తూ బ్రహ్మదేవుడి కుమార్తెలు." రాముడు అలాగే చేశాడు. మహర్షి ఆ మంత్రాలను మెల్లగా రాముడికి ఉపదేశించాడు. "వీటి వల్ల నీకు ఎప్పుడూ అలసట గానీ, ఆకలి గానీ, దాహం గానీ ఉండవు. ఏ జ్వరమూ నిన్ను తాకదు. నువ్వు నిద్రపోతున్నా ఏ రాక్షసుడూ నీకు హాని చేయలేడు. బలంలో, తెలివిలో ముల్లోకాల్లోనూ నీకు సాటి ఎవరూ ఉండరు." మంత్రాలు నేర్చుకుంటుంటే రాముడి ముఖం శరత్కాలపు సూర్యుడిలా వెలిగిపోయింది. అన్నను చూసి లక్ష్మణుడు ఎంతో సంతోషించాడు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 60, 70, 0.8], ['person', 130, 198, 1.45, { skin: 'wheat', cloth: '#e8a23a', beard: true, hair: '#ddd', raise: true }], ['lying', 225, 196, 0.75, { skin: 'blue', cloth: '#f0c040' }], ['lying', 330, 196, 0.7, { skin: 'fair', cloth: '#a8392a' }], ['cloud', 260, 40, 0.8]] },
+        en: 'That night the three travellers slept on beds of soft grass by the river. The princes had always slept in a palace, but they did not complain at all. Viśvāmitra told them stories in a gentle voice until their eyes closed. Before sunrise, the sage woke them with a sweet song: "Kausalyā supraja Rāma, pūrvā sandhyā pravartate…" — "Rāma, dear son of Kausalyā, dawn is coming. Rise, best of men, and say your morning prayers." The boys jumped up, bathed in the river and bowed to the rising sun. Those very words of Viśvāmitra are still sung at the start of the Suprabhātam, to wake the Lord in temples every morning.',
+        te: 'ఆ రాత్రి ముగ్గురూ నది ఒడ్డున మెత్తని గడ్డి పరుపుల మీద పడుకున్నారు. రాకుమారులు ఎప్పుడూ రాజభవనంలోనే పడుకునేవారు, అయినా వాళ్ళు కొంచెం కూడా విసుక్కోలేదు. వాళ్ళ కళ్ళు మూతపడే వరకు విశ్వామిత్రుడు మెల్లని గొంతుతో కథలు చెప్పాడు. తెల్లవారకముందే మహర్షి ఒక తియ్యని పాటతో వారిని నిద్ర లేపాడు: "కౌసల్యా సుప్రజా రామ పూర్వా సంధ్యా ప్రవర్తతే…" — "కౌసల్యమ్మ ముద్దుల కొడుకా రామా, తెల్లవారుతోంది. లే నాయనా, సంధ్యావందనం చెయ్యి." పిల్లలు వెంటనే లేచి, నదిలో స్నానం చేసి, ఉదయిస్తున్న సూర్యుడికి నమస్కరించారు. విశ్వామిత్రుడు పలికిన ఆ మాటలతోనే ఈనాటికీ ప్రతి ఉదయం గుడుల్లో సుప్రభాతం మొదలవుతుంది — దేవుడిని నిద్ర లేపడానికి.',
+      },
+    ],
+  },
+  {
+    id: 'arjuna-learns-to-shoot-in-the-dark',
+    added: '2026-12-11',
+    epic: 'Mahabharata',
+    chars: ['Arjuna', 'Droṇa', 'Aśvatthāmā'],
+    title: { en: 'Arjuna Learns to Shoot in the Dark', te: 'చీకట్లో బాణం వేయడం నేర్చుకున్న అర్జునుడు' },
+    moral: { en: 'Practise until your hands know the way, even when your eyes cannot see.', te: 'కళ్ళు చూడలేకపోయినా చేతులకు దారి తెలిసేంతగా సాధన చెయ్యాలి.' },
+    cover: { bg: 'night', props: [['moon', 330, 70, 1], ['archer', 140, 198, 1.5, { skin: 'fair', cloth: '#3a6ab0' }], ['arrow', 270, 130, 1], ['tree', 360, 198, 1]] },
+    pages: [
+      {
+        scene: { bg: 'river', props: [['person', 70, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 150, 198, 1.05, { skin: 'wheat', cloth: '#c9952a' }], ['pot', 182, 198, 0.6], ['person', 270, 198, 1.05, { skin: 'fair', cloth: '#3a6ab0', raise: true, flip: true }], ['pot', 238, 198, 0.5], ['sun', 360, 45, 0.7]] },
+        en: 'Guru Droṇa taught the princes of Hastināpura in his forest school. His own son, Aśvatthāmā, studied with them. Every morning Droṇa sent the boys to fetch water from the river. He gave the princes pots with narrow necks, which filled slowly. But he gave Aśvatthāmā a pot with a wide mouth, so he came back first — and got a few extra lessons alone with his father! Arjuna noticed. The next day he used a water-mantra, the Vāruṇa astra, to fill his pot in a moment. Then he raced back and joined Aśvatthāmā\'s lesson. Droṇa smiled. Nothing could keep this student away from learning.',
+        te: 'ద్రోణాచార్యులు తన ఆశ్రమంలో హస్తినాపుర రాకుమారులకు విద్య నేర్పేవారు. ఆయన కొడుకు అశ్వత్థామ కూడా వాళ్ళతో కలిసి చదువుకునేవాడు. రోజూ ఉదయం ద్రోణుడు పిల్లలను నదికి నీళ్ళు తేవడానికి పంపేవాడు. రాకుమారులకు సన్నని మూతి ఉన్న కుండలు ఇచ్చేవాడు, అవి నెమ్మదిగా నిండేవి. కానీ అశ్వత్థామకు వెడల్పాటి మూతి ఉన్న కుండ ఇచ్చేవాడు. అందుకే అతడు అందరికంటే ముందే తిరిగి వచ్చి, తండ్రి దగ్గర ఒంటరిగా కొన్ని అదనపు పాఠాలు నేర్చుకునేవాడు! అర్జునుడు ఇది గమనించాడు. మరుసటి రోజు అతడు వారుణాస్త్రం అనే జల మంత్రంతో క్షణంలో తన కుండ నింపాడు. పరుగున వెనక్కి వచ్చి అశ్వత్థామ పాఠంలో చేరిపోయాడు. ద్రోణుడు చిరునవ్వు నవ్వాడు. ఈ శిష్యుడిని చదువుకు ఏదీ దూరం చేయలేదు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 70, 70, 0.9], ['person', 190, 198, 1.5, { skin: 'fair', cloth: '#3a6ab0', raise: true }], ['pot', 240, 198, 0.5], ['cloud', 300, 60, 1], ['cloud', 360, 90, 0.8]] },
+        en: 'One night Arjuna sat down to eat his dinner by the light of a little oil lamp. Suddenly a strong gust of wind blew in — whoosh! — and the lamp went out. The room was pitch dark. Arjuna could not see his plate, his food, or even his own fingers. Yet he kept on eating. His hand went to the plate and found its way to his mouth, again and again, without a single mistake. Arjuna stopped and thought. "My hand knows the way to my mouth because I have done this every day of my life," he said to himself. "If practice can do this for eating, why not for archery?"',
+        te: 'ఒక రాత్రి అర్జునుడు చిన్న నూనె దీపం వెలుగులో భోజనానికి కూర్చున్నాడు. ఉన్నట్టుండి బలమైన గాలి వీచింది — "ఉఫ్!" — దీపం ఆరిపోయింది. గదంతా కటిక చీకటి. అర్జునుడికి తన కంచం గానీ, అన్నం గానీ, తన వేళ్ళు గానీ కనిపించడం లేదు. అయినా అతడు తింటూనే ఉన్నాడు. అతడి చెయ్యి కంచం దగ్గరకు వెళ్ళి, ఒక్క పొరపాటు కూడా లేకుండా మళ్ళీ మళ్ళీ నోటి దగ్గరకు దారి వెతుక్కుంది. అర్జునుడు ఆగి ఆలోచించాడు. "జీవితంలో ప్రతి రోజూ ఇలా తింటున్నాను కాబట్టే నా చేతికి నోటి దారి తెలుసు," అనుకున్నాడు. "సాధనతో తినడం ఇంత సులువైతే, విలువిద్య ఎందుకు కాకూడదు?"',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 340, 60, 0.9], ['person', 80, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['archer', 190, 198, 1.4, { skin: 'fair', cloth: '#3a6ab0' }], ['arrow', 300, 140, 0.9], ['tree', 370, 198, 0.9]] },
+        en: 'From that night on, when everyone else was asleep, Arjuna crept out with his bow. In the dark he shot arrow after arrow — listening, feeling, learning. Twang! Twang! went his bowstring under the stars. One night Droṇa woke up and heard the sound. He came outside and found Arjuna practising all alone in the darkness. The teacher\'s heart filled with joy, and he hugged his student tightly. "Arjuna," he said, "I will teach you so well that no archer in the whole world will be your equal. This is my promise." And Droṇa kept his word.',
+        te: 'ఆ రాత్రి నుండి, అందరూ నిద్రపోయాక, అర్జునుడు తన విల్లు తీసుకుని మెల్లగా బయటకు వెళ్ళేవాడు. చీకట్లో వింటూ, తడుముకుంటూ, నేర్చుకుంటూ ఒక బాణం తర్వాత ఒక బాణం వేసేవాడు. నక్షత్రాల కింద అతడి వింటి నారి "టంగ్! టంగ్!" అని మోగేది. ఒక రాత్రి ద్రోణుడికి మెలకువ వచ్చి ఆ శబ్దం వినిపించింది. బయటకు వచ్చి చూస్తే, చీకట్లో అర్జునుడు ఒంటరిగా సాధన చేస్తున్నాడు. గురువుగారి గుండె ఆనందంతో నిండిపోయింది. ఆయన శిష్యుడిని గట్టిగా కౌగిలించుకున్నాడు. "అర్జునా," అన్నాడు, "ఈ ప్రపంచంలో ఏ విలుకాడూ నీకు సాటి రానంతగా నీకు విద్య నేర్పుతాను. ఇది నా మాట." ద్రోణుడు ఆ మాట నిలబెట్టుకున్నాడు.',
+      },
+    ],
+  },
+  {
+    id: 'marica-remembers-ramas-arrow',
+    added: '2026-12-11',
+    epic: 'Ramayana',
+    chars: ['Mārīca', 'Rāvaṇa', 'Rāma'],
+    title: { en: 'Mārīca Remembers Rāma\'s Arrow', te: 'రాముడి బాణాన్ని గుర్తుచేసుకున్న మారీచుడు' },
+    moral: { en: 'Good advice is a gift — the wise listen, but the proud do not.', te: 'మంచి సలహా ఒక వరం — తెలివైనవాళ్ళు వింటారు, గర్విష్ఠులు వినరు.' },
+    cover: { bg: 'shore', props: [['hut', 340, 190, 0.8], ['demon', 230, 198, 1.1, { color: '#5a7a5a', bald: true, flip: true }], ['ravana', 110, 198, 1], ['sun', 360, 40, 0.7]] },
+    pages: [
+      {
+        scene: { bg: 'shore', props: [['chariot', 60, 105, 0.9], ['ravana', 180, 198, 1], ['demon', 280, 198, 1.1, { color: '#5a7a5a', bald: true, flip: true }], ['hut', 360, 190, 0.7], ['cloud', 220, 40, 0.8]] },
+        en: 'On a lonely seashore lived a demon named Mārīca. Long ago he had been fierce and cruel, but now he wore clothes of bark, ate fruits and roots, and spent his days in prayer. One day a golden chariot came flying through the sky and landed beside his hut. Out stepped Rāvaṇa, the ten-headed king of Laṅkā. "Mārīca, I need your help," said Rāvaṇa. "Turn yourself into a lovely golden deer and lead Rāma far from his hut. Then I will carry off his wife, Sītā." Mārīca\'s face went pale and his knees began to shake. "Rāma?" he whispered. "O king, first listen to my story."',
+        te: 'ఒంటరి సముద్ర తీరంలో మారీచుడు అనే రాక్షసుడు ఉండేవాడు. ఒకప్పుడు వాడు చాలా భయంకరంగా, క్రూరంగా ఉండేవాడు. కానీ ఇప్పుడు నారబట్టలు కట్టుకుని, పండ్లు, దుంపలు తింటూ, రోజంతా జపం చేసుకుంటూ ఉండేవాడు. ఒక రోజు ఆకాశంలో ఎగురుతూ ఒక బంగారు రథం వచ్చి వాడి కుటీరం పక్కన దిగింది. అందులో నుండి పది తలల లంకా రాజు రావణుడు దిగాడు. "మారీచా, నాకు నీ సహాయం కావాలి," అన్నాడు రావణుడు. "నువ్వు అందమైన బంగారు లేడిగా మారి రాముడిని అతడి కుటీరం నుండి దూరంగా తీసుకుపో. అప్పుడు నేను అతడి భార్య సీతను ఎత్తుకుపోతాను." మారీచుడి ముఖం పాలిపోయింది, మోకాళ్ళు వణికాయి. "రాముడా?" అని గుసగుసలాడాడు. "రాజా, ముందు నా కథ విను."',
+      },
+      {
+        scene: { bg: 'forest', props: [['archer', 90, 198, 1.2, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['fire', 170, 198, 0.9], ['arrow', 230, 120, 1], ['demon', 310, 150, 1, { color: '#5a7a5a', bald: true, raise: true, flip: true }], ['cloud', 330, 40, 0.8]] },
+        en: '"Years ago, I was as strong as a mountain," said Mārīca. "I loved to spoil the yajñas of the sages. One day Sage Viśvāmitra was performing a yajña, and with him was a boy — not yet twelve years old. It was Rāma. I laughed and rushed at the sacred fire. But that boy calmly fitted one arrow to his bow and let it fly. It did not kill me. It struck me and threw me through the air, a hundred yojanas, far out into the ocean! I fell into the water, dizzy and shaking. Rāma spared my life that day — but I have never forgotten that arrow."',
+        te: '"చాలా ఏళ్ళ క్రితం నేను కొండంత బలంగా ఉండేవాడిని," అన్నాడు మారీచుడు. "మునుల యజ్ఞాలను పాడుచేయడం నాకు చాలా ఇష్టం. ఒక రోజు విశ్వామిత్ర మహర్షి యజ్ఞం చేస్తున్నాడు. ఆయనతో ఒక పిల్లవాడు ఉన్నాడు — వాడికి ఇంకా పన్నెండేళ్ళు కూడా నిండలేదు. వాడే రాముడు. నేను నవ్వుతూ యజ్ఞ గుండం వైపు దూకాను. కానీ ఆ పిల్లవాడు ప్రశాంతంగా విల్లుకు ఒక బాణం సంధించి వదిలాడు. అది నన్ను చంపలేదు. నన్ను తాకి, గాలిలో నూరు యోజనాల దూరం విసిరేసి, సముద్రం మధ్యలో పడేసింది! నేను తల తిరుగుతూ, వణుకుతూ నీళ్ళలో పడ్డాను. ఆ రోజు రాముడు నా ప్రాణం విడిచిపెట్టాడు — కానీ ఆ బాణాన్ని నేను ఎప్పటికీ మరిచిపోలేదు."',
+      },
+      {
+        scene: { bg: 'shore', props: [['ravana', 120, 198, 1.05, { raise: true }], ['demon', 260, 198, 1, { color: '#5a7a5a', bald: true, flip: true }], ['deer', 340, 192, 0.9], ['palm', 380, 198, 0.8], ['sun', 50, 40, 0.6]] },
+        en: '"Later I went to the Daṇḍaka forest with two friends, all three of us in the shape of fierce wild beasts, to frighten the sages. Rāma saw us and shot three arrows. My two friends fell, and I barely escaped. Since that day I have given up all mischief. But now I see Rāma everywhere — behind every tree, in my dreams, in the dark! Even words that begin with \'Ra\', like ratha and ratna — chariot and jewel — make me jump with fear. O king, do not anger Rāma. Go home." But Rāvaṇa only roared, "Obey me, or face my anger!" With a heavy heart, Mārīca agreed — and so the trick of the golden deer began.',
+        te: '"తర్వాత నేను నా ఇద్దరు స్నేహితులతో కలిసి, ముగ్గురమూ క్రూరమైన అడవి జంతువుల రూపం ధరించి, మునులను భయపెట్టడానికి దండకారణ్యానికి వెళ్ళాం. రాముడు మమ్మల్ని చూసి మూడు బాణాలు వేశాడు. నా ఇద్దరు స్నేహితులు కూలిపోయారు, నేను ఎలాగో తప్పించుకున్నాను. ఆ రోజు నుండి నేను అల్లరి పనులన్నీ మానేశాను. కానీ ఇప్పుడు నాకు ఎక్కడ చూసినా రాముడే కనిపిస్తున్నాడు — ప్రతి చెట్టు వెనకా, కలల్లో, చీకట్లో! \'ర\'తో మొదలయ్యే రథం, రత్నం లాంటి మాటలు విన్నా ఉలిక్కిపడుతున్నాను. రాజా, రాముడికి కోపం తెప్పించకు. ఇంటికి వెళ్ళిపో." కానీ రావణుడు గర్జించాడు, "నా మాట విను, లేకపోతే నా కోపం చూస్తావు!" బరువెక్కిన గుండెతో మారీచుడు ఒప్పుకున్నాడు — అలా బంగారు లేడి మాయ మొదలైంది.',
+      },
+    ],
+  },
 ];
