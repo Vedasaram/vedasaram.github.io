@@ -198,11 +198,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Viśvāmitra Teaches Bala and Atibala (Rāmāyaṇa) — vishvamitra-teaches-bala-and-atibala
 - [x] Arjuna Learns to Shoot in the Dark (Mahābhārata) — arjuna-learns-to-shoot-in-the-dark
 - [x] Mārīca Remembers Rāma's Arrow (Rāmāyaṇa) — marica-remembers-ramas-arrow
+- [x] Mandapāla and the Baby Birds of the Khāṇḍava Forest (Mahābhārata) — mandapala-and-the-baby-birds
+- [x] Lakṣmaṇa Builds the Hut at Pañcavaṭī (Rāmāyaṇa) — lakshmana-builds-the-hut-at-panchavati
+- [x] The Four Brothers Ride to the Four Directions (Mahābhārata) — four-brothers-ride-to-four-directions
 
 ## Next
-- [ ] Mandapāla and the Baby Birds of the Khāṇḍava Forest (Mahābhārata) — Mandapāla, Jaritā, Agni
-- [ ] Lakṣmaṇa Builds the Hut at Pañcavaṭī (Rāmāyaṇa) — Lakṣmaṇa, Rāma, Sītā
-- [ ] The Four Brothers Ride to the Four Directions (Mahābhārata) — Bhīma, Arjuna, Nakula, Sahadeva, Yudhiṣṭhira
 - [ ] Agastya and the Tricky Demons Vātāpi and Ilvala (Rāmāyaṇa) — Agastya, Vātāpi, Ilvala
 - [ ] Vikarṇa Speaks Up in the Dice Hall (Mahābhārata) — Vikarṇa, Draupadī, Karṇa
 - [ ] The Brahmin Trijaṭa Throws His Staff for Rāma's Cows (Rāmāyaṇa) — Trijaṭa, Rāma
