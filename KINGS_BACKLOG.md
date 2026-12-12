@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Rāṇī Cennabhairādevī (chennabhairadevi) — Pepper Queen of Gerusoppa; the pepper trade with the Portuguese; long rule (c. 1552–1606); Jain basadis at Gerusoppa; war and the end of her reign
 - [ ] Kapilendra Deva (kapilendra) — founder of the Gajapati line of Odisha (1435); wars with the Bahmanīs, Vijayanagara and the Reddis of Koṇḍavīḍu; Gajapati rule over coastal Andhra; Jagannātha as the kingdom's lord
 - [ ] Rāṇī Maṅgammāḷ (mangammal) — Nāyaka queen-regent of Madurai (1689–1704); roads, choultries and tanks; dealing with Aurangzeb's Deccan armies; the Christian and Muslim grants; memory in Tamil and Telugu
 - [ ] Kulottuṅga I (kulottunga) — the Veṅgī prince who became Cōḷa emperor (1070–c. 1122); the Kaliṅga war and the Kaliṅgattupparaṇi; tolls removed (“Śuṅgam tavirtta Cōḻaṉ”); the loss of Laṅkā; Veṅgī ruled by his sons
@@ -111,3 +110,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Mārtāṇḍa Varma (marthandavarma) — 8 chapters — 2026-12-09
 - [x] Rājarāja Narendra (rajarajanarendra) — 8 chapters — 2026-12-10
 - [x] Gautamī Balaśrī and Vāsiṣṭhīputra Puḷumāvi (pulumavi) — 7 chapters — 2026-12-11
+- [x] Rāṇī Cennabhairādevī (chennabhairadevi) — 7 chapters — 2026-12-12
