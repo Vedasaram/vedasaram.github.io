@@ -267,4 +267,9 @@ window.HI_FILES = [
   'hi/mahabharata/shalya.js',
   'hi/mahabharata/sauptika.js',
   'hi/mahabharata/stri.js',
+  'hi/mahabharata/shanti.js',
+  'hi/mahabharata/anushasana.js',
+  'hi/mahabharata/ashvamedhika.js',
+  'hi/mahabharata/ashramavasika.js',
+  'hi/mahabharata/mausala.js',
 ];
