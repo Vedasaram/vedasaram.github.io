@@ -272,4 +272,9 @@ window.HI_FILES = [
   'hi/mahabharata/ashvamedhika.js',
   'hi/mahabharata/ashramavasika.js',
   'hi/mahabharata/mausala.js',
+  'hi/mahabharata/mahaprasthanika.js',
+  'hi/mahabharata/svargarohana.js',
+  'hi/mahabharata/harivamsha.js',
+  'hi/vedas/intro.js',
+  'hi/vedas/rig.js',
 ];

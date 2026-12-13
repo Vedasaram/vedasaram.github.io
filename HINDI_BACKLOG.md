@@ -83,11 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] mahabharata/mahaprasthanika.js
-- [ ] mahabharata/svargarohana.js
-- [ ] mahabharata/harivamsha.js
-- [ ] vedas/intro.js
-- [ ] vedas/rig.js
 - [ ] vedas/yajur.js
 - [ ] vedas/sama.js
 - [ ] vedas/atharva.js
@@ -150,6 +145,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: marica-remembers-ramas-arrow
 - [ ] sages/yavakrita.js
 - [ ] kings/pulumavi.js
+- [ ] sages/kardama.js
+- [ ] kings/chennabhairadevi.js
+- [ ] story: mandapala-and-the-baby-birds
+- [ ] story: lakshmana-builds-the-hut-at-panchavati
+- [ ] story: four-brothers-ride-to-four-directions
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -354,3 +354,8 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] mahabharata/ashvamedhika.js (complete) — 2026-12-12
 - [x] mahabharata/ashramavasika.js (complete) — 2026-12-12
 - [x] mahabharata/mausala.js (complete) — 2026-12-12
+- [x] mahabharata/mahaprasthanika.js (complete) — 2026-12-13
+- [x] mahabharata/svargarohana.js (complete) — 2026-12-13
+- [x] mahabharata/harivamsha.js (complete) — 2026-12-13
+- [x] vedas/intro.js (complete) — 2026-12-13
+- [x] vedas/rig.js (complete) — 2026-12-13
