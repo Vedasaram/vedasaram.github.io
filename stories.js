@@ -5020,4 +5020,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'agastya-vatapi-and-ilvala',
+    added: '2026-12-13',
+    epic: 'Ramayana',
+    chars: ['Agastya', 'Vātāpi', 'Ilvala', 'Rāma', 'Lakṣmaṇa', 'Sītā'],
+    title: { en: 'Agastya and the Tricky Demons Vātāpi and Ilvala', te: 'అగస్త్యుడు, మాయావి రాక్షసులు వాతాపి-ఇల్వలులు' },
+    moral: { en: 'Cleverness used for cruelty never wins against true wisdom.', te: 'క్రూరత్వం కోసం వాడే తెలివి నిజమైన జ్ఞానం ముందు ఎప్పుడూ ఓడిపోతుంది.' },
+    cover: { bg: 'ashram', props: [['person', 120, 198, 1.5, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['pot', 185, 198, 0.9], ['demon', 270, 198, 1.2, { raise: true }], ['sun', 50, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['person', 110, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 170, 198, 1.3, { female: true, skin: 'wheat', cloth: '#3a9a8a', pallu: '#f0c040' }], ['person', 230, 198, 1.35, { skin: 'fair', cloth: '#c9952a' }], ['bird', 300, 70, 0.8], ['bird', 330, 55, 0.7], ['tree', 360, 198, 1]] },
+        en: 'As Rāma, Sītā and Lakṣmaṇa walked south through the forest, they noticed something strange. These woods were green and peaceful, and birds sang everywhere. "Brother," said Lakṣmaṇa, "other forests are full of danger. Why is this one so calm?" Rāma smiled. "Because of Sage Agastya. Long ago, two demon brothers lived here — Ilvala and Vātāpi. They had a wicked trick. Ilvala would dress up as a holy brahmin and speak sweet, learned words. He would invite passing sages to a feast. And Vātāpi? He could change his shape into anything at all — even into food!" Sītā\'s eyes grew wide. "Into food? Then what happened?"',
+        te: 'రాముడు, సీతాదేవి, లక్ష్మణుడు అడవిలో దక్షిణానికి నడుస్తూ ఉండగా వారికి ఒక వింత కనిపించింది. ఆ అడవి పచ్చగా, ప్రశాంతంగా ఉంది. ఎటు చూసినా పక్షులు పాడుతున్నాయి. "అన్నయ్యా," అన్నాడు లక్ష్మణుడు, "మిగతా అడవులన్నీ ప్రమాదాలతో నిండి ఉంటాయి. ఈ అడవి మాత్రం ఇంత ప్రశాంతంగా ఎందుకు ఉంది?" రాముడు చిరునవ్వు నవ్వాడు. "అగస్త్య మహర్షి వల్ల. చాలా కాలం క్రితం ఇక్కడ ఇల్వలుడు, వాతాపి అనే ఇద్దరు రాక్షస సోదరులు ఉండేవారు. వాళ్ళకు ఒక దుష్ట ఉపాయం ఉండేది. ఇల్వలుడు పవిత్రమైన బ్రాహ్మణుడిలా వేషం వేసుకుని, తియ్యగా, పండితుడిలా మాట్లాడేవాడు. దారిన పోయే మునులను విందుకు పిలిచేవాడు. మరి వాతాపి? వాడు ఏ రూపమైనా ధరించగలడు — ఆహారంగా కూడా మారగలడు!" సీతాదేవి కళ్ళు పెద్దవి చేసింది. "ఆహారంగానా? తరువాత ఏం జరిగింది?"',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 90, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['fire', 170, 198, 0.9], ['pot', 170, 172, 0.8], ['person', 245, 198, 1.35, { skin: 'dark', cloth: '#f4ead2', tilak: true, flip: true }], ['cloud', 300, 45, 0.9]] },
+        en: 'Rāma went on. "Vātāpi would turn himself into a fat ram, and Ilvala would cook him into a tasty meal for his guests. When the guests had eaten, Ilvala would call, \'Vātāpi, come out!\' And Vātāpi would spring back to life and leap out — and the poor guest would never get up again. In this way the brothers troubled many gentle sages. At last the sages went to Agastya. \'Only you can stop them,\' they begged. Agastya nodded calmly. He walked to Ilvala\'s house and said, \'I am hungry. Will you feed me?\' Ilvala hid a wicked smile. \'Of course, great sage! Sit down, sit down!\'"',
+        te: 'రాముడు ఇంకా చెప్పాడు. "వాతాపి ఒక బలిసిన పొట్టేలుగా మారేవాడు. ఇల్వలుడు వాడిని రుచికరమైన వంటగా వండి అతిథులకు వడ్డించేవాడు. అతిథులు తిన్న తరువాత ఇల్వలుడు \'వాతాపీ, బయటకు రా!\' అని పిలిచేవాడు. వెంటనే వాతాపి మళ్ళీ ప్రాణం పోసుకుని బయటకు దూకేవాడు — పాపం, ఆ అతిథి మళ్ళీ ఎన్నడూ లేచేవాడు కాదు. ఇలా ఆ సోదరులు ఎంతో మంది సాధువులైన మునులను బాధపెట్టారు. చివరకు మునులంతా అగస్త్యుడి దగ్గరకు వెళ్ళి, \'మీరు మాత్రమే వాళ్ళను ఆపగలరు\' అని వేడుకున్నారు. అగస్త్యుడు ప్రశాంతంగా తల ఊపాడు. ఆయన ఇల్వలుడి ఇంటికి వెళ్ళి, \'నాకు ఆకలిగా ఉంది. భోజనం పెడతావా?\' అని అడిగాడు. ఇల్వలుడు తన దుష్టపు నవ్వును దాచుకున్నాడు. \'తప్పకుండా మహర్షీ! కూర్చోండి, కూర్చోండి!\'"',
+      },
+      {
+        scene: { bg: 'ashram', props: [['glow', 110, 198, 1.2], ['person', 110, 198, 1.5, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['demon', 260, 198, 1.25, { raise: true, flip: true }], ['pot', 185, 198, 0.7], ['sun', 50, 45, 0.7]] },
+        en: 'Agastya ate every bit of the meal. Then he patted his tummy and smiled. Ilvala jumped up. "Vātāpi, come out! Come out, brother!" Nothing happened. "Vātāpi! Come OUT!" Agastya laughed. "How can he come out? I have already digested him. Your brother is gone for good." Ilvala roared with rage and rushed at the sage. But Agastya simply looked at him with eyes that blazed like fire, and Ilvala\'s wicked tricks were ended forever. "Since that day," Rāma finished, "this forest has been safe." And it is said that even today, mothers in South India rub their children\'s tummies after a meal and say, "Jīrṇam, jīrṇam, Vātāpi jīrṇam!" — "Digested, digested, just like Vātāpi!"',
+        te: 'అగస్త్యుడు వడ్డించినదంతా తినేశాడు. తరువాత పొట్ట నిమురుకుంటూ చిరునవ్వు నవ్వాడు. ఇల్వలుడు ఒక్క ఉదుటున లేచాడు. "వాతాపీ, బయటకు రా! తమ్ముడూ, బయటకు రా!" ఏమీ జరగలేదు. "వాతాపీ! బయటకు రారా!" అగస్త్యుడు నవ్వాడు. "వాడు ఎలా వస్తాడు? నేను వాడిని ఎప్పుడో అరిగించుకున్నాను. నీ తమ్ముడు ఇక తిరిగి రాడు." ఇల్వలుడు కోపంతో గర్జిస్తూ మహర్షి మీదకు దూకాడు. కానీ అగస్త్యుడు నిప్పులు కురిసే కళ్ళతో ఒక్కసారి చూశాడు, అంతే — ఇల్వలుడి దుష్ట మాయలు శాశ్వతంగా అంతమయ్యాయి. "ఆ రోజు నుండి ఈ అడవి సురక్షితంగా ఉంది," అని రాముడు ముగించాడు. ఇప్పటికీ మన ఇళ్ళలో అమ్మలు పిల్లలకు అన్నం తినిపించాక పొట్ట నిమురుతూ "జీర్ణం జీర్ణం వాతాపి జీర్ణం!" అంటారు.',
+      },
+    ],
+  },
+  {
+    id: 'vikarna-speaks-up',
+    added: '2026-12-13',
+    epic: 'Mahabharata',
+    chars: ['Vikarṇa', 'Draupadī', 'Karṇa', 'Duryodhana', 'Bhīma'],
+    title: { en: 'Vikarṇa Speaks Up in the Dice Hall', te: 'జూదశాలలో న్యాయం కోసం గొంతెత్తిన వికర్ణుడు' },
+    moral: { en: 'Speak up for what is right, even if you have to stand alone.', te: 'ఒంటరిగా నిలబడాల్సి వచ్చినా, న్యాయం కోసం గొంతెత్తాలి.' },
+    cover: { bg: 'court', props: [['person', 150, 200, 1.5, { skin: 'fair', cloth: '#3a6ab0', raise: true }], ['person', 260, 200, 1.35, { female: true, cloth: '#d9426a', pallu: '#c0392b', skin: 'dark' }], ['dice', 205, 202, 0.7]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['person', 70, 200, 1.25, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 200, 200, 1.4, { female: true, cloth: '#d9426a', pallu: '#c0392b', skin: 'dark' }], ['dice', 140, 202, 0.7], ['person', 300, 200, 1.3, { cloth: '#a83a3a', crown: true, flip: true }], ['person', 345, 200, 1.15, { cloth: '#7a3a2a', flip: true }]] },
+        en: 'In the great hall of Hastināpura, a terrible thing had happened. In a game of dice full of Śakuni\'s tricks, Yudhiṣṭhira had lost his kingdom, his brothers, himself — and then Queen Draupadī. She was brought into the hall, and she asked the elders one question: "My husband lost himself first. How could a man who was no longer free bet me?" No one answered. Grandfather Bhīṣma looked at the floor. Droṇa and Kṛpa stayed silent. King Dhṛtarāṣṭra said nothing. Many of the Kaurava brothers only smirked. Draupadī looked from face to face. Was there no one in this whole hall brave enough to speak the truth?',
+        te: 'హస్తినాపురంలోని పెద్ద సభలో ఒక ఘోరం జరిగింది. శకుని మోసాలతో నిండిన జూదంలో ధర్మరాజు తన రాజ్యాన్ని, తమ్ముళ్ళను, తనను తానే — చివరకు ద్రౌపదిని కూడా ఓడిపోయాడు. ద్రౌపదిని సభలోకి తీసుకువచ్చారు. ఆమె పెద్దలను ఒకే ఒక ప్రశ్న అడిగింది: "నా భర్త ముందు తనను తానే ఓడిపోయాడు. స్వేచ్ఛ లేని మనిషి నన్ను ఎలా పందెం కాయగలడు?" ఎవరూ జవాబు చెప్పలేదు. భీష్మ పితామహుడు నేల చూపులు చూశాడు. ద్రోణుడు, కృపుడు మౌనంగా ఉన్నారు. ధృతరాష్ట్ర మహారాజు ఏమీ మాట్లాడలేదు. కౌరవ సోదరుల్లో చాలామంది వెకిలిగా నవ్వుతున్నారు. ద్రౌపది ఒక్కొక్కరి ముఖం వంక చూసింది. ఈ సభ మొత్తంలో నిజం మాట్లాడే ధైర్యం ఉన్నవాళ్ళు ఒక్కరూ లేరా?',
+      },
+      {
+        scene: { bg: 'court', props: [['person', 120, 200, 1.45, { skin: 'fair', cloth: '#3a6ab0', raise: true }], ['person', 210, 200, 1.3, { female: true, cloth: '#d9426a', pallu: '#c0392b', skin: 'dark' }], ['person', 300, 200, 1.4, { cloth: '#c9952a', crown: true, raise: true, flip: true }], ['person', 355, 200, 1.3, { cloth: '#a83a3a', crown: true, flip: true }]] },
+        en: 'Then a young voice rang out. It was Vikarṇa, one of Duryodhana\'s own younger brothers. "Elders, why are you silent?" he cried. "Then I will speak! The game was played with tricks. Yudhiṣṭhira lost himself first, so he had no right to bet anyone. And Draupadī is the queen of all five brothers, not his alone. I say she has not been won!" For a moment the hall burst into cheers. "Well said, Vikarṇa!" But Karṇa leapt up angrily. "You are only a boy," he snapped, "talking as if you were wiser than the elders! Sit down." Duryodhana glared at his little brother. Vikarṇa\'s cheeks burned — but he did not take back a single word.',
+        te: 'అప్పుడు ఒక యువకుడి గొంతు గట్టిగా వినిపించింది. అతడు వికర్ణుడు — దుర్యోధనుడి సొంత తమ్ముళ్ళలో ఒకడు. "పెద్దలారా, మీరెందుకు మౌనంగా ఉన్నారు?" అని అరిచాడు. "అయితే నేనే మాట్లాడతాను! ఈ ఆట మోసంతో ఆడారు. ధర్మరాజు ముందు తనను తానే ఓడిపోయాడు, కాబట్టి ఎవరినీ పందెం కాసే హక్కు ఆయనకు లేదు. పైగా ద్రౌపది ఐదుగురు సోదరులకూ రాణి, ఆయన ఒక్కడికే కాదు. ఆమెను గెలవలేదని నేను చెబుతున్నాను!" ఒక్క క్షణం సభ అంతా హర్షధ్వానాలతో మారుమోగింది. "బాగా చెప్పావు వికర్ణా!" కానీ కర్ణుడు కోపంగా లేచాడు. "నువ్వు చిన్న పిల్లవాడివి," అని కసురుకున్నాడు, "పెద్దలకంటే నీకే ఎక్కువ తెలిసినట్టు మాట్లాడుతున్నావు! కూర్చో." దుర్యోధనుడు తమ్ముడిని కోపంగా చూశాడు. వికర్ణుడి ముఖం ఎర్రబడింది — కానీ తాను అన్న ఒక్క మాటనూ వెనక్కు తీసుకోలేదు.',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 130, 198, 1.45, { skin: 'fair', cloth: '#3a6ab0' }], ['person', 250, 198, 1.55, { cloth: '#a8392a', flip: true }], ['mace', 285, 198, 0.8], ['sun', 360, 45, 0.7], ['cloud', 70, 45, 0.9]] },
+        en: 'No one else stopped the wrongdoing that day, but Draupadī prayed to Kṛṣṇa, and she was protected in a wonderful way. Vikarṇa\'s words were not forgotten either. Everyone in that hall knew that one young prince had stood up for what was right, even against his own brothers. Years later, when the great war came, Vikarṇa stood beside his eldest brother, as he felt a younger brother must. Bhīma faced him on the battlefield with a heavy heart. "You were the one who spoke for Draupadī," he said sadly. And when Vikarṇa fell in that war, it is said, Bhīma wept for the good-hearted Kaurava who had once dared to stand alone.',
+        te: 'ఆ రోజు ఇంకెవరూ ఆ అన్యాయాన్ని ఆపలేదు. కానీ ద్రౌపది శ్రీకృష్ణుడిని ప్రార్థించింది, ఆయన ఆమెను అద్భుతంగా కాపాడాడు. వికర్ణుడి మాటలను కూడా ఎవరూ మరచిపోలేదు. తన సొంత అన్నలకు ఎదురు నిలిచి అయినా ఒక యువరాజు న్యాయం వైపు నిలబడ్డాడని ఆ సభలో అందరికీ తెలుసు. చాలా ఏళ్ళ తరువాత మహాయుద్ధం వచ్చినప్పుడు, తమ్ముడిగా అది తన బాధ్యత అనుకుని వికర్ణుడు పెద్దన్న దుర్యోధనుడి పక్షాన నిలబడ్డాడు. యుద్ధభూమిలో అతడిని ఎదుర్కొన్నప్పుడు భీముడి మనసు బరువెక్కింది. "ద్రౌపది కోసం మాట్లాడింది నువ్వే కదా," అని బాధగా అన్నాడు. ఆ యుద్ధంలో వికర్ణుడు నేలకొరిగినప్పుడు, ఒకప్పుడు ఒంటరిగా నిలబడే ధైర్యం చూపిన ఆ మంచి మనసున్న కౌరవుడి కోసం భీముడు కన్నీరు పెట్టుకున్నాడని చెబుతారు.',
+      },
+    ],
+  },
+  {
+    id: 'trijata-throws-his-staff',
+    added: '2026-12-13',
+    epic: 'Ramayana',
+    chars: ['Trijaṭa', 'Rāma', 'Sītā'],
+    title: { en: 'The Brahmin Trijaṭa Throws His Staff for Rāma\'s Cows', te: 'కర్ర విసిరి ఆవులను గెలుచుకున్న త్రిజటుడు' },
+    moral: { en: 'Never judge people by how they look — and always try with all your might.', te: 'ఎవరినీ రూపం చూసి అంచనా వేయకూడదు — ప్రయత్నిస్తే పూర్తి శక్తితో ప్రయత్నించాలి.' },
+    cover: { bg: 'river', props: [['person', 90, 198, 1.45, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['staff', 200, 110, 0.9, { fly: true }], ['cow', 300, 178, 0.8], ['cow', 360, 172, 0.7], ['sun', 50, 45, 0.7]] },
+    pages: [
+      {
+        scene: { bg: 'village', props: [['person', 150, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['plough', 205, 198, 0.8], ['person', 250, 198, 1.3, { female: true, skin: 'wheat', cloth: '#b0603a', pallu: '#e8a23a', flip: true }], ['staff', 120, 198, 0.9], ['sun', 360, 45, 0.7]] },
+        en: 'On the day before Rāma left for the forest, he and Sītā gave away all their riches — gold, jewels, clothes, cows and chariots — to the poor and the learned. In a village nearby lived a poor old brahmin named Trijaṭa. He was so poor that he dug the fields with a spade and plough every day just to feed his family. His wife came to him and said, "Husband, put down that spade and go to Prince Rāma. He is giving gifts to everyone today. Surely he will help us too." So Trijaṭa wrapped his old, torn cloth around himself, picked up his walking staff, and set off for the palace.',
+        te: 'రాముడు అడవికి బయలుదేరే ముందు రోజు, ఆయనా సీతాదేవీ తమ సంపదనంతా — బంగారం, నగలు, బట్టలు, ఆవులు, రథాలు — పేదలకు, పండితులకు దానం చేశారు. దగ్గరలోని ఒక ఊరిలో త్రిజటుడు అనే ఒక ముసలి బ్రాహ్మణుడు ఉండేవాడు. అతడు ఎంత పేదవాడంటే, కుటుంబాన్ని పోషించడానికి రోజూ గునపంతో, నాగలితో పొలం దున్నేవాడు. ఒక రోజు అతడి భార్య వచ్చి, "ఏమండీ, ఆ గునపం కింద పడేసి రాముడి దగ్గరకు వెళ్ళండి. ఈ రోజు ఆయన అందరికీ దానాలు ఇస్తున్నాడు. మనకూ తప్పకుండా సహాయం చేస్తాడు," అంది. దాంతో త్రిజటుడు తన పాత, చిరిగిన వస్త్రాన్ని చుట్టుకుని, చేతికర్ర పట్టుకుని రాజభవనానికి బయలుదేరాడు.',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 130, 198, 1.5, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 75, 198, 1.3, { female: true, skin: 'wheat', cloth: '#3a9a8a', pallu: '#f0c040', crown: true }], ['person', 250, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true, flip: true }], ['staff', 275, 198, 0.9], ['cow', 350, 198, 0.7]] },
+        en: 'The palace was crowded, but Trijaṭa made his way through until he stood before Rāma. "Prince," he said, "I am poor, and I have many children to feed. Please help me." Rāma looked at the thin old man leaning on his staff, and his eyes twinkled. "I still have thousands of cows that I have not given away," he said. "Throw your staff as far as you can. All the cows up to the place where it lands shall be yours!" Trijaṭa did not laugh. He tied his cloth tightly around his waist. He whirled the staff round and round over his head — once, twice, three times — and flung it with all his strength!',
+        te: 'రాజభవనం నిండా జనం ఉన్నారు. అయినా త్రిజటుడు దారి చేసుకుంటూ వెళ్ళి రాముడి ఎదుట నిలబడ్డాడు. "రాజకుమారా," అన్నాడు, "నేను పేదవాడిని. పోషించాల్సిన పిల్లలు చాలా మంది ఉన్నారు. దయచేసి సహాయం చేయండి." కర్ర మీద ఆనుకుని నిలబడిన ఆ బక్కపలచని ముసలాయనను చూసి రాముడి కళ్ళు మెరిశాయి. "నేను ఇంకా ఇవ్వని ఆవులు వేలకొద్దీ ఉన్నాయి," అన్నాడు. "మీ కర్రను ఎంత దూరం విసరగలరో అంత దూరం విసరండి. అది పడిన చోటు వరకు ఉన్న ఆవులన్నీ మీవే!" త్రిజటుడు నవ్వలేదు. తన వస్త్రాన్ని నడుముకు గట్టిగా బిగించాడు. కర్రను తల మీదుగా గిరగిరా తిప్పాడు — ఒకసారి, రెండుసార్లు, మూడుసార్లు — తన బలమంతా ఉపయోగించి విసిరాడు!',
+      },
+      {
+        scene: { bg: 'river', props: [['staff', 150, 100, 0.9, { fly: true }], ['cow', 260, 176, 0.75], ['cow', 315, 172, 0.7], ['cow', 365, 178, 0.75], ['person', 70, 198, 1.4, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true, raise: true }], ['cloud', 260, 45, 0.9]] },
+        en: 'Whoosh! The staff flew high over the crowd, over the gardens, right across the Sarayū River, and landed in a field among thousands of cows on the far bank! Everyone gasped. Rāma laughed with delight and hugged the old man. "All those cows are yours," he said, and he had them sent to Trijaṭa\'s home. Then he added gently, "Please do not be hurt by my little joke. I only wanted to see the strength you were hiding. Ask me for anything else you need." Trijaṭa and his wife were overjoyed. With folded hands they blessed Rāma: "May you be happy, may you be strong, and may you come home safely!"',
+        te: 'ఝుమ్! ఆ కర్ర జనం పైనుంచి, తోటల పైనుంచి ఎగురుతూ సరయూ నది దాటి, ఆవలి ఒడ్డున వేలకొద్దీ ఆవులు మేస్తున్న పొలంలో పడింది! అందరూ ఆశ్చర్యపోయారు. రాముడు సంతోషంగా నవ్వి ఆ ముసలాయనను కౌగిలించుకున్నాడు. "ఆ ఆవులన్నీ మీవే," అని, వాటిని త్రిజటుడి ఇంటికి పంపించాడు. తరువాత మృదువుగా, "నేను సరదాగా అన్న మాటకు నొచ్చుకోకండి. మీలో దాగి ఉన్న బలాన్ని చూడాలనుకున్నాను, అంతే. మీకు ఇంకా ఏం కావాలన్నా అడగండి," అన్నాడు. త్రిజటుడు, అతడి భార్య ఆనందంతో పొంగిపోయారు. చేతులు జోడించి రాముడిని దీవించారు: "నువ్వు సుఖంగా ఉండాలి, బలంగా ఉండాలి, క్షేమంగా ఇంటికి తిరిగి రావాలి!"',
+      },
+    ],
+  },
 ];

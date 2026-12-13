@@ -201,11 +201,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Mandapāla and the Baby Birds of the Khāṇḍava Forest (Mahābhārata) — mandapala-and-the-baby-birds
 - [x] Lakṣmaṇa Builds the Hut at Pañcavaṭī (Rāmāyaṇa) — lakshmana-builds-the-hut-at-panchavati
 - [x] The Four Brothers Ride to the Four Directions (Mahābhārata) — four-brothers-ride-to-four-directions
+- [x] Agastya and the Tricky Demons Vātāpi and Ilvala (Rāmāyaṇa) — agastya-vatapi-and-ilvala
+- [x] Vikarṇa Speaks Up in the Dice Hall (Mahābhārata) — vikarna-speaks-up
+- [x] The Brahmin Trijaṭa Throws His Staff for Rāma's Cows (Rāmāyaṇa) — trijata-throws-his-staff
 
 ## Next
-- [ ] Agastya and the Tricky Demons Vātāpi and Ilvala (Rāmāyaṇa) — Agastya, Vātāpi, Ilvala
-- [ ] Vikarṇa Speaks Up in the Dice Hall (Mahābhārata) — Vikarṇa, Draupadī, Karṇa
-- [ ] The Brahmin Trijaṭa Throws His Staff for Rāma's Cows (Rāmāyaṇa) — Trijaṭa, Rāma
 - [ ] Duryodhana Captured by the Gandharvas (Mahābhārata) — Duryodhana, Citrasena, Arjuna, Yudhiṣṭhira
 - [ ] Bharata Rules from Nandigrāma (Rāmāyaṇa) — Bharata, Śatrughna
 - [ ] Sukanyā and the Old Sage Cyavana (Mahābhārata) — Sukanyā, Cyavana, the Aśvins
@@ -225,3 +225,33 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [ ] Arjuna and the Brahmin's Lost Babies (Mahābhārata) — Arjuna, Kṛṣṇa
 - [ ] Indra Brings the Fallen Monkeys Back to Life (Rāmāyaṇa) — Indra, Rāma
 - [ ] The Elders Go to Live in the Forest (Mahābhārata) — Dhṛtarāṣṭra, Gāndhārī, Kuntī, Vidura
+- [ ] Why Vāli Could Not Climb Ṛṣyamūka — Mataṅga's Curse (Rāmāyaṇa) — Mataṅga, Vāli, Sugrīva
+- [ ] Young Devavrata Stops the River Gaṅgā with His Arrows (Mahābhārata) — Devavrata, Śantanu, Gaṅgā
+- [ ] Sumantra Drives Rāma to the Forest (Rāmāyaṇa) — Sumantra, Rāma, Sītā, Lakṣmaṇa
+- [ ] Āstīka Stops the Great Snake Sacrifice (Mahābhārata) — Āstīka, Janamejaya, Takṣaka
+- [ ] How Śiva's Bow Came to Mithilā — King Janaka's Story (Rāmāyaṇa) — Janaka, Viśvāmitra, Rāma
+- [ ] Little Bhīma's Pranks on the Kaurava Boys (Mahābhārata) — Bhīma, Duryodhana
+- [ ] Aṅgada Is Made Crown Prince of Kiṣkindhā (Rāmāyaṇa) — Aṅgada, Sugrīva, Tārā
+- [ ] Bhīṣma Tells the Pāṇḍavas His Own Secret (Mahābhārata) — Bhīṣma, Yudhiṣṭhira, Kṛṣṇa
+- [ ] Rāvaṇa's Spies Śuka and Sāraṇa Are Caught (Rāmāyaṇa) — Śuka, Sāraṇa, Vibhīṣaṇa, Rāma
+- [ ] Draupadī's Three Boons from Dhṛtarāṣṭra (Mahābhārata) — Draupadī, Dhṛtarāṣṭra, Gāndhārī
+- [ ] Why Hanumān Did Not Carry Sītā Home (Rāmāyaṇa) — Sītā, Hanumān
+- [ ] The Pāṇḍava Boys Come to Hastināpura (Mahābhārata) — Kuntī, Bhīṣma, Yudhiṣṭhira
+- [ ] Daśaratha Plans Rāma's Coronation (Rāmāyaṇa) — Daśaratha, Vasiṣṭha, Rāma
+- [ ] Bhīma and the False Brahmin Jaṭāsura (Mahābhārata) — Bhīma, Jaṭāsura, Draupadī
+- [ ] Sītā Insists on Going to the Forest (Rāmāyaṇa) — Sītā, Rāma
+- [ ] Yudhiṣṭhira's Chariot Touches the Ground (Mahābhārata) — Yudhiṣṭhira, Droṇa, Kṛṣṇa
+- [ ] Akampana Brings Rāvaṇa the News (Rāmāyaṇa) — Akampana, Rāvaṇa
+- [ ] Agastya and Lopāmudrā (Mahābhārata) — Agastya, Lopāmudrā
+- [ ] Sage Bharadvāja Shows the Way to Citrakūṭa (Rāmāyaṇa) — Bharadvāja, Rāma, Sītā
+- [ ] The Proud Brahmin and the Wise Butcher (Mahābhārata) — Kauśika, Dharmavyādha
+- [ ] Sage Śarabhaṅga Waits to Meet Rāma (Rāmāyaṇa) — Śarabhaṅga, Indra, Rāma
+- [ ] Vidulā Wakes Up Her Son's Courage (Mahābhārata) — Vidulā, Kuntī
+- [ ] Ayodhyā Follows Rāma to the Tamasā River (Rāmāyaṇa) — Rāma, Sumantra
+- [ ] The Proud Silk-Cotton Tree and the Wind (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
+- [ ] Rāma's Boyhood with His Three Brothers (Rāmāyaṇa) — Rāma, Lakṣmaṇa, Bharata, Śatrughna
+- [ ] The Cat and the Mouse Who Became Friends (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
+- [ ] Sugrīva Is Crowned King (Rāmāyaṇa) — Sugrīva, Rāma, Lakṣmaṇa
+- [ ] Kṛṣṇa Shows His Cosmic Form in the Kaurava Court (Mahābhārata) — Kṛṣṇa, Duryodhana, Dhṛtarāṣṭra
+- [ ] Hanumān Returns: "I Have Seen Sītā!" (Rāmāyaṇa) — Hanumān, Aṅgada, Jāmbavān
+- [ ] Uttaṅka's Strange Drink of Water (Mahābhārata) — Uttaṅka, Kṛṣṇa, Indra
