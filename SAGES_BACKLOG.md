@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Nara and Nārāyaṇa (naranarayana) — the twin sages of Badarī, Urvaśī born from Nārāyaṇa's thigh to shame Indra's apsarases, the humbling of King Dambhodbhava, and their return as Arjuna and Kṛṣṇa (MBh Udyoga and Śānti; Bhāgavata 11.4).
 - [ ] Viśravas (vishravas) — son of Pulastya, father of Kubera by Devavarṇinī and of Rāvaṇa, Kumbhakarṇa, Śūrpaṇakhā and Vibhīṣaṇa by Kaikasī, and his warning about the evening hour (Rāmāyaṇa, Uttara; MBh Āraṇyaka).
 - [ ] Śarabhaṅga and Sutīkṣṇa (sharabhanga) — the sage who turned away Indra's chariot to wait for Rāma and then entered the fire, and his pupil Sutīkṣṇa who sent Rāma to Agastya (Rāmāyaṇa, Araṇya; later Adhyātma Rāmāyaṇa).
 - [ ] Romaharṣaṇa and Ugraśravas (sutas) — Vyāsa's pupil who kept the Purāṇas, killed by Balarāma at Naimiṣa for not rising, and his son who told the Mahābhārata and Bhāgavata to Śaunaka (MBh Ādi; Bhāgavata 1 and 10.78; Vāyu Purāṇa).
@@ -127,3 +126,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Kakṣīvān (kakshivan) — 8 chapters — 2026-12-10
 - [x] Yavakrīta (yavakrita) — 9 chapters — 2026-12-11
 - [x] Kardama (kardama) — 9 chapters — 2026-12-12
+- [x] Nara and Nārāyaṇa (naranarayana) — 11 chapters — 2026-12-13
