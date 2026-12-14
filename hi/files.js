@@ -277,4 +277,7 @@ window.HI_FILES = [
   'hi/mahabharata/harivamsha.js',
   'hi/vedas/intro.js',
   'hi/vedas/rig.js',
+  'hi/vedas/yajur.js',
+  'hi/vedas/sama.js',
+  'hi/vedas/atharva.js',
 ];
