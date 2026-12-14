@@ -5098,4 +5098,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'duryodhana-captured-by-the-gandharvas',
+    added: '2026-12-14',
+    epic: 'Mahabharata',
+    chars: ['Duryodhana', 'Citrasena', 'Arjuna', 'Yudhiṣṭhira', 'Bhīma', 'Karṇa'],
+    title: { en: 'Duryodhana Captured by the Gandharvas', te: 'గంధర్వులకు చిక్కిన దుర్యోధనుడు' },
+    moral: { en: 'A good heart helps even those who wished it harm.', te: 'మనకు కీడు తలపెట్టినవారికి కూడా ఆపదలో సాయం చేయడమే మంచి మనసు.' },
+    cover: { bg: 'river', props: [['archer', 100, 198, 1.4, { cloth: '#3a6ab0' }], ['person', 290, 150, 1.3, { cloth: '#7a5ab0', crown: true, raise: true }], ['cloud', 200, 45, 1], ['cloud', 345, 60, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 90, 198, 1.2, { cloth: '#5a7a3a', beard: true, hair: '#ddd' }], ['person', 150, 198, 1.35, { cloth: '#a83a3a', crown: true, raise: true }], ['person', 205, 198, 1.25, { cloth: '#f0c040' }], ['elephant', 320, 198, 0.9]] },
+        en: 'The Pāṇḍavas were living in the forest of Dvaitavana, in simple huts, wearing simple clothes. Back in Hastināpura, Duryodhana heard about it and smiled a sly smile. "Let us go there in all our glory," whispered Karṇa and Śakuni. "Let the Pāṇḍavas see our gold and silks, and feel small!" But they needed an excuse. "We will say we are going to count the royal cattle," said Duryodhana. So off they went — chariots, elephants, soldiers, cooks and musicians, and the queens of the palace too. It was a grand, noisy parade, and all of it just to show off.',
+        te: 'పాండవులు ద్వైతవనంలో చిన్న చిన్న కుటీరాలలో, సాదా బట్టలతో నివసిస్తున్నారు. హస్తినాపురంలో ఉన్న దుర్యోధనుడికి ఈ విషయం తెలిసి కొంటెగా నవ్వాడు. "మన వైభవమంతా చూపిస్తూ అక్కడికి వెళ్దాం," అని కర్ణుడు, శకుని గుసగుసలాడారు. "మన బంగారం, పట్టుబట్టలు చూసి పాండవులు చిన్నబోవాలి!" కానీ వెళ్ళడానికి ఏదో ఒక కారణం కావాలి. "రాజ్యంలోని ఆవుల మందలను లెక్కపెట్టడానికి వెళ్తున్నామని చెబుదాం," అన్నాడు దుర్యోధనుడు. అలా రథాలు, ఏనుగులు, సైనికులు, వంటవాళ్ళు, వాయిద్యకారులు, అంతఃపుర స్త్రీలతో సహా అందరూ బయలుదేరారు. కేవలం గొప్పలు చూపించుకోవడానికే సాగిన పెద్ద, సందడి ఊరేగింపు అది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['pool', 200, 206, 0.9], ['person', 70, 198, 1.3, { cloth: '#a83a3a', crown: true }], ['arrow', 150, 120, 1, { flip: true }], ['cloud', 290, 150, 1.3], ['person', 250, 135, 1.2, { cloth: '#7a5ab0', crown: true, raise: true }], ['person', 330, 110, 1, { cloth: '#4fa0a0', raise: true }]] },
+        en: 'Near the Pāṇḍavas\' huts was a lovely lake. Duryodhana ordered his men to set up camp beside it. But someone was already there! Citrasena, king of the gandharvas — the singers of heaven — was enjoying the lake with his friends. "Turn back," said the gandharvas. "Our king is resting here." "Nobody tells Duryodhana where to go!" he shouted, and sent his soldiers forward. The gandharvas rose into the sky and rained down arrows. Even brave Karṇa had to flee. Then the gandharvas tied up Duryodhana, his brothers and the queens, and carried them away. A few frightened soldiers ran to the only place they could think of — the Pāṇḍavas\' huts.',
+        te: 'పాండవుల కుటీరాల దగ్గర ఒక అందమైన సరస్సు ఉంది. దాని ఒడ్డునే గుడారాలు వేయమని దుర్యోధనుడు ఆజ్ఞాపించాడు. కానీ అక్కడ అప్పటికే ఎవరో ఉన్నారు! స్వర్గ గాయకులైన గంధర్వుల రాజు చిత్రసేనుడు తన మిత్రులతో ఆ సరస్సులో విహరిస్తున్నాడు. "వెనక్కి వెళ్ళండి," అన్నారు గంధర్వులు. "మా రాజు ఇక్కడ విశ్రాంతి తీసుకుంటున్నాడు." "దుర్యోధనుడికి ఎక్కడికి వెళ్ళాలో ఎవరూ చెప్పనక్కర్లేదు!" అని అరిచి, అతడు తన సైనికులను ముందుకు పంపాడు. గంధర్వులు ఆకాశంలోకి ఎగిరి బాణాల వర్షం కురిపించారు. వీరుడైన కర్ణుడు కూడా వెనుదిరగవలసి వచ్చింది. తరువాత గంధర్వులు దుర్యోధనుడిని, అతడి తమ్ముళ్ళను, రాణులను బంధించి తీసుకుపోయారు. భయపడిన కొందరు సైనికులు తమకు తోచిన ఒకే ఒక్క చోటికి పరుగెత్తారు — పాండవుల కుటీరాలకు.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 70, 198, 1.3, { cloth: '#f4ead2', crown: true }], ['person', 135, 198, 1.45, { cloth: '#a8392a' }], ['mace', 160, 198, 1], ['archer', 225, 198, 1.35, { cloth: '#3a6ab0', raise: true }], ['person', 300, 105, 1.1, { cloth: '#7a5ab0', crown: true, raise: true, flip: true }], ['cloud', 300, 120, 1]] },
+        en: '"Save our king!" begged the soldiers. Bhīma folded his arms. "Good! He came here to laugh at us. Let the gandharvas teach him a lesson." But Yudhiṣṭhira shook his head. "Bhīma, when we quarrel among ourselves, we are five and they are a hundred. But when an outsider attacks our family, we are a hundred and five! Go and bring them back." So Arjuna and Bhīma rode out with the twins. Arjuna\'s arrows filled the sky — until the gandharva king came forward. It was Citrasena, Arjuna\'s own music teacher in heaven! "Friend, Indra sent me," said Citrasena. "He knew Duryodhana came here to mock you." The two friends hugged, and Duryodhana was set free. He went home with his head hanging low, too ashamed to say a word.',
+        te: '"మా రాజును కాపాడండి!" అని సైనికులు వేడుకున్నారు. భీముడు చేతులు కట్టుకున్నాడు. "మంచిదైంది! మనల్ని చూసి నవ్వడానికి వచ్చాడు. గంధర్వులే అతడికి బుద్ధి చెబుతారు." కానీ ధర్మరాజు తల అడ్డంగా ఊపాడు. "భీమా, మనలో మనం గొడవపడినప్పుడు మనం ఐదుగురం, వాళ్ళు వందమంది. కానీ బయటివాళ్ళు మన కుటుంబం మీద దాడి చేస్తే మనం నూట ఐదుగురం! వెళ్ళి వాళ్ళను విడిపించుకురండి." అలా అర్జునుడు, భీముడు, నకుల సహదేవులతో కలిసి బయలుదేరారు. అర్జునుడి బాణాలు ఆకాశాన్ని కప్పేశాయి — అంతలో గంధర్వ రాజు ముందుకు వచ్చాడు. అతడు చిత్రసేనుడు, స్వర్గంలో అర్జునుడికి సంగీతం నేర్పిన గురువు! "మిత్రమా, నన్ను ఇంద్రుడే పంపాడు," అన్నాడు చిత్రసేనుడు. "మిమ్మల్ని ఎగతాళి చేయడానికే దుర్యోధనుడు వచ్చాడని ఆయనకు తెలుసు." ఇద్దరు మిత్రులూ కౌగిలించుకున్నారు. దుర్యోధనుడిని విడిచిపెట్టారు. సిగ్గుతో తల దించుకుని, ఒక్క మాట కూడా మాట్లాడకుండా అతడు ఇంటికి వెళ్ళిపోయాడు.',
+      },
+    ],
+  },
+  {
+    id: 'bharata-rules-from-nandigrama',
+    added: '2026-12-14',
+    epic: 'Ramayana',
+    chars: ['Bharata', 'Śatrughna', 'Vasiṣṭha', 'Rāma'],
+    title: { en: 'Bharata Rules from Nandigrāma', te: 'నందిగ్రామం నుండి భరతుడి పాలన' },
+    moral: { en: 'True greatness is in faithful service, not in sitting on a throne.', te: 'సింహాసనం మీద కూర్చోవడంలో కాదు, నిజాయితీగా సేవ చేయడంలోనే గొప్పతనం ఉంది.' },
+    cover: { bg: 'village', props: [['throne', 200, 196, 1.2], ['sandals', 200, 155, 0.55], ['person', 135, 198, 1.3, { cloth: '#c9a26b', hair: '#5a3a1a', raise: true }], ['sun', 350, 50, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 100, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 200, 198, 1.4, { cloth: '#e8a23a' }], ['sandals', 200, 112, 0.45], ['person', 290, 198, 1.1, { cloth: '#3a6ab0' }], ['person', 335, 198, 1.05, { female: true, cloth: '#4f9d4f', pallu: '#c0392b' }]] },
+        en: 'Bharata came back from Citrakūṭa carrying Rāma\'s wooden sandals on his head, as gently as if they were sleeping babies. The people of Ayodhyā lined the streets. "Now he will be crowned," they whispered. But Bharata did not go to the palace. "Ayodhyā without Rāma is like a night without the moon," he told his teacher, Vasiṣṭha. "I cannot live here in comfort while my brother sleeps on the forest floor." So he went to Nandigrāma, a small village not far from the city. There he took off his silks and jewels, put on clothes of tree bark, and tied up his hair like a hermit — just like Rāma.',
+        te: 'భరతుడు రాముడి పాదుకలను నిద్రపోతున్న పసిపాపల్లా జాగ్రత్తగా తలపై పెట్టుకుని చిత్రకూటం నుండి తిరిగి వచ్చాడు. అయోధ్య ప్రజలు వీధుల్లో బారులు తీరి నిలబడ్డారు. "ఇప్పుడు ఆయనకు పట్టాభిషేకం జరుగుతుంది," అని గుసగుసలాడుకున్నారు. కానీ భరతుడు రాజభవనానికి వెళ్ళలేదు. "రాముడు లేని అయోధ్య చంద్రుడు లేని రాత్రి లాంటిది," అని గురువు వసిష్ఠుడితో అన్నాడు. "అన్నయ్య అడవిలో నేల మీద పడుకుంటుంటే, నేను ఇక్కడ సుఖంగా ఉండలేను." అందుకే నగరానికి దగ్గరలో ఉన్న నందిగ్రామం అనే చిన్న ఊరికి వెళ్ళాడు. అక్కడ పట్టుబట్టలు, నగలు తీసేసి, నారబట్టలు కట్టుకుని, జుట్టును జడలుగా ముడి వేసుకున్నాడు — అచ్చం రాముడిలాగే.',
+      },
+      {
+        scene: { bg: 'court', props: [['throne', 200, 196, 1.3], ['sandals', 200, 152, 0.55], ['person', 110, 198, 1.35, { cloth: '#c9a26b', hair: '#5a3a1a', raise: true }], ['person', 295, 198, 1.2, { cloth: '#3a6ab0' }], ['person', 345, 198, 1.15, { cloth: '#4f9d4f', beard: true, hair: '#ddd' }]] },
+        en: 'In Nandigrāma, Bharata placed the sandals on the royal throne. Over them he held the white royal umbrella, and he fanned them with a yak-tail fan, the way servants fan a king. Every morning the ministers came with news of the kingdom. Bharata listened carefully and decided wisely. But before giving any order, he bowed to the sandals and told them everything, as if Rāma himself were sitting there. When gifts arrived for the king, he laid them before the sandals. "I am only keeping the kingdom safe for its true owner," he said. Meanwhile Śatrughna looked after the palace in Ayodhyā and cared lovingly for the three queen mothers.',
+        te: 'నందిగ్రామంలో భరతుడు పాదుకలను రాజసింహాసనం మీద ఉంచాడు. వాటి మీద తెల్లని రాజఛత్రం పట్టాడు. సేవకులు రాజుకు వింజామర వీచినట్లు, వాటికి వింజామర వీచాడు. ప్రతి రోజు ఉదయం మంత్రులు రాజ్యంలోని విశేషాలు చెప్పడానికి వచ్చేవారు. భరతుడు శ్రద్ధగా విని, తెలివిగా నిర్ణయాలు తీసుకునేవాడు. కానీ ఏ ఆజ్ఞ ఇచ్చే ముందైనా పాదుకలకు నమస్కరించి, రాముడే అక్కడ కూర్చున్నట్లు వాటికి అన్నీ విన్నవించేవాడు. రాజుకు కానుకలు వస్తే, వాటిని పాదుకల ముందు ఉంచేవాడు. "నిజమైన యజమాని కోసం నేను ఈ రాజ్యాన్ని కాపాడుతున్నాను, అంతే," అనేవాడు. ఈలోగా శత్రుఘ్నుడు అయోధ్యలో రాజభవనాన్ని చూసుకుంటూ, ముగ్గురు తల్లులనూ ప్రేమగా కనిపెట్టుకుని ఉన్నాడు.',
+      },
+      {
+        scene: { bg: 'village', props: [['sun', 60, 45, 0.8], ['person', 170, 198, 1.3, { cloth: '#c9a26b', hair: '#5a3a1a' }], ['bananas', 225, 196, 0.8], ['hanuman', 300, 95, 1]] },
+        en: 'Bharata ate only fruits and roots, as Rāma did in the forest. He slept on a mat of grass on the bare ground. Kings from other lands came expecting a grand ruler — and found a gentle hermit instead. Yet the kingdom had never been so well looked after. There were no thieves, the rains came on time, and every family was happy. For fourteen long years Bharata counted the days, one by one. "Brother, if you are even one day late, I cannot bear it," he had told Rāma. At last, on the very last day, Hanumān came flying with the news: "Rāma is coming home!" Bharata\'s long wait was over.',
+        te: 'రాముడు అడవిలో తిన్నట్లే భరతుడు కూడా పండ్లు, దుంపలు మాత్రమే తినేవాడు. ఒట్టి నేల మీద దర్భల చాప పరుచుకుని పడుకునేవాడు. వేరే దేశాల రాజులు గొప్ప వైభవంతో ఉండే రాజును చూడాలని వచ్చేవారు — కానీ వారికి ఒక సాధుస్వభావుడైన ముని కనిపించేవాడు. అయినా ఆ రోజుల్లో ఉన్నంత చక్కగా రాజ్యం ఇంతకుముందెన్నడూ లేదు. దొంగలు లేరు, వానలు సమయానికి కురిశాయి, ప్రతి కుటుంబం సంతోషంగా ఉంది. పధ్నాలుగు ఏళ్ళ పాటు భరతుడు ఒక్కో రోజూ లెక్కపెట్టుకుంటూ గడిపాడు. "అన్నయ్యా, మీరు ఒక్క రోజు ఆలస్యమైనా నేను భరించలేను," అని ఆయన రాముడితో ముందే చెప్పాడు. చివరికి, ఆఖరి రోజున హనుమంతుడు ఎగురుకుంటూ వచ్చి శుభవార్త చెప్పాడు: "రాముడు ఇంటికి వస్తున్నాడు!" భరతుడి సుదీర్ఘ నిరీక్షణ ముగిసింది.',
+      },
+    ],
+  },
+  {
+    id: 'sukanya-and-the-old-sage-cyavana',
+    added: '2026-12-14',
+    epic: 'Mahabharata',
+    chars: ['Sukanyā', 'Cyavana', 'The Aśvins', 'Śaryāti'],
+    title: { en: 'Sukanyā and the Old Sage Cyavana', te: 'సుకన్య, వృద్ధ మహర్షి చ్యవనుడు' },
+    moral: { en: 'Own up to your mistakes, and stay true to your word.', te: 'తప్పు చేస్తే ఒప్పుకో, ఇచ్చిన మాటకు కట్టుబడి ఉండు.' },
+    cover: { bg: 'ashram', props: [['flowers', 60, 196, 1], ['person', 140, 198, 1.35, { female: true, cloth: '#f08aa8', pallu: '#c0392b' }], ['person', 210, 198, 1.3, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['sun', 350, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['flowers', 60, 196, 0.9], ['person', 150, 198, 1.3, { female: true, cloth: '#f08aa8', pallu: '#c0392b', raise: true }], ['anthill', 250, 196, 1.2], ['bird', 330, 80, 0.9]] },
+        en: 'Deep in a forest, the sage Cyavana sat so still, for so many years, that ants built a hill of earth right over him. Only his two eyes still shone out through tiny holes. One day King Śaryāti came to that forest with his army and his daughter, Princess Sukanyā. While her friends picked flowers, Sukanyā wandered off alone. She saw the anthill, and two little lights glowing inside it. "What could those be?" she wondered. Curious, she picked up a thorn and poked at them. "Ow!" cried a voice from inside. Sukanyā jumped back in fright and ran away, telling no one what she had done.',
+        te: 'ఒక దట్టమైన అడవిలో చ్యవన మహర్షి ఎన్నో ఏళ్ళుగా కదలకుండా తపస్సు చేస్తున్నాడు. ఆయన మీద చీమలు మట్టితో ఒక పుట్టనే కట్టేశాయి. చిన్న చిన్న రంధ్రాల గుండా ఆయన రెండు కళ్ళు మాత్రమే మెరుస్తూ కనిపిస్తున్నాయి. ఒక రోజు శర్యాతి మహారాజు తన సైన్యంతో, తన కూతురు సుకన్యతో ఆ అడవికి వచ్చాడు. స్నేహితురాళ్ళు పూలు కోస్తుంటే, సుకన్య ఒంటరిగా తిరుగుతూ కొంచెం దూరం వెళ్ళింది. ఆమెకు ఆ పుట్ట, దాని లోపల మెరుస్తున్న రెండు చిన్న వెలుగులు కనిపించాయి. "అవి ఏమై ఉంటాయి?" అనుకుంది. కుతూహలంతో ఒక ముల్లు తీసుకుని వాటిని పొడిచింది. "అమ్మా!" అని లోపలి నుంచి ఒక గొంతు అరిచింది. సుకన్య భయంతో వెనక్కి ఎగిరి, ఎవరికీ చెప్పకుండా పారిపోయింది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 80, 198, 1.4, { cloth: '#f0c040', crown: true }], ['person', 145, 198, 1.2, { female: true, cloth: '#f08aa8', pallu: '#c0392b' }], ['person', 230, 198, 1.25, { cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['anthill', 300, 196, 1.2]] },
+        en: 'Soon a strange thing happened. The king\'s soldiers, his horses, even his elephants all fell ill with aching stomachs. "Someone must have hurt a holy man," said the worried king. "Who has done wrong?" Sukanyā\'s cheeks went red, but she stepped forward bravely. "Father, it was me. I poked the glowing eyes in the anthill. I did not know a sage was inside." The king rushed to the anthill and begged Cyavana to forgive them. The old sage, whose eyes were badly hurt, said, "I am old and alone, and now I cannot see well. Let the princess stay and care for me as my wife." Sukanyā did not cry or argue. "I made the mistake," she said. "I will stay."',
+        te: 'కొద్దిసేపటికే ఒక వింత జరిగింది. రాజుగారి సైనికులు, గుర్రాలు, ఏనుగులు కూడా కడుపు నొప్పితో బాధపడసాగాయి. "ఎవరో ఒక మహాత్ముడికి హాని చేసి ఉంటారు," అని రాజు కలవరపడ్డాడు. "తప్పు ఎవరు చేశారు?" సుకన్య బుగ్గలు ఎర్రబడ్డాయి, అయినా ఆమె ధైర్యంగా ముందుకు వచ్చింది. "నాన్నగారూ, నేనే. పుట్టలో మెరుస్తున్న కళ్ళను ముల్లుతో పొడిచాను. లోపల ఒక ముని ఉన్నాడని నాకు తెలియదు." రాజు పరుగుపరుగున పుట్ట దగ్గరకు వెళ్ళి క్షమించమని చ్యవనుడిని వేడుకున్నాడు. కళ్ళు బాగా దెబ్బతిన్న ఆ వృద్ధ మహర్షి, "నేను ముసలివాడిని, ఒంటరివాడిని, ఇప్పుడు సరిగా చూడలేను కూడా. రాకుమారి నా భార్యగా ఇక్కడే ఉండి నన్ను చూసుకోనివ్వండి," అన్నాడు. సుకన్య ఏడవలేదు, వాదించలేదు. "తప్పు నాది," అంది. "నేను ఇక్కడే ఉంటాను."',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 80, 198, 1.3, { female: true, cloth: '#f08aa8', pallu: '#c0392b', raise: true }], ['glow', 205, 190, 1.1], ['pool', 205, 206, 0.95], ['person', 170, 194, 1.1, { cloth: '#f4ead2' }], ['person', 205, 194, 1.1, { cloth: '#f4ead2' }], ['person', 240, 194, 1.1, { cloth: '#f4ead2' }]] },
+        en: 'Sukanyā cared for her husband faithfully, every single day. One morning two shining young gods came to the hermitage — the Aśvins, the twin healers of heaven. "Lovely princess, why stay with an old man?" they teased. "Choose one of us instead!" "I am Cyavana\'s wife, and his wife I will stay," said Sukanyā firmly. The twins smiled. "Then we will make your husband young." Cyavana and the twins stepped into a pool together — and out came three young men, all looking exactly alike! "Choose your husband," they said. Sukanyā looked into their eyes and chose Cyavana without a mistake. Cyavana was so grateful that he promised the Aśvins a share of the holy soma drink, which the gods had kept from them.',
+        te: 'సుకన్య ప్రతి రోజూ భర్తకు భక్తితో సేవ చేసింది. ఒక ఉదయం ఆశ్రమానికి మెరిసిపోతున్న ఇద్దరు యువ దేవతలు వచ్చారు — వారు స్వర్గ వైద్యులైన అశ్వినీ దేవతలు, కవల సోదరులు. "అందమైన రాకుమారీ, ఈ ముసలాయనతో ఎందుకు ఉంటావు?" అని ఆట పట్టించారు. "మాలో ఒకరిని ఎంచుకో!" "నేను చ్యవనుడి భార్యను, ఎప్పటికీ ఆయన భార్యగానే ఉంటాను," అని సుకన్య గట్టిగా చెప్పింది. కవలలు చిరునవ్వు నవ్వారు. "అయితే నీ భర్తను యువకుడిగా మారుస్తాం." చ్యవనుడు, ఆ కవలలు కలిసి ఒక కొలనులోకి దిగారు — బయటకు ముగ్గురు యువకులు వచ్చారు, ముగ్గురూ అచ్చం ఒకేలా ఉన్నారు! "నీ భర్తను ఎంచుకో," అన్నారు. సుకన్య వారి కళ్ళలోకి చూసి, ఏమాత్రం పొరపడకుండా చ్యవనుడినే ఎంచుకుంది. చ్యవనుడు ఎంతో కృతజ్ఞతతో, దేవతలు అంతవరకు అశ్వినులకు ఇవ్వని పవిత్రమైన సోమరసంలో వారికీ భాగం ఇప్పిస్తానని మాట ఇచ్చాడు.',
+      },
+    ],
+  },
 ];

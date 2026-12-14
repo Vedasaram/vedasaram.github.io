@@ -204,11 +204,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Agastya and the Tricky Demons Vātāpi and Ilvala (Rāmāyaṇa) — agastya-vatapi-and-ilvala
 - [x] Vikarṇa Speaks Up in the Dice Hall (Mahābhārata) — vikarna-speaks-up
 - [x] The Brahmin Trijaṭa Throws His Staff for Rāma's Cows (Rāmāyaṇa) — trijata-throws-his-staff
+- [x] Duryodhana Captured by the Gandharvas (Mahābhārata) — duryodhana-captured-by-the-gandharvas
+- [x] Bharata Rules from Nandigrāma (Rāmāyaṇa) — bharata-rules-from-nandigrama
+- [x] Sukanyā and the Old Sage Cyavana (Mahābhārata) — sukanya-and-the-old-sage-cyavana
 
 ## Next
-- [ ] Duryodhana Captured by the Gandharvas (Mahābhārata) — Duryodhana, Citrasena, Arjuna, Yudhiṣṭhira
-- [ ] Bharata Rules from Nandigrāma (Rāmāyaṇa) — Bharata, Śatrughna
-- [ ] Sukanyā and the Old Sage Cyavana (Mahābhārata) — Sukanyā, Cyavana, the Aśvins
 - [ ] Sugrīva Sends the Monkeys to the Four Corners of the Earth (Rāmāyaṇa) — Sugrīva, Aṅgada, Hanumān
 - [ ] Upamanyu and the Twin Healers (Mahābhārata) — Upamanyu, Dhaumya, the Aśvins
 - [ ] Sītā Gives Hanumān Her Hair-Jewel (Rāmāyaṇa) — Sītā, Hanumān
