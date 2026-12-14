@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Rāṇī Maṅgammāḷ (mangammal) — Nāyaka queen-regent of Madurai (1689–1704); roads, choultries and tanks; dealing with Aurangzeb's Deccan armies; the Christian and Muslim grants; memory in Tamil and Telugu
 - [ ] Kulottuṅga I (kulottunga) — the Veṅgī prince who became Cōḷa emperor (1070–c. 1122); the Kaliṅga war and the Kaliṅgattupparaṇi; tolls removed (“Śuṅgam tavirtta Cōḻaṉ”); the loss of Laṅkā; Veṅgī ruled by his sons
 - [ ] Bhāskaravarman (bhaskaravarman) — king of Kāmarūpa (c. 600–650); alliance with Harṣa; Xuanzang's visit; the Nidhanpur copper plates; the Kanauj and Prayāga assemblies
 - [ ] Anantavarman Coḍagaṅga (anantavarman) — Eastern Gaṅga king of Kaliṅga (c. 1077–1147); Cōḷa and Veṅgī family ties; the conquest of Utkala; the Jagannātha temple at Puri; a reign of seventy years
@@ -111,3 +110,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Gautamī Balaśrī and Vāsiṣṭhīputra Puḷumāvi (pulumavi) — 7 chapters — 2026-12-11
 - [x] Rāṇī Cennabhairādevī (chennabhairadevi) — 7 chapters — 2026-12-12
 - [x] Kapilendra Deva (kapilendra) — 8 chapters — 2026-12-13
+- [x] Rāṇī Maṅgammāḷ (mangammal) — 8 chapters — 2026-12-14
