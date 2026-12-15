@@ -207,11 +207,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Duryodhana Captured by the Gandharvas (Mahābhārata) — duryodhana-captured-by-the-gandharvas
 - [x] Bharata Rules from Nandigrāma (Rāmāyaṇa) — bharata-rules-from-nandigrama
 - [x] Sukanyā and the Old Sage Cyavana (Mahābhārata) — sukanya-and-the-old-sage-cyavana
+- [x] Sugrīva Sends the Monkeys to the Four Corners of the Earth (Rāmāyaṇa) — sugriva-sends-monkeys-to-four-corners
+- [x] Upamanyu and the Twin Healers (Mahābhārata) — upamanyu-and-the-twin-healers
+- [x] Sītā Gives Hanumān Her Hair-Jewel (Rāmāyaṇa) — sita-gives-hanuman-her-hair-jewel
 
 ## Next
-- [ ] Sugrīva Sends the Monkeys to the Four Corners of the Earth (Rāmāyaṇa) — Sugrīva, Aṅgada, Hanumān
-- [ ] Upamanyu and the Twin Healers (Mahābhārata) — Upamanyu, Dhaumya, the Aśvins
-- [ ] Sītā Gives Hanumān Her Hair-Jewel (Rāmāyaṇa) — Sītā, Hanumān
 - [ ] Ruru Gives Half His Life to Pramadvarā (Mahābhārata) — Ruru, Pramadvarā
 - [ ] Nīla and Prahasta, Rāvaṇa's General (Rāmāyaṇa) — Nīla, Prahasta
 - [ ] Mārkaṇḍeya and the Baby on the Banyan Leaf (Mahābhārata) — Mārkaṇḍeya, Yudhiṣṭhira
