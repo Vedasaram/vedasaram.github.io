@@ -62,6 +62,7 @@
     ['chennabhairadevi', 'Cennabhairādevī', 'చెన్నభైరాదేవి', 'Pepper Queen of Gerusoppa · c. 1552–1606', 'గేరుసొప్ప మిరియాల రాణి · సుమారు 1552–1606', '🌶️', 'linear-gradient(160deg,#0a2a12,#a0302a)'],
     ['kapilendra', 'Kapilendra', 'కపిలేంద్రుడు', 'Gajapati of Odisha · from the Gaṅgā to the Kāverī', 'ఒడిశా గజపతి · గంగ నుండి కావేరి దాకా', '🐘', 'linear-gradient(160deg,#1a0a1a,#c08a2a)'],
     ['mangammal', 'Maṅgammāḷ', 'రాణి మంగమ్మ', 'Nāyaka queen-regent of Madurai · 1689–1704', 'మదురై నాయక రాణి · 1689–1704', '🛤️', 'linear-gradient(160deg,#0a1a14,#b0803a)'],
+    ['kulottunga', 'Kulottuṅga', 'కులోత్తుంగుడు', 'Veṅgī-born Cōḷa emperor · 1070–c. 1122', 'వేంగీలో పుట్టిన చోళ చక్రవర్తి · 1070–సు. 1122', '🐯', 'linear-gradient(160deg,#1a0a06,#c0702a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js

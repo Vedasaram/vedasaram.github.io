@@ -48,11 +48,15 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Kulottuṅga I (kulottunga) — the Veṅgī prince who became Cōḷa emperor (1070–c. 1122); the Kaliṅga war and the Kaliṅgattupparaṇi; tolls removed (“Śuṅgam tavirtta Cōḻaṉ”); the loss of Laṅkā; Veṅgī ruled by his sons
 - [ ] Bhāskaravarman (bhaskaravarman) — king of Kāmarūpa (c. 600–650); alliance with Harṣa; Xuanzang's visit; the Nidhanpur copper plates; the Kanauj and Prayāga assemblies
 - [ ] Anantavarman Coḍagaṅga (anantavarman) — Eastern Gaṅga king of Kaliṅga (c. 1077–1147); Cōḷa and Veṅgī family ties; the conquest of Utkala; the Jagannātha temple at Puri; a reign of seventy years
 - [ ] Narasiṃhadeva I (narasimhadeva) — Eastern Gaṅga king (c. 1238–1264); wars with the Bengal sultanate and the march on Lakhnauti; the Sun temple at Koṇārka; Minhāj's account
 - [ ] Rāṇī Vēlu Nācciyār (velunachiyar) — queen of Sivagangai; her husband killed by the Nawab's and Company's forces (1772); exile at Virupachi; Hyder Ali's help; the recovery of Sivagangai (1780)
+- [ ] Siddharāja Jayasiṃha (siddharaja) — Caulukya king of Gujarat (1092–1142); the war with Mālava and the taking of Dhārā; the Sahasraliṅga lake and Rudra Mahālaya; Hemacandra at his court; later Jain and bardic tales marked as such
+- [ ] Rāṇī Nāyakīdevī (naikidevi) — Caulukya queen-mother of Gujarat; regent for her young son Mūlarāja II; the battle near Kāyadarā/Mount Ābū (1178) where Muhammad of Ghūr's army was turned back; what Merutuṅga and the Persian chroniclers each say
+- [ ] Vīra Ballāla III (ballala3) — last great Hoysaḷa king (1292–1343); Malik Kāfūr's march on Dvārasamudra (1311); Tiruvaṇṇāmalai; war with the Madurai sultanate and his death; the Saṅgama brothers' rise
+- [ ] Raghunātha Nāyaka (raghunatha) — Telugu Nāyaka king of Tanjore (c. 1600–1634); Topūr and the Vijayanagara succession war; the Portuguese and Dutch on the coast; a poet-king and patron of Telugu literature and music
+- [ ] Tirumala Nāyaka (tirumala) — Nāyaka king of Madurai (1623–1659); the Tirumala Nāyaka palace and Mīnākṣī festivals; wars with Mysore and the Bijapur and Golconda armies; Jesuit letters and Tamil chronicles
 
 Add more when fewer than five remain: e.g. Puṣyamitra Śuṅga, Rudradāman's rival kings, Kumāragupta,
 Yaśodharman, Śaśāṅka, Mihira Bhoja, Dharmapāla, Amoghavarṣa I, Kṛṣṇa III, Vikramāditya VI, Hoysaḷa
@@ -111,3 +115,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Rāṇī Cennabhairādevī (chennabhairadevi) — 7 chapters — 2026-12-12
 - [x] Kapilendra Deva (kapilendra) — 8 chapters — 2026-12-13
 - [x] Rāṇī Maṅgammāḷ (mangammal) — 8 chapters — 2026-12-14
+- [x] Kulottuṅga I (kulottunga) — 8 chapters — 2026-12-15
