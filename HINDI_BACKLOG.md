@@ -83,9 +83,7 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] vedas/life.js
-- [ ] vedas/vedanta.js
-- [ ] vedas/upanishads.js
+- [ ] vedas/upanishads.js (in progress: first 143 of 271 strings done, 5 of 11 chapters complete — re-run hi_extract for the rest)
 - [ ] vedas/acharyas.js
 - [ ] sages/raikva.js
 - [ ] kings/ahilya.js
@@ -153,6 +151,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: trijata-throws-his-staff
 - [ ] sages/naranarayana.js
 - [ ] kings/kapilendra.js
+- [ ] story: duryodhana-captured-by-the-gandharvas
+- [ ] story: bharata-rules-from-nandigrama
+- [ ] story: sukanya-and-the-old-sage-cyavana
+- [ ] sages/vishravas.js
+- [ ] kings/mangammal.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -365,3 +368,5 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] vedas/yajur.js (complete) — 2026-12-14
 - [x] vedas/sama.js (complete) — 2026-12-14
 - [x] vedas/atharva.js (complete) — 2026-12-14
+- [x] vedas/life.js (complete) — 2026-12-15
+- [x] vedas/vedanta.js (complete) — 2026-12-15

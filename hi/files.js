@@ -280,4 +280,7 @@ window.HI_FILES = [
   'hi/vedas/yajur.js',
   'hi/vedas/sama.js',
   'hi/vedas/atharva.js',
+  'hi/vedas/life.js',
+  'hi/vedas/vedanta.js',
+  'hi/vedas/upanishads.js',
 ];
