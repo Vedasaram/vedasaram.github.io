@@ -80,6 +80,7 @@
     ['kardama', 'Kardama', 'కర్దముడు', 'Whose prayer made the Lord weep a lake; father of Kapila', 'భగవంతుని కన్నీటితో సరస్సు పుట్టించిన ముని, కపిలుని తండ్రి', '💧', 'linear-gradient(160deg,#2a1e0e,#7a9a5a)'],
     ['naranarayana', 'Nara & Nārāyaṇa', 'నరనారాయణులు', 'The twin sages of Badarī, born again as Arjuna and Kṛṣṇa', 'బదరీ జంట మునులు, అర్జున కృష్ణులుగా మళ్ళీ జన్మించినవారు', '🏔️', 'linear-gradient(160deg,#0e1e3a,#c89a4a)'],
     ['vishravas', 'Viśravas', 'విశ్రవసుడు', 'Father of Kubera and Rāvaṇa', 'కుబేర రావణుల తండ్రి', '🌆', 'linear-gradient(160deg,#1a0a1e,#c0603a)'],
+    ['sharabhanga', 'Śarabhaṅga & Sutīkṣṇa', 'శరభంగుడు, సుతీక్ష్ణుడు', 'The two forest sages who waited for Rāma', 'రాముని కోసం ఎదురుచూసిన ఇద్దరు వనమునులు', '🔥', 'linear-gradient(160deg,#2a0e06,#d0702a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
