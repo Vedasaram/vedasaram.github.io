@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Romaharṣaṇa and Ugraśravas (sutas) — Vyāsa's pupil who kept the Purāṇas, killed by Balarāma at Naimiṣa for not rising, and his son who told the Mahābhārata and Bhāgavata to Śaunaka (MBh Ādi; Bhāgavata 1 and 10.78; Vāyu Purāṇa).
 - [ ] Ruru (ruru) — Bhṛgu's great-grandson whose bride Pramadvarā died of a snake-bite, who gave half his life to bring her back, his rage against snakes and the ḍuṇḍubha who taught him non-violence (MBh Ādi, Pauloma and Āstīka sections).
 - [ ] Śunaḥśepa (shunahshepa) — the boy sold by his father Ajīgarta to be the victim in Hariścandra's sacrifice, freed by his hymns to Varuṇa and the gods, adopted by Viśvāmitra (Aitareya Brāhmaṇa 7; Ṛgveda 1.24–30; Rāmāyaṇa, Bāla).
 - [ ] Maitreya (maitreya) — pupil of Parāśara, who heard the Viṣṇu Purāṇa, met Vidura and told him the Bhāgavata's third book, and cursed Duryodhana in the forest (Viṣṇu Purāṇa; Bhāgavata 3; MBh Āraṇyaka).
@@ -127,3 +126,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Nara and Nārāyaṇa (naranarayana) — 11 chapters — 2026-12-13
 - [x] Viśravas (vishravas) — 9 chapters — 2026-12-14
 - [x] Śarabhaṅga and Sutīkṣṇa (sharabhanga) — 9 chapters — 2026-12-15
+- [x] Romaharṣaṇa and Ugraśravas (sutas) — 10 chapters — 2026-12-16
