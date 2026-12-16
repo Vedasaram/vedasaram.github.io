@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Bhāskaravarman (bhaskaravarman) — king of Kāmarūpa (c. 600–650); alliance with Harṣa; Xuanzang's visit; the Nidhanpur copper plates; the Kanauj and Prayāga assemblies
 - [ ] Anantavarman Coḍagaṅga (anantavarman) — Eastern Gaṅga king of Kaliṅga (c. 1077–1147); Cōḷa and Veṅgī family ties; the conquest of Utkala; the Jagannātha temple at Puri; a reign of seventy years
 - [ ] Narasiṃhadeva I (narasimhadeva) — Eastern Gaṅga king (c. 1238–1264); wars with the Bengal sultanate and the march on Lakhnauti; the Sun temple at Koṇārka; Minhāj's account
 - [ ] Rāṇī Vēlu Nācciyār (velunachiyar) — queen of Sivagangai; her husband killed by the Nawab's and Company's forces (1772); exile at Virupachi; Hyder Ali's help; the recovery of Sivagangai (1780)
@@ -116,3 +115,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Kapilendra Deva (kapilendra) — 8 chapters — 2026-12-13
 - [x] Rāṇī Maṅgammāḷ (mangammal) — 8 chapters — 2026-12-14
 - [x] Kulottuṅga I (kulottunga) — 8 chapters — 2026-12-15
+- [x] Bhāskaravarman (bhaskaravarman) — 8 chapters — 2026-12-16

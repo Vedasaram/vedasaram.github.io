@@ -63,6 +63,7 @@
     ['kapilendra', 'Kapilendra', 'కపిలేంద్రుడు', 'Gajapati of Odisha · from the Gaṅgā to the Kāverī', 'ఒడిశా గజపతి · గంగ నుండి కావేరి దాకా', '🐘', 'linear-gradient(160deg,#1a0a1a,#c08a2a)'],
     ['mangammal', 'Maṅgammāḷ', 'రాణి మంగమ్మ', 'Nāyaka queen-regent of Madurai · 1689–1704', 'మదురై నాయక రాణి · 1689–1704', '🛤️', 'linear-gradient(160deg,#0a1a14,#b0803a)'],
     ['kulottunga', 'Kulottuṅga', 'కులోత్తుంగుడు', 'Veṅgī-born Cōḷa emperor · 1070–c. 1122', 'వేంగీలో పుట్టిన చోళ చక్రవర్తి · 1070–సు. 1122', '🐯', 'linear-gradient(160deg,#1a0a06,#c0702a)'],
+    ['bhaskaravarman', 'Bhāskaravarman', 'భాస్కరవర్మ', 'Kumāra of Kāmarūpa · Harṣa\'s ally, Xuanzang\'s host', 'కామరూప కుమారుడు · హర్షుని మిత్రుడు, హ్యూయెన్ త్సాంగ్ ఆతిథేయుడు', '🐘', 'linear-gradient(160deg,#0a1a14,#3a8a5a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
