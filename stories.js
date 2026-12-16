@@ -5254,4 +5254,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'ruru-gives-half-his-life',
+    added: '2026-12-16',
+    epic: 'Mahabharata',
+    chars: ['Ruru', 'Pramadvarā', 'Yama'],
+    title: { en: 'Ruru Gives Half His Life to Pramadvarā', te: 'ప్రమద్వరకు సగం ఆయుష్షు ఇచ్చిన రురుడు' },
+    moral: { en: 'True love means sharing even what is most precious to you.', te: 'నిజమైన ప్రేమ అంటే మనకు అత్యంత విలువైనదాన్ని కూడా పంచుకోవడమే.' },
+    cover: { bg: 'ashram', props: [['person', 150, 198, 1.4, { cloth: '#f4ead2' }], ['person', 210, 198, 1.3, { female: true, skin: 'fair', cloth: '#f08aa8', pallu: '#c0392b' }], ['flowers', 80, 196, 1.2], ['sun', 60, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 80, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 150, 198, 1, { female: true, skin: 'fair', cloth: '#f08aa8' }], ['flowers', 205, 196, 1], ['person', 260, 198, 1.3, { cloth: '#f4ead2' }], ['cloud', 160, 45, 0.9]] },
+        en: 'Long ago, in a quiet forest hermitage, lived the sage Sthūlakeśa. One day he found a tiny baby girl left beside the river. She was the daughter of the heavenly dancer Menakā and the Gandharva king Viśvāvasu. The kind sage carried her home and raised her as his own. He named her Pramadvarā, and she grew up to be the gentlest, loveliest girl in the forest. Nearby lived a young man named Ruru, the son of the sage Pramati. When Ruru met Pramadvarā, his heart filled with joy. The two families happily agreed: "Ruru and Pramadvarā shall be married!" A wedding day was fixed, and everyone began to prepare.',
+        te: 'చాలా కాలం క్రితం, ఒక ప్రశాంతమైన అడవిలోని ఆశ్రమంలో స్థూలకేశుడు అనే మహర్షి ఉండేవాడు. ఒక రోజు ఆయనకు నది ఒడ్డున ఒక చిన్నారి పాప కనిపించింది. ఆమె దేవలోక నర్తకి మేనకకూ, గంధర్వ రాజు విశ్వావసుకూ పుట్టిన బిడ్డ. దయగల ఆ మహర్షి పాపను ఇంటికి తీసుకెళ్ళి సొంత బిడ్డలా పెంచాడు. ఆమెకు ప్రమద్వర అని పేరు పెట్టాడు. ఆమె పెరిగి పెద్దదై, అడవిలోనే అందరికంటే మంచి మనసున్న, అందమైన అమ్మాయి అయింది. దగ్గరలోనే ప్రమతి మహర్షి కొడుకు రురుడు అనే యువకుడు ఉండేవాడు. ప్రమద్వరను చూడగానే రురుడి మనసు ఆనందంతో నిండిపోయింది. రెండు కుటుంబాలూ సంతోషంగా ఒప్పుకున్నాయి: "రురుడికీ ప్రమద్వరకూ పెళ్ళి చేద్దాం!" పెళ్ళి రోజు నిర్ణయించారు, అందరూ ఏర్పాట్లు మొదలుపెట్టారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 100, 198, 1.4, { cloth: '#f4ead2' }], ['lying', 230, 196, 1, { skin: 'fair', cloth: '#f08aa8' }], ['snake', 340, 198, 0.6], ['cloud', 200, 45, 1]] },
+        en: 'Just a few days before the wedding, Pramadvarā was playing in the forest with her friends. They laughed and ran among the trees. She did not see a snake sleeping in the tall grass, and her foot stepped on it. The startled snake bit her. Pramadvarā fell to the ground, and her eyes closed. She did not wake up again. The sages gathered around her and wept. Ruru was so heartbroken that he walked deep into the forest all alone. "If I have ever done a good deed," he cried to the sky, "if I have ever spoken the truth and served my elders — let my Pramadvarā live again!"',
+        te: 'పెళ్ళికి ఇంకా కొన్ని రోజులే ఉన్నాయి. ప్రమద్వర తన స్నేహితురాళ్ళతో కలిసి అడవిలో ఆడుకుంటోంది. వాళ్ళు నవ్వుతూ చెట్ల మధ్య పరుగెడుతున్నారు. పొడవైన గడ్డిలో నిద్రపోతున్న ఒక పాము ఆమెకు కనిపించలేదు. ఆమె కాలు దాని మీద పడింది. ఉలిక్కిపడిన పాము ఆమెను కాటు వేసింది. ప్రమద్వర నేల మీద పడిపోయింది, ఆమె కళ్ళు మూతపడ్డాయి. ఆమె మళ్ళీ లేవలేదు. మునులందరూ ఆమె చుట్టూ చేరి కన్నీళ్ళు పెట్టుకున్నారు. రురుడికి ఎంత దుఃఖం కలిగిందంటే, అతడు ఒంటరిగా అడవి లోపలికి వెళ్ళిపోయాడు. "నేను ఎప్పుడైనా ఒక్క మంచి పని చేసి ఉంటే," అని ఆకాశం వైపు చూసి ఏడ్చాడు, "ఎప్పుడైనా నిజం మాట్లాడి, పెద్దలను సేవించి ఉంటే — నా ప్రమద్వర మళ్ళీ బతకాలి!"',
+      },
+      {
+        scene: { bg: 'forest', props: [['glow', 90, 196, 1.2], ['person', 90, 198, 1.4, { skin: 'fair', cloth: '#fff4c2', crown: true }], ['person', 210, 198, 1.4, { cloth: '#f4ead2', raise: true }], ['person', 275, 198, 1.3, { female: true, skin: 'fair', cloth: '#f08aa8' }], ['flowers', 345, 196, 1.1]] },
+        en: 'Suddenly a shining messenger of the gods appeared before him. "Ruru, your words are true, but a life that has ended cannot simply come back. There is only one way. Will you give half of your own life to her?" "Gladly!" said Ruru, without a moment\'s thought. "Take half of my years and give them to her." The messenger went to Yama, the lord of death, and Yama agreed. At once Pramadvarā opened her eyes, as if waking from a long sleep! Soon the two were married with great joy. Because Ruru had shared his very life with her, it is said they spent all their days side by side, sharing everything.',
+        te: 'అప్పుడే అతడి ముందు ఒక తేజస్సుతో మెరిసిపోతున్న దేవదూత ప్రత్యక్షమయ్యాడు. "రురూ, నీ మాటలు సత్యమైనవే. కానీ ముగిసిన ప్రాణం అలా తిరిగి రాదు. ఒక్కటే మార్గం ఉంది. నీ ఆయుష్షులో సగం ఆమెకు ఇస్తావా?" "సంతోషంగా ఇస్తాను!" అని రురుడు ఒక్క క్షణం కూడా ఆలోచించకుండా అన్నాడు. "నా ఆయుష్షులో సగం తీసుకుని ఆమెకు ఇవ్వండి." దేవదూత యమధర్మరాజు దగ్గరకు వెళ్ళాడు, యముడు అంగీకరించాడు. వెంటనే ప్రమద్వర కళ్ళు తెరిచింది — చాలాసేపు నిద్రపోయి లేచినట్టు! కొద్ది రోజుల్లోనే ఇద్దరికీ ఎంతో వైభవంగా పెళ్ళి జరిగింది. రురుడు తన ప్రాణాన్నే ఆమెతో పంచుకున్నాడు కాబట్టి, వారిద్దరూ జీవితాంతం అన్నీ పంచుకుంటూ కలిసిమెలిసి జీవించారని చెబుతారు.',
+      },
+    ],
+  },
+  {
+    id: 'nila-and-prahasta',
+    added: '2026-12-16',
+    epic: 'Ramayana',
+    chars: ['Nīla', 'Prahasta', 'Rāvaṇa', 'Vibhīṣaṇa', 'Rāma'],
+    title: { en: 'Nīla and Prahasta, Rāvaṇa\'s General', te: 'రావణుడి సైన్యాధిపతి ప్రహస్తుడు, వీర నీలుడు' },
+    moral: { en: 'Courage means standing firm, even when the blows keep coming.', te: 'దెబ్బలు ఎన్ని తగిలినా స్థిరంగా నిలబడటమే అసలైన ధైర్యం.' },
+    cover: { bg: 'shore', props: [['lanka', 320, 150, 1], ['monkey', 110, 192, 1.6, { stone: true, color: '#5a6a8a' }], ['demon', 230, 196, 0.9, { cloth: '#a8392a', raise: true }], ['sun', 50, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['ravana', 140, 196, 1], ['demon', 290, 196, 1.05, { cloth: '#a8392a' }], ['mace', 330, 196, 1]] },
+        en: 'After the bridge was built, Rāma\'s army surrounded Laṅkā. Rāvaṇa paced up and down his golden hall, for many of his warriors had already fallen. He turned to Prahasta, the chief of all his armies. "Prahasta, you have never lost a battle. Go out and drive these monkeys into the sea!" Prahasta bowed. He was huge and fierce, and his voice boomed like thunder. He rode out of the eastern gate in a great chariot, with thousands of rākṣasas behind him, beating drums and blowing conches. From the camp, Rāma asked Vibhīṣaṇa, "Who is that mighty warrior?" "That is Prahasta, my brother\'s general," said Vibhīṣaṇa. "A third of Laṅkā\'s army follows him."',
+        te: 'వారధి కట్టడం పూర్తయ్యాక రాముడి సైన్యం లంకను చుట్టుముట్టింది. రావణుడు తన బంగారు సభలో అటూ ఇటూ తిరుగుతున్నాడు, ఎందుకంటే అతడి వీరులు చాలామంది అప్పటికే యుద్ధంలో పడిపోయారు. అతడు తన సైన్యాధిపతి ప్రహస్తుడి వైపు తిరిగాడు. "ప్రహస్తా, నువ్వు ఎప్పుడూ ఓడిపోలేదు. వెళ్ళి ఈ వానరులను సముద్రంలోకి తరిమికొట్టు!" ప్రహస్తుడు తల వంచి నమస్కరించాడు. అతడు భారీ ఆకారంతో భయంకరంగా ఉన్నాడు; అతడి గొంతు ఉరుములా మోగుతోంది. డప్పులు మోగిస్తూ, శంఖాలు ఊదుతూ వేలాది రాక్షసులు వెనక నడుస్తుండగా, అతడు పెద్ద రథం ఎక్కి తూర్పు ద్వారం నుంచి బయలుదేరాడు. శిబిరం నుంచి చూస్తున్న రాముడు విభీషణుడిని అడిగాడు, "ఆ మహావీరుడు ఎవరు?" "అతడు ప్రహస్తుడు, మా అన్న సైన్యాధిపతి," అన్నాడు విభీషణుడు. "లంక సైన్యంలో మూడో వంతు అతడి వెంటే ఉంటుంది."',
+      },
+      {
+        scene: { bg: 'shore', props: [['monkey', 90, 194, 1.5, { color: '#5a6a8a' }], ['tree', 150, 194, 0.9], ['arrow', 200, 110, 1], ['arrow', 215, 135, 0.9], ['chariot', 300, 190, 1.1], ['demon', 350, 196, 0.85, { cloth: '#a8392a', raise: true }]] },
+        en: 'The two armies crashed together. Prahasta\'s arrows fell like rain, and the monkeys scattered. Then out stepped Nīla, the brave commander of the monkey army. Nīla was a son of Agni, the fire god, and he was afraid of nothing. Prahasta saw him and sent a shower of arrows his way. Nīla shut his eyes and stood firm, like a bull standing in a heavy autumn rain. Then he pulled up a great sāla tree, roots and all, and swung it at Prahasta\'s chariot. Crash! The chariot broke into pieces. Prahasta leapt down, gripping a huge iron club. "Now, little monkey," he roared, "let us see how strong you really are!"',
+        te: 'రెండు సైన్యాలూ ఢీకొన్నాయి. ప్రహస్తుడి బాణాలు వానలా కురిశాయి, వానరులు చెల్లాచెదురయ్యారు. అప్పుడు వానర సైన్యాధిపతి, ధీరుడైన నీలుడు ముందుకు వచ్చాడు. నీలుడు అగ్నిదేవుడి కొడుకు. అతడికి దేనికీ భయం లేదు. ప్రహస్తుడు అతడిని చూసి బాణాల జల్లు కురిపించాడు. శరత్కాలపు జోరు వానలో ఎద్దు నిలబడినట్టు, నీలుడు కళ్ళు మూసుకుని కదలకుండా నిలబడ్డాడు. తరువాత ఒక పెద్ద సాల వృక్షాన్ని వేళ్ళతో సహా పెకలించి ప్రహస్తుడి రథం మీదకు బలంగా విసిరాడు. ఫెళ్! రథం ముక్కలు ముక్కలైంది. ప్రహస్తుడు కిందకు దూకి ఒక పెద్ద ఇనుప గదను పట్టుకున్నాడు. "ఇప్పుడు చూద్దాం, చిన్న కోతీ," అని గర్జించాడు, "నీ బలం ఎంతో!"',
+      },
+      {
+        scene: { bg: 'mountain', props: [['monkey', 130, 196, 1.6, { stone: true, color: '#5a6a8a' }], ['demon', 290, 198, 1, { cloth: '#a8392a' }], ['mace', 330, 198, 1], ['rock', 210, 198, 0.6], ['cloud', 330, 40, 0.8]] },
+        en: 'Prahasta swung the club with all his might and struck Nīla on the forehead. Nīla staggered — but he did not fall. Shaking his head, he looked around and saw a huge rock on the hillside. With a mighty heave, he lifted it high above his head. Prahasta rushed at him, but Nīla hurled the rock with all his strength. It struck the great general, and Prahasta fell to the ground, never to rise again. Seeing their leader fall, the rākṣasas fled back to Laṅkā. "Victory to Nīla! Victory to Rāma!" cheered the monkeys. Rāma and Lakṣmaṇa praised the brave monkey, and in his palace Rāvaṇa decided that now he must go to battle himself.',
+        te: 'ప్రహస్తుడు తన బలమంతా ఉపయోగించి గదను తిప్పి నీలుడి నుదుటి మీద కొట్టాడు. నీలుడు తూలాడు — కానీ పడిపోలేదు. తల విదిలించి చుట్టూ చూశాడు. కొండ పక్కన ఒక పెద్ద బండరాయి కనిపించింది. గట్టిగా ఊపిరి బిగబట్టి దాన్ని తల మీదకు ఎత్తాడు. ప్రహస్తుడు అతడి మీదకు దూసుకొచ్చాడు, కానీ నీలుడు తన బలమంతా కూడదీసి ఆ రాయిని విసిరాడు. అది ఆ మహా సైన్యాధిపతికి తగిలింది. ప్రహస్తుడు నేల కూలాడు, ఇక మళ్ళీ లేవలేదు. తమ నాయకుడు పడిపోవడం చూసి రాక్షసులు లంకకు పారిపోయారు. "నీలుడికి జయం! శ్రీరాముడికి జయం!" అని వానరులు ఆనందంగా అరిచారు. రామలక్ష్మణులు ఆ ధీర వానరుడిని మెచ్చుకున్నారు. తన భవనంలో ఈ వార్త విన్న రావణుడు, ఇక తానే స్వయంగా యుద్ధానికి వెళ్ళాలని నిర్ణయించుకున్నాడు.',
+      },
+    ],
+  },
+  {
+    id: 'markandeya-and-the-banyan-leaf-baby',
+    added: '2026-12-16',
+    epic: 'Mahabharata',
+    chars: ['Mārkaṇḍeya', 'Yudhiṣṭhira', 'Kṛṣṇa'],
+    title: { en: 'Mārkaṇḍeya and the Baby on the Banyan Leaf', te: 'మర్రి ఆకు మీద బాలుడు — మార్కండేయుడి అద్భుత దర్శనం' },
+    moral: { en: 'The Lord who holds the whole world can be as close to us as a friend.', te: 'ప్రపంచాన్నంతా తనలో దాచుకున్న భగవంతుడు, ఒక స్నేహితుడిలా మన పక్కనే ఉంటాడు.' },
+    cover: { bg: 'sea', props: [['glow', 220, 150, 1.3], ['tree', 220, 172, 1.5], ['lying', 216, 92, 0.45, { skin: 'blue', cloth: '#f0c040' }], ['person', 90, 196, 0.9, { cloth: '#e8a23a' }], ['cloud', 340, 50, 1]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 80, 198, 1.4, { cloth: '#e8a23a', hair: '#333' }], ['person', 160, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 225, 198, 1.25, { cloth: '#3a6ab0', crown: true }], ['person', 275, 198, 1.2, { cloth: '#a8392a' }], ['person', 320, 198, 1.15, { female: true, cloth: '#7a5ab0' }]] },
+        en: 'While the Pāṇḍavas lived in the forest, a very special visitor came to see them — the sage Mārkaṇḍeya. He was so old that he had seen whole ages of the world come and go, and yet he looked as fresh as a young man of twenty-five. Kṛṣṇa had also come to visit, and everyone sat around the sage. Yudhiṣṭhira folded his hands. "Great sage, you have lived longer than anyone. Tell us — what is the most wonderful thing you have ever seen?" Mārkaṇḍeya smiled and looked at Kṛṣṇa for a long moment. "Listen, children of Pāṇḍu," he said. "I will tell you about the time the whole world disappeared."',
+        te: 'పాండవులు అడవిలో ఉన్నప్పుడు, ఒక విశిష్టమైన అతిథి వారిని చూడడానికి వచ్చాడు — మార్కండేయ మహర్షి. ఆయన ఎంత పెద్దవాడంటే, ప్రపంచంలో ఎన్నో యుగాలు రావడం, పోవడం చూశాడు. అయినా ఆయన ఇరవై ఐదేళ్ళ యువకుడిలా తాజాగా కనిపించేవాడు. శ్రీకృష్ణుడు కూడా అప్పుడు వారిని చూడటానికి వచ్చాడు. అందరూ మహర్షి చుట్టూ కూర్చున్నారు. ధర్మరాజు చేతులు జోడించాడు. "మహర్షీ, మీరు అందరికంటే ఎక్కువ కాలం జీవించారు. చెప్పండి — మీరు చూసిన వాటిలో అన్నిటికంటే అద్భుతమైనది ఏమిటి?" మార్కండేయుడు చిరునవ్వు నవ్వి, శ్రీకృష్ణుడి వైపు కాసేపు చూశాడు. "పాండుపుత్రులారా, వినండి," అన్నాడు. "ప్రపంచమంతా మాయమైపోయిన కాలం గురించి చెబుతాను."',
+      },
+      {
+        scene: { bg: 'sea', props: [['rain', 70, 100, 1], ['cloud', 70, 45, 1.2], ['glow', 260, 150, 1.2], ['tree', 260, 172, 1.4], ['lying', 256, 96, 0.42, { skin: 'blue', cloth: '#f0c040' }], ['person', 120, 200, 0.8, { cloth: '#e8a23a' }]] },
+        en: '"At the end of a great age, the rains poured and poured until the whole earth was covered with water. Mountains, forests, cities — all were gone. Only I was left, swimming alone in that endless ocean, tired and afraid. Then, far away, I saw something strange: a huge banyan tree standing in the water. On one of its leaves lay a little baby boy, dark as a rain cloud, with eyes like lotus petals. Some say he was happily sucking his toe! \'How can a baby be here, when the whole world is gone?\' I wondered. Then the baby spoke in a sweet voice: \'Mārkaṇḍeya, you are tired. Come and rest inside me.\'"',
+        te: '"ఒక మహాయుగం ముగిసినప్పుడు, వానలు ఆగకుండా కురుస్తూనే ఉన్నాయి. భూమి అంతా నీటితో నిండిపోయింది. కొండలు, అడవులు, నగరాలు — అన్నీ మాయమయ్యాయి. నేను ఒక్కడినే మిగిలాను. అంతులేని ఆ సముద్రంలో అలసిపోయి, భయపడుతూ ఈదుతున్నాను. అప్పుడు దూరంగా ఒక విచిత్రమైన దృశ్యం కనిపించింది: నీటిలో ఒక పెద్ద మర్రి చెట్టు నిలబడి ఉంది. దాని ఒక ఆకు మీద ఒక చిన్ని బాలుడు పడుకుని ఉన్నాడు. వాన మేఘంలాంటి నల్లని మేను, తామర రేకుల్లాంటి కళ్ళు. ఆ పిల్లవాడు ఆనందంగా కాలి బొటనవేలు నోట్లో పెట్టుకుని ఉన్నాడని కూడా చెబుతారు! \'ప్రపంచమే లేనప్పుడు ఇక్కడ పసిబిడ్డ ఎలా ఉన్నాడు?\' అని ఆశ్చర్యపోయాను. అప్పుడు ఆ బాలుడు తియ్యని గొంతుతో అన్నాడు: \'మార్కండేయా, నువ్వు అలసిపోయావు. వచ్చి నాలో విశ్రాంతి తీసుకో.\'"',
+      },
+      {
+        scene: { bg: 'night', props: [['sun', 70, 70, 0.8], ['moon', 330, 70, 0.9], ['hut', 120, 196, 0.8], ['cow', 210, 198, 0.8], ['tree', 300, 196, 0.9], ['person', 260, 198, 0.9, { cloth: '#e8a23a' }]] },
+        en: '"The baby opened his mouth, and before I knew it, I was drawn inside! And there — what a wonder! — I saw the whole world again: mountains and rivers, oceans and forests, cities full of people, cows grazing in the fields, the sun, the moon and the stars. I wandered inside him for a hundred years and never reached the end. Then, with one breath, the baby blew me out again, and I was back beside the banyan leaf. \'Who are you, Lord?\' I asked, bowing low. \'I am Nārāyaṇa,\' he said, \'and the whole world rests in me.\'" Mārkaṇḍeya turned to the Pāṇḍavas. "And that same Lord," he said softly, "is sitting beside you now — your friend Kṛṣṇa."',
+        te: '"ఆ బాలుడు నోరు తెరిచాడు. ఏం జరుగుతోందో తెలిసేలోపే నేను లోపలికి వెళ్ళిపోయాను! అక్కడ — ఎంత ఆశ్చర్యం! — ప్రపంచమంతా మళ్ళీ కనిపించింది: కొండలు, నదులు, సముద్రాలు, అడవులు, జనంతో నిండిన నగరాలు, పొలాల్లో మేస్తున్న ఆవులు, సూర్యుడు, చంద్రుడు, నక్షత్రాలు. నేను వంద సంవత్సరాలు ఆయన లోపల తిరిగాను, అయినా దాని అంతు చూడలేకపోయాను. తరువాత ఆ బాలుడు ఒక్క ఊపిరితో నన్ను బయటకు వదిలాడు. నేను మళ్ళీ ఆ మర్రి ఆకు దగ్గర ఉన్నాను. \'స్వామీ, మీరు ఎవరు?\' అని సాష్టాంగ నమస్కారం చేసి అడిగాను. \'నేను నారాయణుడిని,\' అన్నాడు ఆయన. \'ఈ ప్రపంచమంతా నాలోనే ఉంది.\'" మార్కండేయుడు పాండవుల వైపు తిరిగాడు. "ఆ స్వామే," అని మెల్లగా అన్నాడు, "ఇప్పుడు మీ పక్కనే కూర్చుని ఉన్నాడు — మీ మిత్రుడు శ్రీకృష్ణుడు."',
+      },
+    ],
+  },
 ];

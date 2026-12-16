@@ -210,11 +210,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Sugrīva Sends the Monkeys to the Four Corners of the Earth (Rāmāyaṇa) — sugriva-sends-monkeys-to-four-corners
 - [x] Upamanyu and the Twin Healers (Mahābhārata) — upamanyu-and-the-twin-healers
 - [x] Sītā Gives Hanumān Her Hair-Jewel (Rāmāyaṇa) — sita-gives-hanuman-her-hair-jewel
+- [x] Ruru Gives Half His Life to Pramadvarā (Mahābhārata) — ruru-gives-half-his-life
+- [x] Nīla and Prahasta, Rāvaṇa's General (Rāmāyaṇa) — nila-and-prahasta
+- [x] Mārkaṇḍeya and the Baby on the Banyan Leaf (Mahābhārata) — markandeya-and-the-banyan-leaf-baby
 
 ## Next
-- [ ] Ruru Gives Half His Life to Pramadvarā (Mahābhārata) — Ruru, Pramadvarā
-- [ ] Nīla and Prahasta, Rāvaṇa's General (Rāmāyaṇa) — Nīla, Prahasta
-- [ ] Mārkaṇḍeya and the Baby on the Banyan Leaf (Mahābhārata) — Mārkaṇḍeya, Yudhiṣṭhira
 - [ ] Lakṣmaṇa and Atikāya, the Giant Prince (Rāmāyaṇa) — Lakṣmaṇa, Atikāya, Vāyu
 - [ ] Śalya Joins the Wrong Side (Mahābhārata) — Śalya, Duryodhana, Yudhiṣṭhira
 - [ ] Lakṣmaṇa's Last Battle with Indrajit (Rāmāyaṇa) — Lakṣmaṇa, Indrajit, Vibhīṣaṇa
