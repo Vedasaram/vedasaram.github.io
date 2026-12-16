@@ -283,4 +283,6 @@ window.HI_FILES = [
   'hi/vedas/life.js',
   'hi/vedas/vedanta.js',
   'hi/vedas/upanishads.js',
+  'hi/vedas/acharyas.js',
+  'hi/sages/raikva.js',
 ];
