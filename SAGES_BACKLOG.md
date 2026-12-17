@@ -42,11 +42,15 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Ruru (ruru) — Bhṛgu's great-grandson whose bride Pramadvarā died of a snake-bite, who gave half his life to bring her back, his rage against snakes and the ḍuṇḍubha who taught him non-violence (MBh Ādi, Pauloma and Āstīka sections).
 - [ ] Śunaḥśepa (shunahshepa) — the boy sold by his father Ajīgarta to be the victim in Hariścandra's sacrifice, freed by his hymns to Varuṇa and the gods, adopted by Viśvāmitra (Aitareya Brāhmaṇa 7; Ṛgveda 1.24–30; Rāmāyaṇa, Bāla).
 - [ ] Maitreya (maitreya) — pupil of Parāśara, who heard the Viṣṇu Purāṇa, met Vidura and told him the Bhāgavata's third book, and cursed Duryodhana in the forest (Viṣṇu Purāṇa; Bhāgavata 3; MBh Āraṇyaka).
 - [ ] Jājali and Tulādhāra (jajali) — the ascetic in whose matted hair birds nested, his pride, and the merchant of Kāśī who taught him dharma (MBh Śānti).
 - [ ] Maṅkaṇaka (mankanaka) — the sage who danced when vegetable sap flowed from his cut finger, and Śiva who showed him ash (MBh Śalya, the Sarasvatī tīrthas; Vāmana Purāṇa).
+- [ ] Gārgī Vācaknavī (gargi) — the woman philosopher who questioned Yājñavalkya at Janaka's court, "woven on what?", her two arrow-like questions and the Imperishable (Bṛhadāraṇyaka Upaniṣad 3.6, 3.8); her place in later lists of women teachers.
+- [ ] Maitreyī (maitreyi) — Yājñavalkya's wife who refused wealth and asked for immortality, "the Self is to be seen, heard, reflected on" (Bṛhadāraṇyaka Upaniṣad 2.4 and 4.5); Kātyāyanī; the parting.
+- [ ] Śaṅkha and Likhita (shankha) — the two brother sages; Likhita ate fruit from his brother's grove without asking, King Sudyumna had his hands cut off as punishment, and they grew back in the Bāhudā river (MBh Śānti, Rājadharma); the Smṛti named after them.
+- [ ] Vipula (vipula) — Devaśarman's pupil who guarded his guru's wife Ruci from Indra by entering her body through yoga, his silence about it, and the vision of the six people on the way home (MBh Anuśāsana).
+- [ ] Jābāli (jabali) — priest at Daśaratha's court who argued at Citrakūṭa that Rāma should take the throne and that the other world is a fiction; Rāma's angry reply and Vasiṣṭha's defence of him (Vālmīki Rāmāyaṇa, Ayodhyā).
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
 Śuka, Jaimini, Vālakhilyas, the four Kumāras, Upamanyu, Āruṇi, Sāndīpani, Garga, Śāṇḍilya, Cyavana.
@@ -127,3 +131,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Viśravas (vishravas) — 9 chapters — 2026-12-14
 - [x] Śarabhaṅga and Sutīkṣṇa (sharabhanga) — 9 chapters — 2026-12-15
 - [x] Romaharṣaṇa and Ugraśravas (sutas) — 10 chapters — 2026-12-16
+- [x] Ruru (ruru) — 9 chapters — 2026-12-17
