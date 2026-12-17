@@ -5332,4 +5332,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'lakshmana-and-atikaya',
+    added: '2026-12-17',
+    epic: 'Ramayana',
+    chars: ['Lakṣmaṇa', 'Atikāya', 'Vāyu', 'Rāvaṇa'],
+    title: { en: 'Lakṣmaṇa and Atikāya, the Giant Prince', te: 'లక్ష్మణుడు, మహాకాయుడైన అతికాయుడు' },
+    moral: { en: 'A wise warrior listens to good advice.', te: 'మంచి సలహా వినేవాడే నిజమైన వీరుడు.' },
+    cover: { bg: 'mountain', props: [['sun', 60, 50, 0.9], ['demon', 290, 200, 1.5, { color: '#5a6a8a', cloth: '#f0c040', raise: true }], ['archer', 110, 198, 1.4, { skin: 'fair', cloth: '#e8a23a' }], ['glow', 185, 165, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['ravana', 115, 198, 0.9], ['demon', 270, 198, 1.4, { color: '#5a6a8a', cloth: '#f0c040', raise: true }], ['chariot', 355, 198, 0.9]] },
+        en: 'After the mighty Kumbhakarṇa fell, a great sadness filled Rāvaṇa\'s golden palace. Then one of his sons stood up. He was so huge that he was called Atikāya — "the one with the giant body." Long ago, Atikāya had pleased Lord Brahmā with years of prayer. Brahmā had given him a shining suit of armour that no ordinary weapon could pierce, and a chariot that blazed like the sun. "Father, do not be sad," said Atikāya. "I will go out and win this war for you." He rode out through the city gates. When the monkeys saw the giant coming, they cried, "Kumbhakarṇa is back!" and ran for their lives.',
+        te: 'మహాబలుడైన కుంభకర్ణుడు నేల కూలాక, రావణుడి బంగారు భవనమంతా దుఃఖంతో నిండిపోయింది. అప్పుడు అతని కొడుకుల్లో ఒకడు లేచి నిలబడ్డాడు. అతను ఎంత పెద్దగా ఉండేవాడంటే, అందరూ అతన్ని అతికాయుడు అని పిలిచేవారు — అంటే "పెద్ద శరీరం ఉన్నవాడు" అని. చాలా కాలం క్రితం అతికాయుడు ఏళ్ళ తరబడి తపస్సు చేసి బ్రహ్మదేవుడిని మెప్పించాడు. బ్రహ్మదేవుడు అతనికి ఏ మామూలు ఆయుధమూ చీల్చలేని మెరిసే కవచాన్ని, సూర్యుడిలా వెలిగే రథాన్ని ఇచ్చాడు. "నాన్నగారూ, బాధపడకండి," అన్నాడు అతికాయుడు. "నేను వెళ్ళి ఈ యుద్ధం మీ కోసం గెలుస్తాను." అతను రథం ఎక్కి నగర ద్వారాల గుండా బయలుదేరాడు. ఆ పెద్ద ఆకారం రావడం చూసిన వానరులు "కుంభకర్ణుడు మళ్ళీ వచ్చాడు!" అని అరుస్తూ ప్రాణభయంతో పరుగెత్తారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['archer', 100, 198, 1.4, { skin: 'fair', cloth: '#e8a23a' }], ['arrow', 205, 115, 0.8], ['monkey', 175, 196, 1, { color: '#9a6a3a', flip: true }], ['monkey', 215, 196, 0.9, { color: '#d9772a', flip: true }], ['demon', 310, 200, 1.5, { color: '#5a6a8a', cloth: '#f0c040', raise: true }]] },
+        en: 'But Atikāya did not chase the running monkeys. "I do not fight those who run away, or those who have no weapon in their hands," he thundered. "Is there a true warrior here who will face me?" Many brave monkey chiefs tried, but he pushed them all aside. Then Lakṣmaṇa stepped forward with his bow. Atikāya laughed. "You are only a boy, Lakṣmaṇa! Go back before you get hurt." Lakṣmaṇa answered calmly, "A hero is not made by big words. Show me what you can do." The battle began. Arrows flew so thick that they hid the sun. But every arrow Lakṣmaṇa shot hit the shining armour and dropped to the ground like a blade of grass.',
+        te: 'కానీ అతికాయుడు పారిపోతున్న వానరుల వెంటపడలేదు. "పారిపోయే వాళ్ళతో, చేతిలో ఆయుధం లేని వాళ్ళతో నేను యుద్ధం చేయను," అని గర్జించాడు. "నన్ను ఎదిరించగల నిజమైన వీరుడు ఇక్కడ ఎవరైనా ఉన్నాడా?" ఎంతోమంది వానర వీరులు ముందుకు వచ్చారు, కానీ అతను వాళ్ళందరినీ పక్కకు నెట్టేశాడు. అప్పుడు లక్ష్మణుడు విల్లు పట్టుకుని ముందుకు వచ్చాడు. అతికాయుడు పకపకా నవ్వాడు. "లక్ష్మణా, నువ్వు ఇంకా చిన్నపిల్లవాడివి! దెబ్బ తగలకముందే వెనక్కి వెళ్ళిపో." లక్ష్మణుడు ప్రశాంతంగా జవాబిచ్చాడు: "పెద్ద పెద్ద మాటలతో ఎవరూ వీరులు కారు. నీ పరాక్రమం చూపించు." యుద్ధం మొదలైంది. బాణాలు ఎంత దట్టంగా ఎగిరాయంటే సూర్యుడే కనిపించలేదు. కానీ లక్ష్మణుడు వేసిన ప్రతి బాణమూ ఆ మెరిసే కవచానికి తగిలి గడ్డిపోచలా కింద పడిపోయింది.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['cloud', 90, 65, 1.3], ['archer', 105, 198, 1.4, { skin: 'fair', cloth: '#e8a23a' }], ['glow', 190, 150, 0.9], ['arrow', 200, 112, 1.2], ['demon', 315, 200, 1.4, { color: '#5a6a8a', cloth: '#f0c040' }]] },
+        en: 'Lakṣmaṇa frowned. How could this giant be defeated? Just then, a cool breeze brushed his cheek. It was Vāyu, the god of the wind, who had come to help. "Lakṣmaṇa," the wind whispered, "his armour is Brahmā\'s gift. Only Brahmā\'s own weapon can break it." Lakṣmaṇa bowed his head, said the holy words, and placed the Brahmāstra on his bow. The whole sky lit up. The arrow flew like a blazing sun. Atikāya threw spears, swung his mace and shot arrow after arrow to stop it, but nothing could. The shining armour shattered, and the giant prince fell. The monkeys cheered, and Lakṣmaṇa folded his hands to thank the kind wind god.',
+        te: 'లక్ష్మణుడు ఆలోచనలో పడ్డాడు. ఈ మహాకాయుడిని ఎలా ఓడించాలి? సరిగ్గా అప్పుడే ఒక చల్లని గాలి అతని చెంపను తాకింది. అది సాయం చేయడానికి వచ్చిన వాయుదేవుడు. "లక్ష్మణా," అని గాలి గుసగుసలాడింది, "అతని కవచం బ్రహ్మదేవుడు ఇచ్చిన వరం. బ్రహ్మదేవుడి సొంత అస్త్రం మాత్రమే దాన్ని ఛేదించగలదు." లక్ష్మణుడు తల వంచి నమస్కరించి, మంత్రం జపించి, బ్రహ్మాస్త్రాన్ని విల్లుకు సంధించాడు. ఆకాశమంతా వెలుగుతో నిండిపోయింది. ఆ బాణం మండే సూర్యుడిలా దూసుకుపోయింది. దాన్ని ఆపడానికి అతికాయుడు బల్లేలు విసిరాడు, గద తిప్పాడు, బాణం మీద బాణం వేశాడు — కానీ ఏదీ దాన్ని ఆపలేకపోయింది. మెరిసే కవచం ముక్కలైంది, ఆ రాక్షస రాకుమారుడు నేల కూలాడు. వానరులు జయజయధ్వానాలు చేశారు. దయగల వాయుదేవుడికి లక్ష్మణుడు చేతులు జోడించి కృతజ్ఞతలు చెప్పాడు.',
+      },
+    ],
+  },
+  {
+    id: 'shalya-joins-the-wrong-side',
+    added: '2026-12-17',
+    epic: 'Mahabharata',
+    chars: ['Śalya', 'Duryodhana', 'Yudhiṣṭhira', 'Nakula', 'Sahadeva'],
+    title: { en: 'Śalya Joins the Wrong Side', te: 'దుర్యోధనుడి పక్షం చేరిన శల్యుడు' },
+    moral: { en: 'Kindness with a hidden plan can be a trap — think before you promise.', te: 'స్వార్థంతో చేసే మర్యాద ఒక వల — మాట ఇచ్చే ముందు ఆలోచించు.' },
+    cover: { bg: 'village', props: [['sun', 360, 45, 0.8], ['horse', 55, 198, 0.9], ['person', 135, 198, 1.4, { cloth: '#3a8a6a', crown: true }], ['bananas', 205, 202, 1.1], ['pot', 240, 198, 0.9], ['person', 305, 198, 1.4, { cloth: '#a83a3a', crown: true, raise: true, flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 110, 198, 1.5, { cloth: '#3a8a6a', crown: true, raise: true }], ['elephant', 245, 198, 0.8], ['horse', 345, 198, 0.9]] },
+        en: 'In the land of Madra lived King Śalya, a mighty warrior and a wonderful charioteer. He was the brother of Queen Mādrī, so the twins Nakula and Sahadeva were his own nephews. When he heard that a great war was coming, Śalya called his army. "My sister\'s sons need me," he said. "We march to help the Pāṇḍavas!" Off went the huge army — elephants, horses, chariots and foot-soldiers, stretching as far as the eye could see. But spies ran ahead to Hastināpura with the news. Duryodhana listened, and a clever plan came into his mind. "Śalya is too strong to lose," he said. "Let us welcome him — in our own way."',
+        te: 'మద్ర దేశాన్ని శల్యుడు అనే రాజు పాలించేవాడు. అతను గొప్ప యోధుడు, అద్భుతమైన రథసారథి కూడా. అతను మాద్రి రాణికి సొంత అన్న. కాబట్టి కవలలైన నకుల సహదేవులు అతనికి మేనల్లుళ్ళు. పెద్ద యుద్ధం రాబోతోందని వినగానే శల్యుడు తన సైన్యాన్ని పిలిపించాడు. "నా చెల్లెలి కొడుకులకు నా అవసరం ఉంది," అన్నాడు. "పాండవులకు సాయం చేయడానికి బయలుదేరుదాం!" ఏనుగులు, గుర్రాలు, రథాలు, కాల్బలం — కన్ను చూసినంత దూరం విస్తరించిన పెద్ద సైన్యం బయలుదేరింది. కానీ వేగులు ముందే హస్తినాపురానికి పరుగెత్తి ఈ వార్త చెప్పారు. అది విన్న దుర్యోధనుడి మనసులో ఒక తెలివైన పన్నాగం మెదిలింది. "శల్యుడిలాంటి బలవంతుడిని వదులుకోకూడదు," అనుకున్నాడు. "అతనికి మన పద్ధతిలో స్వాగతం చెబుదాం."',
+      },
+      {
+        scene: { bg: 'village', props: [['flowers', 160, 200, 1], ['pot', 195, 198, 0.9], ['bananas', 232, 202, 1], ['person', 290, 198, 1.4, { cloth: '#3a8a6a', crown: true }], ['person', 350, 198, 1.3, { cloth: '#a83a3a', crown: true, raise: true, flip: true }]] },
+        en: 'Along the road, Śalya\'s army found the most wonderful surprise. At every stop stood beautiful rest-houses, decorated with flowers and lamps. There were cool drinks, soft beds, music, and feasts of sweets and fruits — and servants who bowed and said, "Please rest, great king!" Śalya was delighted. "Surely my good nephew Yudhiṣṭhira has made all this for us," he thought. At the last rest-house he called out happily, "I want to reward whoever built these. Bring him to me — I will give him anything he asks!" Out from behind a curtain stepped… Duryodhana! "It was I, great king," he said with a bow. "And my wish is this: fight on my side in the war."',
+        te: 'దారిలో శల్యుడి సైన్యానికి ఒక అద్భుతమైన ఆశ్చర్యం ఎదురైంది. ప్రతి మజిలీలోనూ పూలతో, దీపాలతో అలంకరించిన అందమైన విడిది గృహాలు ఉన్నాయి. చల్లని పానీయాలు, మెత్తని పరుపులు, సంగీతం, మిఠాయిలు, పండ్లతో విందులు — "మహారాజా, దయచేసి విశ్రాంతి తీసుకోండి!" అంటూ వంగి నమస్కరించే సేవకులు. శల్యుడు ఎంతో సంతోషించాడు. "ఇదంతా నా మంచి మేనల్లుడు ధర్మరాజే మా కోసం ఏర్పాటు చేసి ఉంటాడు," అనుకున్నాడు. చివరి విడిదిలో అతను ఆనందంగా ఇలా ప్రకటించాడు: "వీటిని కట్టించిన వారికి బహుమానం ఇవ్వాలని ఉంది. అతన్ని నా దగ్గరకు తీసుకురండి — అతను ఏది కోరితే అది ఇస్తాను!" తెర వెనుక నుంచి బయటకు వచ్చింది ఎవరో తెలుసా? దుర్యోధనుడు! "మహారాజా, ఇదంతా చేసింది నేనే," అని వినయంగా నమస్కరించాడు. "నా కోరిక ఇదే: యుద్ధంలో మీరు నా పక్షాన పోరాడాలి."',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 95, 198, 1.4, { cloth: '#3a8a6a', crown: true }], ['person', 170, 198, 1.4, { cloth: '#f0c040', crown: true, flip: true }], ['person', 230, 198, 1.2, { cloth: '#3a6ab0', flip: true }], ['person', 270, 198, 1.2, { cloth: '#3a6ab0', flip: true }], ['chariot', 350, 198, 0.9]] },
+        en: 'Śalya\'s heart sank. But a king\'s word is a king\'s word. "I promised," he said slowly, "so I will fight for you." Then he went to meet the Pāṇḍavas and told them everything. Nakula and Sahadeva looked sad, but Yudhiṣṭhira gently took his uncle\'s hands. "You must keep your promise, uncle. But please do one thing for us. One day you may drive Karṇa\'s chariot in battle. When you do, speak words that cool his fire and shake his pride." Śalya smiled. "That I can do." And so it happened. Later in the war, as Karṇa\'s charioteer, Śalya kept teasing him and weakening his spirit. A feast had won Śalya\'s sword, but never his heart.',
+        te: 'శల్యుడి గుండె జారిపోయింది. కానీ రాజు ఇచ్చిన మాట రాజు ఇచ్చిన మాటే. "నేను మాట ఇచ్చాను," అని నెమ్మదిగా అన్నాడు, "కాబట్టి నీ పక్షాన పోరాడతాను." తరువాత అతను పాండవుల దగ్గరకు వెళ్ళి జరిగినదంతా చెప్పాడు. నకుల సహదేవుల ముఖాలు చిన్నబోయాయి. కానీ ధర్మరాజు మేనమామ చేతులు ప్రేమగా పట్టుకున్నాడు. "మామయ్యా, మీరు ఇచ్చిన మాట నిలబెట్టుకోవాల్సిందే. కానీ మా కోసం ఒక్క పని చేయండి. ఏదో ఒక రోజు యుద్ధంలో మీరు కర్ణుడికి రథసారథిగా ఉండవచ్చు. అప్పుడు అతని ఉత్సాహాన్ని చల్లార్చే, అతని గర్వాన్ని కదిలించే మాటలు మాట్లాడండి." శల్యుడు చిరునవ్వు నవ్వాడు. "అది తప్పకుండా చేస్తాను." అలాగే జరిగింది. యుద్ధంలో తరువాత కర్ణుడికి సారథిగా ఉన్నప్పుడు, శల్యుడు అతన్ని మాటిమాటికీ ఎత్తిపొడుస్తూ అతని ధైర్యాన్ని తగ్గించాడు. విందులతో దుర్యోధనుడు శల్యుడి కత్తిని గెలుచుకున్నాడు, కానీ అతని మనసును మాత్రం ఎప్పటికీ గెలవలేకపోయాడు.',
+      },
+    ],
+  },
+  {
+    id: 'iravan-arjunas-brave-son',
+    added: '2026-12-17',
+    epic: 'Mahabharata',
+    chars: ['Irāvān', 'Ulūpī', 'Arjuna', 'Alambuṣa'],
+    title: { en: 'Irāvān, Arjuna\'s Brave Son', te: 'అర్జునుడి వీరపుత్రుడు ఇరావంతుడు' },
+    moral: { en: 'A true hero keeps his word, even when it is hard.', te: 'కష్టమైనా సరే, ఇచ్చిన మాట నిలబెట్టుకునేవాడే నిజమైన వీరుడు.' },
+    cover: { bg: 'river', props: [['sun', 360, 45, 0.8], ['snake', 75, 200, 1], ['archer', 190, 198, 1.4, { cloth: '#3a8a6a' }], ['horse', 315, 198, 1]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['cloud', 70, 60, 1.2], ['cloud', 330, 55, 1.1], ['glow', 200, 200, 1.5], ['person', 165, 198, 1.4, { cloth: '#3a6ab0', crown: true }], ['person', 235, 198, 1.3, { cloth: '#3a8a6a', flip: true }], ['snake', 330, 198, 0.8]] },
+        en: 'Long ago, during his travels, Arjuna had married Ulūpī, a princess of the Nāgas, the serpent people who lived deep under the waters. Their son Irāvān grew up in his mother\'s underwater kingdom. He was brave, strong and gentle, and he learned to fight with every weapon. But he had never met his father. One day Irāvān heard that Arjuna had gone up to Indra\'s heaven to learn divine weapons. Irāvān travelled all the way there. He bowed low and said, "Father, I am Irāvān, Ulūpī\'s son." Arjuna\'s eyes filled with joy, and he hugged his son tight. "When the great war comes," he said, "stand by your brothers and help us." "I will," promised Irāvān.',
+        te: 'చాలా కాలం క్రితం, తన యాత్రల్లో అర్జునుడు నాగ రాకుమారి ఉలూపిని పెళ్ళి చేసుకున్నాడు. నాగులు నీటి అడుగున లోతుల్లో నివసించే సర్ప జాతివారు. వారి కొడుకు ఇరావంతుడు తల్లి నాగలోకంలోనే పెరిగాడు. అతను ధైర్యవంతుడు, బలవంతుడు, సౌమ్యుడు. అన్ని ఆయుధాలతోనూ యుద్ధం చేయడం నేర్చుకున్నాడు. కానీ తండ్రిని మాత్రం ఎప్పుడూ చూడలేదు. దివ్యాస్త్రాలు నేర్చుకోవడానికి అర్జునుడు ఇంద్రలోకానికి వెళ్ళాడని ఒక రోజు ఇరావంతుడికి తెలిసింది. అంత దూరమూ ప్రయాణించి అతను అక్కడికి చేరుకున్నాడు. వంగి నమస్కరించి, "నాన్నగారూ, నేను ఇరావంతుడిని, ఉలూపి కొడుకుని," అన్నాడు. అర్జునుడి కళ్ళు ఆనందంతో నిండిపోయాయి. కొడుకుని గట్టిగా కౌగిలించుకున్నాడు. "మహాయుద్ధం వచ్చినప్పుడు నీ అన్నదమ్ములకు తోడుగా నిలబడి మాకు సాయం చెయ్యి," అన్నాడు. "తప్పకుండా చేస్తాను," అని మాట ఇచ్చాడు ఇరావంతుడు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['horse', 70, 198, 1], ['archer', 140, 198, 1.3, { cloth: '#3a8a6a' }], ['arrow', 225, 125, 0.8], ['horse', 300, 198, 0.9, { color: '#5a4a3a', flip: true }], ['person', 355, 198, 1.2, { cloth: '#a87a2a', crown: true, raise: true, flip: true }]] },
+        en: 'Years later, the battle of Kurukṣetra began. On the eighth day, Irāvān kept his promise. He rode into the battle with a band of Nāga warriors on swift, beautiful horses. Śakuni\'s brothers, the princes of Gāndhāra, charged at him all together. "He is only one young man," they laughed. "We will surround him!" But Irāvān was as quick as a river current. He fought them all at once, and one after another the proud Gāndhāra princes fell from their horses. Only one of them escaped. A great shout went up from the Pāṇḍava army: "Arjuna\'s son is a true hero!"',
+        te: 'కొన్నేళ్ళ తరువాత కురుక్షేత్ర యుద్ధం మొదలైంది. ఎనిమిదో రోజున ఇరావంతుడు తన మాట నిలబెట్టుకున్నాడు. వేగంగా పరుగెత్తే అందమైన గుర్రాల మీద నాగ వీరుల దళంతో యుద్ధరంగంలోకి దూకాడు. శకుని తమ్ముళ్ళు, గాంధార రాకుమారులు అందరూ ఒకేసారి అతని మీదకు వచ్చారు. "ఇతను ఒక్కడే, పైగా చిన్నవాడు," అని నవ్వుకున్నారు. "చుట్టుముట్టేద్దాం!" కానీ ఇరావంతుడు నది ప్రవాహమంత వేగంగా కదిలాడు. అందరితో ఒక్కసారే పోరాడాడు. గర్వంగా వచ్చిన గాంధార రాకుమారులు ఒకరి తరువాత ఒకరు గుర్రాల మీద నుంచి కింద పడిపోయారు. వారిలో ఒక్కడు మాత్రమే తప్పించుకున్నాడు. పాండవ సైన్యమంతా ఒక్కసారిగా జయజయధ్వానాలు చేసింది: "అర్జునుడి కొడుకు నిజమైన వీరుడు!"',
+      },
+      {
+        scene: { bg: 'mountain', props: [['cloud', 300, 60, 1.3], ['archer', 90, 198, 1.3, { cloth: '#3a8a6a' }], ['snake', 175, 200, 1], ['demon', 290, 200, 1.4, { color: '#3a5a4a', raise: true }]] },
+        en: 'Duryodhana was furious. He sent for Alambuṣa, a rākṣasa who knew dark magic. Alambuṣa made himself as big as a hill, then tiny, then vanished into thin air. Irāvān fought back bravely. Like his Nāga cousins, he too changed his shape, and he called the serpents to help him. But Alambuṣa\'s magic was too strong, and at last the young hero fell on the battlefield. When Arjuna heard the news, his heart broke. "My son kept his word to the very end," he said softly. It is said that even today, in some villages of South India, people honour Irāvān as a hero who gave everything for dharma, and hold festivals for him every year.',
+        te: 'దుర్యోధనుడికి పట్టరాని కోపం వచ్చింది. మాయలు తెలిసిన అలంబుసుడు అనే రాక్షసుడిని పంపించాడు. అలంబుసుడు ఒకసారి కొండంత పెద్దగా, ఒకసారి చిన్నగా మారి, తరువాత గాలిలో మాయమైపోయాడు. ఇరావంతుడు ధైర్యంగా ఎదురుతిరిగాడు. తన నాగ బంధువుల్లాగే అతను కూడా రూపం మార్చుకున్నాడు, సాయం కోసం సర్పాలను పిలిచాడు. కానీ అలంబుసుడి మాయ చాలా బలమైనది. చివరకు ఆ యువ వీరుడు యుద్ధభూమిలో నేల కూలాడు. ఆ వార్త విన్న అర్జునుడి గుండె బద్దలైంది. "నా కొడుకు చివరి వరకూ తన మాట నిలబెట్టుకున్నాడు," అని మెల్లగా అన్నాడు. ఈనాటికీ దక్షిణ భారతదేశంలోని కొన్ని గ్రామాల్లో ప్రజలు ఇరావంతుడిని ధర్మం కోసం సర్వస్వం అర్పించిన వీరుడిగా పూజిస్తారని, ప్రతి ఏటా అతని పేరిట ఉత్సవాలు జరుపుతారని చెబుతారు.',
+      },
+    ],
+  },
 ];

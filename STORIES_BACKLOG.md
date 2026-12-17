@@ -213,12 +213,12 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Ruru Gives Half His Life to Pramadvarā (Mahābhārata) — ruru-gives-half-his-life
 - [x] Nīla and Prahasta, Rāvaṇa's General (Rāmāyaṇa) — nila-and-prahasta
 - [x] Mārkaṇḍeya and the Baby on the Banyan Leaf (Mahābhārata) — markandeya-and-the-banyan-leaf-baby
+- [x] Lakṣmaṇa and Atikāya, the Giant Prince (Rāmāyaṇa) — lakshmana-and-atikaya
+- [x] Śalya Joins the Wrong Side (Mahābhārata) — shalya-joins-the-wrong-side
+- [x] Irāvān, Arjuna's Brave Son (Mahābhārata) — iravan-arjunas-brave-son
+- [x] Lakṣmaṇa's Last Battle with Indrajit (Rāmāyaṇa) — already told in indrajit-the-cloud-warrior
 
 ## Next
-- [ ] Lakṣmaṇa and Atikāya, the Giant Prince (Rāmāyaṇa) — Lakṣmaṇa, Atikāya, Vāyu
-- [ ] Śalya Joins the Wrong Side (Mahābhārata) — Śalya, Duryodhana, Yudhiṣṭhira
-- [ ] Lakṣmaṇa's Last Battle with Indrajit (Rāmāyaṇa) — Lakṣmaṇa, Indrajit, Vibhīṣaṇa
-- [ ] Irāvān, Arjuna's Brave Son (Mahābhārata) — Irāvān, Ulūpī, Arjuna
 - [ ] Vibhīṣaṇa Is Crowned King of Laṅkā (Rāmāyaṇa) — Vibhīṣaṇa, Lakṣmaṇa, Rāma
 - [ ] Kṛṣṇa and the Iron Statue of Bhīma (Mahābhārata) — Kṛṣṇa, Dhṛtarāṣṭra, Bhīma
 - [ ] Daśaratha Visits from Heaven (Rāmāyaṇa) — Daśaratha, Rāma, Sītā, Lakṣmaṇa
