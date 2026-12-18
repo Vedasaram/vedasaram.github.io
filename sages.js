@@ -83,6 +83,7 @@
     ['sharabhanga', 'Śarabhaṅga & Sutīkṣṇa', 'శరభంగుడు, సుతీక్ష్ణుడు', 'The two forest sages who waited for Rāma', 'రాముని కోసం ఎదురుచూసిన ఇద్దరు వనమునులు', '🔥', 'linear-gradient(160deg,#2a0e06,#d0702a)'],
     ['sutas', 'Romaharṣaṇa & Ugraśravas', 'రోమహర్షణుడు, ఉగ్రశ్రవసుడు', 'The bards who told the Purāṇas at Naimiṣa', 'నైమిశంలో పురాణాలు చెప్పిన సూతులు', '🗣️', 'linear-gradient(160deg,#1e0e2a,#c0803a)'],
     ['ruru', 'Ruru', 'రురుడు', 'Who gave half his life for his bride', 'వధువు కోసం సగం ఆయుష్షు ఇచ్చిన ముని', '🐍', 'linear-gradient(160deg,#0e2a1a,#3a9a6a)'],
+    ['shunahshepa', 'Śunaḥśepa', 'శునఃశేపుడు', 'The boy who sang himself free', 'మంత్రాలతో బంధాలు తెంచుకున్న బాలుడు', '🪢', 'linear-gradient(160deg,#10203a,#c07a3a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js

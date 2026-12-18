@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Śunaḥśepa (shunahshepa) — the boy sold by his father Ajīgarta to be the victim in Hariścandra's sacrifice, freed by his hymns to Varuṇa and the gods, adopted by Viśvāmitra (Aitareya Brāhmaṇa 7; Ṛgveda 1.24–30; Rāmāyaṇa, Bāla).
 - [ ] Maitreya (maitreya) — pupil of Parāśara, who heard the Viṣṇu Purāṇa, met Vidura and told him the Bhāgavata's third book, and cursed Duryodhana in the forest (Viṣṇu Purāṇa; Bhāgavata 3; MBh Āraṇyaka).
 - [ ] Jājali and Tulādhāra (jajali) — the ascetic in whose matted hair birds nested, his pride, and the merchant of Kāśī who taught him dharma (MBh Śānti).
 - [ ] Maṅkaṇaka (mankanaka) — the sage who danced when vegetable sap flowed from his cut finger, and Śiva who showed him ash (MBh Śalya, the Sarasvatī tīrthas; Vāmana Purāṇa).
@@ -132,3 +131,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Śarabhaṅga and Sutīkṣṇa (sharabhanga) — 9 chapters — 2026-12-15
 - [x] Romaharṣaṇa and Ugraśravas (sutas) — 10 chapters — 2026-12-16
 - [x] Ruru (ruru) — 9 chapters — 2026-12-17
+- [x] Śunaḥśepa (shunahshepa) — 11 chapters — 2026-12-18
