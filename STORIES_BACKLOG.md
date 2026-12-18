@@ -217,11 +217,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Śalya Joins the Wrong Side (Mahābhārata) — shalya-joins-the-wrong-side
 - [x] Irāvān, Arjuna's Brave Son (Mahābhārata) — iravan-arjunas-brave-son
 - [x] Lakṣmaṇa's Last Battle with Indrajit (Rāmāyaṇa) — already told in indrajit-the-cloud-warrior
+- [x] Vibhīṣaṇa Is Crowned King of Laṅkā (Rāmāyaṇa) — vibhishana-crowned-king-of-lanka
+- [x] Kṛṣṇa and the Iron Statue of Bhīma (Mahābhārata) — krishna-and-the-iron-statue-of-bhima
+- [x] Daśaratha Visits from Heaven (Rāmāyaṇa) — dasharatha-visits-from-heaven
 
 ## Next
-- [ ] Vibhīṣaṇa Is Crowned King of Laṅkā (Rāmāyaṇa) — Vibhīṣaṇa, Lakṣmaṇa, Rāma
-- [ ] Kṛṣṇa and the Iron Statue of Bhīma (Mahābhārata) — Kṛṣṇa, Dhṛtarāṣṭra, Bhīma
-- [ ] Daśaratha Visits from Heaven (Rāmāyaṇa) — Daśaratha, Rāma, Sītā, Lakṣmaṇa
 - [ ] Arjuna and the Brahmin's Lost Babies (Mahābhārata) — Arjuna, Kṛṣṇa
 - [ ] Indra Brings the Fallen Monkeys Back to Life (Rāmāyaṇa) — Indra, Rāma
 - [ ] The Elders Go to Live in the Forest (Mahābhārata) — Dhṛtarāṣṭra, Gāndhārī, Kuntī, Vidura
