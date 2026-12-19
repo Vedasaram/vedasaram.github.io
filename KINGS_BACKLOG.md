@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Rāṇī Vēlu Nācciyār (velunachiyar) — queen of Sivagangai; her husband killed by the Nawab's and Company's forces (1772); exile at Virupachi; Hyder Ali's help; the recovery of Sivagangai (1780)
 - [ ] Siddharāja Jayasiṃha (siddharaja) — Caulukya king of Gujarat (1092–1142); the war with Mālava and the taking of Dhārā; the Sahasraliṅga lake and Rudra Mahālaya; Hemacandra at his court; later Jain and bardic tales marked as such
 - [ ] Rāṇī Nāyakīdevī (naikidevi) — Caulukya queen-mother of Gujarat; regent for her young son Mūlarāja II; the battle near Kāyadarā/Mount Ābū (1178) where Muhammad of Ghūr's army was turned back; what Merutuṅga and the Persian chroniclers each say
 - [ ] Vīra Ballāla III (ballala3) — last great Hoysaḷa king (1292–1343); Malik Kāfūr's march on Dvārasamudra (1311); Tiruvaṇṇāmalai; war with the Madurai sultanate and his death; the Saṅgama brothers' rise
@@ -116,3 +115,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Bhāskaravarman (bhaskaravarman) — 8 chapters — 2026-12-16
 - [x] Anantavarman Coḍagaṅga (anantavarman) — 8 chapters — 2026-12-17
 - [x] Narasiṃhadeva I (narasimhadeva) — 8 chapters — 2026-12-18
+- [x] Rāṇī Vēlu Nācciyār (velunachiyar) — 8 chapters — 2026-12-19
