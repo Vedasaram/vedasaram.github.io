@@ -84,6 +84,7 @@
     ['sutas', 'Romaharṣaṇa & Ugraśravas', 'రోమహర్షణుడు, ఉగ్రశ్రవసుడు', 'The bards who told the Purāṇas at Naimiṣa', 'నైమిశంలో పురాణాలు చెప్పిన సూతులు', '🗣️', 'linear-gradient(160deg,#1e0e2a,#c0803a)'],
     ['ruru', 'Ruru', 'రురుడు', 'Who gave half his life for his bride', 'వధువు కోసం సగం ఆయుష్షు ఇచ్చిన ముని', '🐍', 'linear-gradient(160deg,#0e2a1a,#3a9a6a)'],
     ['shunahshepa', 'Śunaḥśepa', 'శునఃశేపుడు', 'The boy who sang himself free', 'మంత్రాలతో బంధాలు తెంచుకున్న బాలుడు', '🪢', 'linear-gradient(160deg,#10203a,#c07a3a)'],
+    ['maitreya', 'Maitreya', 'మైత్రేయుడు', 'The listener who carried the Purāṇas to Vidura', 'పురాణాలను విని విదురునికి అందించిన ముని', '👂', 'linear-gradient(160deg,#0a2030,#4a8ab0)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
