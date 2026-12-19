@@ -293,4 +293,8 @@ window.HI_FILES = [
   'hi/sages/pippalada.js',
   'hi/kings/lakshmibai.js',
   'hi/sages/devala.js',
+  'hi/kings/vikramanka.js',
+  'hi/sages/marici.js',
+  'hi/kings/vishnuvardhana.js',
+  'hi/sages/galava.js',
 ];
