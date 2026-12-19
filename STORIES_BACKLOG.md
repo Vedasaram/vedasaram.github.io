@@ -220,11 +220,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Vibhīṣaṇa Is Crowned King of Laṅkā (Rāmāyaṇa) — vibhishana-crowned-king-of-lanka
 - [x] Kṛṣṇa and the Iron Statue of Bhīma (Mahābhārata) — krishna-and-the-iron-statue-of-bhima
 - [x] Daśaratha Visits from Heaven (Rāmāyaṇa) — dasharatha-visits-from-heaven
+- [x] Arjuna and the Brahmin's Lost Babies (Mahābhārata) — arjuna-and-the-brahmins-lost-babies
+- [x] Indra Brings the Fallen Monkeys Back to Life (Rāmāyaṇa) — indra-brings-the-monkeys-back
+- [x] The Elders Go to Live in the Forest (Mahābhārata) — the-elders-go-to-the-forest
 
 ## Next
-- [ ] Arjuna and the Brahmin's Lost Babies (Mahābhārata) — Arjuna, Kṛṣṇa
-- [ ] Indra Brings the Fallen Monkeys Back to Life (Rāmāyaṇa) — Indra, Rāma
-- [ ] The Elders Go to Live in the Forest (Mahābhārata) — Dhṛtarāṣṭra, Gāndhārī, Kuntī, Vidura
 - [ ] Why Vāli Could Not Climb Ṛṣyamūka — Mataṅga's Curse (Rāmāyaṇa) — Mataṅga, Vāli, Sugrīva
 - [ ] Young Devavrata Stops the River Gaṅgā with His Arrows (Mahābhārata) — Devavrata, Śantanu, Gaṅgā
 - [ ] Sumantra Drives Rāma to the Forest (Rāmāyaṇa) — Sumantra, Rāma, Sītā, Lakṣmaṇa
