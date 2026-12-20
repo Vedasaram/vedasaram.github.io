@@ -223,12 +223,12 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Arjuna and the Brahmin's Lost Babies (Mahābhārata) — arjuna-and-the-brahmins-lost-babies
 - [x] Indra Brings the Fallen Monkeys Back to Life (Rāmāyaṇa) — indra-brings-the-monkeys-back
 - [x] The Elders Go to Live in the Forest (Mahābhārata) — the-elders-go-to-the-forest
+- [x] Why Vāli Could Not Climb Ṛṣyamūka — Mataṅga's Curse (Rāmāyaṇa) — already told in vali-and-the-buffalo-demon-dundubhi
+- [x] Young Devavrata Stops the River Gaṅgā (Mahābhārata) — young-devavrata-stops-the-ganga
+- [x] Sumantra Drives Rāma to the Forest (Rāmāyaṇa) — sumantra-drives-rama-to-the-forest
+- [x] Āstīka Stops the Great Snake Sacrifice (Mahābhārata) — astika-stops-the-snake-sacrifice
 
 ## Next
-- [ ] Why Vāli Could Not Climb Ṛṣyamūka — Mataṅga's Curse (Rāmāyaṇa) — Mataṅga, Vāli, Sugrīva
-- [ ] Young Devavrata Stops the River Gaṅgā with His Arrows (Mahābhārata) — Devavrata, Śantanu, Gaṅgā
-- [ ] Sumantra Drives Rāma to the Forest (Rāmāyaṇa) — Sumantra, Rāma, Sītā, Lakṣmaṇa
-- [ ] Āstīka Stops the Great Snake Sacrifice (Mahābhārata) — Āstīka, Janamejaya, Takṣaka
 - [ ] How Śiva's Bow Came to Mithilā — King Janaka's Story (Rāmāyaṇa) — Janaka, Viśvāmitra, Rāma
 - [ ] Little Bhīma's Pranks on the Kaurava Boys (Mahābhārata) — Bhīma, Duryodhana
 - [ ] Aṅgada Is Made Crown Prince of Kiṣkindhā (Rāmāyaṇa) — Aṅgada, Sugrīva, Tārā
