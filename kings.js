@@ -67,6 +67,7 @@
     ['anantavarman', 'Coḍagaṅga', 'చోడగంగుడు', 'Anantavarman · Eastern Gaṅga · Purī\'s Jagannātha temple', 'అనంతవర్మ · తూర్పు గంగ · పూరీ జగన్నాథ ఆలయం', '🛕', 'linear-gradient(160deg,#0a1a2a,#c0702a)'],
     ['narasimhadeva', 'Narasiṃhadeva', 'నరసింహదేవుడు', 'Eastern Gaṅga · the Sun temple of Koṇārka', 'తూర్పు గంగ · కోణార్క సూర్య దేవాలయం', '☀️', 'linear-gradient(160deg,#2a1206,#d08a2a)'],
     ['velunachiyar', 'Vēlu Nācciyār', 'వేలు నాచియార్', 'Rāṇī of Sivagangai · exile and return, 1772–80', 'శివగంగ రాణి · ప్రవాసం, పునరాగమనం, 1772–80', '🪃', 'linear-gradient(160deg,#1a0a0a,#b0502a)'],
+    ['siddharaja', 'Siddharāja', 'సిద్ధరాజు', 'Jayasiṃha of Gujarat · Dhārā, the thousand-liṅga lake, Hemacandra', 'గుజరాత్ జయసింహుడు · ధారా విజయం, సహస్రలింగ సరస్సు, హేమచంద్రుడు', '🪔', 'linear-gradient(160deg,#1a0a2a,#c0582a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js

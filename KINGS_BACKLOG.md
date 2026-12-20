@@ -48,11 +48,15 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Siddharāja Jayasiṃha (siddharaja) — Caulukya king of Gujarat (1092–1142); the war with Mālava and the taking of Dhārā; the Sahasraliṅga lake and Rudra Mahālaya; Hemacandra at his court; later Jain and bardic tales marked as such
 - [ ] Rāṇī Nāyakīdevī (naikidevi) — Caulukya queen-mother of Gujarat; regent for her young son Mūlarāja II; the battle near Kāyadarā/Mount Ābū (1178) where Muhammad of Ghūr's army was turned back; what Merutuṅga and the Persian chroniclers each say
 - [ ] Vīra Ballāla III (ballala3) — last great Hoysaḷa king (1292–1343); Malik Kāfūr's march on Dvārasamudra (1311); Tiruvaṇṇāmalai; war with the Madurai sultanate and his death; the Saṅgama brothers' rise
 - [ ] Raghunātha Nāyaka (raghunatha) — Telugu Nāyaka king of Tanjore (c. 1600–1634); Topūr and the Vijayanagara succession war; the Portuguese and Dutch on the coast; a poet-king and patron of Telugu literature and music
 - [ ] Tirumala Nāyaka (tirumala) — Nāyaka king of Madurai (1623–1659); the Tirumala Nāyaka palace and Mīnākṣī festivals; wars with Mysore and the Bijapur and Golconda armies; Jesuit letters and Tamil chronicles
+- [ ] Kumārapāla (kumarapala) — Caulukya king of Gujarat (c. 1143–1172), Siddharāja's successor; the years in hiding; wars with Arṇorāja and the Koṅkaṇ Śilāhāras; the Somanātha temple rebuilt; Hemacandra and the ban on killing animals; Jain praise and other views
+- [ ] Prabhāvatī Guptā (prabhavati) — Vākāṭaka queen-regent (c. 385–405+), daughter of Candragupta II; widowed with small sons; the Poona and Riddhapur copper plates; Rāmagiri (Rāmṭek); her son Pravarasena II and the Setubandha
+- [ ] Prolaya Vēma Reḍḍi (vemareddi) — Reḍḍi king of Addaṅki and Koṇḍavīḍu (c. 1325–1353); coastal Āndhra after the fall of Warangal; Śrīśailam and Ahobilam steps; the poet Eṟṟāpragaḍa at his court; his brothers and successors
+- [ ] Chatrapati Sambhājī (sambhaji) — second Maratha king (1681–1689); the quarrel over the succession; wars with the Mughals, Siddis and Portuguese; Sanskrit writings; capture and execution by Aurangzeb; hostile chronicles and modern reassessment
+- [ ] Veṅkaṭapati Rāya II (venkatapati) — last strong Āravīḍu king of Vijayanagara (1586–1614); Penukoṇḍa, Candragiri and Vellore; wars with Golconda; the Nāyakas; Jesuits, Dutch and the Tirupati temple; the succession tragedy after him
 
 Add more when fewer than five remain: e.g. Puṣyamitra Śuṅga, Rudradāman's rival kings, Kumāragupta,
 Yaśodharman, Śaśāṅka, Mihira Bhoja, Dharmapāla, Amoghavarṣa I, Kṛṣṇa III, Vikramāditya VI, Hoysaḷa
@@ -116,3 +120,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Anantavarman Coḍagaṅga (anantavarman) — 8 chapters — 2026-12-17
 - [x] Narasiṃhadeva I (narasimhadeva) — 8 chapters — 2026-12-18
 - [x] Rāṇī Vēlu Nācciyār (velunachiyar) — 8 chapters — 2026-12-19
+- [x] Siddharāja Jayasiṃha (siddharaja) — 9 chapters — 2026-12-20
