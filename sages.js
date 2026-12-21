@@ -86,6 +86,7 @@
     ['shunahshepa', 'Śunaḥśepa', 'శునఃశేపుడు', 'The boy who sang himself free', 'మంత్రాలతో బంధాలు తెంచుకున్న బాలుడు', '🪢', 'linear-gradient(160deg,#10203a,#c07a3a)'],
     ['maitreya', 'Maitreya', 'మైత్రేయుడు', 'The listener who carried the Purāṇas to Vidura', 'పురాణాలను విని విదురునికి అందించిన ముని', '👂', 'linear-gradient(160deg,#0a2030,#4a8ab0)'],
     ['jajali', 'Jājali & Tulādhāra', 'జాజలి, తులాధారుడు', 'The birds in his hair, and the merchant who taught him', 'జటలో గూడు కట్టిన పక్షులు, ధర్మం నేర్పిన వ్యాపారి', '🪺', 'linear-gradient(160deg,#1e2a10,#a8843a)'],
+    ['mankanaka', 'Maṅkaṇaka', 'మంకణకుడు', 'The sage who danced, and Śiva who showed him ash', 'నాట్యం చేసిన ముని, భస్మం చూపిన శివుడు', '💃', 'linear-gradient(160deg,#0e2a14,#8aa8a0)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
