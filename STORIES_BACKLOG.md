@@ -227,11 +227,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Young Devavrata Stops the River Gaṅgā (Mahābhārata) — young-devavrata-stops-the-ganga
 - [x] Sumantra Drives Rāma to the Forest (Rāmāyaṇa) — sumantra-drives-rama-to-the-forest
 - [x] Āstīka Stops the Great Snake Sacrifice (Mahābhārata) — astika-stops-the-snake-sacrifice
+- [x] How Śiva's Bow Came to Mithilā (Rāmāyaṇa) — how-shivas-bow-came-to-mithila
+- [x] Little Bhīma's Pranks on the Kaurava Boys (Mahābhārata) — little-bhimas-pranks
+- [x] Aṅgada Is Made Crown Prince of Kiṣkindhā (Rāmāyaṇa) — angada-made-crown-prince
 
 ## Next
-- [ ] How Śiva's Bow Came to Mithilā — King Janaka's Story (Rāmāyaṇa) — Janaka, Viśvāmitra, Rāma
-- [ ] Little Bhīma's Pranks on the Kaurava Boys (Mahābhārata) — Bhīma, Duryodhana
-- [ ] Aṅgada Is Made Crown Prince of Kiṣkindhā (Rāmāyaṇa) — Aṅgada, Sugrīva, Tārā
 - [ ] Bhīṣma Tells the Pāṇḍavas His Own Secret (Mahābhārata) — Bhīṣma, Yudhiṣṭhira, Kṛṣṇa
 - [ ] Rāvaṇa's Spies Śuka and Sāraṇa Are Caught (Rāmāyaṇa) — Śuka, Sāraṇa, Vibhīṣaṇa, Rāma
 - [ ] Draupadī's Three Boons from Dhṛtarāṣṭra (Mahābhārata) — Draupadī, Dhṛtarāṣṭra, Gāndhārī

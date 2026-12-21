@@ -5664,4 +5664,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'how-shivas-bow-came-to-mithila',
+    added: '2026-12-21',
+    epic: 'Ramayana',
+    chars: ['Janaka', 'Viśvāmitra', 'Rāma', 'Śiva'],
+    title: { en: 'How Śiva\'s Bow Came to Mithilā', te: 'శివధనుస్సు మిథిలకు ఎలా వచ్చింది?' },
+    moral: { en: 'A great treasure waits patiently for the one who truly deserves it.', te: 'గొప్ప సంపద నిజంగా అర్హుడైన వారి కోసం ఓపికగా ఎదురుచూస్తుంది.' },
+    cover: { bg: 'mountain', props: [['kailasa', 290, 192, 1.4], ['glow', 150, 150, 1.2], ['bow', 150, 160, 1.6], ['person', 60, 198, 1.3, { cloth: '#c9952a', crown: true, beard: true, hair: '#aaa' }], ['cloud', 200, 40, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['person', 90, 198, 1.4, { cloth: '#c9952a', crown: true, beard: true, hair: '#aaa' }], ['person', 200, 198, 1.35, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', flip: true }], ['person', 270, 198, 1.2, { skin: 'blue', cloth: '#f0c040', flip: true }], ['person', 330, 198, 1.15, { skin: 'fair', cloth: '#e0703a', flip: true }]] },
+        en: 'King Janaka of Mithilā bowed low when the sage Viśvāmitra walked into his court with two young princes, Rāma and Lakṣmaṇa. "These boys have heard of the famous bow in your palace," said the sage. "They would like to see it." Janaka smiled. "Then first, let me tell you its story." Long, long ago, he explained, King Dakṣa held a grand fire-sacrifice for the gods. But he forgot to keep a share for Lord Śiva. Śiva grew angry. He lifted this very bow and said to the gods, "You left me out. Now see what this bow can do!" All the gods trembled.',
+        te: 'విశ్వామిత్ర మహర్షి రాముడు, లక్ష్మణుడు అనే ఇద్దరు రాకుమారులతో కలిసి సభలోకి రాగానే మిథిలా రాజు జనకమహారాజు వినయంగా నమస్కరించాడు. "నీ రాజభవనంలో ఉన్న ప్రసిద్ధ విల్లు గురించి ఈ పిల్లలు విన్నారు," అన్నాడు మహర్షి. "దాన్ని చూడాలని ఉంది వీళ్ళకి." జనకుడు చిరునవ్వు నవ్వాడు. "అయితే ముందు దాని కథ చెబుతాను." చాలా చాలా కాలం క్రితం దక్షప్రజాపతి దేవతల కోసం ఒక గొప్ప యజ్ఞం చేశాడు. కానీ శివుడికి ఇవ్వవలసిన భాగం మరచిపోయాడు. శివుడికి కోపం వచ్చింది. ఆయన ఇదే విల్లును ఎత్తి దేవతలతో, "మీరు నన్ను మరచిపోయారు. ఈ విల్లు ఏం చేయగలదో చూడండి!" అన్నాడు. దేవతలంతా గడగడా వణికిపోయారు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['kailasa', 300, 192, 1.3], ['person', 300, 98, 0.5, { skin: 'fair', cloth: '#f4ead2', top: '#a8b0c8', hair: '#5a3a1a', tilak: true }], ['glow', 160, 170, 0.9], ['bow', 160, 168, 1.3], ['person', 70, 198, 1.1, { cloth: '#f0c040', crown: true, raise: true }], ['person', 110, 198, 1, { cloth: '#e0703a', crown: true, raise: true }], ['plough', 230, 200, 0.8, { gold: true }]] },
+        en: 'The gods folded their hands and prayed to Śiva with sweet, gentle words. Slowly his anger melted, like snow in the morning sun. Pleased, Śiva gave the bow to the gods, and the gods gave it to Janaka\'s ancestor, King Devarāta of Mithilā, to keep safe. "Since that day," said Janaka, "my family has guarded it like a holy treasure, with flowers and lamps." Then his face grew soft. "One day, as I ploughed a field to prepare for a sacrifice, I found a baby girl lying in the furrow. She is my daughter, Sītā. I made a promise — she will marry only the hero who can string Śiva\'s bow."',
+        te: 'దేవతలు చేతులు జోడించి మధురమైన మాటలతో శివుడిని ప్రార్థించారు. పొద్దున ఎండకు మంచు కరిగినట్లు నెమ్మదిగా ఆయన కోపం కరిగిపోయింది. సంతోషించిన శివుడు ఆ విల్లును దేవతలకు ఇచ్చాడు. దేవతలు దాన్ని జనకుడి పూర్వీకుడైన దేవరాత మహారాజుకు జాగ్రత్తగా దాచమని ఇచ్చారు. "ఆ రోజు నుంచి మా వంశం దాన్ని పూలతో, దీపాలతో పూజిస్తూ పవిత్రమైన సంపదలా కాపాడుతోంది," అన్నాడు జనకుడు. తరువాత ఆయన ముఖం మెత్తబడింది. "ఒక రోజు యజ్ఞం కోసం పొలం దున్నుతుంటే, నాగలి చాలులో ఒక పసిపాప దొరికింది. ఆమే నా కూతురు సీత. శివధనుస్సుకు నారి కట్టగలిగిన వీరుడికే ఆమెను ఇచ్చి పెళ్ళి చేస్తానని ప్రతిజ్ఞ చేశాను."',
+      },
+      {
+        scene: { bg: 'palace', props: [['bow', 200, 196, 2.2], ['person', 80, 198, 1.2, { cloth: '#7a5ab0' }], ['person', 120, 198, 1.2, { cloth: '#3f8a5a' }], ['person', 290, 198, 1.3, { skin: 'blue', cloth: '#f0c040', flip: true }], ['person', 345, 198, 1.35, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', flip: true }]] },
+        en: '"Many kings came to try," Janaka went on. "Not one could even lift the bow. Some grew angry and surrounded Mithilā for a whole year! I prayed to the gods, and they sent me help, and the proud kings ran away. Since then the bow has simply waited." He looked at Rāma, calm and bright as the morning. "If this young prince can string it, Sītā shall be his." "Bring the bow," said Viśvāmitra. Five thousand strong men pushed in a great iron cart with eight wheels. On it lay the mighty bow of Śiva. Rāma folded his hands and stepped forward. What happened next is a story all of India loves to tell!',
+        te: '"ఎంతో మంది రాజులు ప్రయత్నించడానికి వచ్చారు," అని జనకుడు చెప్పసాగాడు. "ఒక్కరు కూడా ఆ విల్లును కనీసం ఎత్తలేకపోయారు. కొందరు కోపంతో ఏడాది పాటు మిథిలను ముట్టడించారు! నేను దేవతలను ప్రార్థించాను. వారు నాకు సహాయం పంపారు, గర్వంతో వచ్చిన రాజులు పారిపోయారు. అప్పటి నుంచి ఆ విల్లు అలా ఎదురుచూస్తూనే ఉంది." ఆయన ఉదయపు వెలుగులా ప్రశాంతంగా, తేజస్సుతో ఉన్న రాముడి వైపు చూశాడు. "ఈ రాకుమారుడు నారి కట్టగలిగితే, సీత ఇతనిదే." "విల్లు తెప్పించండి," అన్నాడు విశ్వామిత్రుడు. ఐదు వేల మంది బలవంతులు ఎనిమిది చక్రాల పెద్ద ఇనుప బండిని తోసుకుంటూ వచ్చారు. దాని మీద శివుడి మహా ధనుస్సు ఉంది. రాముడు చేతులు జోడించి ముందుకు అడుగు వేశాడు. తరువాత ఏం జరిగిందో మన దేశమంతా ఇష్టంగా చెప్పుకునే కథ!',
+      },
+    ],
+  },
+  {
+    id: 'little-bhimas-pranks',
+    added: '2026-12-21',
+    epic: 'Mahabharata',
+    chars: ['Bhīma', 'Duryodhana'],
+    title: { en: 'Little Bhīma\'s Pranks on the Kaurava Boys', te: 'కౌరవ పిల్లలతో చిన్నారి భీముడి అల్లరి' },
+    moral: { en: 'Strength is a gift — use it to help others, not to tease them.', te: 'బలం ఒక వరం — దాన్ని ఇతరులకు సహాయం చేయడానికి వాడాలి, ఏడిపించడానికి కాదు.' },
+    cover: { bg: 'forest', props: [['tree', 270, 196, 1.5], ['person', 255, 120, 0.7, { cloth: '#f0c040' }], ['person', 150, 198, 1.4, { cloth: '#a8392a', raise: true }], ['berries', 220, 200, 0.8], ['sun', 60, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 70, 198, 1.1, { cloth: '#a8392a', raise: true }], ['person', 130, 198, 0.95, { cloth: '#3a6ab0' }], ['person', 220, 198, 1, { skin: 'wheat', cloth: '#f0c040', crown: true, flip: true }], ['person', 270, 198, 0.9, { cloth: '#e0703a', flip: true }], ['person', 320, 198, 0.9, { cloth: '#4f9d4f', flip: true }], ['person', 365, 198, 0.85, { cloth: '#7a5ab0', flip: true }]] },
+        en: 'When the five Pāṇḍava brothers were still small boys, their mother Kuntī brought them from the forest to Hastināpura. There they met their cousins, the hundred sons of King Dhṛtarāṣṭra. The eldest of them was Duryodhana. All the boys played together in the palace gardens — racing, wrestling, climbing and catching. But in every game, one boy was always the winner: Bhīma, the second Pāṇḍava. He was bigger and stronger than all the others. In a running race he was first by a mile. In wrestling he could pin down two or three boys at once, laughing all the while. "Again!" he would shout. "Let\'s play again!"',
+        te: 'పాండవులు ఐదుగురూ ఇంకా చిన్న పిల్లలుగా ఉన్నప్పుడు, వాళ్ళ అమ్మ కుంతి వాళ్ళను అడవి నుంచి హస్తినాపురానికి తీసుకువచ్చింది. అక్కడ వాళ్ళు తమ దాయాదులను — ధృతరాష్ట్ర మహారాజు నూరుగురు కొడుకులను — కలిశారు. వాళ్ళలో పెద్దవాడు దుర్యోధనుడు. పిల్లలంతా కలిసి రాజభవనపు తోటల్లో ఆడుకునేవారు — పరుగు పందాలు, కుస్తీలు, చెట్లెక్కడం, పట్టుకునే ఆటలు. కానీ ప్రతి ఆటలో గెలిచేది ఒక్కడే: రెండో పాండవుడైన భీముడు. అతడు అందరికంటే పెద్దగా, బలంగా ఉండేవాడు. పరుగు పందెంలో అందరికంటే చాలా ముందుండేవాడు. కుస్తీలో నవ్వుతూనే ఇద్దరు ముగ్గురిని ఒకేసారి కింద పడేసేవాడు. "మళ్ళీ!" అని అరిచేవాడు. "మళ్ళీ ఆడదాం!"',
+      },
+      {
+        scene: { bg: 'river', props: [['tree', 330, 186, 1.4], ['person', 320, 118, 0.6, { cloth: '#f0c040' }], ['person', 345, 128, 0.55, { cloth: '#e0703a', flip: true }], ['berries', 300, 196, 0.7], ['person', 120, 214, 1.2, { cloth: '#a8392a', raise: true }], ['person', 165, 216, 0.9, { cloth: '#4f9d4f', raise: true, flip: true }], ['person', 75, 216, 0.85, { cloth: '#7a5ab0', raise: true }]] },
+        en: 'Bhīma\'s favourite games were full of mischief. In the river, he would grab a whole bunch of Kaurava boys at once and dive under the water with them. He held them there until they kicked and spluttered, "Let go, Bhīma, let go!" Then he let them up, laughing. When the Kaurava boys climbed a tree to pick ripe fruit, Bhīma would give the trunk a mighty kick. The tree shook — and down came the fruit, and down came the boys too, tumbling onto the grass! Sometimes he pulled their hair or rolled them in the dust. It is said he did not mean any harm. To him, it was all just play.',
+        te: 'భీముడికి ఇష్టమైన ఆటలన్నీ అల్లరితో నిండి ఉండేవి. నదిలో ఒకేసారి కౌరవ పిల్లల గుంపును పట్టుకుని వాళ్ళతో సహా నీళ్ళలో మునిగేవాడు. వాళ్ళు కాళ్ళు కొట్టుకుంటూ, "వదులు భీమా, వదులు!" అని అరిచే వరకు అలాగే పట్టుకునేవాడు. తరువాత నవ్వుతూ వదిలేసేవాడు. కౌరవ పిల్లలు పండ్లు కోయడానికి చెట్టు ఎక్కితే, భీముడు చెట్టు మొదలును గట్టిగా ఒక్క తన్ను తన్నేవాడు. చెట్టు ఊగిపోయేది — పండ్లూ కింద పడేవి, వాటితో పాటు పిల్లలూ దొర్లుకుంటూ గడ్డిలో పడేవారు! అప్పుడప్పుడు వాళ్ళ జుట్టు పట్టి లాగేవాడు, మట్టిలో దొర్లించేవాడు. అతనికి ఎవరికీ హాని చేయాలనే ఉద్దేశం లేదని అంటారు. అతనికి అదంతా ఆటే.',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 110, 198, 1.4, { skin: 'wheat', cloth: '#f0c040', crown: true }], ['person', 165, 198, 0.95, { cloth: '#e0703a', flip: true }], ['person', 300, 198, 1.3, { cloth: '#a8392a', raise: true, flip: true }], ['berries', 350, 200, 0.7], ['cloud', 220, 40, 0.8]] },
+        en: 'But the Kaurava boys did not think it was fun. They came home wet, muddy and bruised, and they ran crying to their eldest brother. Duryodhana watched Bhīma with a dark frown. "Every game, he wins," he grumbled. "Every day, he makes fools of my brothers. One day, I will teach this Bhīma a lesson!" Bhīma, munching his fruit, never noticed. But Duryodhana\'s jealousy kept growing, like a weed that nobody pulls out. Years later, it would lead him to play a very wicked trick on Bhīma with a plate of sweets. A little teasing can plant a big seed of anger — so it is wise to be gentle, even in play.',
+        te: 'కానీ కౌరవ పిల్లలకు అది సరదాగా అనిపించలేదు. వాళ్ళు తడిసి, మట్టి కొట్టుకుని, దెబ్బలతో ఇంటికి వచ్చి ఏడుస్తూ తమ అన్నయ్య దగ్గరకు పరుగెత్తేవారు. దుర్యోధనుడు ముఖం చిట్లించి భీముడిని చూసేవాడు. "ప్రతి ఆటలో వాడే గెలుస్తాడు," అని గొణిగాడు. "రోజూ నా తమ్ముళ్ళను వెక్కిరిస్తాడు. ఏదో ఒక రోజు ఈ భీముడికి బుద్ధి చెబుతాను!" పండ్లు తింటున్న భీముడు ఇది గమనించనే లేదు. కానీ ఎవరూ పీకేయని కలుపు మొక్కలా దుర్యోధనుడి అసూయ పెరుగుతూనే ఉంది. కొన్నేళ్ళ తరువాత అదే అసూయ అతనితో మిఠాయిల పళ్ళెంతో భీముడి మీద ఒక దుర్మార్గపు పన్నాగం పన్నించింది. చిన్న వెక్కిరింపు కూడా పెద్ద కోపానికి విత్తనం అవుతుంది — అందుకే ఆటలో కూడా మెత్తగా ఉండటమే తెలివి.',
+      },
+    ],
+  },
+  {
+    id: 'angada-made-crown-prince',
+    added: '2026-12-21',
+    epic: 'Ramayana',
+    chars: ['Aṅgada', 'Sugrīva', 'Tārā', 'Vāli', 'Rāma', 'Hanumān'],
+    title: { en: 'Aṅgada Is Made Crown Prince of Kiṣkindhā', te: 'కిష్కింధ యువరాజుగా అంగదుడు' },
+    moral: { en: 'Even in sorrow, kind and wise words can bring a family together again.', te: 'దుఃఖంలో కూడా ప్రేమతో చెప్పిన మంచి మాటలు కుటుంబాన్ని మళ్ళీ ఒకటి చేస్తాయి.' },
+    cover: { bg: 'palace', props: [['throne', 170, 198, 1.2], ['monkey', 170, 168, 1.3, { color: '#b8823f' }], ['crown', 170, 104, 0.5], ['monkey', 260, 198, 1.3, { color: '#c9952a', flip: true }], ['crown', 260, 126, 0.35], ['flowers', 80, 198, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['monkey', 110, 198, 1.5, { color: '#b8823f' }], ['monkey', 200, 198, 1.4, { color: '#d9a050' }], ['monkey', 250, 198, 1.05, { color: '#c9952a', flip: true }], ['flowers', 300, 198, 0.8], ['archer', 360, 198, 1.1, { skin: 'blue', cloth: '#c9a26b', top: '#4a78b8', flip: true }]] },
+        en: 'The great fight between the monkey brothers was over, and mighty Vāli lay still under the trees. His wife Tārā ran from Kiṣkindhā with their young son, Aṅgada, weeping. Before he closed his eyes, Vāli spoke softly to Sugrīva. "Brother, let us forget our quarrel. Look after Aṅgada as if he were your own son." Then he turned to the boy. "My child, be patient. Respect your uncle and serve him well. Do not be too proud, and do not be too timid — walk the middle path." Aṅgada held his father\'s hand and nodded through his tears. Then Vāli was at peace.',
+        te: 'వానర సోదరుల మధ్య మహా యుద్ధం ముగిసింది. బలశాలి వాలి చెట్ల కింద నిశ్చలంగా పడి ఉన్నాడు. అతని భార్య తార తమ చిన్న కొడుకు అంగదుడిని వెంటబెట్టుకుని ఏడుస్తూ కిష్కింధ నుంచి పరుగెత్తుకు వచ్చింది. కన్నుమూసే ముందు వాలి సుగ్రీవుడితో మెల్లగా అన్నాడు, "తమ్ముడూ, మన గొడవను మరచిపోదాం. అంగదుడిని నీ సొంత కొడుకులా చూసుకో." తరువాత కొడుకు వైపు తిరిగాడు. "నాయనా, ఓపికగా ఉండు. మీ చిన్నాన్నను గౌరవించి, బాగా సేవ చెయ్యి. మరీ గర్వంగా ఉండకు, మరీ భయపడుతూ ఉండకు — మధ్య దారిలో నడువు." అంగదుడు కన్నీళ్ళతోనే తండ్రి చేయి పట్టుకుని తల ఊపాడు. ఆ తరువాత వాలి ప్రశాంతంగా కన్నుమూశాడు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['archer', 90, 198, 1.35, { skin: 'blue', cloth: '#c9a26b', top: '#4a78b8' }], ['person', 40, 198, 1.2, { skin: 'fair', cloth: '#c9a26b', top: '#e0703a' }], ['monkey', 240, 198, 1.5, { color: '#d9772a', flip: true }], ['monkey', 300, 198, 1.3, { color: '#b8823f', flip: true }], ['monkey', 350, 198, 1, { color: '#c9952a', flip: true }]] },
+        en: 'Everyone was sad, even Sugrīva, who now felt sorry for all the years of fighting. Rāma spoke to them gently. "Tears cannot bring back what is gone. Vāli was a brave king, and he has gone to a good place. Now we must do what is right for the living." Then Hanumān, Sugrīva\'s wise minister, folded his hands. "Lord Rāma, please come into Kiṣkindhā and crown our new king yourself." Rāma shook his head kindly. "I promised my father to live in the forest for fourteen years and not enter any town. You go. Crown Sugrīva as king — and make Aṅgada the crown prince."',
+        te: 'అందరూ దుఃఖంలో ఉన్నారు. ఇన్నేళ్ళ గొడవలకు సుగ్రీవుడు కూడా ఇప్పుడు బాధపడ్డాడు. రాముడు వాళ్ళతో మృదువుగా మాట్లాడాడు. "కన్నీళ్ళతో పోయినది తిరిగి రాదు. వాలి వీరుడైన రాజు, అతను మంచి లోకానికి వెళ్ళాడు. ఇప్పుడు బతికి ఉన్నవారికి మంచి జరిగేలా చూడాలి." అప్పుడు సుగ్రీవుడి తెలివైన మంత్రి హనుమంతుడు చేతులు జోడించాడు. "రామా, దయచేసి కిష్కింధకు వచ్చి మీ చేతులతోనే మా కొత్త రాజుకు పట్టాభిషేకం చేయండి." రాముడు ప్రేమగా తల అడ్డంగా ఊపాడు. "పధ్నాలుగు సంవత్సరాలు అడవిలోనే ఉంటాననీ, ఏ ఊరిలోనూ అడుగు పెట్టననీ మా నాన్నగారికి మాట ఇచ్చాను. మీరు వెళ్ళండి. సుగ్రీవుడిని రాజుగా పట్టాభిషిక్తుడిని చేయండి — అంగదుడిని యువరాజుగా చేయండి."',
+      },
+      {
+        scene: { bg: 'palace', props: [['throne', 160, 198, 1.2], ['monkey', 160, 168, 1.3, { color: '#b8823f' }], ['crown', 160, 104, 0.5], ['monkey', 235, 198, 1.2, { color: '#c9952a', flip: true }], ['crown', 235, 138, 0.32], ['pot', 80, 198, 1], ['monkey', 300, 198, 1.2, { color: '#d9a050', flip: true }], ['monkey', 355, 198, 1.1, { color: '#d9772a', flip: true }]] },
+        en: 'In the golden palace of Kiṣkindhā, conches blew and drums boomed. The elders poured holy water from golden pots over Sugrīva\'s head, and he was crowned king. Then Sugrīva called Aṅgada to his side, hugged him close, and placed a small shining crown on the boy\'s head. "This is Aṅgada, our crown prince!" The monkeys cheered so loudly that the hills echoed. Tārā wiped her tears and smiled at her son. Rāma had already told Sugrīva, "The rainy season is coming. Rest now. When the rains end, we will search for Sītā." Young Aṅgada listened carefully. One day soon, he would lead that search himself.',
+        te: 'కిష్కింధలోని బంగారు రాజభవనంలో శంఖాలు మోగాయి, డప్పులు దద్దరిల్లాయి. పెద్దలు బంగారు కలశాల్లోని పవిత్ర జలాన్ని సుగ్రీవుడి తల మీద పోసి అతనికి పట్టాభిషేకం చేశారు. తరువాత సుగ్రీవుడు అంగదుడిని దగ్గరకు పిలిచి, గట్టిగా హత్తుకుని, ఆ పిల్లవాడి తల మీద మెరిసే చిన్న కిరీటం పెట్టాడు. "ఇతడే మన యువరాజు అంగదుడు!" వానరులు ఎంత గట్టిగా జయజయధ్వానాలు చేశారంటే, కొండలన్నీ ప్రతిధ్వనించాయి. తార కన్నీళ్ళు తుడుచుకుని కొడుకుని చూసి చిరునవ్వు నవ్వింది. అంతకు ముందే రాముడు సుగ్రీవుడితో, "వర్షాకాలం వస్తోంది. ఇప్పుడు విశ్రాంతి తీసుకోండి. వర్షాలు తగ్గగానే సీత కోసం వెతుకుదాం," అన్నాడు. చిన్నారి అంగదుడు శ్రద్ధగా విన్నాడు. త్వరలోనే ఆ వెతుకులాటకు అతనే నాయకుడు కాబోతున్నాడు.',
+      },
+    ],
+  },
 ];
