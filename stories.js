@@ -5742,4 +5742,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'bhishma-tells-his-own-secret',
+    added: '2026-12-22',
+    epic: 'Mahabharata',
+    chars: ['Bhīṣma', 'Yudhiṣṭhira', 'Kṛṣṇa', 'Arjuna', 'Śikhaṇḍī'],
+    title: { en: 'Bhīṣma Tells the Pāṇḍavas His Own Secret', te: 'తన రహస్యాన్ని పాండవులకు చెప్పిన భీష్ముడు' },
+    moral: { en: 'A truly great heart stays honest and loving, even towards those on the other side.', te: 'నిజమైన గొప్ప మనసు ఎదుటి పక్షంలో ఉన్నవారి పట్ల కూడా నిజాయితీగా, ప్రేమగా ఉంటుంది.' },
+    cover: { bg: 'night', props: [['moon', 340, 50, 0.9], ['person', 250, 198, 1.5, { flip: true, cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 120, 198, 1.3, { cloth: '#f4ead2', crown: true }], ['person', 70, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 60, 45, 0.9], ['fire', 200, 198, 1], ['person', 120, 198, 1.35, { cloth: '#f4ead2', crown: true }], ['person', 275, 198, 1.4, { flip: true, skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 335, 198, 1.3, { flip: true, cloth: '#3a6ab0' }]] },
+        en: 'Nine days of the great war at Kurukṣetra had passed, and still no one could stop Grandsire Bhīṣma. Every day he swept through the Pāṇḍava army like a forest fire. That night Yudhiṣṭhira sat by the camp fire with his head in his hands. "Kṛṣṇa, how can we ever win against him? Perhaps I should give up and go back to the forest." Kṛṣṇa said, "If you wish, I will fight him myself." Yudhiṣṭhira shook his head. "No. Before the war began, Grandfather promised that he would always give us good advice. Let us go and ask him."',
+        te: 'కురుక్షేత్ర మహాయుద్ధంలో తొమ్మిది రోజులు గడిచిపోయాయి. అయినా భీష్మ పితామహుడిని ఎవరూ ఆపలేకపోయారు. ప్రతి రోజూ ఆయన అడవిలో అగ్నిలా పాండవ సైన్యంలో దూసుకుపోయాడు. ఆ రాత్రి ధర్మరాజు శిబిరంలో మంట దగ్గర తల పట్టుకుని కూర్చున్నాడు. "కృష్ణా, ఆయనను మనం ఎలా గెలవగలం? యుద్ధం మానేసి మళ్ళీ అడవికి వెళ్ళిపోవడమే మంచిదేమో." శ్రీకృష్ణుడు, "నువ్వు కోరితే నేనే ఆయనతో యుద్ధం చేస్తాను," అన్నాడు. ధర్మరాజు తల అడ్డంగా ఊపాడు. "వద్దు. యుద్ధం మొదలయ్యే ముందు, మాకు ఎప్పుడూ మంచి సలహా ఇస్తానని తాతగారు మాట ఇచ్చారు. వెళ్ళి ఆయననే అడుగుదాం."',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 350, 40, 0.8], ['hut', 330, 198, 1.2], ['person', 250, 198, 1.5, { flip: true, cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 150, 198, 1.3, { cloth: '#f4ead2', crown: true }], ['person', 100, 198, 1.25, { cloth: '#3a6ab0' }], ['person', 50, 198, 1.25, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }]] },
+        en: 'So the five brothers and Kṛṣṇa put away their weapons and walked quietly to Bhīṣma\'s tent in the enemy camp. They bowed and touched his feet. The old warrior\'s face lit up. "Welcome, my children! What can I do for you?" Yudhiṣṭhira folded his hands. "Grandfather, forgive us. Please tell us — how can you be defeated?" Bhīṣma smiled sadly. "While I hold my bow, no one in the three worlds can defeat me. But listen. I will never fight someone who has thrown down his weapons, someone who has fallen, or someone who was born a woman. Śikhaṇḍī was born a girl. I will not raise my bow against him."',
+        te: 'అలా ఐదుగురు సోదరులూ, శ్రీకృష్ణుడూ ఆయుధాలు పక్కన పెట్టి, శత్రు శిబిరంలో ఉన్న భీష్ముడి గుడారానికి నిశ్శబ్దంగా నడిచి వెళ్ళారు. ఆయనకు నమస్కరించి పాదాలు తాకారు. ఆ వృద్ధ వీరుడి ముఖం వెలిగిపోయింది. "రండి నాయనలారా! మీకు నేను ఏం చేయగలను?" ధర్మరాజు చేతులు జోడించాడు. "తాతగారూ, మమ్మల్ని క్షమించండి. మిమ్మల్ని ఎలా ఓడించగలమో దయచేసి చెప్పండి." భీష్ముడు బాధగా నవ్వాడు. "నా చేతిలో విల్లు ఉన్నంత వరకు ముల్లోకాల్లో ఎవరూ నన్ను ఓడించలేరు. కానీ విను. ఆయుధం కింద పడేసిన వాడితో, కింద పడిపోయిన వాడితో, ఆడపిల్లగా పుట్టిన వారితో నేను ఎప్పుడూ యుద్ధం చేయను. శిఖండి ఆడపిల్లగా పుట్టాడు. అతని మీద నేను విల్లు ఎత్తను."',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 45, 0.9], ['person', 300, 198, 1.5, { flip: true, cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['person', 190, 198, 1.3, { cloth: '#3a6ab0' }], ['person', 110, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }]] },
+        en: '"Let Śikhaṇḍī stand in front of Arjuna\'s chariot tomorrow," said Bhīṣma, "and let Arjuna shoot from behind him." Walking back, Arjuna\'s eyes filled with tears. "Kṛṣṇa, when I was a little boy, I climbed into Grandfather\'s lap and called him \'Father\'. He laughed and said, \'I am not your father, child — I am your father\'s father!\' How can I fight him?" Kṛṣṇa put an arm around him. "Bhīṣma himself has shown you the way, Arjuna. He knows his time has come, and he is helping dharma win." Arjuna wiped his eyes. Even in war, the grandfather had loved them enough to tell the truth.',
+        te: '"రేపు శిఖండిని అర్జునుడి రథం ముందు నిలబెట్టండి," అన్నాడు భీష్ముడు, "అర్జునుడు అతని వెనుక నుంచి బాణాలు వేయాలి." తిరిగి వస్తుంటే అర్జునుడి కళ్ళు నీళ్ళతో నిండిపోయాయి. "కృష్ణా, నేను చిన్నప్పుడు తాతగారి ఒళ్ళో ఎక్కి కూర్చుని ఆయనను \'నాన్నా\' అని పిలిచేవాడిని. ఆయన నవ్వి, \'నేను నీ నాన్నను కాదురా, మీ నాన్నకు నాన్నను!\' అనేవారు. అలాంటి ఆయనతో నేను ఎలా యుద్ధం చేయగలను?" శ్రీకృష్ణుడు అతని భుజం మీద చేయి వేశాడు. "అర్జునా, భీష్ముడే నీకు దారి చూపించాడు. తన సమయం వచ్చిందని ఆయనకు తెలుసు. ధర్మం గెలవడానికి ఆయనే సహాయం చేస్తున్నాడు." అర్జునుడు కన్నీళ్ళు తుడుచుకున్నాడు. యుద్ధంలో కూడా తాతగారు వాళ్ళను ఎంతో ప్రేమించి నిజం చెప్పారు.',
+      },
+    ],
+  },
+  {
+    id: 'ravanas-spies-shuka-and-sarana',
+    added: '2026-12-22',
+    epic: 'Ramayana',
+    chars: ['Śuka', 'Sāraṇa', 'Vibhīṣaṇa', 'Rāma', 'Rāvaṇa'],
+    title: { en: 'Rāvaṇa\'s Spies Śuka and Sāraṇa Are Caught', te: 'పట్టుబడిన రావణుడి గూఢచారులు — శుకసారణులు' },
+    moral: { en: 'Kindness to an enemy shows a strength that no army can match.', te: 'శత్రువు పట్ల చూపే దయ ఏ సైన్యమూ సాటి రాని బలం.' },
+    cover: { bg: 'shore', props: [['lanka', 330, 140, 0.9], ['monkey', 120, 198, 1.3], ['monkey', 200, 198, 1.3, { color: '#7a6a8a', flip: true }], ['sun', 50, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['ravana', 140, 198, 1.1], ['demon', 285, 198, 1, { color: '#7a5a9a', flip: true }], ['demon', 350, 198, 1, { color: '#5a7a9a', bald: true, flip: true }]] },
+        en: 'Rāma\'s mighty army of monkeys and bears had crossed the ocean on the great bridge and camped on the shores of Laṅkā. In his golden palace, Rāvaṇa paced up and down. He called two clever ministers, Śuka and Sāraṇa. "Go to Rāma\'s camp," he ordered. "Count his soldiers. Find out who his strongest warriors are and how they plan to fight. Use your magic to look like monkeys, so no one will know you." The two rākṣasas bowed. With a wave of their hands they turned into ordinary-looking monkeys, and slipped away into the enemy camp.',
+        te: 'రాముడి వానర, భల్లూక మహాసైన్యం వారధి మీదుగా సముద్రం దాటి లంక తీరంలో విడిది చేసింది. తన బంగారు భవనంలో రావణుడు అటూ ఇటూ పచార్లు చేస్తున్నాడు. ఆయన శుకుడు, సారణుడు అనే ఇద్దరు తెలివైన మంత్రులను పిలిచాడు. "రాముడి శిబిరానికి వెళ్ళండి," అని ఆజ్ఞాపించాడు. "వాళ్ళ సైనికులను లెక్కపెట్టండి. వాళ్ళలో బలమైన వీరులు ఎవరో, ఎలా యుద్ధం చేయాలనుకుంటున్నారో తెలుసుకోండి. మీ మాయతో కోతుల్లా మారిపోండి, ఎవరూ గుర్తుపట్టరు." ఆ ఇద్దరు రాక్షసులు తల వంచి నమస్కరించారు. చేయి ఊపగానే మామూలు కోతుల్లా మారిపోయి, శత్రు శిబిరంలోకి మెల్లగా దూరిపోయారు.',
+      },
+      {
+        scene: { bg: 'shore', props: [['person', 235, 198, 1.35, { flip: true, cloth: '#2a5a8a', crown: true }], ['monkey', 160, 198, 1.2, { color: '#7a6a8a' }], ['monkey', 110, 198, 1.2, { color: '#6a7a8a' }], ['monkey', 45, 198, 1.4, { raise: true }], ['archer', 355, 198, 1.35, { flip: true, skin: 'blue', cloth: '#c9a26b' }]] },
+        en: 'The spies crept among the monkeys, counting and listening. But sharp-eyed Vibhīṣaṇa, Rāvaṇa\'s own brother who had joined Rāma, was watching. He saw through their disguise at once. "These are not monkeys! These are Śuka and Sāraṇa, spies from Laṅkā!" The monkeys grabbed them, and the frightened spies cried, "Mercy! We only came because our king ordered us!" Vibhīṣaṇa brought them before Rāma. Everyone waited to hear what he would say. Rāma only smiled. "Have you seen everything you came to see? If not, Vibhīṣaṇa will gladly show you the rest. Spies who carry no weapons are not to be harmed. Go back safely."',
+        te: 'గూఢచారులు వానరుల మధ్య తిరుగుతూ లెక్కపెడుతూ, మాటలు వింటున్నారు. కానీ రావణుడి సొంత తమ్ముడై రాముడి పక్షం చేరిన విభీషణుడు నిశితంగా గమనిస్తున్నాడు. వాళ్ళ మారువేషాన్ని ఆయన వెంటనే పసిగట్టాడు. "వీళ్ళు కోతులు కాదు! లంక నుంచి వచ్చిన గూఢచారులు శుకసారణులు!" వానరులు వాళ్ళను పట్టుకున్నారు. భయపడిన గూఢచారులు, "దయ చూపండి! మా రాజు ఆజ్ఞ వల్లే వచ్చాం!" అని మొరపెట్టుకున్నారు. విభీషణుడు వాళ్ళను రాముడి ముందుకు తీసుకొచ్చాడు. రాముడు ఏం చెప్తాడో అని అందరూ ఎదురుచూశారు. రాముడు చిరునవ్వు నవ్వాడు. "మీరు చూడాలనుకున్నదంతా చూశారా? లేకపోతే విభీషణుడు మిగిలినదంతా సంతోషంగా చూపిస్తాడు. ఆయుధం లేని దూతలకు హాని చేయకూడదు. క్షేమంగా వెళ్ళండి."',
+      },
+      {
+        scene: { bg: 'palace', props: [['ravana', 110, 198, 1.1, { raise: true }], ['demon', 285, 198, 1, { color: '#7a5a9a', flip: true }], ['demon', 350, 198, 1, { color: '#5a7a9a', bald: true, flip: true }]] },
+        en: 'Śuka and Sāraṇa hurried back to Laṅkā, still trembling. Rāvaṇa took them up to the top of his palace, and from there they pointed across the sea. "Look, Your Majesty. That is Sugrīva, the monkey king. That is Aṅgada, and there is Hanumān, who burned our city. And that blue-skinned prince is Rāma himself. His army is as wide as the ocean." Then Sāraṇa said softly, "Rāma spared our lives when he could have punished us. O king, give Sītā back and make peace with such a noble enemy." Rāvaṇa roared with anger and sent them away. But in their hearts, the two spies never forgot Rāma\'s kindness.',
+        te: 'శుకసారణులు ఇంకా వణుకుతూనే లంకకు పరుగుపరుగున తిరిగి వచ్చారు. రావణుడు వాళ్ళను తన భవనం పై అంతస్తుకు తీసుకెళ్ళాడు. అక్కడి నుంచి వాళ్ళు సముద్రం ఆవల చూపించారు. "చూడండి మహారాజా. అతడే వానర రాజు సుగ్రీవుడు. అతడు అంగదుడు, అదిగో మన నగరాన్ని కాల్చిన హనుమంతుడు. ఆ నీలమేఘశ్యాముడైన రాకుమారుడే రాముడు. ఆయన సైన్యం సముద్రమంత విశాలంగా ఉంది." తరువాత సారణుడు మెల్లగా అన్నాడు, "శిక్షించగలిగి కూడా రాముడు మా ప్రాణాలు కాపాడాడు. రాజా, సీతాదేవిని తిరిగి ఇచ్చి అంత గొప్ప శత్రువుతో సంధి చేసుకోండి." రావణుడు కోపంతో గర్జించి వాళ్ళను పంపించేశాడు. కానీ రాముడి దయను ఆ ఇద్దరు గూఢచారులు ఎప్పటికీ మరచిపోలేదు.',
+      },
+    ],
+  },
+  {
+    id: 'draupadis-boons-from-dhritarashtra',
+    added: '2026-12-22',
+    epic: 'Mahabharata',
+    chars: ['Draupadī', 'Dhṛtarāṣṭra', 'Gāndhārī', 'Vidura', 'Yudhiṣṭhira'],
+    title: { en: 'Draupadī\'s Three Boons from Dhṛtarāṣṭra', te: 'ధృతరాష్ట్రుడు ద్రౌపదికి ఇచ్చిన వరాలు' },
+    moral: { en: 'Ask only for what is right, and trust in your own good deeds for the rest.', te: 'న్యాయమైనదే అడుగు; మిగిలినది నీ మంచి పనులే సంపాదిస్తాయి.' },
+    cover: { bg: 'court', props: [['glow', 200, 200, 1.4], ['person', 200, 200, 1.5, { female: true, cloth: '#d9426a', pallu: '#c0392b', skin: 'dark' }], ['throne', 320, 200, 1.1], ['person', 320, 172, 1.1, { cloth: '#f4ead2', crown: true, hair: '#ddd', flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 340, 45, 0.9], ['fire', 200, 198, 1.1], ['dog', 80, 198, 1, { flip: true }], ['dog', 320, 198, 0.9], ['bird', 260, 90, 1.2, { color: '#333' }], ['bird', 140, 70, 1, { color: '#333' }]] },
+        en: 'In the great hall of Hastināpura, Draupadī had been badly insulted after the wicked game of dice, and Kṛṣṇa had protected her. Suddenly, strange things began to happen. Near the king\'s sacred fire, jackals began to howl. Donkeys brayed, and dark birds screeched from the rooftops. Wise Vidura trembled. Queen Gāndhārī hurried to her blind husband, King Dhṛtarāṣṭra. "Do you hear that?" she whispered. "These are terrible omens! Our sons have done a great wrong to a good and innocent woman. Make it right, before something worse falls upon our family!"',
+        te: 'హస్తినాపుర సభలో కపట జూదం తరువాత ద్రౌపదికి ఘోర అవమానం జరిగింది. శ్రీకృష్ణుడు ఆమెను కాపాడాడు. హఠాత్తుగా వింతలు జరగడం మొదలైంది. రాజుగారి అగ్నిహోత్రం దగ్గర నక్కలు ఊళ వేశాయి. గాడిదలు ఓండ్ర పెట్టాయి. మేడల మీద నుంచి నల్లని పక్షులు అరిచాయి. జ్ఞాని అయిన విదురుడు వణికిపోయాడు. గాంధారి తన భర్త, అంధుడైన ధృతరాష్ట్ర మహారాజు దగ్గరకు పరుగున వచ్చింది. "విన్నారా?" అని గుసగుసగా అంది. "ఇవి భయంకరమైన అపశకునాలు! మన కొడుకులు ఒక మంచి, అమాయకమైన స్త్రీకి పెద్ద అన్యాయం చేశారు. మన కుటుంబం మీద ఇంకా పెద్ద ఆపద రాకముందే దాన్ని సరిదిద్దండి!"',
+      },
+      {
+        scene: { bg: 'court', props: [['throne', 285, 200, 1.1], ['person', 285, 172, 1.1, { cloth: '#f4ead2', crown: true, hair: '#ddd', flip: true }], ['person', 365, 200, 1.2, { female: true, cloth: '#7a4a9a', pallu: '#f0c040', flip: true }], ['blindfold', 365, 200, 1.2], ['person', 170, 200, 1.5, { female: true, cloth: '#d9426a', pallu: '#c0392b', skin: 'dark' }], ['person', 70, 200, 1.3, { cloth: '#f4ead2', crown: true }]] },
+        en: 'Frightened, the old king called out, "Draupadī, my dear daughter-in-law, you are the best of all women. Ask me for a boon — anything you wish!" Draupadī did not ask for jewels or riches. "Then, O king, set Yudhiṣṭhira free. I do not want my little son Prativindhya to be called a slave\'s child." "It is done," said Dhṛtarāṣṭra. "Ask for a second boon." "Set his four brothers free too, with their chariots and their weapons." "It is done. Now ask for a third boon, my child. You deserve much more than two."',
+        te: 'భయపడిన ఆ వృద్ధ రాజు, "ద్రౌపదీ, నా ప్రియమైన కోడలా, నువ్వు స్త్రీలలో ఉత్తమురాలివి. ఏ వరం కావాలో కోరుకో — ఏదైనా సరే!" అని పిలిచాడు. ద్రౌపది నగలో, సంపదలో అడగలేదు. "అయితే మహారాజా, ధర్మరాజును బానిసత్వం నుంచి విడిపించండి. నా చిన్ని కొడుకు ప్రతివింధ్యుడిని ఎవరూ బానిస బిడ్డ అని పిలవకూడదు." "అలాగే," అన్నాడు ధృతరాష్ట్రుడు. "రెండో వరం కోరుకో." "ఆయన నలుగురు తమ్ముళ్ళను కూడా వాళ్ళ రథాలతో, ఆయుధాలతో సహా విడిపించండి." "అలాగే. ఇప్పుడు మూడో వరం కోరుకో అమ్మా. నీకు రెండు వరాల కంటే ఎంతో ఎక్కువ దక్కాలి."',
+      },
+      {
+        scene: { bg: 'court', props: [['glow', 200, 200, 1.4], ['person', 200, 200, 1.5, { female: true, cloth: '#d9426a', pallu: '#c0392b', skin: 'dark' }], ['person', 90, 200, 1.3, { cloth: '#f4ead2', crown: true }], ['person', 40, 200, 1.35, { cloth: '#7a5a3a' }], ['person', 320, 200, 1.2, { cloth: '#f4ead2', beard: true, hair: '#ddd', flip: true }]] },
+        en: 'But Draupadī shook her head. "No, O king. Greed takes away goodness. A princess may ask for only two boons. My husbands are free now, and they are strong and good. With their own brave deeds they will win back everything else." The whole hall fell silent with wonder. Dhṛtarāṣṭra was so moved that he gave the Pāṇḍavas back their kingdom and all their wealth. Even proud Karṇa, who had mocked her before, said, "The Pāṇḍavas were drowning in a sea of trouble, and Draupadī became the boat that carried them safely to shore!"',
+        te: 'కానీ ద్రౌపది తల అడ్డంగా ఊపింది. "వద్దు మహారాజా. అత్యాశ మంచితనాన్ని దూరం చేస్తుంది. ఒక రాజవంశపు స్త్రీ రెండు వరాలే అడగాలి. నా భర్తలు ఇప్పుడు స్వతంత్రులు. వాళ్ళు బలవంతులు, మంచివాళ్ళు. తమ సొంత పరాక్రమంతో మిగిలినదంతా తిరిగి సంపాదించుకుంటారు." సభ అంతా ఆశ్చర్యంతో నిశ్శబ్దమైపోయింది. ధృతరాష్ట్రుడు ఎంతగా కదిలిపోయాడంటే, పాండవులకు వాళ్ళ రాజ్యాన్ని, సంపదనంతటినీ తిరిగి ఇచ్చేశాడు. ఇంతకు ముందు ఆమెను ఎగతాళి చేసిన గర్వంగల కర్ణుడు కూడా, "కష్టాల సముద్రంలో మునిగిపోతున్న పాండవులను ద్రౌపది ఒక పడవలా సురక్షితంగా ఒడ్డుకు చేర్చింది!" అన్నాడు.',
+      },
+    ],
+  },
 ];

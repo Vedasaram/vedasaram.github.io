@@ -230,11 +230,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] How Śiva's Bow Came to Mithilā (Rāmāyaṇa) — how-shivas-bow-came-to-mithila
 - [x] Little Bhīma's Pranks on the Kaurava Boys (Mahābhārata) — little-bhimas-pranks
 - [x] Aṅgada Is Made Crown Prince of Kiṣkindhā (Rāmāyaṇa) — angada-made-crown-prince
+- [x] Bhīṣma Tells the Pāṇḍavas His Own Secret (Mahābhārata) — bhishma-tells-his-own-secret
+- [x] Rāvaṇa's Spies Śuka and Sāraṇa Are Caught (Rāmāyaṇa) — ravanas-spies-shuka-and-sarana
+- [x] Draupadī's Three Boons from Dhṛtarāṣṭra (Mahābhārata) — draupadis-boons-from-dhritarashtra
 
 ## Next
-- [ ] Bhīṣma Tells the Pāṇḍavas His Own Secret (Mahābhārata) — Bhīṣma, Yudhiṣṭhira, Kṛṣṇa
-- [ ] Rāvaṇa's Spies Śuka and Sāraṇa Are Caught (Rāmāyaṇa) — Śuka, Sāraṇa, Vibhīṣaṇa, Rāma
-- [ ] Draupadī's Three Boons from Dhṛtarāṣṭra (Mahābhārata) — Draupadī, Dhṛtarāṣṭra, Gāndhārī
 - [ ] Why Hanumān Did Not Carry Sītā Home (Rāmāyaṇa) — Sītā, Hanumān
 - [ ] The Pāṇḍava Boys Come to Hastināpura (Mahābhārata) — Kuntī, Bhīṣma, Yudhiṣṭhira
 - [ ] Daśaratha Plans Rāma's Coronation (Rāmāyaṇa) — Daśaratha, Vasiṣṭha, Rāma
