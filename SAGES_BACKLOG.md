@@ -42,11 +42,15 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Gārgī Vācaknavī (gargi) — the woman philosopher who questioned Yājñavalkya at Janaka's court, "woven on what?", her two arrow-like questions and the Imperishable (Bṛhadāraṇyaka Upaniṣad 3.6, 3.8); her place in later lists of women teachers.
 - [ ] Maitreyī (maitreyi) — Yājñavalkya's wife who refused wealth and asked for immortality, "the Self is to be seen, heard, reflected on" (Bṛhadāraṇyaka Upaniṣad 2.4 and 4.5); Kātyāyanī; the parting.
 - [ ] Śaṅkha and Likhita (shankha) — the two brother sages; Likhita ate fruit from his brother's grove without asking, King Sudyumna had his hands cut off as punishment, and they grew back in the Bāhudā river (MBh Śānti, Rājadharma); the Smṛti named after them.
 - [ ] Vipula (vipula) — Devaśarman's pupil who guarded his guru's wife Ruci from Indra by entering her body through yoga, his silence about it, and the vision of the six people on the way home (MBh Anuśāsana).
 - [ ] Jābāli (jabali) — priest at Daśaratha's court who argued at Citrakūṭa that Rāma should take the throne and that the other world is a fiction; Rāma's angry reply and Vasiṣṭha's defence of him (Vālmīki Rāmāyaṇa, Ayodhyā).
+- [ ] Sulabhā (sulabha) — the woman ascetic who entered King Janaka Dharmadhvaja's mind by yoga to test his claim to be free, and her long speech on freedom and the body in his court (MBh Śānti, Mokṣadharma); named among the teachers in the Āśvalāyana Gṛhya Sūtra.
+- [ ] Utathya (utathya) — Bṛhaspati's elder brother, husband of Mamatā and father of Dīrghatamas; Varuṇa carries off his wife Bhadrā and he drinks up the waters until she is returned (MBh Anuśāsana); his teaching to Māndhātṛ on kingship (MBh Śānti).
+- [ ] Kaca (kaca) — Bṛhaspati's son who went to learn the Sañjīvanī from Śukra, killed again and again by the asuras and brought back from inside his guru; Devayānī's love, her curse and his (MBh Ādi).
+- [ ] Śatānanda (shatananda) — son of Gautama and Ahalyā, priest of Janaka at Mithilā, who asks after his mother and tells Rāma the whole story of Viśvāmitra (Vālmīki Rāmāyaṇa, Bāla); his place at Sītā's wedding.
+- [ ] Mahidāsa Aitareya (aitareya) — son of Itarā, seer of the Aitareya Brāhmaṇa, Āraṇyaka and Upaniṣad; “the Self alone was here in the beginning”; the man who lived a hundred and sixteen years by knowing the sacrifice as his own life (Chāndogya Upaniṣad 3.16).
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
 Śuka, Jaimini, Vālakhilyas, the four Kumāras, Upamanyu, Āruṇi, Sāndīpani, Garga, Śāṇḍilya, Cyavana.
@@ -132,3 +136,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Maitreya (maitreya) — 12 chapters — 2026-12-19
 - [x] Jājali and Tulādhāra (jajali) — 10 chapters — 2026-12-20
 - [x] Maṅkaṇaka (mankanaka) — 9 chapters — 2026-12-21
+- [x] Gārgī Vācaknavī (gargi) — 8 chapters — 2026-12-22
