@@ -233,11 +233,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Bhīṣma Tells the Pāṇḍavas His Own Secret (Mahābhārata) — bhishma-tells-his-own-secret
 - [x] Rāvaṇa's Spies Śuka and Sāraṇa Are Caught (Rāmāyaṇa) — ravanas-spies-shuka-and-sarana
 - [x] Draupadī's Three Boons from Dhṛtarāṣṭra (Mahābhārata) — draupadis-boons-from-dhritarashtra
+- [x] Why Hanumān Did Not Carry Sītā Home (Rāmāyaṇa) — why-hanuman-did-not-carry-sita-home
+- [x] The Pāṇḍava Boys Come to Hastināpura (Mahābhārata) — pandava-boys-come-to-hastinapura
+- [x] Daśaratha Plans Rāma's Coronation (Rāmāyaṇa) — dasharatha-plans-ramas-coronation
 
 ## Next
-- [ ] Why Hanumān Did Not Carry Sītā Home (Rāmāyaṇa) — Sītā, Hanumān
-- [ ] The Pāṇḍava Boys Come to Hastināpura (Mahābhārata) — Kuntī, Bhīṣma, Yudhiṣṭhira
-- [ ] Daśaratha Plans Rāma's Coronation (Rāmāyaṇa) — Daśaratha, Vasiṣṭha, Rāma
 - [ ] Bhīma and the False Brahmin Jaṭāsura (Mahābhārata) — Bhīma, Jaṭāsura, Draupadī
 - [ ] Sītā Insists on Going to the Forest (Rāmāyaṇa) — Sītā, Rāma
 - [ ] Yudhiṣṭhira's Chariot Touches the Ground (Mahābhārata) — Yudhiṣṭhira, Droṇa, Kṛṣṇa
@@ -255,3 +255,33 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [ ] Kṛṣṇa Shows His Cosmic Form in the Kaurava Court (Mahābhārata) — Kṛṣṇa, Duryodhana, Dhṛtarāṣṭra
 - [ ] Hanumān Returns: "I Have Seen Sītā!" (Rāmāyaṇa) — Hanumān, Aṅgada, Jāmbavān
 - [ ] Uttaṅka's Strange Drink of Water (Mahābhārata) — Uttaṅka, Kṛṣṇa, Indra
+- [ ] Jābāli's Clever Argument at Citrakūṭa (Rāmāyaṇa) — Jābāli, Rāma, Bharata
+- [ ] Pāṇḍu, the Conquering Prince (Mahābhārata) — Pāṇḍu, Bhīṣma, Dhṛtarāṣṭra
+- [ ] Rāma Tells Bharata Not to Blame Kaikeyī (Rāmāyaṇa) — Rāma, Bharata, Kaikeyī
+- [ ] Veda, the Patient Student of Dhaumya (Mahābhārata) — Veda, Dhaumya
+- [ ] Jaṭāyu Offers to Guard Sītā (Rāmāyaṇa) — Jaṭāyu, Rāma, Sītā
+- [ ] The Honest Jackal Who Served the Tiger King (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
+- [ ] Rāma Asks the Trees Where Sītā Has Gone (Rāmāyaṇa) — Rāma, Lakṣmaṇa
+- [ ] Bhīma Learns the Mace from Balarāma (Mahābhārata) — Bhīma, Balarāma, Duryodhana
+- [ ] The Rainy Season on Mount Prasravaṇa (Rāmāyaṇa) — Rāma, Lakṣmaṇa
+- [ ] Yudhiṣṭhira Is Made Crown Prince (Mahābhārata) — Yudhiṣṭhira, Dhṛtarāṣṭra, Duryodhana
+- [ ] Hanumān Searches Laṅkā by Moonlight (Rāmāyaṇa) — Hanumān
+- [ ] Yudhiṣṭhira Learns the Secret of Dice from Bṛhadaśva (Mahābhārata) — Yudhiṣṭhira, Bṛhadaśva
+- [ ] How Kārtikeya Was Born — Viśvāmitra's Story by the River (Rāmāyaṇa) — Viśvāmitra, Rāma, Kārtikeya
+- [ ] Draupadī's Five Little Sons (Mahābhārata) — Draupadī, Subhadrā, Prativindhya
+- [ ] Rāma Sends Rāvaṇa Home to Rest (Rāmāyaṇa) — Rāma, Rāvaṇa
+- [ ] Bṛhannalā Teaches Princess Uttarā to Dance (Mahābhārata) — Arjuna, Uttarā
+- [ ] Sītā Asks Hanumān to Forgive the Guards (Rāmāyaṇa) — Sītā, Hanumān
+- [ ] Kṛṣṇa Tells Karṇa the Secret of His Birth (Mahābhārata) — Kṛṣṇa, Karṇa
+- [ ] Mālyavān, Rāvaṇa's Wise Old Grandfather (Rāmāyaṇa) — Mālyavān, Rāvaṇa
+- [ ] Kṛṣṇa Washes the Guests' Feet at the Rājasūya (Mahābhārata) — Kṛṣṇa, Yudhiṣṭhira
+- [ ] Rāvaṇa Takes the Puṣpaka from Kubera (Rāmāyaṇa) — Rāvaṇa, Kubera
+- [ ] The Three Fish in the Pond (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
+- [ ] King Nṛga Who Became a Lizard (Rāmāyaṇa) — Nṛga, Rāma, Lakṣmaṇa
+- [ ] Śaṅkha and Likhita, the Brothers Who Kept the Rule (Mahābhārata) — Śaṅkha, Likhita
+- [ ] The Dog Who Came to Rāma's Court (Rāmāyaṇa) — Rāma, Lakṣmaṇa
+- [ ] Sulabhā Answers King Janaka (Mahābhārata) — Sulabhā, Janaka
+- [ ] Śatrughna's Night at Vālmīki's Āśrama (Rāmāyaṇa) — Śatrughna, Vālmīki
+- [ ] Dhṛṣṭadyumna Learns Archery from Droṇa (Mahābhārata) — Dhṛṣṭadyumna, Droṇa
+- [ ] The Golden Sītā at Rāma's Great Sacrifice (Rāmāyaṇa) — Rāma, Vālmīki, Lava, Kuśa
+- [ ] Vyāsa's Wondrous Night by the Gaṅgā (Mahābhārata) — Vyāsa, Gāndhārī, Kuntī, Dhṛtarāṣṭra
