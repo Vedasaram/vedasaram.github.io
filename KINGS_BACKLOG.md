@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Raghunātha Nāyaka (raghunatha) — Telugu Nāyaka king of Tanjore (c. 1600–1634); Topūr and the Vijayanagara succession war; the Portuguese and Dutch on the coast; a poet-king and patron of Telugu literature and music
 - [ ] Tirumala Nāyaka (tirumala) — Nāyaka king of Madurai (1623–1659); the Tirumala Nāyaka palace and Mīnākṣī festivals; wars with Mysore and the Bijapur and Golconda armies; Jesuit letters and Tamil chronicles
 - [ ] Kumārapāla (kumarapala) — Caulukya king of Gujarat (c. 1143–1172), Siddharāja's successor; the years in hiding; wars with Arṇorāja and the Koṅkaṇ Śilāhāras; the Somanātha temple rebuilt; Hemacandra and the ban on killing animals; Jain praise and other views
 - [ ] Prabhāvatī Guptā (prabhavati) — Vākāṭaka queen-regent (c. 385–405+), daughter of Candragupta II; widowed with small sons; the Poona and Riddhapur copper plates; Rāmagiri (Rāmṭek); her son Pravarasena II and the Setubandha
@@ -121,3 +120,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Siddharāja Jayasiṃha (siddharaja) — 9 chapters — 2026-12-20
 - [x] Rāṇī Nāyakīdevī (naikidevi) — 8 chapters — 2026-12-21
 - [x] Vīra Ballāla III (viraballala) — 8 chapters — 2026-12-22
+- [x] Raghunātha Nāyaka (raghunatha) — 8 chapters — 2026-12-23
