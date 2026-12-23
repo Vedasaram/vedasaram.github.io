@@ -309,4 +309,8 @@ window.HI_FILES = [
   'hi/sages/kandu.js',
   'hi/kings/dharmapala.js',
   'hi/sages/jadabharata.js',
+  'hi/kings/mahadji.js',
+  'hi/sages/shvetaketu.js',
+  'hi/kings/ranjit.js',
+  'hi/sages/naciketas.js',
 ];
