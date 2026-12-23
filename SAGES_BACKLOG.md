@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Maitreyī (maitreyi) — Yājñavalkya's wife who refused wealth and asked for immortality, "the Self is to be seen, heard, reflected on" (Bṛhadāraṇyaka Upaniṣad 2.4 and 4.5); Kātyāyanī; the parting.
 - [ ] Śaṅkha and Likhita (shankha) — the two brother sages; Likhita ate fruit from his brother's grove without asking, King Sudyumna had his hands cut off as punishment, and they grew back in the Bāhudā river (MBh Śānti, Rājadharma); the Smṛti named after them.
 - [ ] Vipula (vipula) — Devaśarman's pupil who guarded his guru's wife Ruci from Indra by entering her body through yoga, his silence about it, and the vision of the six people on the way home (MBh Anuśāsana).
 - [ ] Jābāli (jabali) — priest at Daśaratha's court who argued at Citrakūṭa that Rāma should take the throne and that the other world is a fiction; Rāma's angry reply and Vasiṣṭha's defence of him (Vālmīki Rāmāyaṇa, Ayodhyā).
@@ -137,3 +136,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Jājali and Tulādhāra (jajali) — 10 chapters — 2026-12-20
 - [x] Maṅkaṇaka (mankanaka) — 9 chapters — 2026-12-21
 - [x] Gārgī Vācaknavī (gargi) — 8 chapters — 2026-12-22
+- [x] Maitreyī (maitreyi) — 9 chapters — 2026-12-23

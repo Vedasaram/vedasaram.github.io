@@ -88,6 +88,7 @@
     ['jajali', 'Jājali & Tulādhāra', 'జాజలి, తులాధారుడు', 'The birds in his hair, and the merchant who taught him', 'జటలో గూడు కట్టిన పక్షులు, ధర్మం నేర్పిన వ్యాపారి', '🪺', 'linear-gradient(160deg,#1e2a10,#a8843a)'],
     ['mankanaka', 'Maṅkaṇaka', 'మంకణకుడు', 'The sage who danced, and Śiva who showed him ash', 'నాట్యం చేసిన ముని, భస్మం చూపిన శివుడు', '💃', 'linear-gradient(160deg,#0e2a14,#8aa8a0)'],
     ['gargi', 'Gārgī Vācaknavī', 'గార్గి వాచక్నవి', 'Who asked “woven on what?” at Janaka’s court', 'జనకుని సభలో “దేనిపై అల్లబడింది?” అని అడిగిన బ్రహ్మవాదిని', '🧵', 'linear-gradient(160deg,#1a0e2a,#b0705a)'],
+    ['maitreyi', 'Maitreyī', 'మైత్రేయి', 'Who turned down wealth and asked for immortality', 'సంపద వద్దని అమృతత్వం కోరిన బ్రహ్మవాదిని', '🪷', 'linear-gradient(160deg,#1a0e2a,#c88aa0)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
