@@ -401,10 +401,10 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] sages/matanga.js — 2026-12-21
 - [x] kings/pushyamitra.js — 2026-12-21
 - [x] sages/jaratkaru.js — 2026-12-21
-- [x] kings/yashodharman.js — 2026-12-23
-- [x] sages/kandu.js — 2026-12-23
-- [x] kings/dharmapala.js — 2026-12-23
-- [x] sages/jadabharata.js — 2026-12-23
+- [x] kings/yashodharman.js — 2026-12-22
+- [x] sages/kandu.js — 2026-12-22
+- [x] kings/dharmapala.js — 2026-12-22
+- [x] sages/jadabharata.js — 2026-12-22
 - [x] kings/mahadji.js — 2026-12-23
 - [x] sages/shvetaketu.js — 2026-12-23
 - [x] kings/ranjit.js — 2026-12-23
