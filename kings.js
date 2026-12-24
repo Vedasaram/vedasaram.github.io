@@ -71,6 +71,7 @@
     ['naikidevi', 'Nāyakīdevī', 'రాణి నాయకీదేవి', 'Caulukya queen-mother of Gujarat · Kāsahrada, 1178', 'గుజరాత్ చౌళుక్య రాజమాత · కాసహ్రదం, 1178', '🛡️', 'linear-gradient(160deg,#0a1a2a,#b0503a)'],
     ['viraballala', 'Ballāla III', 'మూడవ బల్లాలుడు', 'Last great Hoysaḷa · Dvārasamudra to Tiruvaṇṇāmalai', 'చివరి గొప్ప హొయసళ రాజు · ద్వారసముద్రం నుండి తిరువణ్ణామలై దాకా', '⛰️', 'linear-gradient(160deg,#0a1a1a,#a0602a)'],
     ['raghunatha', 'Raghunātha', 'రఘునాథ నాయకుడు', 'Nāyaka of Thanjavur · Topūr, Tranquebar and the vīṇā', 'తంజావూరు నాయకుడు · తోపూరు, తరంగంబాడి, వీణ', '🎶', 'linear-gradient(160deg,#0a1a2a,#b0603a)'],
+    ['tirumala', 'Tirumala Nāyaka', 'తిరుమల నాయకుడు', 'Nāyaka of Madurai · the palace and the float-tank', 'మదురై నాయకుడు · మహలు, తెప్పకుళం', '🛶', 'linear-gradient(160deg,#0a1a2a,#c0803a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
