@@ -236,11 +236,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Why Hanumān Did Not Carry Sītā Home (Rāmāyaṇa) — why-hanuman-did-not-carry-sita-home
 - [x] The Pāṇḍava Boys Come to Hastināpura (Mahābhārata) — pandava-boys-come-to-hastinapura
 - [x] Daśaratha Plans Rāma's Coronation (Rāmāyaṇa) — dasharatha-plans-ramas-coronation
+- [x] Bhīma and the False Brahmin Jaṭāsura (Mahābhārata) — bhima-and-the-false-brahmin-jatasura
+- [x] Sītā Insists on Going to the Forest (Rāmāyaṇa) — sita-insists-on-going-to-the-forest
+- [x] Yudhiṣṭhira's Chariot Touches the Ground (Mahābhārata) — yudhishthiras-chariot-touches-the-ground
 
 ## Next
-- [ ] Bhīma and the False Brahmin Jaṭāsura (Mahābhārata) — Bhīma, Jaṭāsura, Draupadī
-- [ ] Sītā Insists on Going to the Forest (Rāmāyaṇa) — Sītā, Rāma
-- [ ] Yudhiṣṭhira's Chariot Touches the Ground (Mahābhārata) — Yudhiṣṭhira, Droṇa, Kṛṣṇa
 - [ ] Akampana Brings Rāvaṇa the News (Rāmāyaṇa) — Akampana, Rāvaṇa
 - [ ] Agastya and Lopāmudrā (Mahābhārata) — Agastya, Lopāmudrā
 - [ ] Sage Bharadvāja Shows the Way to Citrakūṭa (Rāmāyaṇa) — Bharadvāja, Rāma, Sītā

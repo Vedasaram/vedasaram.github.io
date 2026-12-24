@@ -5898,4 +5898,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'bhima-and-the-false-brahmin-jatasura',
+    added: '2026-12-24',
+    epic: 'Mahabharata',
+    chars: ['Bhīma', 'Jaṭāsura', 'Draupadī', 'Yudhiṣṭhira', 'Sahadeva'],
+    title: { en: 'Bhīma and the False Brahmin Jaṭāsura', te: 'భీముడు, కపట బ్రాహ్మణుడు జటాసురుడు' },
+    moral: { en: 'Be kind to guests, but stay alert — a false friend shows himself in the end.', te: 'అతిథులను ఆదరించు, కానీ జాగ్రత్తగా ఉండు — కపట స్నేహం చివరకు బయటపడుతుంది.' },
+    cover: { bg: 'forest', props: [['tree', 330, 198, 1.3], ['demon', 250, 198, 1.2, { raise: true, flip: true }], ['person', 110, 198, 1.5, { raise: true, skin: 'fair', cloth: '#a83a3a' }], ['mace', 140, 196, 1.1], ['cloud', 70, 45, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['cloud', 200, 40, 0.9], ['person', 70, 198, 1.3, { skin: 'fair', cloth: '#3a6ab0' }], ['person', 120, 198, 1.2, { female: true, skin: 'wheat', cloth: '#7a2a5a', pallu: '#e0a020' }], ['bow', 160, 198, 1], ['person', 240, 198, 1.3, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#555', flip: true }], ['fire', 195, 198, 0.8]] },
+        en: 'During their years in the forest, the five Pāṇḍavas and Draupadī stayed for a while near the holy hermitage of Badarī, high in the Himālayas. Many sages and brāhmaṇas lived there with them. Among them was a newcomer who said he was a learned brāhmaṇa. He chanted prayers, ate with the brothers and praised Yudhiṣṭhira\'s kindness. "Stay with us as long as you like," said Yudhiṣṭhira. But the newcomer was not a brāhmaṇa at all. He was a rākṣasa named Jaṭāsura in disguise. Every day his sly eyes kept slipping towards the Pāṇḍavas\' bows and arrows, and towards Draupadī. He was only waiting for his chance.',
+        te: 'అరణ్యవాసం చేస్తున్న రోజుల్లో పాండవులు ఐదుగురూ, ద్రౌపదీ హిమాలయాల్లోని పవిత్రమైన బదరికాశ్రమం దగ్గర కొంతకాలం ఉన్నారు. చాలా మంది మునులు, బ్రాహ్మణులు వారితో పాటు అక్కడ ఉండేవారు. వారిలో కొత్తగా వచ్చిన ఒకడు తాను గొప్ప పండితుడైన బ్రాహ్మణుడినని చెప్పుకున్నాడు. అతడు మంత్రాలు చదివేవాడు, అన్నదమ్ములతో కలిసి భోజనం చేసేవాడు, ధర్మరాజు దయను తెగ పొగిడేవాడు. "మీకు ఇష్టమైనంత కాలం మాతో ఉండండి," అన్నాడు ధర్మరాజు. కానీ ఆ కొత్తవాడు అసలు బ్రాహ్మణుడే కాదు. వాడు బ్రాహ్మణ వేషంలో ఉన్న జటాసురుడు అనే రాక్షసుడు. రోజూ వాడి కపటపు చూపులు పాండవుల విల్లంబుల వైపు, ద్రౌపది వైపు జారుతూ ఉండేవి. వాడు సరైన సమయం కోసం ఎదురుచూస్తున్నాడు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 360, 198, 1.2], ['demon', 230, 198, 1.3, { raise: true }], ['bow', 268, 150, 0.8], ['person', 290, 198, 1.1, { skin: 'fair', cloth: '#3a6ab0' }], ['person', 320, 198, 1.05, { female: true, skin: 'wheat', cloth: '#7a2a5a', pallu: '#e0a020' }], ['person', 345, 198, 0.9, { skin: 'fair', cloth: '#4f9d4f' }], ['person', 80, 198, 1, { skin: 'fair', cloth: '#c9952a', raise: true }]] },
+        en: 'One day mighty Bhīma went deep into the forest to hunt. At once Jaṭāsura threw off his disguise. He grew huge and fearsome, snatched up the Pāṇḍavas\' weapons, and grabbed Yudhiṣṭhira, the twins Nakula and Sahadeva, and Draupadī. Then he ran off through the trees with all of them! But clever Sahadeva wriggled out of his grip and shouted, "Bhīma! Bhīma! Come quickly!" Yudhiṣṭhira stayed calm. "You ate our food and slept under our roof," he told the demon. "One who harms the people who trusted him only harms himself." Then Yudhiṣṭhira made his body so heavy that the demon could barely run.',
+        te: 'ఒక రోజు బలశాలి భీముడు వేట కోసం అడవి లోపలికి వెళ్ళాడు. వెంటనే జటాసురుడు తన వేషం విప్పేశాడు. భయంకరమైన పెద్ద రూపం ధరించి, పాండవుల ఆయుధాలన్నీ లాక్కున్నాడు. ధర్మరాజును, కవలలైన నకుల సహదేవులను, ద్రౌపదిని పట్టుకుని చెట్ల మధ్య నుంచి పరుగు తీశాడు! కానీ తెలివైన సహదేవుడు వాడి పట్టు నుంచి జారి బయటపడి, "భీమా! భీమా! త్వరగా రా!" అని గట్టిగా అరిచాడు. ధర్మరాజు మాత్రం ప్రశాంతంగా ఉన్నాడు. "మా అన్నం తిన్నావు, మా ఇంట్లో నిద్రపోయావు," అని రాక్షసుడితో అన్నాడు. "నమ్మినవారికి ద్రోహం చేసేవాడు చివరకు తనకే హాని చేసుకుంటాడు." అప్పుడు ధర్మరాజు తన శరీరాన్ని ఎంత బరువుగా చేసుకున్నాడంటే, ఆ రాక్షసుడు పరుగెత్తలేక తడబడ్డాడు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 200, 198, 1.1], ['person', 110, 198, 1.6, { raise: true, skin: 'fair', cloth: '#a83a3a' }], ['mace', 142, 196, 1.2], ['demon', 290, 198, 1.2, { raise: true, flip: true }], ['person', 360, 198, 1.1, { female: true, skin: 'wheat', cloth: '#7a2a5a', pallu: '#e0a020' }], ['bird', 180, 60, 0.9], ['bird', 230, 45, 0.8, { color: '#8a5a3a' }]] },
+        en: 'Bhīma heard his brother\'s cry and came crashing through the forest like a storm, mace in hand. "Stop, you cheat!" he thundered. "You dressed up as a holy man to trick us. Now face me!" Jaṭāsura dropped his captives and turned to fight. The two giants pulled up whole trees and swung them at each other. They wrestled until the ground shook and the birds flew screaming from the branches. At last Bhīma lifted the demon high above his head and brought him down with a mighty crash. Jaṭāsura was defeated and never troubled anyone again. Draupadī smiled at Bhīma. "Once again, you came just in time."',
+        te: 'తమ్ముడి అరుపు విని భీముడు గదను పట్టుకుని తుఫానులా అడవిని చీల్చుకుంటూ వచ్చాడు. "ఆగరా మోసగాడా!" అని గర్జించాడు. "సాధువు వేషం వేసుకుని మమ్మల్ని మోసం చేశావు. ఇప్పుడు నాతో తలపడు!" జటాసురుడు బందీలను వదిలేసి పోరాటానికి తిరిగాడు. ఆ ఇద్దరు బలవంతులూ పెద్ద పెద్ద చెట్లను పెకలించి ఒకరి మీద ఒకరు విసురుకున్నారు. నేల కంపించేలా కుస్తీ పట్టారు. పక్షులు అరుస్తూ కొమ్మల నుంచి ఎగిరిపోయాయి. చివరకు భీముడు ఆ రాక్షసుడిని తల మీదకు ఎత్తి, బలంగా నేలకేసి కొట్టాడు. జటాసురుడు ఓడిపోయాడు, ఇక ఎప్పుడూ ఎవరినీ బాధపెట్టలేదు. ద్రౌపది భీముడిని చూసి చిరునవ్వు నవ్వింది. "మళ్ళీ సరిగ్గా సమయానికి వచ్చావు భీమా."',
+      },
+    ],
+  },
+  {
+    id: 'sita-insists-on-going-to-the-forest',
+    added: '2026-12-24',
+    epic: 'Ramayana',
+    chars: ['Sītā', 'Rāma'],
+    title: { en: 'Sītā Insists on Going to the Forest', te: 'అడవికి వస్తానని పట్టుబట్టిన సీతాదేవి' },
+    moral: { en: 'True love shares the hard days as gladly as the happy ones.', te: 'నిజమైన ప్రేమ సుఖాన్ని పంచుకున్నంత సంతోషంగా కష్టాన్నీ పంచుకుంటుంది.' },
+    cover: { bg: 'forest', props: [['tree', 320, 198, 1.4], ['person', 160, 198, 1.5, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 215, 198, 1.4, { female: true, skin: 'fair', cloth: '#e0c060', pallu: '#c0392b' }], ['sun', 60, 50, 0.9], ['flowers', 270, 202, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 150, 198, 1.5, { raise: true, skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 250, 198, 1.4, { flip: true, female: true, skin: 'fair', cloth: '#e0c060', pallu: '#c0392b' }], ['flowers', 60, 202, 0.9], ['flowers', 340, 202, 0.9]] },
+        en: 'King Daśaratha had kept his promise to Queen Kaikeyī. Rāma was to leave Ayodhyā and live in the forest for fourteen years. Calm as always, Rāma went to his own palace to tell Sītā. She saw his face and knew at once that something was wrong. "Where is the royal umbrella? Why is there no music?" she asked. Rāma told her everything. "Stay here, dear Sītā," he said gently. "Look after my father and my mothers. Be kind to Bharata, for he will be king. I will come back to you when the fourteen years are over."',
+        te: 'దశరథ మహారాజు కైకేయికి ఇచ్చిన మాట నిలబెట్టుకున్నాడు. రాముడు అయోధ్యను వదిలి పద్నాలుగు సంవత్సరాలు అడవిలో ఉండాలి. ఎప్పటిలాగే ప్రశాంతంగా, రాముడు సీతాదేవికి ఈ సంగతి చెప్పడానికి తన భవనానికి వెళ్ళాడు. ఆయన ముఖం చూడగానే ఏదో జరిగిందని సీతకు అర్థమైపోయింది. "రాజఛత్రం ఏది? వాద్యాలు ఎందుకు మోగడం లేదు?" అని అడిగింది. రాముడు జరిగినదంతా చెప్పాడు. "సీతా, నువ్వు ఇక్కడే ఉండు," అని మృదువుగా అన్నాడు. "మా నాన్నగారిని, అమ్మలను చూసుకో. భరతుడితో ప్రేమగా ఉండు, అతడే రాజు అవుతాడు. పద్నాలుగు సంవత్సరాలు పూర్తికాగానే నీ దగ్గరకు తిరిగి వస్తాను."',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 330, 198, 1.4], ['snake', 300, 200, 0.7], ['rock', 60, 198, 0.9], ['person', 150, 198, 1.5, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 220, 198, 1.4, { raise: true, flip: true, female: true, skin: 'fair', cloth: '#e0c060', pallu: '#c0392b' }], ['cloud', 260, 40, 0.9]] },
+        en: '"Stay here?" cried Sītā. "Where you go, I go. A wife shares her husband\'s life, in joy and in trouble." Rāma shook his head. "The forest is no place for a princess. There are thorns that cut the feet, and lions and snakes in the dark. We will sleep on the hard ground and eat only fruits and roots. Cold winds blow, and there is often hunger and thirst." But Sītā only lifted her chin. "With you beside me, the thorns will feel like soft grass and the forest will feel like heaven. Without you, even this golden palace would be a lonely prison."',
+        te: '"ఇక్కడే ఉండాలా?" అంది సీత. "మీరు ఎక్కడికి వెళ్తే నేనూ అక్కడికే. సుఖంలోనూ, కష్టంలోనూ భర్తతో కలిసి ఉండటమే భార్య ధర్మం." రాముడు తల అడ్డంగా ఊపాడు. "అడవి రాకుమారి ఉండే చోటు కాదు సీతా. అక్కడ కాళ్ళు కోసే ముళ్ళుంటాయి, చీకటిలో సింహాలు, పాములు ఉంటాయి. గట్టి నేల మీద పడుకోవాలి, పండ్లు, దుంపలు మాత్రమే తినాలి. చల్లని గాలులు వీస్తాయి, ఆకలిదప్పులు తప్పవు." కానీ సీత ధైర్యంగా తల ఎత్తింది. "మీరు పక్కన ఉంటే ముళ్ళు మెత్తని గడ్డిలా అనిపిస్తాయి, అడవి స్వర్గంలా ఉంటుంది. మీరు లేకపోతే ఈ బంగారు భవనం కూడా ఒంటరి చెరసాలే."',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 110, 198, 1.5, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 170, 198, 1.4, { raise: true, female: true, skin: 'fair', cloth: '#e0c060', pallu: '#c0392b' }], ['necklace', 215, 150, 0.7], ['person', 270, 198, 1.1, { skin: 'wheat', cloth: '#4f9d4f', flip: true }], ['person', 320, 198, 1.1, { female: true, skin: 'wheat', cloth: '#c9952a', pallu: '#a8392a', flip: true }], ['pot', 360, 200, 0.8]] },
+        en: '"Long ago, when I was a little girl in my father\'s house," Sītā went on, "wise men read my stars and said that one day I would live in a forest. So you see, I have always known. Please do not leave me behind." Tears ran down her cheeks. Rāma took her in his arms. "Sītā, I did not want to take you without knowing your true wish," he said softly. "Come, then. We will go together." Sītā\'s face lit up like the sun after rain. Happily she gave away her jewels, fine clothes and treasures to the poor and to her servants. Then, hand in hand with Rāma, she was ready for the forest.',
+        te: '"చాలా కాలం క్రితం, నేను మా నాన్నగారి ఇంట్లో చిన్న పిల్లగా ఉన్నప్పుడు," సీత ఇంకా చెప్పింది, "జ్యోతిష్కులు నా జాతకం చూసి, నేను ఒక రోజు అడవిలో ఉంటానని చెప్పారు. అంటే ఇది నాకు ఎప్పటి నుంచో తెలుసు. దయచేసి నన్ను వదిలి వెళ్ళకండి." ఆమె కళ్ళ నుంచి కన్నీళ్ళు జారాయి. రాముడు ఆమెను దగ్గరకు తీసుకున్నాడు. "సీతా, నీ మనసులో నిజంగా ఏముందో తెలియకుండా నిన్ను తీసుకువెళ్ళడం నాకు ఇష్టం లేకపోయింది," అని మృదువుగా అన్నాడు. "సరే, రా. ఇద్దరం కలిసే వెళ్దాం." వాన తర్వాత వచ్చిన ఎండలా సీత ముఖం వెలిగిపోయింది. సంతోషంగా తన నగలు, మంచి బట్టలు, సంపదలన్నీ పేదలకు, సేవకులకు దానం చేసింది. తరువాత రాముడి చేయి పట్టుకుని అడవికి బయలుదేరడానికి సిద్ధమైంది.',
+      },
+    ],
+  },
+  {
+    id: 'yudhishthiras-chariot-touches-the-ground',
+    added: '2026-12-24',
+    epic: 'Mahabharata',
+    chars: ['Yudhiṣṭhira', 'Droṇa', 'Kṛṣṇa', 'Bhīma'],
+    title: { en: 'Yudhiṣṭhira\'s Chariot Touches the Ground', te: 'నేలను తాకిన ధర్మరాజు రథం' },
+    moral: { en: 'A half-truth told to fool someone is still a lie.', te: 'ఎదుటివారిని మోసం చేయడానికి చెప్పే సగం నిజం కూడా అబద్ధమే.' },
+    cover: { bg: 'forest', props: [['person', 196, 134, 1.1, { crown: true, skin: 'fair', cloth: '#3a6ab0' }], ['chariot', 200, 170, 1.7], ['sun', 350, 50, 0.9], ['cloud', 80, 45, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['person', 116, 120, 1, { crown: true, skin: 'fair', cloth: '#3a6ab0' }], ['chariot', 120, 162, 1.6], ['archer', 290, 198, 1.4, { flip: true, skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['arrow', 200, 110, 1, { flip: true }], ['arrow', 210, 140, 0.9, { flip: true }], ['cloud', 220, 40, 0.8]] },
+        en: 'Yudhiṣṭhira, the eldest Pāṇḍava, was famous for one thing above all: he never told a lie. It is said that his truthfulness was so pure that his chariot never touched the earth. It floated a little above the ground, the width of four fingers, wherever he went! Then came the great war of Kurukṣetra. On the Kaurava side fought the Pāṇḍavas\' own beloved teacher, Guru Droṇa. Day after day his arrows swept through the Pāṇḍava army like a forest fire. No one could stand before him. "If this goes on," said Kṛṣṇa gravely, "there will be no Pāṇḍava army left."',
+        te: 'పాండవుల్లో పెద్దవాడైన ధర్మరాజు అన్నింటికంటే ఒక్క విషయంలో ప్రసిద్ధుడు: ఆయన ఎప్పుడూ అబద్ధం చెప్పలేదు. ఆయన సత్యం ఎంత పవిత్రమైనదంటే, ఆయన రథం ఎప్పుడూ నేలను తాకేది కాదని అంటారు. ఎక్కడికి వెళ్ళినా అది నేలకు నాలుగు వేళ్ళ ఎత్తున తేలుతూ వెళ్ళేది! తరువాత కురుక్షేత్ర మహాయుద్ధం వచ్చింది. కౌరవుల పక్షాన పాండవులకు ఎంతో ఇష్టమైన గురువు ద్రోణాచార్యుడే పోరాడుతున్నాడు. రోజు రోజుకూ ఆయన బాణాలు కార్చిచ్చులా పాండవ సైన్యాన్ని చుట్టుముట్టాయి. ఆయన ముందు ఎవరూ నిలవలేకపోయారు. "ఇలాగే జరిగితే పాండవ సైన్యమే మిగలదు," అన్నాడు శ్రీకృష్ణుడు గంభీరంగా.',
+      },
+      {
+        scene: { bg: 'forest', props: [['elephant', 90, 198, 1.1], ['person', 175, 198, 1.5, { raise: true, skin: 'fair', cloth: '#a83a3a' }], ['mace', 205, 196, 1.1], ['person', 255, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['archer', 340, 198, 1.3, { flip: true, skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }]] },
+        en: '"Droṇa loves his son Aśvatthāmā more than his own life," Kṛṣṇa said. "If he hears that Aśvatthāmā is dead, he will put down his bow." Now, in the army there was an elephant also named Aśvatthāmā. Bhīma struck it down with his mace and roared across the battlefield, "Aśvatthāmā is dead!" Droṇa froze. But he did not believe Bhīma. "Only Yudhiṣṭhira never lies," he thought. "I will ask him." He turned to the eldest Pāṇḍava. "Yudhiṣṭhira, tell me truly. Is my son dead?" Yudhiṣṭhira\'s heart was heavy. He did not want to lie, but he did not want his army destroyed either.',
+        te: '"ద్రోణుడికి తన కొడుకు అశ్వత్థామ అంటే ప్రాణం కంటే ఎక్కువ," అన్నాడు కృష్ణుడు. "అశ్వత్థామ చనిపోయాడని వింటే ఆయన విల్లు కింద పెట్టేస్తాడు." సైన్యంలో అశ్వత్థామ అనే పేరుగల ఒక ఏనుగు కూడా ఉంది. భీముడు తన గదతో ఆ ఏనుగును పడగొట్టి, యుద్ధభూమి అంతా వినిపించేలా "అశ్వత్థామ చనిపోయాడు!" అని గర్జించాడు. ద్రోణుడు నిశ్చేష్టుడయ్యాడు. కానీ ఆయన భీముడి మాట నమ్మలేదు. "ధర్మరాజు ఒక్కడే ఎప్పుడూ అబద్ధం చెప్పడు. ఆయననే అడుగుతాను," అనుకున్నాడు. పెద్ద పాండవుడి వైపు తిరిగి, "ధర్మరాజా, నిజం చెప్పు. నా కొడుకు చనిపోయాడా?" అని అడిగాడు. ధర్మరాజు మనసు బరువెక్కింది. అబద్ధం చెప్పడం ఆయనకు ఇష్టం లేదు, కానీ తన సైన్యం నాశనం కావడమూ ఇష్టం లేదు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 116, 160, 1, { crown: true, skin: 'fair', cloth: '#3a6ab0' }], ['chariot', 120, 200, 1.6], ['person', 205, 198, 1.3, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['glow', 310, 198, 1.1], ['person', 310, 198, 1.3, { flip: true, skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['bow', 360, 200, 0.8]] },
+        en: 'At last Yudhiṣṭhira said loudly, "Aśvatthāmā is dead." Then, very softly, he added, "...the elephant." It is said that at that very moment Kṛṣṇa blew his conch, and no one heard those last words. And then something happened that everyone saw. Yudhiṣṭhira\'s chariot, which had always floated above the earth, sank down with a bump. Its wheels touched the ground! Droṇa\'s heart broke. He laid down his bow, sat still in meditation, and soon his spirit rose to heaven like a bright light. Yudhiṣṭhira bowed his head. He had spoken words that were true, but he had spoken them to fool his teacher — and the earth itself knew the difference.',
+        te: 'చివరకు ధర్మరాజు గట్టిగా, "అశ్వత్థామ చనిపోయాడు," అన్నాడు. తరువాత చాలా మెల్లగా, "...ఏనుగు," అని జోడించాడు. సరిగ్గా అదే క్షణంలో కృష్ణుడు తన శంఖం ఊదాడనీ, ఆ చివరి మాట ఎవరికీ వినిపించలేదనీ అంటారు. అప్పుడు అందరూ చూసేలా ఒక సంఘటన జరిగింది. ఎప్పుడూ నేలకు పైన తేలుతూ ఉండే ధర్మరాజు రథం ఒక్కసారిగా కిందికి దిగింది. దాని చక్రాలు నేలను తాకాయి! ద్రోణుడి గుండె బద్దలైంది. ఆయన విల్లు కింద పెట్టి, ధ్యానంలో నిశ్చలంగా కూర్చున్నాడు. కొద్దిసేపటికే ఆయన ఆత్మ ఒక ప్రకాశవంతమైన వెలుగులా స్వర్గానికి వెళ్ళిపోయింది. ధర్మరాజు తల వంచుకున్నాడు. ఆయన చెప్పిన మాటలు నిజమే, కానీ గురువును మోసం చేయడానికే వాటిని చెప్పాడు — ఆ తేడా భూమాతకు కూడా తెలిసిపోయింది.',
+      },
+    ],
+  },
 ];
