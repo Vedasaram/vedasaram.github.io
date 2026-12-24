@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Śaṅkha and Likhita (shankha) — the two brother sages; Likhita ate fruit from his brother's grove without asking, King Sudyumna had his hands cut off as punishment, and they grew back in the Bāhudā river (MBh Śānti, Rājadharma); the Smṛti named after them.
 - [ ] Vipula (vipula) — Devaśarman's pupil who guarded his guru's wife Ruci from Indra by entering her body through yoga, his silence about it, and the vision of the six people on the way home (MBh Anuśāsana).
 - [ ] Jābāli (jabali) — priest at Daśaratha's court who argued at Citrakūṭa that Rāma should take the throne and that the other world is a fiction; Rāma's angry reply and Vasiṣṭha's defence of him (Vālmīki Rāmāyaṇa, Ayodhyā).
 - [ ] Sulabhā (sulabha) — the woman ascetic who entered King Janaka Dharmadhvaja's mind by yoga to test his claim to be free, and her long speech on freedom and the body in his court (MBh Śānti, Mokṣadharma); named among the teachers in the Āśvalāyana Gṛhya Sūtra.
@@ -137,3 +136,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Maṅkaṇaka (mankanaka) — 9 chapters — 2026-12-21
 - [x] Gārgī Vācaknavī (gargi) — 8 chapters — 2026-12-22
 - [x] Maitreyī (maitreyi) — 9 chapters — 2026-12-23
+- [x] Śaṅkha and Likhita (shankha) — 9 chapters — 2026-12-24
