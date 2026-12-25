@@ -317,4 +317,8 @@ window.HI_FILES = [
   'hi/sages/trita.js',
   'hi/kings/kannara.js',
   'hi/sages/satyakama.js',
+  'hi/kings/kumaragupta.js',
+  'hi/sages/kaushika.js',
+  'hi/kings/hemu.js',
+  'hi/sages/rishabha.js',
 ];
