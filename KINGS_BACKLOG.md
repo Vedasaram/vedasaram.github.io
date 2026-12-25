@@ -48,11 +48,15 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Kumārapāla (kumarapala) — Caulukya king of Gujarat (c. 1143–1172), Siddharāja's successor; the years in hiding; wars with Arṇorāja and the Koṅkaṇ Śilāhāras; the Somanātha temple rebuilt; Hemacandra and the ban on killing animals; Jain praise and other views
 - [ ] Prabhāvatī Guptā (prabhavati) — Vākāṭaka queen-regent (c. 385–405+), daughter of Candragupta II; widowed with small sons; the Poona and Riddhapur copper plates; Rāmagiri (Rāmṭek); her son Pravarasena II and the Setubandha
 - [ ] Prolaya Vēma Reḍḍi (vemareddi) — Reḍḍi king of Addaṅki and Koṇḍavīḍu (c. 1325–1353); coastal Āndhra after the fall of Warangal; Śrīśailam and Ahobilam steps; the poet Eṟṟāpragaḍa at his court; his brothers and successors
 - [ ] Chatrapati Sambhājī (sambhaji) — second Maratha king (1681–1689); the quarrel over the succession; wars with the Mughals, Siddis and Portuguese; Sanskrit writings; capture and execution by Aurangzeb; hostile chronicles and modern reassessment
 - [ ] Veṅkaṭapati Rāya II (venkatapati) — last strong Āravīḍu king of Vijayanagara (1586–1614); Penukoṇḍa, Candragiri and Vellore; wars with Golconda; the Nāyakas; Jesuits, Dutch and the Tirupati temple; the succession tragedy after him
+- [ ] Yādava Siṃhaṇa (singhana) — Seuṇa (Yādava) king of Devagiri (c. 1210–1246); wars with the Hoysaḷas, Kākatīyas and Caulukyas of Gujarat; the astronomer Cāṅgadeva; Śārṅgadeva's Saṅgītaratnākara; Devagiri at its height
+- [ ] Rāmacandra of Devagiri (ramachandradeva) — last independent Yādava king (c. 1271–1311); Hemādri's works; ʿAlāʾ al-Dīn Khaljī's raid of 1296; years as a tributary; told from Marathi, Sanskrit and Persian sources
+- [ ] Hammīra of Raṇthambhor (hammiradeva) — last Cauhān king of Raṇthambhor (1283–1301); Nayacandra's Hammīramahākāvya; the refugees he would not hand over; the siege by ʿAlāʾ al-Dīn Khaljī; Amīr Khusrau's account
+- [ ] Rāṇā Hammīr of Mewar (hammir) — recovery of Chitor after the siege of 1303 (c. 1326); the Sisodiyā line begins; bardic tales set against the inscriptions
+- [ ] Rājasiṃha of Mewar (rajsingh) — Mahārāṇā (1652–1680); the Rājsamand lake and its Sanskrit praśasti in stone; sheltering the image of Śrīnāthjī; the war with Aurangzeb over the jizya
 
 Add more when fewer than five remain: e.g. Puṣyamitra Śuṅga, Rudradāman's rival kings, Kumāragupta,
 Yaśodharman, Śaśāṅka, Mihira Bhoja, Dharmapāla, Amoghavarṣa I, Kṛṣṇa III, Vikramāditya VI, Hoysaḷa
@@ -121,3 +125,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Vīra Ballāla III (viraballala) — 8 chapters — 2026-12-22
 - [x] Raghunātha Nāyaka (raghunatha) — 8 chapters — 2026-12-23
 - [x] Tirumala Nāyaka (tirumala) — 8 chapters — 2026-12-24
+- [x] Kumārapāla (kumarapala) — 8 chapters — 2026-12-25
