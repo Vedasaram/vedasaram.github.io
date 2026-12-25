@@ -5976,4 +5976,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'akampana-brings-ravana-the-news',
+    added: '2026-12-25',
+    epic: 'Ramayana',
+    chars: ['Akampana', 'Rāvaṇa', 'Mārīca', 'Rāma'],
+    title: { en: 'Akampana Brings Rāvaṇa the News', te: 'రావణుడికి వార్త తెచ్చిన అకంపనుడు' },
+    moral: { en: 'A true friend warns us before we do wrong — listen to him.', te: 'తప్పు చేయబోతుంటే ఆపే స్నేహితుడే నిజమైన స్నేహితుడు — అతని మాట వినాలి.' },
+    cover: { bg: 'court', props: [['throne', 150, 196, 1.1], ['ravana', 150, 198, 1, { raise: true }], ['demon', 320, 198, 0.75, { color: '#6a7a5a' }]] },
+    pages: [
+      {
+        scene: { bg: 'sea', props: [['lanka', 320, 175, 1.1], ['demon', 130, 150, 0.8, { color: '#6a7a5a', raise: true }], ['cloud', 60, 50, 0.9], ['cloud', 230, 40, 0.7]] },
+        en: 'In the Daṇḍaka forest, at a place called Janasthāna, lived a huge army of rākṣasas led by Khara and Dūṣaṇa. They had attacked Rāma, and Rāma, all alone with his bow, had defeated every one of them. Only one rākṣasa escaped. His name was Akampana. Trembling with fear, he flew faster than the wind across the sea to the golden city of Laṅkā. He rushed into the palace of Rāvaṇa, the ten-headed king. "Your Majesty!" he gasped. "Janasthāna is lost! Khara and his whole army are gone!"',
+        te: 'దండకారణ్యంలో జనస్థానం అనే చోట ఖరుడు, దూషణుడు అనే రాక్షసుల నాయకత్వంలో పెద్ద రాక్షస సైన్యం ఉండేది. వాళ్ళు రాముడి మీద దాడి చేశారు. రాముడు ఒక్కడే తన విల్లుతో వాళ్ళందరినీ ఓడించాడు. ఒకే ఒక్క రాక్షసుడు తప్పించుకున్నాడు. వాడి పేరు అకంపనుడు. భయంతో వణికిపోతూ, వాడు గాలి కంటే వేగంగా సముద్రం దాటి బంగారు నగరమైన లంకకు ఎగిరి వెళ్ళాడు. పది తలల రాజు రావణుడి భవనంలోకి పరుగున వచ్చాడు. "మహారాజా!" అని ఆయాసపడుతూ అన్నాడు. "జనస్థానం పోయింది! ఖరుడు, వాడి సైన్యమంతా నాశనమైపోయారు!"',
+      },
+      {
+        scene: { bg: 'court', props: [['throne', 140, 196, 1.1], ['ravana', 140, 198, 1, { raise: true }], ['demon', 310, 198, 0.65, { color: '#6a7a5a' }]] },
+        en: 'Rāvaṇa\'s twenty eyes blazed with anger. "Who dared to do this?" he roared. "Is it Indra? Is it Yama, the lord of death? I will burn him to ashes!" Akampana fell at his feet. "Great king, first promise that you will not be angry with me for bringing bad news." Rāvaṇa promised. Then Akampana told him everything. "It was Rāma, the son of King Daśaratha. He is young and handsome, with arms like a lion\'s. His arrows flew like golden snakes. Wherever our soldiers ran, they saw Rāma in front of them!"',
+        te: 'రావణుడి ఇరవై కళ్ళూ కోపంతో మండిపోయాయి. "ఈ పని చేసే ధైర్యం ఎవడికి ఉంది?" అని గర్జించాడు. "ఇంద్రుడా? మృత్యుదేవుడైన యముడా? వాణ్ణి బూడిద చేస్తాను!" అకంపనుడు ఆయన కాళ్ళ మీద పడ్డాడు. "మహారాజా, చెడ్డ వార్త తెచ్చినందుకు నా మీద కోపపడనని ముందు మాట ఇవ్వండి." రావణుడు మాట ఇచ్చాడు. అప్పుడు అకంపనుడు జరిగినదంతా చెప్పాడు. "అది దశరథ మహారాజు కొడుకు రాముడు. ఆయన యువకుడు, అందగాడు, సింహం లాంటి బాహువులు ఉన్నవాడు. ఆయన బాణాలు బంగారు పాముల్లా దూసుకొచ్చాయి. మన సైనికులు ఎటు పరుగెత్తినా, ఎదురుగా రాముడే కనిపించాడు!"',
+      },
+      {
+        scene: { bg: 'forest', props: [['chariot', 80, 196, 1.1], ['ravana', 190, 198, 0.85], ['hut', 340, 190, 0.9], ['demon', 300, 198, 0.75, { color: '#7a5a6a', cloth: '#e8a23a', bald: true }]] },
+        en: '"Then I will go and kill him myself!" said Rāvaṇa. "No, my king," said Akampana. "No one can beat Rāma in battle — not even all the gods together. But he has a wife, Sītā, the most beautiful lady in the world. Carry her away by a trick, and Rāma will be lost without her." Rāvaṇa liked this wicked plan. He rode his chariot to the forest home of his old friend Mārīca. But Mārīca was wise. "Who gave you this advice? He is your enemy, not your friend! Rāma is like a sleeping lion. Do not wake him. Go home and enjoy your kingdom." That day, Rāvaṇa listened and went home. But soon his proud heart would forget this good advice…',
+        te: '"అయితే నేనే వెళ్ళి వాణ్ణి చంపుతాను!" అన్నాడు రావణుడు. "వద్దు మహారాజా," అన్నాడు అకంపనుడు. "యుద్ధంలో రాముణ్ణి ఎవరూ గెలవలేరు — దేవతలందరూ కలిసి వచ్చినా గెలవలేరు. కానీ ఆయనకు సీత అనే భార్య ఉంది. ఆమె లోకంలోనే అందరికంటే అందమైనది. ఉపాయంతో ఆమెను ఎత్తుకొస్తే, ఆమె లేకుండా రాముడు బతకలేడు." ఆ చెడ్డ ఆలోచన రావణుడికి నచ్చింది. రథం ఎక్కి అడవిలో ఉన్న తన పాత స్నేహితుడు మారీచుడి దగ్గరకు వెళ్ళాడు. కానీ మారీచుడు తెలివైనవాడు. "ఈ సలహా నీకు ఎవరిచ్చారు? వాడు నీ శత్రువు, స్నేహితుడు కాదు! రాముడు నిద్రపోతున్న సింహం లాంటివాడు. ఆయనను లేపకు. ఇంటికి వెళ్ళి నీ రాజ్యాన్ని సుఖంగా ఏలుకో." ఆ రోజు రావణుడు ఆ మాట విని ఇంటికి తిరిగి వెళ్ళాడు. కానీ త్వరలోనే అతని గర్వం ఆ మంచి సలహాను మరచిపోయేలా చేసింది…',
+      },
+    ],
+  },
+  {
+    id: 'agastya-and-lopamudra',
+    added: '2026-12-25',
+    epic: 'Mahabharata',
+    chars: ['Agastya', 'Lopāmudrā'],
+    title: { en: 'Agastya and Lopāmudrā', te: 'అగస్త్యుడు, లోపాముద్ర' },
+    moral: { en: 'Never take what others need, even when you need something yourself.', te: 'మనకు అవసరమైనా సరే, ఇతరులకు అవసరమైనది తీసుకోకూడదు.' },
+    cover: { bg: 'ashram', props: [['person', 140, 198, 1.5, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['fire', 200, 196, 0.9], ['person', 255, 198, 1.4, { female: true, skin: 'fair', cloth: '#b08a5a', pallu: '#8a6a3a' }], ['sun', 50, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['person', 100, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['cave', 270, 196, 1.3], ['bareTree', 370, 196, 1], ['cloud', 180, 45, 0.9]] },
+        en: 'Sage Agastya was a great hermit who lived alone and owned nothing at all. One day, as he walked through a forest, he saw a strange sight. In a deep pit, some old men were hanging upside down, holding on to a single thin root. "Who are you?" asked Agastya. "We are your ancestors, child," they said sadly. "If our family line ends with you, we cannot rest in peace. Please marry and have a son." Agastya bowed to them. "I will do as you wish." But where would he find a wife as strong in spirit as himself?',
+        te: 'అగస్త్య మహర్షి గొప్ప తపస్వి. ఆయన ఒంటరిగా ఉండేవాడు, ఆయనకు ఏ ఆస్తీ లేదు. ఒక రోజు అడవిలో నడుస్తుంటే ఆయనకు ఒక వింత దృశ్యం కనిపించింది. ఒక లోతైన గుంటలో కొంతమంది ముసలివాళ్ళు ఒకే ఒక సన్నని వేరును పట్టుకుని తలకిందులుగా వేలాడుతున్నారు. "మీరెవరు?" అని అడిగాడు అగస్త్యుడు. "నాయనా, మేము నీ పితృదేవతలం," అన్నారు వాళ్ళు బాధగా. "మన వంశం నీతోనే ఆగిపోతే మాకు శాంతి దొరకదు. దయచేసి పెళ్ళి చేసుకుని ఒక కొడుకును కను." అగస్త్యుడు వారికి నమస్కరించాడు. "మీ కోరిక తీరుస్తాను." కానీ తనంత దృఢమైన మనసున్న భార్య ఆయనకు ఎక్కడ దొరుకుతుంది?',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 110, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 210, 198, 1.4, { skin: 'wheat', cloth: '#7a5ab0', crown: true }], ['person', 290, 198, 1.3, { female: true, skin: 'fair', cloth: '#d04a7a', pallu: '#f0c040' }], ['necklace', 340, 196, 0.6]] },
+        en: 'Using the power of his penance, Agastya made a wonderful baby girl. It is said he took the best of every creature for her — the eyes of the deer, the grace of the swan, the beauty of the lotus. He gave her to the king of Vidarbha, who had long prayed for a child. The happy king named her Lopāmudrā. She grew up wise and lovely. When she was grown, Agastya came to the palace and asked to marry her. The king was worried. How could a princess live in a forest hut? But Lopāmudrā said, "Father, give me to him." She took off her silks and jewels, put on clothes of bark, and followed Agastya into the forest.',
+        te: 'అగస్త్యుడు తన తపశ్శక్తితో ఒక అద్భుతమైన పాపను సృష్టించాడు. ప్రతి జీవిలోని శ్రేష్ఠమైన అందాన్ని ఆమె కోసం తీసుకున్నాడని అంటారు — జింక కళ్ళు, హంస నడక, తామర పువ్వు అందం. సంతానం కోసం ఎంతో కాలంగా తపిస్తున్న విదర్భ రాజుకు ఆ పాపను ఇచ్చాడు. ఆనందంతో రాజు ఆమెకు లోపాముద్ర అని పేరు పెట్టాడు. ఆమె తెలివైన, అందమైన యువతిగా పెరిగింది. ఆమె పెద్దదయ్యాక అగస్త్యుడు రాజభవనానికి వచ్చి ఆమెను పెళ్ళి చేసుకుంటానని అడిగాడు. రాజు దిగులుపడ్డాడు. రాకుమార్తె అడవిలో పర్ణశాలలో ఎలా ఉంటుంది? కానీ లోపాముద్ర, "నాన్నగారూ, నన్ను ఆయనకే ఇవ్వండి," అంది. ఆమె పట్టుచీరలు, నగలు తీసేసి, నార వస్త్రాలు కట్టుకుని, అగస్త్యుడి వెంట అడవికి వెళ్ళింది.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 80, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 145, 198, 1.3, { female: true, skin: 'fair', cloth: '#b08a5a', pallu: '#8a6a3a' }], ['fire', 210, 196, 0.9], ['person', 260, 198, 0.85, { skin: 'wheat', cloth: '#f4ead2' }], ['logs', 290, 198, 0.45]] },
+        en: 'Lopāmudrā served her husband with love. One day she said gently, "Before we raise a family, I would like a home as comfortable as my father\'s. Will you bring some wealth?" Agastya went to three kings. Each opened his treasury. "Show me your accounts," said the sage. In each kingdom, the money coming in was exactly equal to the money going out — every coin was needed for the people. "Then I will take nothing," said Agastya. "Taking it would hurt your subjects." At last he got riches from a proud demon named Ilvala — but that is another story! Soon a son was born, Dṛḍhasyu. As a little boy he carried bundles of firewood for his father\'s sacred fire, so he was also called Idhmavāha, "the firewood-bearer".',
+        te: 'లోపాముద్ర భర్తకు ప్రేమతో సేవ చేసింది. ఒక రోజు ఆమె మృదువుగా అంది, "మనం సంసారం మొదలుపెట్టే ముందు, నా పుట్టింటిలా సౌకర్యంగా ఉండే ఇల్లు కావాలని ఉంది. కొంత ధనం తీసుకురాగలరా?" అగస్త్యుడు ముగ్గురు రాజుల దగ్గరకు వెళ్ళాడు. ప్రతి రాజూ తన ఖజానా తెరిచాడు. "మీ లెక్కలు చూపించండి," అన్నాడు మహర్షి. ప్రతి రాజ్యంలోనూ వచ్చే ధనం, పోయే ధనం సరిగ్గా సమానంగా ఉన్నాయి — ప్రతి నాణెమూ ప్రజల కోసం అవసరమే. "అయితే నేను ఏమీ తీసుకోను," అన్నాడు అగస్త్యుడు. "తీసుకుంటే మీ ప్రజలకు కష్టం కలుగుతుంది." చివరకు ఇల్వలుడు అనే గర్విష్ఠుడైన రాక్షసుడి దగ్గర ధనం పొందాడు — అది మరో కథ! కొంత కాలానికి వారికి దృఢస్యుడు అనే కొడుకు పుట్టాడు. చిన్నతనంలోనే వాడు తండ్రి యజ్ఞానికి కట్టెల మోపులు మోసుకొచ్చేవాడు. అందుకే వాణ్ణి ఇధ్మవాహుడు, అంటే "కట్టెలు మోసేవాడు" అని కూడా పిలిచారు.',
+      },
+    ],
+  },
+  {
+    id: 'bharadvaja-shows-the-way-to-chitrakuta',
+    added: '2026-12-25',
+    epic: 'Ramayana',
+    chars: ['Bharadvāja', 'Rāma', 'Sītā', 'Lakṣmaṇa'],
+    title: { en: 'Sage Bharadvāja Shows the Way to Citrakūṭa', te: 'చిత్రకూటానికి దారి చూపిన భరద్వాజ మహర్షి' },
+    moral: { en: 'Even when choosing for yourself, think of the peace of others.', te: 'మన గురించి నిర్ణయం తీసుకునేటప్పుడు కూడా ఇతరుల ప్రశాంతతను ఆలోచించాలి.' },
+    cover: { bg: 'mountain', props: [['hut', 320, 192, 1], ['person', 130, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 185, 198, 1.3, { female: true, skin: 'fair', cloth: '#e8a23a', pallu: '#c0392b' }], ['person', 240, 198, 1.3, { skin: 'fair', cloth: '#c0392b' }], ['bird', 60, 120, 1.2, { color: '#2a6ab0', wing: '#3aa08a' }]] },
+    pages: [
+      {
+        scene: { bg: 'river', props: [['hut', 320, 186, 0.9], ['fire', 260, 186, 0.8], ['person', 225, 188, 1.2, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 70, 190, 1.2, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 115, 190, 1.15, { female: true, skin: 'fair', cloth: '#e8a23a', pallu: '#c0392b' }], ['person', 160, 190, 1.15, { skin: 'fair', cloth: '#c0392b' }]] },
+        en: 'After crossing the river Gaṅgā, Rāma, Sītā and Lakṣmaṇa walked through the forest all day. Toward evening they reached Prayāga, where the white Gaṅgā meets the dark blue Yamunā. "Look, brother," said Rāma. "Smoke is rising over the trees. A sage must be lighting his sacred fire." It was the ashram of the great sage Bharadvāja. Rāma folded his hands. "I am Rāma, son of Daśaratha. This is my wife Sītā, and my brother Lakṣmaṇa." Bharadvāja\'s face shone with joy. "I knew you would come," he said, and welcomed them with fruits, roots and cool water.',
+        te: 'గంగానదిని దాటిన తరువాత రాముడు, సీతాదేవి, లక్ష్మణుడు రోజంతా అడవిలో నడిచారు. సాయంత్రానికి వాళ్ళు ప్రయాగ చేరుకున్నారు. అక్కడ తెల్లని గంగ నల్లని యమునతో కలుస్తుంది. "తమ్ముడూ, చూడు," అన్నాడు రాముడు. "చెట్ల మీదుగా పొగ పైకి లేస్తోంది. ఎవరో మహర్షి యజ్ఞాగ్ని వెలిగిస్తున్నారు." అది గొప్ప భరద్వాజ మహర్షి ఆశ్రమం. రాముడు చేతులు జోడించాడు. "నేను దశరథుని కుమారుడైన రాముడిని. ఈమె నా భార్య సీత, ఇతను నా తమ్ముడు లక్ష్మణుడు." భరద్వాజుడి ముఖం ఆనందంతో వెలిగిపోయింది. "మీరు వస్తారని నాకు తెలుసు," అంటూ వారికి పండ్లు, దుంపలు, చల్లని నీళ్ళు ఇచ్చి ఆదరించాడు.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 110, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['person', 190, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['peak', 270, 196, 0.7], ['bird', 240, 90, 1.1, { color: '#2a6ab0', wing: '#3aa08a' }], ['elephant', 50, 198, 0.6]] },
+        en: '"Stay here with me, Rāma," said the sage. "This is a holy and peaceful place." Rāma thought for a moment. "Revered sage, Ayodhyā is not far from here. People will hear that I am here and come in crowds to see me. That will disturb your ashram. Please tell us of a quiet place farther away." Bharadvāja smiled at his wisdom. "Then go to Citrakūṭa," he said. "It is a lovely hill about ten krośas from here. Peacocks dance there, elephants roam, and honey drips from the trees. Waterfalls sing on its rocks. Many great sages have done penance there. You will be happy there."',
+        te: '"రామా, నాతో ఇక్కడే ఉండు," అన్నాడు మహర్షి. "ఇది పవిత్రమైన, ప్రశాంతమైన చోటు." రాముడు ఒక్క క్షణం ఆలోచించాడు. "పూజ్య మహర్షీ, అయోధ్య ఇక్కడికి దూరం కాదు. నేను ఇక్కడ ఉన్నానని తెలిస్తే ప్రజలు గుంపులు గుంపులుగా నన్ను చూడటానికి వస్తారు. దాని వల్ల మీ ఆశ్రమానికి ఇబ్బంది కలుగుతుంది. దయచేసి ఇంకా దూరంగా ఉండే ఏదైనా ప్రశాంతమైన చోటు చెప్పండి." ఆయన వివేకానికి భరద్వాజుడు చిరునవ్వు నవ్వాడు. "అయితే చిత్రకూటానికి వెళ్ళు," అన్నాడు. "అది ఇక్కడి నుండి పది క్రోసుల దూరంలో ఉన్న అందమైన కొండ. అక్కడ నెమళ్ళు నాట్యం చేస్తాయి, ఏనుగులు తిరుగుతాయి, చెట్ల నుండి తేనె కారుతుంది. రాళ్ళ మీద జలపాతాలు పాటలు పాడుతాయి. ఎందరో మహర్షులు అక్కడ తపస్సు చేశారు. నువ్వు అక్కడ సంతోషంగా ఉంటావు."',
+      },
+      {
+        scene: { bg: 'river', props: [['tree', 340, 186, 1.4], ['person', 280, 190, 1.2, { female: true, skin: 'fair', cloth: '#e8a23a', pallu: '#c0392b', raise: true }], ['person', 220, 190, 1.2, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 165, 190, 1.15, { skin: 'fair', cloth: '#c0392b' }], ['logs', 80, 192, 0.7]] },
+        en: 'Next morning the sage showed them the way. "Cross the Yamunā, and you will find a huge banyan tree called Śyāma. From there, walk on to Citrakūṭa." The brothers tied logs together with creepers and made a raft. Lakṣmaṇa made a soft seat of leaves for Sītā. In the middle of the river, Sītā folded her hands. "Mother Yamunā, bless my husband to keep his promise and return home safely." On the far bank she bowed to the great banyan tree and prayed the same prayer. They walked on through forests full of flowers until Citrakūṭa rose green before them. There Lakṣmaṇa built a cosy hut of wood and leaves, and their forest life began.',
+        te: 'మరుసటి రోజు ఉదయం మహర్షి వారికి దారి చూపించాడు. "యమునా నదిని దాటితే శ్యామం అనే ఒక పెద్ద మర్రిచెట్టు కనిపిస్తుంది. అక్కడి నుండి చిత్రకూటానికి నడవండి." అన్నదమ్ములిద్దరూ కట్టెలను తీగలతో కట్టి ఒక తెప్ప తయారు చేశారు. లక్ష్మణుడు సీతాదేవి కోసం ఆకులతో మెత్తని ఆసనం చేశాడు. నది మధ్యలో సీతాదేవి చేతులు జోడించింది. "యమునా తల్లీ, నా భర్త తన ప్రతిజ్ఞ నెరవేర్చి క్షేమంగా ఇంటికి తిరిగి వచ్చేలా దీవించు." ఆవలి ఒడ్డున ఆ పెద్ద మర్రిచెట్టుకు నమస్కరించి అదే విధంగా ప్రార్థించింది. పూలతో నిండిన అడవుల గుండా నడుస్తూ వెళ్ళగా, పచ్చని చిత్రకూట పర్వతం వారి ఎదుట కనిపించింది. అక్కడ లక్ష్మణుడు కర్రలు, ఆకులతో ఒక చక్కని పర్ణశాల కట్టాడు. అలా వారి అరణ్యవాసం మొదలైంది.',
+      },
+    ],
+  },
 ];

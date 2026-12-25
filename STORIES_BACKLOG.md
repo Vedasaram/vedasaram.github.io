@@ -239,11 +239,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Bhīma and the False Brahmin Jaṭāsura (Mahābhārata) — bhima-and-the-false-brahmin-jatasura
 - [x] Sītā Insists on Going to the Forest (Rāmāyaṇa) — sita-insists-on-going-to-the-forest
 - [x] Yudhiṣṭhira's Chariot Touches the Ground (Mahābhārata) — yudhishthiras-chariot-touches-the-ground
+- [x] Akampana Brings Rāvaṇa the News (Rāmāyaṇa) — akampana-brings-ravana-the-news
+- [x] Agastya and Lopāmudrā (Mahābhārata) — agastya-and-lopamudra
+- [x] Sage Bharadvāja Shows the Way to Citrakūṭa (Rāmāyaṇa) — bharadvaja-shows-the-way-to-chitrakuta
 
 ## Next
-- [ ] Akampana Brings Rāvaṇa the News (Rāmāyaṇa) — Akampana, Rāvaṇa
-- [ ] Agastya and Lopāmudrā (Mahābhārata) — Agastya, Lopāmudrā
-- [ ] Sage Bharadvāja Shows the Way to Citrakūṭa (Rāmāyaṇa) — Bharadvāja, Rāma, Sītā
 - [ ] The Proud Brahmin and the Wise Butcher (Mahābhārata) — Kauśika, Dharmavyādha
 - [ ] Sage Śarabhaṅga Waits to Meet Rāma (Rāmāyaṇa) — Śarabhaṅga, Indra, Rāma
 - [ ] Vidulā Wakes Up Her Son's Courage (Mahābhārata) — Vidulā, Kuntī
