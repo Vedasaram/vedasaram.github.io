@@ -242,11 +242,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Akampana Brings Rāvaṇa the News (Rāmāyaṇa) — akampana-brings-ravana-the-news
 - [x] Agastya and Lopāmudrā (Mahābhārata) — agastya-and-lopamudra
 - [x] Sage Bharadvāja Shows the Way to Citrakūṭa (Rāmāyaṇa) — bharadvaja-shows-the-way-to-chitrakuta
+- [x] The Proud Brahmin and the Wise Butcher (Mahābhārata) — the-proud-brahmin-and-the-wise-butcher
+- [x] Sage Śarabhaṅga Waits to Meet Rāma (Rāmāyaṇa) — sharabhanga-waits-to-meet-rama
+- [x] Vidulā Wakes Up Her Son's Courage (Mahābhārata) — vidula-wakes-up-her-sons-courage
 
 ## Next
-- [ ] The Proud Brahmin and the Wise Butcher (Mahābhārata) — Kauśika, Dharmavyādha
-- [ ] Sage Śarabhaṅga Waits to Meet Rāma (Rāmāyaṇa) — Śarabhaṅga, Indra, Rāma
-- [ ] Vidulā Wakes Up Her Son's Courage (Mahābhārata) — Vidulā, Kuntī
 - [ ] Ayodhyā Follows Rāma to the Tamasā River (Rāmāyaṇa) — Rāma, Sumantra
 - [ ] The Proud Silk-Cotton Tree and the Wind (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
 - [ ] Rāma's Boyhood with His Three Brothers (Rāmāyaṇa) — Rāma, Lakṣmaṇa, Bharata, Śatrughna

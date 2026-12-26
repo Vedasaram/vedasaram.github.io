@@ -6054,4 +6054,87 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'the-proud-brahmin-and-the-wise-butcher',
+    added: '2026-12-26',
+    epic: 'Mahabharata',
+    chars: ['Kauśika', 'Dharmavyādha'],
+    title: { en: 'The Proud Brahmin and the Wise Butcher', te: 'గర్వించిన బ్రాహ్మణుడు, జ్ఞాని అయిన ధర్మవ్యాధుడు' },
+    moral: { en: 'Doing your own duty with love is the greatest penance.', te: 'మన ధర్మాన్ని ప్రేమతో చేయడమే అన్నిటికంటే గొప్ప తపస్సు.' },
+    cover: { bg: 'village', props: [['person', 150, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2' }], ['person', 240, 198, 1.4, { skin: 'dark', cloth: '#a8392a', top: '#e8a23a' }], ['bird', 60, 110, 1.1, { color: '#f4f4f4', wing: '#ddd' }], ['sun', 350, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['tree', 220, 196, 1.4], ['bird', 240, 112, 1, { color: '#f4f4f4', wing: '#ddd' }], ['person', 150, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2' }], ['cloud', 80, 45, 0.9]] },
+        en: 'Long ago there lived a young brahmin named Kauśika. He had learned all the Vedas, and he did hard penance in the forest. One day he sat under a tree, chanting his prayers. High on a branch sat a white crane. Suddenly — plop! — the bird\'s droppings fell right on his head. Kauśika looked up in fury. His eyes blazed with the power of his penance, and the poor crane fell from the branch and lay still on the ground. Kauśika stared at the little white bird. His anger melted into sorrow. "What have I done?" he whispered. "I let my temper rule me." Sadly, he walked to the village to beg for his food.',
+        te: 'చాలా కాలం క్రితం కౌశికుడు అనే ఒక యువ బ్రాహ్మణుడు ఉండేవాడు. అతడు వేదాలన్నీ చదువుకున్నాడు, అడవిలో కఠినమైన తపస్సు చేసేవాడు. ఒక రోజు అతడు ఒక చెట్టు కింద కూర్చుని మంత్రాలు జపిస్తున్నాడు. పైన కొమ్మ మీద ఒక తెల్లని కొంగ కూర్చుని ఉంది. అకస్మాత్తుగా ఆ కొంగ రెట్ట సరిగ్గా అతని తల మీద పడింది! కౌశికుడు కోపంగా పైకి చూశాడు. తపశ్శక్తితో అతని కళ్ళు మండిపోయాయి. పాపం, ఆ కొంగ కొమ్మ మీద నుండి కింద పడి కదలకుండా ఉండిపోయింది. ఆ చిన్న తెల్లని పక్షిని చూసి కౌశికుడి కోపం బాధగా మారింది. "అయ్యో, ఎంత పని చేశాను!" అని గొణిగాడు. "నా కోపానికి నేను లొంగిపోయాను." దిగులుగా భిక్ష కోసం గ్రామంలోకి నడిచాడు.',
+      },
+      {
+        scene: { bg: 'village', props: [['person', 110, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2' }], ['person', 220, 198, 1.35, { female: true, skin: 'wheat', cloth: '#2a8a6a', pallu: '#e8a23a' }], ['pot', 255, 198, 0.8], ['person', 300, 198, 1.35, { skin: 'wheat', cloth: '#3a6ab0' }]] },
+        en: 'He stopped at a house and called, "Bhikṣāṃ dehi — alms, please!" "Please wait a moment, sir," answered the lady of the house. Just then her husband came home, tired and hungry. She washed his feet, gave him water and served his meal. Only then did she come out with food for Kauśika. "You kept me waiting!" he snapped. "Do you not know who I am?" The lady answered calmly, "Forgive me, sir. Caring for my family is my duty. And please do not look at me so angrily — I am not a crane in a tree!" Kauśika gasped. How could she know? No one had seen him in the forest!',
+        te: 'ఒక ఇంటి ముందు ఆగి "భిక్షాం దేహి!" అని పిలిచాడు. "ఒక్క క్షణం ఆగండి స్వామీ," అని ఇంటి ఇల్లాలు జవాబిచ్చింది. సరిగ్గా అప్పుడే ఆమె భర్త అలసిపోయి, ఆకలితో ఇంటికి వచ్చాడు. ఆమె అతని కాళ్ళు కడిగి, మంచినీళ్ళు ఇచ్చి, భోజనం వడ్డించింది. ఆ తరువాతే కౌశికుడి కోసం భిక్ష తీసుకుని బయటకు వచ్చింది. "నన్ను ఇంతసేపు నిలబెడతావా!" అని అతడు విసుక్కున్నాడు. "నేనెవరో నీకు తెలియదా?" ఆ ఇల్లాలు ప్రశాంతంగా అంది, "క్షమించండి స్వామీ. నా కుటుంబాన్ని చూసుకోవడం నా ధర్మం. అయినా నన్ను అంత కోపంగా చూడకండి — నేను చెట్టు మీది కొంగను కాను!" కౌశికుడు నివ్వెరపోయాడు. ఈమెకు ఎలా తెలిసింది? అడవిలో తనను ఎవరూ చూడలేదే!',
+      },
+      {
+        scene: { bg: 'village', props: [['person', 120, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2' }], ['person', 200, 198, 1.4, { skin: 'dark', cloth: '#a8392a', top: '#e8a23a', raise: true }], ['scales', 250, 198, 0.6], ['sun', 60, 50, 0.8]] },
+        en: 'The lady smiled. "If you truly want to learn what dharma is, go to the city of Mithilā. Ask for a man named Dharmavyādha." Kauśika walked for many days to Mithilā. In the busy market he found the man — not a sage at all, but a butcher, selling meat at his little shop! Kauśika frowned. "What can a butcher teach me?" But the butcher stood up and bowed. "Welcome, revered sir. The good lady sent you here, did she not? I know why you have come." Kauśika\'s mouth fell open. This was the second wonder in just a few days.',
+        te: 'ఆ ఇల్లాలు చిరునవ్వు నవ్వింది. "ధర్మం అంటే ఏమిటో నిజంగా తెలుసుకోవాలంటే మిథిలా నగరానికి వెళ్ళండి. అక్కడ ధర్మవ్యాధుడు అనే వ్యక్తిని కలవండి." కౌశికుడు ఎన్నో రోజులు నడిచి మిథిలకు చేరుకున్నాడు. రద్దీగా ఉన్న బజారులో ఆ వ్యక్తి కనిపించాడు — అతడు మహర్షి కాదు, తన చిన్న అంగడిలో మాంసం అమ్ముకునే ఒక కసాయి! కౌశికుడు ముఖం చిట్లించాడు. "ఒక కసాయి నాకేం నేర్పగలడు?" కానీ ధర్మవ్యాధుడు లేచి నిలబడి నమస్కరించాడు. "రండి స్వామీ, స్వాగతం. ఆ పతివ్రత మిమ్మల్ని ఇక్కడికి పంపింది కదా? మీరు ఎందుకు వచ్చారో నాకు తెలుసు." కౌశికుడు నోరు తెరిచి అలాగే ఉండిపోయాడు. కొన్ని రోజుల్లోనే ఇది రెండో అద్భుతం!',
+      },
+      {
+        scene: { bg: 'village', props: [['person', 70, 198, 1.3, { skin: 'wheat', cloth: '#f4ead2' }], ['person', 150, 198, 1.35, { skin: 'dark', cloth: '#a8392a', top: '#e8a23a' }], ['person', 225, 198, 1.2, { skin: 'dark', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 270, 198, 1.15, { female: true, skin: 'dark', cloth: '#f4f4f4', hair: '#ddd', pallu: '#c9952a' }], ['hut', 345, 196, 0.8]] },
+        en: 'Dharmavyādha took Kauśika to his home. Inside sat an old man and an old woman. The butcher bowed at their feet, fed them and fanned them gently. "These are my gods," he said. "This trade came to me from my family. I do it honestly. I never cheat, I speak the truth, and I serve my mother and father with all my heart. That is my whole penance." Then he looked kindly at Kauśika. "But you, sir, left your own old parents to go to the forest. They weep for you every day. Go home and care for them." Kauśika folded his hands. "You are my teacher," he said — and he hurried home to his parents.',
+        te: 'ధర్మవ్యాధుడు కౌశికుడిని తన ఇంటికి తీసుకువెళ్ళాడు. లోపల ఒక ముసలాయన, ఒక ముసలావిడ కూర్చుని ఉన్నారు. ధర్మవ్యాధుడు వారి పాదాలకు నమస్కరించి, అన్నం పెట్టి, మెల్లగా విసనకర్రతో విసిరాడు. "వీళ్ళే నా దేవుళ్ళు," అన్నాడు. "ఈ వృత్తి నాకు మా వంశం నుండి వచ్చింది. దీన్ని నిజాయితీగా చేస్తాను. ఎవరినీ మోసం చేయను, ఎప్పుడూ నిజమే మాట్లాడతాను, నా తల్లిదండ్రులను మనస్ఫూర్తిగా సేవిస్తాను. అదే నా తపస్సంతా." తరువాత కౌశికుడి వైపు దయగా చూశాడు. "కానీ స్వామీ, మీరు వృద్ధులైన మీ తల్లిదండ్రులను వదిలి అడవికి వెళ్ళారు. వారు రోజూ మీ కోసం కన్నీళ్ళు పెడుతున్నారు. ఇంటికి వెళ్ళి వారిని చూసుకోండి." కౌశికుడు చేతులు జోడించాడు. "మీరే నా గురువు," అని, తన తల్లిదండ్రుల దగ్గరకు గబగబా బయలుదేరాడు.',
+      },
+    ],
+  },
+  {
+    id: 'sharabhanga-waits-to-meet-rama',
+    added: '2026-12-26',
+    epic: 'Ramayana',
+    chars: ['Śarabhaṅga', 'Indra', 'Rāma', 'Sītā', 'Lakṣmaṇa'],
+    title: { en: 'Sage Śarabhaṅga Waits to Meet Rāma', te: 'రాముడి కోసం ఎదురుచూసిన శరభంగ మహర్షి' },
+    moral: { en: 'A patient, loving heart is rewarded in the end.', te: 'ఓపికగా, ప్రేమగా ఎదురుచూసే మనసుకు చివరకు ఫలితం దక్కుతుంది.' },
+    cover: { bg: 'ashram', props: [['glow', 120, 196, 1.2], ['person', 120, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 200, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['chariot', 300, 90, 0.9], ['cloud', 260, 95, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['glow', 290, 110, 1.3], ['chariot', 290, 110, 1.1], ['cloud', 300, 115, 1.1], ['person', 80, 198, 1.35, { skin: 'blue', cloth: '#f0c040', tilak: true, raise: true }], ['person', 125, 198, 1.3, { female: true, skin: 'fair', cloth: '#e8a23a', pallu: '#c0392b' }], ['person', 170, 198, 1.3, { skin: 'fair', cloth: '#c0392b' }]] },
+        en: 'Deep in the Daṇḍaka forest, Rāma, Sītā and Lakṣmaṇa walked toward the āśrama of the old sage Śarabhaṅga. Suddenly Rāma stopped and pointed. Above the trees floated a shining chariot, pulled by green horses. A great lord in dazzling clothes and earrings stood beside the sage, and a white royal umbrella shaded his head. Heavenly singers stood all around him. "Look, Lakṣmaṇa!" said Rāma. "That must be Indra, the king of the gods. Stay here with Sītā for a moment. I will go ahead and see."',
+        te: 'దండకారణ్యం లోపల రాముడు, సీతాదేవి, లక్ష్మణుడు వృద్ధుడైన శరభంగ మహర్షి ఆశ్రమం వైపు నడుస్తున్నారు. అకస్మాత్తుగా రాముడు ఆగి వేలితో చూపించాడు. చెట్ల పైన ఆకుపచ్చని గుర్రాలు లాగే ఒక మెరిసే రథం తేలుతోంది. మెరిసిపోయే వస్త్రాలు, కుండలాలు ధరించిన ఒక గొప్ప ప్రభువు మహర్షి పక్కన నిలబడి ఉన్నాడు. ఆయన తల మీద తెల్లని రాజఛత్రం ఉంది. చుట్టూ దేవలోకపు గాయకులు నిలబడి ఉన్నారు. "లక్ష్మణా, చూడు!" అన్నాడు రాముడు. "ఆయన దేవతల రాజైన ఇంద్రుడు అయి ఉండాలి. నువ్వు కాసేపు సీతతో ఇక్కడే ఉండు. నేను ముందుకు వెళ్ళి చూస్తాను."',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 130, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['person', 210, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['chariot', 330, 70, 0.7], ['cloud', 340, 75, 0.8], ['fire', 60, 196, 0.8]] },
+        en: 'Indra saw Rāma coming and smiled. "Rāma is here," he told the sage. "I will not meet him now. When he has finished his great work, then I will see him." And the shining chariot rose away into the sky. Rāma bowed at the sage\'s feet. Śarabhaṅga\'s old eyes filled with happy tears. "Indra came to take me to the world of Brahmā," he said. "But I heard that you were near, Rāma, and I would not go before I had seen you. Now my wish is complete. Please take all the good merit of my penance." Rāma folded his hands. "I will earn my own merit, revered sage. Only tell me where we may live in this forest."',
+        te: 'రాముడు రావడం చూసి ఇంద్రుడు చిరునవ్వు నవ్వాడు. "రాముడు వచ్చాడు," అని మహర్షితో అన్నాడు. "ఇప్పుడు నేను ఆయనను కలవను. ఆయన తన గొప్ప కార్యం పూర్తి చేసిన తరువాత కలుస్తాను." అలా అని ఆ మెరిసే రథం ఆకాశంలోకి ఎగిరిపోయింది. రాముడు మహర్షి పాదాలకు నమస్కరించాడు. శరభంగుడి ముసలి కళ్ళలో ఆనందబాష్పాలు నిండాయి. "నన్ను బ్రహ్మలోకానికి తీసుకువెళ్ళడానికి ఇంద్రుడు వచ్చాడు," అన్నాడు ఆయన. "కానీ రామా, నువ్వు దగ్గరలో ఉన్నావని విని, నిన్ను చూడకుండా వెళ్ళకూడదని ఆగిపోయాను. ఇప్పుడు నా కోరిక తీరింది. నా తపస్సు వల్ల వచ్చిన పుణ్యమంతా నువ్వే తీసుకో." రాముడు చేతులు జోడించాడు. "పూజ్య మహర్షీ, నా పుణ్యాన్ని నేనే సంపాదించుకుంటాను. ఈ అడవిలో మేము ఎక్కడ ఉండవచ్చో మాత్రం చెప్పండి."',
+      },
+      {
+        scene: { bg: 'ashram', props: [['glow', 200, 150, 1.6], ['fire', 200, 196, 1.3], ['person', 200, 140, 1.1, { skin: 'fair', cloth: '#f0c040' }], ['person', 80, 198, 1.35, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 120, 198, 1.3, { female: true, skin: 'fair', cloth: '#e8a23a', pallu: '#c0392b' }], ['person', 300, 198, 1.3, { skin: 'fair', cloth: '#c0392b' }]] },
+        en: '"Walk along the river to my friend Sutīkṣṇa," said the sage. "He will guide you. Now, my child, watch me for a moment." Śarabhaṅga lit his sacred fire and poured in ghee with a prayer. Then, calm and smiling, he stepped into its golden light. His old, tired body was gone. Out of the brightness rose a shining young figure, glowing like fire, and it went up to the world of Brahmā. Rāma, Sītā and Lakṣmaṇa watched with folded hands. Soon all the sages of the forest gathered around Rāma. "Protect us from the rākṣasas," they begged. "I will," Rāma promised. "That is why I have come."',
+        te: '"నది వెంట నడిచి నా మిత్రుడు సుతీక్ష్ణ మహర్షి దగ్గరకు వెళ్ళు," అన్నాడు మహర్షి. "ఆయన మీకు దారి చూపిస్తాడు. ఇప్పుడు నాయనా, ఒక్క క్షణం నన్ను చూడు." శరభంగుడు తన యజ్ఞాగ్నిని వెలిగించి, మంత్రం చెబుతూ నెయ్యి వేశాడు. తరువాత ప్రశాంతంగా, చిరునవ్వుతో ఆ బంగారు వెలుగులోకి అడుగు పెట్టాడు. ఆయన ముసలి, అలసిన శరీరం మాయమైంది. ఆ వెలుగులో నుండి అగ్నిలా ప్రకాశించే ఒక యువ రూపం పైకి లేచి బ్రహ్మలోకానికి వెళ్ళింది. రాముడు, సీతాదేవి, లక్ష్మణుడు చేతులు జోడించి చూస్తూ నిలబడ్డారు. కొద్దిసేపట్లోనే అడవిలోని మునులంతా రాముడి చుట్టూ చేరారు. "రాక్షసుల నుండి మమ్మల్ని కాపాడు," అని వేడుకున్నారు. "తప్పకుండా కాపాడతాను," అని రాముడు మాట ఇచ్చాడు. "అందుకే నేను వచ్చాను."',
+      },
+    ],
+  },
+  {
+    id: 'vidula-wakes-up-her-sons-courage',
+    added: '2026-12-26',
+    epic: 'Mahabharata',
+    chars: ['Vidulā', 'Kuntī', 'Kṛṣṇa'],
+    title: { en: 'Vidulā Wakes Up Her Son\'s Courage', te: 'కొడుకులో ధైర్యాన్ని మేల్కొలిపిన విదుల' },
+    moral: { en: 'Falling down is not failure — staying down is. Rise and try again.', te: 'పడిపోవడం ఓటమి కాదు — లేవకపోవడమే ఓటమి. లేచి మళ్ళీ ప్రయత్నించు.' },
+    cover: { bg: 'palace', props: [['person', 150, 198, 1.5, { female: true, skin: 'fair', cloth: '#7a2a8a', pallu: '#f0c040', crown: true, raise: true }], ['archer', 240, 198, 1.4, { skin: 'wheat', cloth: '#3a6ab0', crown: true }], ['fire', 340, 196, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 150, 198, 1.45, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 240, 198, 1.4, { female: true, skin: 'fair', cloth: '#f4f4f4', hair: '#ddd', pallu: '#ddd', raise: true }], ['cloud', 60, 45, 0.8]] },
+        en: 'Before the great war of Kurukṣetra, Kṛṣṇa went to Hastināpura to make peace. But Duryodhana would not give the Pāṇḍavas even five small villages. Before going back, Kṛṣṇa went to see Kuntī, the mother of the Pāṇḍavas. "Aunt, what message shall I take to your sons?" he asked. Kuntī\'s eyes flashed. "Tell Yudhiṣṭhira that he must not sit quietly while his kingdom is taken away. And tell him an old story, Kṛṣṇa — the story of brave Queen Vidulā and her son."',
+        te: 'కురుక్షేత్ర మహాయుద్ధానికి ముందు శ్రీకృష్ణుడు సంధి కోసం హస్తినాపురానికి వెళ్ళాడు. కానీ దుర్యోధనుడు పాండవులకు ఐదు చిన్న గ్రామాలు కూడా ఇవ్వనన్నాడు. తిరిగి వెళ్ళే ముందు శ్రీకృష్ణుడు పాండవుల తల్లి కుంతీదేవిని చూడటానికి వెళ్ళాడు. "అత్తా, నీ కొడుకులకు ఏం సందేశం తీసుకువెళ్ళమంటావు?" అని అడిగాడు. కుంతీదేవి కళ్ళు మెరిశాయి. "రాజ్యాన్ని లాక్కుంటుంటే ధర్మరాజు మౌనంగా కూర్చోకూడదని చెప్పు. ఇంకా కృష్ణా, అతనికి ఒక పాత కథ చెప్పు — ధైర్యవంతురాలైన విదుల రాణి, ఆమె కొడుకు కథ."',
+      },
+      {
+        scene: { bg: 'palace', props: [['lying', 140, 196, 1.2, { skin: 'wheat', cloth: '#3a6ab0' }], ['person', 280, 198, 1.5, { female: true, skin: 'fair', cloth: '#7a2a8a', pallu: '#f0c040', crown: true, raise: true }], ['fire', 340, 196, 0.7]] },
+        en: 'Long ago, Vidulā was a wise and fearless queen. Her son Sañjaya lost a battle to the king of Sindhu. He came home and lay on his bed with his face turned to the wall. He would not eat, he would not talk, and he would not get up. Vidulā marched into his room. "Get up, my son!" she said. "Why do you lie here like someone who has given up? Look at the fire. A fire of good wood blazes up brightly, even for a moment. A fire of wet straw only smokes and smokes. Be the bright fire, Sañjaya, not the smoke!"',
+        te: 'చాలా కాలం క్రితం విదుల అనే తెలివైన, భయమెరుగని రాణి ఉండేది. ఆమె కొడుకు సంజయుడు సింధు దేశపు రాజుతో యుద్ధంలో ఓడిపోయాడు. ఇంటికి వచ్చి గోడ వైపు ముఖం తిప్పుకుని మంచం మీద పడుకున్నాడు. అన్నం తినడు, ఎవరితో మాట్లాడడు, లేవడు. విదుల వడివడిగా అతని గదిలోకి వచ్చింది. "లే నాయనా!" అంది. "అన్నీ వదిలేసినవాడిలా ఎందుకు ఇక్కడ పడుకున్నావు? ఆ నిప్పును చూడు. మంచి కట్టెల మంట ఒక్క క్షణమైనా ప్రకాశవంతంగా మండుతుంది. తడి గడ్డి మంట మాత్రం పొగ పెడుతూనే ఉంటుంది. సంజయా, నువ్వు ఆ వెలిగే మంటలా ఉండు, పొగలా కాదు!"',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 90, 198, 1.4, { female: true, skin: 'fair', cloth: '#7a2a8a', pallu: '#f0c040', crown: true }], ['archer', 200, 198, 1.45, { skin: 'wheat', cloth: '#3a6ab0', crown: true }], ['chariot', 320, 198, 1.1], ['sun', 360, 45, 0.8]] },
+        en: 'Sañjaya turned over slowly. "Mother, if I go to war and do not come back, what good will a kingdom be to you?" Vidulā sat beside him and held his hand. "I love you more than anything in the world," she said softly. "That is exactly why I cannot watch you give up. Your people are waiting for their king. Your friends are still loyal. Gather them, make a plan, and try again!" Her words woke something inside him. Sañjaya stood up, called his friends and won back his kingdom. "Tell my sons this story," Kuntī said to Kṛṣṇa. And Kṛṣṇa carried her brave words to the Pāṇḍavas.',
+        te: 'సంజయుడు మెల్లగా ఇటు తిరిగాడు. "అమ్మా, నేను యుద్ధానికి వెళ్ళి తిరిగి రాకపోతే, రాజ్యం వల్ల నీకేం లాభం?" విదుల అతని పక్కన కూర్చుని చేయి పట్టుకుంది. "ఈ లోకంలో అన్నిటికంటే నిన్నే ఎక్కువగా ప్రేమిస్తాను," అని మెల్లగా అంది. "అందుకే నువ్వు ఇలా ఓడిపోయి కూర్చుంటే చూడలేను. నీ ప్రజలు తమ రాజు కోసం ఎదురుచూస్తున్నారు. నీ మిత్రులు ఇంకా నీతోనే ఉన్నారు. వాళ్ళను కూడగట్టు, ఉపాయం ఆలోచించు, మళ్ళీ ప్రయత్నించు!" ఆమె మాటలు అతనిలో ఏదో మేల్కొలిపాయి. సంజయుడు లేచి నిలబడి, మిత్రులను పిలిచి, తన రాజ్యాన్ని తిరిగి గెలుచుకున్నాడు. "ఈ కథను నా కొడుకులకు చెప్పు," అని కుంతీదేవి శ్రీకృష్ణుడితో అంది. శ్రీకృష్ణుడు ఆమె ధైర్యమైన మాటలను పాండవుల దగ్గరకు తీసుకువెళ్ళాడు.',
+      },
+    ],
+  },
 ];
