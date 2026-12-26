@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Jābāli (jabali) — priest at Daśaratha's court who argued at Citrakūṭa that Rāma should take the throne and that the other world is a fiction; Rāma's angry reply and Vasiṣṭha's defence of him (Vālmīki Rāmāyaṇa, Ayodhyā).
 - [ ] Sulabhā (sulabha) — the woman ascetic who entered King Janaka Dharmadhvaja's mind by yoga to test his claim to be free, and her long speech on freedom and the body in his court (MBh Śānti, Mokṣadharma); named among the teachers in the Āśvalāyana Gṛhya Sūtra.
 - [ ] Utathya (utathya) — Bṛhaspati's elder brother, husband of Mamatā and father of Dīrghatamas; Varuṇa carries off his wife Bhadrā and he drinks up the waters until she is returned (MBh Anuśāsana); his teaching to Māndhātṛ on kingship (MBh Śānti).
 - [ ] Kaca (kaca) — Bṛhaspati's son who went to learn the Sañjīvanī from Śukra, killed again and again by the asuras and brought back from inside his guru; Devayānī's love, her curse and his (MBh Ādi).
@@ -137,3 +136,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Maitreyī (maitreyi) — 9 chapters — 2026-12-23
 - [x] Śaṅkha and Likhita (shankha) — 9 chapters — 2026-12-24
 - [x] Vipula (vipula) — 9 chapters — 2026-12-25
+- [x] Jābāli (jabali) — 10 chapters — 2026-12-26
