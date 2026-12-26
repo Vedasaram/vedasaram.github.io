@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Prabhāvatī Guptā (prabhavati) — Vākāṭaka queen-regent (c. 385–405+), daughter of Candragupta II; widowed with small sons; the Poona and Riddhapur copper plates; Rāmagiri (Rāmṭek); her son Pravarasena II and the Setubandha
 - [ ] Prolaya Vēma Reḍḍi (vemareddi) — Reḍḍi king of Addaṅki and Koṇḍavīḍu (c. 1325–1353); coastal Āndhra after the fall of Warangal; Śrīśailam and Ahobilam steps; the poet Eṟṟāpragaḍa at his court; his brothers and successors
 - [ ] Chatrapati Sambhājī (sambhaji) — second Maratha king (1681–1689); the quarrel over the succession; wars with the Mughals, Siddis and Portuguese; Sanskrit writings; capture and execution by Aurangzeb; hostile chronicles and modern reassessment
 - [ ] Veṅkaṭapati Rāya II (venkatapati) — last strong Āravīḍu king of Vijayanagara (1586–1614); Penukoṇḍa, Candragiri and Vellore; wars with Golconda; the Nāyakas; Jesuits, Dutch and the Tirupati temple; the succession tragedy after him
@@ -126,3 +125,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Raghunātha Nāyaka (raghunatha) — 8 chapters — 2026-12-23
 - [x] Tirumala Nāyaka (tirumala) — 8 chapters — 2026-12-24
 - [x] Kumārapāla (kumarapala) — 8 chapters — 2026-12-25
+- [x] Prabhāvatī Guptā (prabhavati) — 9 chapters — 2026-12-26

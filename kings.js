@@ -73,6 +73,7 @@
     ['raghunatha', 'Raghunātha', 'రఘునాథ నాయకుడు', 'Nāyaka of Thanjavur · Topūr, Tranquebar and the vīṇā', 'తంజావూరు నాయకుడు · తోపూరు, తరంగంబాడి, వీణ', '🎶', 'linear-gradient(160deg,#0a1a2a,#b0603a)'],
     ['tirumala', 'Tirumala Nāyaka', 'తిరుమల నాయకుడు', 'Nāyaka of Madurai · the palace and the float-tank', 'మదురై నాయకుడు · మహలు, తెప్పకుళం', '🛶', 'linear-gradient(160deg,#0a1a2a,#c0803a)'],
     ['kumarapala', 'Kumārapāla', 'కుమారపాలుడు', 'Caulukya of Gujarat · Somanātha rebuilt, Hemacandra', 'గుజరాత్ చౌళుక్య · సోమనాథ పునర్నిర్మాణం, హేమచంద్రుడు', '🕊️', 'linear-gradient(160deg,#0a1a2a,#b09a4a)'],
+    ['prabhavati', 'Prabhāvatī', 'ప్రభావతీగుప్త', 'Vākāṭaka queen-regent · daughter of Candragupta II', 'వాకాటక రాణి · రెండవ చంద్రగుప్తుని కూతురు', '📜', 'linear-gradient(160deg,#1a0a2a,#b07a5a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
