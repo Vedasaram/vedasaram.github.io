@@ -92,6 +92,7 @@
     ['shankha', 'Śaṅkha & Likhita', 'శంఖలిఖితులు', 'The brother who asked the king to punish him', 'శిక్షించమని రాజును అడిగిన తమ్ముడు', '✋', 'linear-gradient(160deg,#0e2030,#8ab0c8)'],
     ['vipula', 'Vipula', 'విపులుడు', 'The pupil who guarded his guru’s wife from within', 'గురుపత్నిని లోపలి నుండి కాపాడిన శిష్యుడు', '🛡️', 'linear-gradient(160deg,#141a30,#7a6ab0)'],
     ['jabali', 'Jābāli', 'జాబాలి', 'The priest who argued the other side to bring Rāma home', 'రాముణ్ణి ఇంటికి తేవడానికి ఎదుటి పక్షం వాదించిన పురోహితుడు', '🗣️', 'linear-gradient(160deg,#1a1a2a,#a07a4a)'],
+    ['sulabha', 'Sulabhā', 'సులభ', 'The woman ascetic who tested King Janaka', 'జనక మహారాజును పరీక్షించిన యోగిని', '🧘‍♀️', 'linear-gradient(160deg,#1e0e2a,#c07a8a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js

@@ -42,11 +42,15 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Sulabhā (sulabha) — the woman ascetic who entered King Janaka Dharmadhvaja's mind by yoga to test his claim to be free, and her long speech on freedom and the body in his court (MBh Śānti, Mokṣadharma); named among the teachers in the Āśvalāyana Gṛhya Sūtra.
 - [ ] Utathya (utathya) — Bṛhaspati's elder brother, husband of Mamatā and father of Dīrghatamas; Varuṇa carries off his wife Bhadrā and he drinks up the waters until she is returned (MBh Anuśāsana); his teaching to Māndhātṛ on kingship (MBh Śānti).
 - [ ] Kaca (kaca) — Bṛhaspati's son who went to learn the Sañjīvanī from Śukra, killed again and again by the asuras and brought back from inside his guru; Devayānī's love, her curse and his (MBh Ādi).
 - [ ] Śatānanda (shatananda) — son of Gautama and Ahalyā, priest of Janaka at Mithilā, who asks after his mother and tells Rāma the whole story of Viśvāmitra (Vālmīki Rāmāyaṇa, Bāla); his place at Sītā's wedding.
 - [ ] Mahidāsa Aitareya (aitareya) — son of Itarā, seer of the Aitareya Brāhmaṇa, Āraṇyaka and Upaniṣad; “the Self alone was here in the beginning”; the man who lived a hundred and sixteen years by knowing the sacrifice as his own life (Chāndogya Upaniṣad 3.16).
+- [ ] Pañcaśikha (panchashikha) — Āsuri's pupil, called Kāpileya after the brāhmaṇī Kapilā who nursed him; his Sāṅkhya teaching to King Janadeva Janaka of Mithilā, who had a hundred teachers (MBh Śānti, Mokṣadharma); Janaka Dharmadhvaja's teacher in the Sulabhā dialogue; the line Kapila–Āsuri–Pañcaśikha in the Sāṅkhya Kārikā.
+- [ ] Apālā (apala) — the Ātreyī girl of Ṛgveda 8.91 who found soma by the river, pressed it with her teeth and offered it to Indra, and was healed of her skin disease; the later telling of the Bṛhaddevatā and the Brāhmaṇas.
+- [ ] Devāpi (devapi) — eldest son of King Pratīpa, passed over for the throne for his skin disease, who became a priest and brought rain for his brother Śantanu's drought (Ṛgveda 10.98; Nirukta; MBh Udyoga); his retreat to the forest.
+- [ ] Madhucchandas (madhucchandas) — Viśvāmitra's son, seer of the first hymns of the Ṛgveda (“agnim īḷe purohitam”); with his brothers who accepted Śunaḥśepa as their elder, and his father's curse on those who refused (Aitareya Brāhmaṇa).
+- [ ] Śakti (shakti) — Vasiṣṭha's eldest son, who refused to give way to King Kalmāṣapāda on a narrow path, cursed him, and was devoured by him; his unborn son Parāśara; Vasiṣṭha's grief (MBh Ādi; Viṣṇu Purāṇa).
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
 Śuka, Jaimini, Vālakhilyas, the four Kumāras, Upamanyu, Āruṇi, Sāndīpani, Garga, Śāṇḍilya, Cyavana.
@@ -137,3 +141,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Śaṅkha and Likhita (shankha) — 9 chapters — 2026-12-24
 - [x] Vipula (vipula) — 9 chapters — 2026-12-25
 - [x] Jābāli (jabali) — 10 chapters — 2026-12-26
+- [x] Sulabhā (sulabha) — 10 chapters — 2026-12-27
