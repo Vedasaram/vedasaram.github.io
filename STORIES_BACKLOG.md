@@ -245,11 +245,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] The Proud Brahmin and the Wise Butcher (Mahābhārata) — the-proud-brahmin-and-the-wise-butcher
 - [x] Sage Śarabhaṅga Waits to Meet Rāma (Rāmāyaṇa) — sharabhanga-waits-to-meet-rama
 - [x] Vidulā Wakes Up Her Son's Courage (Mahābhārata) — vidula-wakes-up-her-sons-courage
+- [x] Ayodhyā Follows Rāma to the Tamasā River (Rāmāyaṇa) — ayodhya-follows-rama-to-the-tamasa
+- [x] The Proud Silk-Cotton Tree and the Wind (Mahābhārata) — the-proud-silk-cotton-tree-and-the-wind
+- [x] Rāma's Boyhood with His Three Brothers (Rāmāyaṇa) — ramas-boyhood-with-his-three-brothers
 
 ## Next
-- [ ] Ayodhyā Follows Rāma to the Tamasā River (Rāmāyaṇa) — Rāma, Sumantra
-- [ ] The Proud Silk-Cotton Tree and the Wind (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
-- [ ] Rāma's Boyhood with His Three Brothers (Rāmāyaṇa) — Rāma, Lakṣmaṇa, Bharata, Śatrughna
 - [ ] The Cat and the Mouse Who Became Friends (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
 - [ ] Sugrīva Is Crowned King (Rāmāyaṇa) — Sugrīva, Rāma, Lakṣmaṇa
 - [ ] Kṛṣṇa Shows His Cosmic Form in the Kaurava Court (Mahābhārata) — Kṛṣṇa, Duryodhana, Dhṛtarāṣṭra
