@@ -329,4 +329,11 @@ window.HI_FILES = [
   'hi/sages/dattatreya.js',
   'hi/kings/abbakka.js',
   'hi/sages/vaishampayana.js',
+  'hi/stories/vishvamitra-teaches-bala-and-atibala.js',
+  'hi/stories/arjuna-learns-to-shoot-in-the-dark.js',
+  'hi/stories/marica-remembers-ramas-arrow.js',
+  'hi/kings/chennamma.js',
+  'hi/sages/aurva.js',
+  'hi/kings/marthandavarma.js',
+  'hi/sages/kakshivan.js',
 ];

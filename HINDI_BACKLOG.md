@@ -83,14 +83,7 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] kings/chennamma.js
-- [ ] sages/aurva.js
-- [ ] kings/marthandavarma.js
-- [ ] sages/kakshivan.js
 - [ ] kings/rajarajanarendra.js
-- [ ] story: vishvamitra-teaches-bala-and-atibala
-- [ ] story: arjuna-learns-to-shoot-in-the-dark
-- [ ] story: marica-remembers-ramas-arrow
 - [ ] sages/yavakrita.js
 - [ ] kings/pulumavi.js
 - [ ] sages/kardama.js
@@ -168,6 +161,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: vidula-wakes-up-her-sons-courage
 - [ ] sages/jabali.js
 - [ ] kings/prabhavati.js
+- [ ] story: ayodhya-follows-rama-to-the-tamasa
+- [ ] story: the-proud-silk-cotton-tree-and-the-wind
+- [ ] story: ramas-boyhood-with-his-three-brothers
+- [ ] sages/sulabha.js
+- [ ] kings/vemareddi.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -429,3 +427,10 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] sages/dattatreya.js — 2026-12-27
 - [x] kings/abbakka.js — 2026-12-27
 - [x] sages/vaishampayana.js — 2026-12-27
+- [x] kings/chennamma.js — 2026-12-28
+- [x] sages/aurva.js — 2026-12-28
+- [x] kings/marthandavarma.js — 2026-12-28
+- [x] sages/kakshivan.js — 2026-12-28
+- [x] story: vishvamitra-teaches-bala-and-atibala — 2026-12-28
+- [x] story: arjuna-learns-to-shoot-in-the-dark — 2026-12-28
+- [x] story: marica-remembers-ramas-arrow — 2026-12-28
