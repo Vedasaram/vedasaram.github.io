@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Utathya (utathya) — Bṛhaspati's elder brother, husband of Mamatā and father of Dīrghatamas; Varuṇa carries off his wife Bhadrā and he drinks up the waters until she is returned (MBh Anuśāsana); his teaching to Māndhātṛ on kingship (MBh Śānti).
 - [ ] Kaca (kaca) — Bṛhaspati's son who went to learn the Sañjīvanī from Śukra, killed again and again by the asuras and brought back from inside his guru; Devayānī's love, her curse and his (MBh Ādi).
 - [ ] Śatānanda (shatananda) — son of Gautama and Ahalyā, priest of Janaka at Mithilā, who asks after his mother and tells Rāma the whole story of Viśvāmitra (Vālmīki Rāmāyaṇa, Bāla); his place at Sītā's wedding.
 - [ ] Mahidāsa Aitareya (aitareya) — son of Itarā, seer of the Aitareya Brāhmaṇa, Āraṇyaka and Upaniṣad; “the Self alone was here in the beginning”; the man who lived a hundred and sixteen years by knowing the sacrifice as his own life (Chāndogya Upaniṣad 3.16).
@@ -142,3 +141,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Vipula (vipula) — 9 chapters — 2026-12-25
 - [x] Jābāli (jabali) — 10 chapters — 2026-12-26
 - [x] Sulabhā (sulabha) — 10 chapters — 2026-12-27
+- [x] Utathya (utathya) — 10 chapters — 2026-12-28

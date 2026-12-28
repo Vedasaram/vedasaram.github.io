@@ -93,6 +93,7 @@
     ['vipula', 'Vipula', 'విపులుడు', 'The pupil who guarded his guru’s wife from within', 'గురుపత్నిని లోపలి నుండి కాపాడిన శిష్యుడు', '🛡️', 'linear-gradient(160deg,#141a30,#7a6ab0)'],
     ['jabali', 'Jābāli', 'జాబాలి', 'The priest who argued the other side to bring Rāma home', 'రాముణ్ణి ఇంటికి తేవడానికి ఎదుటి పక్షం వాదించిన పురోహితుడు', '🗣️', 'linear-gradient(160deg,#1a1a2a,#a07a4a)'],
     ['sulabha', 'Sulabhā', 'సులభ', 'The woman ascetic who tested King Janaka', 'జనక మహారాజును పరీక్షించిన యోగిని', '🧘‍♀️', 'linear-gradient(160deg,#1e0e2a,#c07a8a)'],
+    ['utathya', 'Utathya', 'ఉతథ్యుడు', 'The sage who drank the waters to win back his wife', 'భార్య కోసం జలాలన్నీ తాగేసిన ముని', '💧', 'linear-gradient(160deg,#06203a,#3a8ac0)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js
