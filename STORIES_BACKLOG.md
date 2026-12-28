@@ -248,13 +248,13 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Ayodhyā Follows Rāma to the Tamasā River (Rāmāyaṇa) — ayodhya-follows-rama-to-the-tamasa
 - [x] The Proud Silk-Cotton Tree and the Wind (Mahābhārata) — the-proud-silk-cotton-tree-and-the-wind
 - [x] Rāma's Boyhood with His Three Brothers (Rāmāyaṇa) — ramas-boyhood-with-his-three-brothers
+- [x] The Cat and the Mouse Who Became Friends (Mahābhārata) — the-cat-and-the-mouse-who-became-friends
+- [x] Hanumān Returns: "I Have Seen Sītā!" (Rāmāyaṇa) — hanuman-returns-i-have-seen-sita
+- [x] Uttaṅka's Strange Drink of Water (Mahābhārata) — uttankas-strange-drink-of-water
 
 ## Next
-- [ ] The Cat and the Mouse Who Became Friends (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
 - [ ] Sugrīva Is Crowned King (Rāmāyaṇa) — Sugrīva, Rāma, Lakṣmaṇa
 - [ ] Kṛṣṇa Shows His Cosmic Form in the Kaurava Court (Mahābhārata) — Kṛṣṇa, Duryodhana, Dhṛtarāṣṭra
-- [ ] Hanumān Returns: "I Have Seen Sītā!" (Rāmāyaṇa) — Hanumān, Aṅgada, Jāmbavān
-- [ ] Uttaṅka's Strange Drink of Water (Mahābhārata) — Uttaṅka, Kṛṣṇa, Indra
 - [ ] Jābāli's Clever Argument at Citrakūṭa (Rāmāyaṇa) — Jābāli, Rāma, Bharata
 - [ ] Pāṇḍu, the Conquering Prince (Mahābhārata) — Pāṇḍu, Bhīṣma, Dhṛtarāṣṭra
 - [ ] Rāma Tells Bharata Not to Blame Kaikeyī (Rāmāyaṇa) — Rāma, Bharata, Kaikeyī

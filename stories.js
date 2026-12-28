@@ -6220,4 +6220,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'the-cat-and-the-mouse-who-became-friends',
+    added: '2026-12-28',
+    epic: 'Mahabharata',
+    chars: ['Bhīṣma', 'Yudhiṣṭhira', 'Palita', 'Lomaśa'],
+    title: { en: 'The Cat and the Mouse Who Became Friends', te: 'పిల్లీ ఎలుకా స్నేహం' },
+    moral: { en: 'A calm, clever mind can find a way out of any danger — and stays careful even afterwards.', te: 'నిదానంగా ఆలోచించే తెలివి ఎంత ఆపద నుంచైనా దారి చూపుతుంది — ఆ తర్వాత కూడా జాగ్రత్తగా ఉంచుతుంది.' },
+    cover: { bg: 'forest', props: [['tree', 290, 198, 1.9], ['cat', 200, 198, 1.2], ['net', 200, 198, 1.2], ['mouse', 120, 198, 1.4], ['cloud', 80, 50, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['tree', 300, 198, 1.9], ['cat', 200, 198, 1.2], ['net', 200, 198, 1.2], ['mouse', 110, 198, 1.4], ['cloud', 90, 50, 0.9]] },
+        en: 'After the great war, grandfather Bhīṣma lay on his bed of arrows and taught Yudhiṣṭhira how to be a wise king. "Let me tell you a story about danger," he said. In a forest stood a giant banyan tree. Deep under its roots lived a clever mouse named Palita. High in its branches lived a big cat named Lomaśa. Every night a hunter spread his nets under that tree. One night — snap! — the cat was caught. He twisted and pulled, but the ropes held fast. Palita peeped out of his hole and smiled. "My enemy is trapped," he thought. "Tonight I can eat in peace!"',
+        te: 'మహాయుద్ధం ముగిసిన తర్వాత, అంపశయ్య మీద పడుకుని ఉన్న తాతగారు భీష్ముడు ధర్మరాజుకు మంచి రాజు ఎలా ఉండాలో నేర్పుతున్నాడు. "ఆపద వచ్చినప్పుడు ఏం చేయాలో ఒక కథ చెబుతాను," అన్నాడు. ఒక అడవిలో పెద్ద మర్రిచెట్టు ఉండేది. దాని వేళ్ళ కింద కన్నంలో పలితుడు అనే తెలివైన ఎలుక ఉండేది. చెట్టు కొమ్మల మీద లోమశుడు అనే పెద్ద పిల్లి ఉండేది. రోజూ రాత్రి ఒక వేటగాడు ఆ చెట్టు కింద వలలు పరిచేవాడు. ఒక రాత్రి — టప్! — పిల్లి వలలో చిక్కుకుంది. ఎంత గింజుకున్నా తాళ్ళు వదలలేదు. పలితుడు కన్నంలోంచి తొంగి చూసి నవ్వుకున్నాడు. "నా శత్రువు చిక్కాడు. ఈ రాత్రి హాయిగా తిరగవచ్చు!" అనుకున్నాడు.',
+      },
+      {
+        scene: { bg: 'night', props: [['moon', 60, 70, 0.9], ['tree', 300, 198, 1.9], ['owl', 330, 104, 1], ['cat', 210, 198, 1.2], ['net', 210, 198, 1.2], ['mouse', 180, 198, 1.2], ['mongoose', 70, 198, 0.9, { flip: true }]] },
+        en: 'But as Palita nibbled some seeds, he froze. Behind him crept Harita the mongoose, licking his lips. Above him, on a branch, sat Candraka the owl, staring with big round eyes. Danger on the ground, danger in the sky! Palita thought fast. "Only the cat can save me now." He ran up to the net. "Friend Lomaśa," he called, "let us help each other. Let me hide close to you, and the mongoose and owl will not dare to come near. In return, I will gnaw through your net." The hungry cat knew a good deal when he heard one. "Come, little friend," he purred. The mouse snuggled under him, and the mongoose and owl went away.',
+        te: 'కానీ పలితుడు గింజలు కొరుకుతూ ఉండగానే గడ్డకట్టుకుపోయాడు. వెనకాల హరితుడు అనే ముంగిస నాలుక చప్పరిస్తూ దగ్గరికి వస్తోంది. పైన కొమ్మ మీద చంద్రకుడు అనే గుడ్లగూబ పెద్ద గుండ్రటి కళ్ళతో చూస్తోంది. కింద ప్రమాదం, పైన ప్రమాదం! పలితుడు వేగంగా ఆలోచించాడు. "ఇప్పుడు నన్ను పిల్లి ఒక్కటే కాపాడగలదు." వలదగ్గరికి పరిగెత్తాడు. "లోమశ మిత్రమా, మనం ఒకరికొకరు సాయం చేసుకుందాం. నన్ను నీ దగ్గర దాక్కోనివ్వు, అప్పుడు ముంగిసా గుడ్లగూబా దగ్గరికి రావు. బదులుగా నేను నీ వలను కొరికేస్తాను." పిల్లికి ఆ బేరం నచ్చింది. "రా, చిన్నారి మిత్రమా," అంది. ఎలుక పిల్లి కిందికి దూరింది. ముంగిసా గుడ్లగూబా వెళ్ళిపోయాయి.',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 60, 60, 0.9], ['tree', 300, 198, 1.9], ['cat', 300, 108, 0.8], ['net', 200, 198, 1.1, { cut: true }], ['mouse', 245, 198, 1.2], ['person', 90, 198, 1.3, { cloth: '#6a5a3a', hair: '#555' }], ['dog', 140, 198, 0.9]] },
+        en: 'Palita began to nibble — but very, very slowly. "Hurry!" begged the cat. "The hunter will come at dawn!" "Patience, friend," said the mouse. "If I free you now, you may feel hungry and eat me. I will cut the last rope when the hunter comes." At sunrise the hunter appeared with his dogs. Snip! went the last rope. The cat shot up the tree, and the mouse dived into his hole. Later the cat called sweetly, "Dear friend, come out! Let us be friends forever." Palita stayed inside. "We were friends because we needed each other. Thank you — but a cat is still a cat." Bhīṣma smiled. "Be kind to all, Yudhiṣṭhira, but stay wise."',
+        te: 'పలితుడు కొరకడం మొదలుపెట్టాడు — కానీ చాలా చాలా నెమ్మదిగా. "త్వరగా కానీ! తెల్లవారితే వేటగాడు వస్తాడు!" అని పిల్లి బతిమాలింది. "ఓపిక పట్టు మిత్రమా," అన్నాడు ఎలుక. "ఇప్పుడే నిన్ను విడిపిస్తే, నీకు ఆకలేసి నన్నే తినేయవచ్చు. వేటగాడు రాగానే చివరి తాడు కొరుకుతాను." తెల్లవారగానే వేటగాడు కుక్కలతో వచ్చాడు. కట్! చివరి తాడు తెగింది. పిల్లి రివ్వున చెట్టెక్కింది, ఎలుక కన్నంలోకి దూరింది. తర్వాత పిల్లి తియ్యగా పిలిచింది, "ప్రియ మిత్రమా, బయటికి రా! మనం ఎప్పటికీ స్నేహితులుగా ఉందాం." పలితుడు లోపలే ఉన్నాడు. "అవసరం కోసం మనం స్నేహం చేశాం. నీకు కృతజ్ఞతలు — కానీ పిల్లి పిల్లే కదా." భీష్ముడు నవ్వాడు. "ధర్మరాజా, అందరితో మంచిగా ఉండు, కానీ తెలివిగా ఉండు."',
+      },
+    ],
+  },
+  {
+    id: 'hanuman-returns-i-have-seen-sita',
+    added: '2026-12-28',
+    epic: 'Ramayana',
+    chars: ['Hanumān', 'Aṅgada', 'Jāmbavān'],
+    title: { en: 'Hanumān Returns: "I Have Seen Sītā!"', te: '"సీతమ్మను చూశాను!" — హనుమంతుని తిరుగు ప్రయాణం' },
+    moral: { en: 'Good news should be shared with joy, and big decisions should be left to the one whose task it is.', te: 'శుభవార్తను సంతోషంగా పంచుకోవాలి; పెద్ద నిర్ణయాలు ఆ పని ఎవరిదో వారికే వదలాలి.' },
+    cover: { bg: 'sky', props: [['sun', 340, 60, 1], ['hanuman', 200, 120, 1.1], ['cloud', 80, 70, 1], ['cloud', 300, 160, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'sky', props: [['sun', 340, 55, 1], ['hanuman', 210, 115, 1], ['cloud', 70, 60, 1], ['cloud', 320, 160, 0.9], ['cloud', 130, 170, 0.7]] },
+        en: 'On the shore near Mount Mahendra, the monkey army waited and waited. Their friend Hanumān had leapt across the ocean to Laṅkā to search for Sītā. Days had passed. "Will he come back? Did he find her?" they whispered. Then, far over the sea, a great roar thundered across the sky, like a happy storm. Old Jāmbavān, the wise king of the bears, stood up at once. "Listen!" he cried. "That is Hanumān! Nobody roars like that unless he has done his task. He has succeeded!" The monkeys leapt up, waving branches and shouting with joy. A golden shape came flashing through the clouds, growing bigger and bigger.',
+        te: 'మహేంద్ర పర్వతం దగ్గర సముద్రపు ఒడ్డున వానర సైన్యం ఎదురుచూస్తూనే ఉంది. సీతాదేవిని వెతకడానికి వాళ్ళ మిత్రుడు హనుమంతుడు సముద్రం దాటి లంకకు ఎగిరి వెళ్ళాడు. రోజులు గడిచాయి. "తిరిగి వస్తాడా? సీతమ్మ కనిపించిందా?" అని గుసగుసలాడుకున్నారు. అంతలో, సముద్రం మీదుగా ఆకాశంలో ఒక పెద్ద గర్జన ఉరుములా వినిపించింది. వృద్ధుడైన జాంబవంతుడు, తెలివైన భల్లూక రాజు, వెంటనే లేచి నిలబడ్డాడు. "వినండి! అది హనుమంతుడే! పని పూర్తి చేస్తే తప్ప ఎవరూ అలా గర్జించరు. అతను గెలిచాడు!" అని అరిచాడు. వానరులు కొమ్మలు ఊపుతూ, ఆనందంతో కేకలు వేస్తూ ఎగిరి గంతులేశారు. మబ్బుల్లోంచి ఒక బంగారు రూపం మెరుస్తూ, పెద్దదవుతూ దగ్గరికి వచ్చింది.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['monkey', 200, 198, 1.6, { color: '#d9772a' }], ['bear', 100, 198, 1.3], ['monkey', 290, 198, 1.3, { color: '#b8823f', flip: true }], ['monkey', 350, 198, 1, { color: '#c9952a', flip: true }], ['bananas', 40, 198, 0.9]] },
+        en: 'Hanumān landed on the mountain top with a thump, and the trees shook. The monkeys crowded around him, hugging him and offering fruits and roots. Hanumān first bowed to the elders, Jāmbavān and Prince Aṅgada. Then he said the words everyone longed to hear: "I have seen Sītā!" A huge cheer rose up. Everyone sat down to listen. Hanumān told them about his flight over the ocean, the golden city of Laṅkā, and the Aśoka garden where Sītā sat, sad but brave, saying Rāma\'s name. He told them how Rāvaṇa\'s guards had tied him, and how his burning tail had set Laṅkā ablaze. The monkeys clapped and laughed.',
+        te: 'హనుమంతుడు ధబ్బున కొండ శిఖరం మీద దిగాడు, చెట్లన్నీ ఊగిపోయాయి. వానరులు ఆయన చుట్టూ చేరి కౌగిలించుకున్నారు, పండ్లూ దుంపలూ తెచ్చి ఇచ్చారు. హనుమంతుడు ముందుగా పెద్దలైన జాంబవంతుడికీ, యువరాజు అంగదుడికీ నమస్కరించాడు. తర్వాత అందరూ ఎదురుచూస్తున్న మాట చెప్పాడు: "సీతమ్మను చూశాను!" పెద్ద జయజయ ధ్వని మిన్నంటింది. అందరూ కూర్చుని వినడం మొదలుపెట్టారు. సముద్రం మీద తన ప్రయాణం, బంగారు లంకా నగరం, అశోకవనంలో రాముని పేరు తలుచుకుంటూ బాధగా కానీ ధైర్యంగా కూర్చున్న సీతమ్మ — అన్నీ చెప్పాడు. రావణుని భటులు తనను ఎలా కట్టేశారో, మండుతున్న తన తోకతో లంకను ఎలా తగలబెట్టాడో చెప్పాడు. వానరులు చప్పట్లు కొట్టి నవ్వారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['bear', 120, 198, 1.4], ['monkey', 220, 198, 1.4, { color: '#b8823f', flip: true }], ['crown', 220, 128, 0.32], ['monkey', 300, 198, 1.3, { color: '#d9772a', flip: true }], ['jewel', 300, 120, 0.6], ['flowers', 360, 198, 0.8]] },
+        en: 'Young Aṅgada jumped up, his eyes shining. "Why go back empty-handed? We are strong! Let us leap to Laṅkā ourselves, defeat Rāvaṇa and bring Mother Sītā home!" Many monkeys roared, "Yes! Yes!" But old Jāmbavān raised his paw. "Wait, young prince. Our king Sugrīva sent us only to find Sītā, not to fight. And Rāma has made a vow to rescue her himself. It is his task, not ours. Let us go to Rāma and do as he decides." Aṅgada thought for a moment and nodded. "You are right, grandfather." Then the whole army leapt into the sky towards Kiṣkindhā, with Hanumān leading the way and the precious news in his heart.',
+        te: 'యువకుడైన అంగదుడు కళ్ళు మెరుస్తుండగా లేచాడు. "ఉత్త చేతులతో ఎందుకు వెళ్ళాలి? మనం బలవంతులం! మనమే లంకకు దూకి, రావణుణ్ణి ఓడించి, సీతమ్మను తీసుకొద్దాం!" చాలా మంది వానరులు "అవును! అవును!" అని గర్జించారు. కానీ ముసలి జాంబవంతుడు చెయ్యెత్తాడు. "ఆగు యువరాజా. మన రాజు సుగ్రీవుడు సీతమ్మను వెతకమని మాత్రమే పంపాడు, యుద్ధం చేయమని కాదు. పైగా సీతమ్మను తానే కాపాడతానని రాముడు ప్రతిజ్ఞ చేశాడు. అది ఆయన పని, మనది కాదు. రాముని దగ్గరికి వెళ్ళి ఆయన చెప్పినట్టు చేద్దాం." అంగదుడు కాసేపు ఆలోచించి తల ఊపాడు. "మీరు చెప్పింది నిజం, తాతా." వెంటనే సైన్యమంతా కిష్కింధ వైపు ఆకాశంలోకి ఎగిరింది. ముందు హనుమంతుడు, ఆయన మనసులో ఆ విలువైన శుభవార్త.',
+      },
+    ],
+  },
+  {
+    id: 'uttankas-strange-drink-of-water',
+    added: '2026-12-28',
+    epic: 'Mahabharata',
+    chars: ['Uttaṅka', 'Kṛṣṇa', 'Indra'],
+    title: { en: 'Uttaṅka\'s Strange Drink of Water', te: 'ఉదంకుడు — వింత దాహం' },
+    moral: { en: 'Never judge a gift by the look of the one who brings it.', te: 'ఇచ్చేవాడి రూపం చూసి కానుక విలువను అంచనా వేయకూడదు.' },
+    cover: { bg: 'mountain', props: [['sun', 200, 70, 1.5], ['person', 140, 198, 1.5, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 260, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }]] },
+    pages: [
+      {
+        scene: { bg: 'mountain', props: [['sun', 340, 50, 1], ['chariot', 90, 198, 1.2], ['person', 180, 198, 1.5, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 280, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['staff', 305, 198, 1]] },
+        en: 'After the great war, Kṛṣṇa was driving home to Dvārakā across a hot, dry desert. On the way he met the sage Uttaṅka, who had lived alone in the desert for many years, praying. Uttaṅka had not heard the sad news. When Kṛṣṇa told him about the war, the sage grew angry. "You could have stopped it, Kṛṣṇa! Why did you let so many die?" Kṛṣṇa did not get cross. He gently explained how he had tried again and again for peace, and how the Kauravas had refused. Then he showed Uttaṅka his shining divine form. The sage\'s anger melted away, and he folded his hands in wonder.',
+        te: 'మహాయుద్ధం తర్వాత శ్రీకృష్ణుడు వేడిగా, ఎండిపోయిన ఎడారి దాటి ద్వారకకు రథంలో వెళ్తున్నాడు. దారిలో ఉదంక మహర్షి కనిపించాడు. ఆయన చాలా ఏళ్ళుగా ఆ ఎడారిలో ఒంటరిగా తపస్సు చేసుకుంటున్నాడు. ఆయనకు యుద్ధం సంగతి తెలియదు. కృష్ణుడు చెప్పగానే మహర్షికి కోపం వచ్చింది. "కృష్ణా, నువ్వు తలుచుకుంటే యుద్ధం ఆపగలిగేవాడివి! ఇంతమందిని ఎందుకు పోనిచ్చావు?" కృష్ణుడు కోప్పడలేదు. శాంతి కోసం తాను మళ్ళీ మళ్ళీ ఎంత ప్రయత్నించాడో, కౌరవులు ఎలా ఒప్పుకోలేదో మెల్లగా వివరించాడు. తర్వాత ఉదంకుడికి తన దివ్య రూపాన్ని చూపించాడు. మహర్షి కోపం కరిగిపోయింది. ఆశ్చర్యంతో చేతులు జోడించాడు.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['sun', 200, 60, 1.6], ['person', 120, 198, 1.4, { cloth: '#6a5a3a', hair: '#555' }], ['pot', 155, 198, 0.8], ['dog', 60, 198, 0.9], ['person', 290, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }]] },
+        en: '"Ask me for a boon," said Kṛṣṇa. Uttaṅka thought of the burning sand all around him. "Lord, let me find water whenever I am thirsty in this desert." "Whenever you need water, just think of me," Kṛṣṇa promised, and drove away. One day Uttaṅka wandered far and grew terribly thirsty. He remembered Kṛṣṇa. At once a rough-looking hunter appeared, dusty and ragged, with a pack of dogs around him. He held out a water bag. "Here, sage, drink!" he said with a grin. Uttaṅka stepped back and wrinkled his nose. "No! I will not drink from you." The hunter asked again and again, but Uttaṅka refused. Then the hunter and his dogs simply vanished!',
+        te: '"ఏదైనా వరం కోరుకో," అన్నాడు కృష్ణుడు. ఉదంకుడు చుట్టూ మండుతున్న ఇసుకను చూశాడు. "స్వామీ, ఈ ఎడారిలో నాకు దాహం వేసినప్పుడల్లా నీళ్ళు దొరకాలి." "నీకు నీళ్ళు కావాలనిపించినప్పుడు నన్ను తలుచుకో," అని మాట ఇచ్చి కృష్ణుడు వెళ్ళిపోయాడు. ఒకరోజు ఉదంకుడు చాలా దూరం తిరిగి, విపరీతమైన దాహంతో అల్లాడాడు. కృష్ణుణ్ణి తలుచుకున్నాడు. వెంటనే మురికి బట్టలతో, దుమ్ము కొట్టుకుపోయిన ఒక మొరటు వేటగాడు చుట్టూ కుక్కలతో ప్రత్యక్షమయ్యాడు. నీళ్ళ తిత్తి చాపి, "ఇదిగో స్వామీ, తాగండి!" అని నవ్వాడు. ఉదంకుడు వెనక్కి జరిగి ముఖం చిట్లించాడు. "వద్దు! నీ చేతి నీళ్ళు నేను తాగను." వేటగాడు మళ్ళీ మళ్ళీ అడిగాడు, కానీ ఉదంకుడు ఒప్పుకోలేదు. అంతే — వేటగాడూ కుక్కలూ మాయమైపోయారు!',
+      },
+      {
+        scene: { bg: 'mountain', props: [['cloud', 120, 60, 1.4], ['cloud', 280, 50, 1.2], ['rain', 200, 150, 1], ['person', 150, 198, 1.5, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true, raise: true }], ['person', 260, 198, 1.4, { cloth: '#f4ead2', beard: true, hair: '#ddd' }]] },
+        en: 'Then Kṛṣṇa appeared, smiling sadly. "Uttaṅka, that hunter was Indra, king of the gods, in disguise! I asked him to bring you amṛta, the nectar that makes one live forever. He wanted to test you, so he came looking poor and dusty. You judged him by his looks, and the gift went away." Uttaṅka hung his head. "I have been foolish, Lord." Kṛṣṇa said kindly, "Do not worry. Your wish will still come true. Whenever you are thirsty here, clouds will gather over the desert and pour sweet rain for you." And so it happened. It is said that even today, the rare desert clouds are called Uttaṅka\'s clouds.',
+        te: 'అప్పుడు శ్రీకృష్ణుడు చిరునవ్వుతో, కాస్త బాధగా ప్రత్యక్షమయ్యాడు. "ఉదంకా, ఆ వేటగాడు మారువేషంలో వచ్చిన దేవేంద్రుడు! నీకు అమృతం, అంటే శాశ్వతంగా జీవింపజేసే పానీయం, ఇవ్వమని నేనే అడిగాను. నిన్ను పరీక్షించాలని పేదవాడిలా, మురికిగా వచ్చాడు. నువ్వు రూపం చూసి తీర్పు చెప్పావు, కానుక వెనక్కి వెళ్ళిపోయింది." ఉదంకుడు తల దించుకున్నాడు. "స్వామీ, నేను తెలివితక్కువగా ప్రవర్తించాను." కృష్ణుడు ప్రేమగా అన్నాడు, "బాధపడకు. నీ కోరిక తీరుతుంది. ఇక్కడ నీకు దాహం వేసినప్పుడల్లా ఎడారి మీద మేఘాలు కమ్ముకుని తియ్యని వాన కురిపిస్తాయి." అలాగే జరిగింది. ఈనాటికీ ఎడారిలో అరుదుగా వచ్చే ఆ మేఘాలను \'ఉదంక మేఘాలు\' అంటారని చెబుతారు.',
+      },
+    ],
+  },
 ];
