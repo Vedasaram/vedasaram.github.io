@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Kaca (kaca) — Bṛhaspati's son who went to learn the Sañjīvanī from Śukra, killed again and again by the asuras and brought back from inside his guru; Devayānī's love, her curse and his (MBh Ādi).
 - [ ] Śatānanda (shatananda) — son of Gautama and Ahalyā, priest of Janaka at Mithilā, who asks after his mother and tells Rāma the whole story of Viśvāmitra (Vālmīki Rāmāyaṇa, Bāla); his place at Sītā's wedding.
 - [ ] Mahidāsa Aitareya (aitareya) — son of Itarā, seer of the Aitareya Brāhmaṇa, Āraṇyaka and Upaniṣad; “the Self alone was here in the beginning”; the man who lived a hundred and sixteen years by knowing the sacrifice as his own life (Chāndogya Upaniṣad 3.16).
 - [ ] Pañcaśikha (panchashikha) — Āsuri's pupil, called Kāpileya after the brāhmaṇī Kapilā who nursed him; his Sāṅkhya teaching to King Janadeva Janaka of Mithilā, who had a hundred teachers (MBh Śānti, Mokṣadharma); Janaka Dharmadhvaja's teacher in the Sulabhā dialogue; the line Kapila–Āsuri–Pañcaśikha in the Sāṅkhya Kārikā.
@@ -142,3 +141,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Jābāli (jabali) — 10 chapters — 2026-12-26
 - [x] Sulabhā (sulabha) — 10 chapters — 2026-12-27
 - [x] Utathya (utathya) — 10 chapters — 2026-12-28
+- [x] Kaca (kaca) — 9 chapters — 2026-12-29
