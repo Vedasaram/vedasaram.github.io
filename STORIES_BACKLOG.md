@@ -251,13 +251,13 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] The Cat and the Mouse Who Became Friends (Mahābhārata) — the-cat-and-the-mouse-who-became-friends
 - [x] Hanumān Returns: "I Have Seen Sītā!" (Rāmāyaṇa) — hanuman-returns-i-have-seen-sita
 - [x] Uttaṅka's Strange Drink of Water (Mahābhārata) — uttankas-strange-drink-of-water
+- [x] Sugrīva Is Crowned King (Rāmāyaṇa) — already told in angada-made-crown-prince
+- [x] Kṛṣṇa Shows His Cosmic Form in the Kaurava Court (Mahābhārata) — already told in krishna-the-peace-messenger
+- [x] Jābāli's Clever Argument at Citrakūṭa (Rāmāyaṇa) — jabalis-clever-argument
+- [x] Pāṇḍu, the Conquering Prince (Mahābhārata) — pandu-the-conquering-prince
+- [x] Rāma Tells Bharata Not to Blame Kaikeyī (Rāmāyaṇa) — rama-tells-bharata-not-to-blame-kaikeyi
 
 ## Next
-- [ ] Sugrīva Is Crowned King (Rāmāyaṇa) — Sugrīva, Rāma, Lakṣmaṇa
-- [ ] Kṛṣṇa Shows His Cosmic Form in the Kaurava Court (Mahābhārata) — Kṛṣṇa, Duryodhana, Dhṛtarāṣṭra
-- [ ] Jābāli's Clever Argument at Citrakūṭa (Rāmāyaṇa) — Jābāli, Rāma, Bharata
-- [ ] Pāṇḍu, the Conquering Prince (Mahābhārata) — Pāṇḍu, Bhīṣma, Dhṛtarāṣṭra
-- [ ] Rāma Tells Bharata Not to Blame Kaikeyī (Rāmāyaṇa) — Rāma, Bharata, Kaikeyī
 - [ ] Veda, the Patient Student of Dhaumya (Mahābhārata) — Veda, Dhaumya
 - [ ] Jaṭāyu Offers to Guard Sītā (Rāmāyaṇa) — Jaṭāyu, Rāma, Sītā
 - [ ] The Honest Jackal Who Served the Tiger King (Mahābhārata) — Bhīṣma, Yudhiṣṭhira

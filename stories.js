@@ -6298,4 +6298,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'jabalis-clever-argument',
+    added: '2026-12-29',
+    epic: 'Ramayana',
+    chars: ['Jābāli', 'Rāma', 'Bharata', 'Vasiṣṭha'],
+    title: { en: 'Jābāli\'s Clever Argument at Citrakūṭa', te: 'చిత్రకూటంలో జాబాలి తెలివైన వాదన' },
+    moral: { en: 'Clever words cannot shake a heart that is fixed on truth.', te: 'సత్యం మీద నిలిచిన మనసును తెలివైన మాటలు కదిలించలేవు.' },
+    cover: { bg: 'ashram', props: [['person', 110, 196, 1.4, { skin: 'blue', cloth: '#b8864a', tilak: true }], ['person', 210, 196, 1.35, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true, flip: true }], ['tree', 40, 190, 1], ['sun', 360, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 90, 196, 1.35, { skin: 'blue', cloth: '#b8864a', tilak: true }], ['person', 150, 198, 1.25, { skin: 'blue', cloth: '#c0392b', flip: true }], ['person', 230, 198, 1.3, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', flip: true }], ['cloud', 200, 45, 0.9]] },
+        en: 'Bharata had come all the way to Citrakūṭa to take Rāma home. He begged and he wept, but Rāma gently said no. "I promised our father that I would live in the forest for fourteen years. I must keep that promise." Among the people who had come from Ayodhyā was an old priest named Jābāli. He was very clever with words. He stepped forward and said, "Rāma, why do you make yourself suffer? King Daśaratha has left this world. A promise made to someone who is no longer here — what does it matter now? Who is anyone\'s father, really? We come into the world alone, and we leave it alone."',
+        te: 'భరతుడు రాముడిని అయోధ్యకు తిరిగి తీసుకువెళ్ళాలని చిత్రకూటం దాకా వచ్చాడు. ఎంతో బతిమాలాడు, కన్నీళ్ళు పెట్టుకున్నాడు. కానీ రాముడు మెల్లగా "కాదు" అన్నాడు. "పధ్నాలుగేళ్ళు అడవిలో ఉంటానని నాన్నగారికి మాట ఇచ్చాను. ఆ మాట నిలబెట్టుకోవాలి." అయోధ్య నుంచి వచ్చినవారిలో జాబాలి అనే ఒక వృద్ధ పురోహితుడు ఉన్నాడు. ఆయన మాటల్లో చాలా నేర్పరి. ఆయన ముందుకు వచ్చి అన్నాడు, "రామా, నిన్ను నువ్వు ఎందుకు కష్టపెట్టుకుంటున్నావు? దశరథ మహారాజు ఈ లోకం విడిచి వెళ్ళిపోయారు. ఇప్పుడు లేని మనిషికి ఇచ్చిన మాటకు విలువ ఏముంది? నిజానికి ఎవరికి ఎవరు తండ్రి? మనం ఒంటరిగానే పుడతాం, ఒంటరిగానే పోతాం."',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 120, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['throne', 230, 196, 0.9], ['crown', 230, 150, 0.7], ['person', 360, 198, 1.1, { skin: 'fair', cloth: '#3a6ab0', flip: true }]] },
+        en: 'Jābāli went on with a smile. "Do not worry about things you cannot see — heaven, or sin, or the next world. Enjoy what is in front of you! Go back to Ayodhyā. Live in the palace, wear fine clothes, eat good food and be king. That is the sensible thing to do." Everyone held their breath. A few people nodded. The words sounded so easy and so sweet! But Rāma\'s face grew serious. He did not like what he heard. Clever words, he knew, can sometimes lead good people down the wrong path — like a pretty road that ends at the edge of a cliff.',
+        te: 'జాబాలి నవ్వుతూ ఇంకా చెప్పాడు. "కంటికి కనిపించని వాటి గురించి — స్వర్గం, పాపం, పరలోకం గురించి — బెంగ పెట్టుకోకు. ఎదురుగా ఉన్నదాన్ని అనుభవించు! అయోధ్యకు తిరిగి వెళ్ళు. రాజభవనంలో ఉండు, మంచి బట్టలు కట్టుకో, మంచి భోజనం చెయ్యి, రాజుగా పాలించు. తెలివైనవాడు చేసే పని అదే." అందరూ ఊపిరి బిగబట్టి చూశారు. కొందరు అవునన్నట్టు తలలూపారు. ఆ మాటలు ఎంతో సులభంగా, తియ్యగా వినిపించాయి! కానీ రాముడి ముఖం గంభీరంగా మారింది. ఆ మాటలు ఆయనకు నచ్చలేదు. అందమైన దారి చివర లోయ ఉన్నట్టు, తెలివైన మాటలు కొన్నిసార్లు మంచివాళ్ళను కూడా తప్పుదారి పట్టిస్తాయని ఆయనకు తెలుసు.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 100, 196, 1.45, { skin: 'blue', cloth: '#b8864a', tilak: true, raise: true }], ['person', 190, 198, 1.3, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', flip: true }], ['person', 250, 198, 1.3, { skin: 'fair', cloth: '#e8a23a', beard: true, hair: '#eee', flip: true }], ['sun', 360, 45, 0.8]] },
+        en: '"Sir," said Rāma firmly, "what you call sensible is not right. Truth is the root of dharma. If a king breaks his word, his people will learn to break theirs, and the whole kingdom will fall apart. I will keep my promise to my father, whether he is here to see it or not." Jābāli bowed his head and smiled. "Rāma, I do not truly believe what I said. I spoke that way only to bring you home." Then Guru Vasiṣṭha said, "Jābāli wishes you well, Rāma. He only longs for your return." Rāma smiled too. His heart had not moved, not even a little.',
+        te: '"అయ్యా," అన్నాడు రాముడు దృఢంగా, "మీరు తెలివైన పని అంటున్నది సరైన పని కాదు. ధర్మానికి మూలం సత్యం. రాజే మాట తప్పితే, ప్రజలు కూడా మాట తప్పడం నేర్చుకుంటారు. రాజ్యమంతా చెడిపోతుంది. నాన్నగారు చూడటానికి ఉన్నా లేకపోయినా, నేను ఆయనకు ఇచ్చిన మాట నిలబెట్టుకుంటాను." జాబాలి తల వంచి చిరునవ్వు నవ్వాడు. "రామా, నేను చెప్పినదాన్ని నేను నిజంగా నమ్మను. నిన్ను ఇంటికి తీసుకువెళ్ళాలనే అలా మాట్లాడాను." అప్పుడు వసిష్ఠ మహర్షి అన్నారు, "రామా, జాబాలి నీ మేలే కోరుతున్నాడు. నువ్వు తిరిగి రావాలనే ఆయన ఆశ." రాముడు కూడా చిరునవ్వు నవ్వాడు. ఆయన మనసు కొంచెం కూడా చలించలేదు.',
+      },
+    ],
+  },
+  {
+    id: 'pandu-the-conquering-prince',
+    added: '2026-12-29',
+    epic: 'Mahabharata',
+    chars: ['Pāṇḍu', 'Bhīṣma', 'Dhṛtarāṣṭra', 'Kuntī', 'Mādrī'],
+    title: { en: 'Pāṇḍu, the Conquering Prince', te: 'దిగ్విజయం చేసిన పాండురాజు' },
+    moral: { en: 'True greatness shares its success with the family.', te: 'నిజమైన గొప్పతనం తన విజయాన్ని కుటుంబంతో పంచుకుంటుంది.' },
+    cover: { bg: 'mountain', props: [['chariot', 150, 196, 1.3], ['elephant', 300, 196, 1], ['sun', 360, 45, 0.8], ['cloud', 70, 45, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['throne', 200, 190, 1], ['person', 200, 186, 1.3, { skin: 'fair', cloth: '#f4ead2', crown: true }], ['person', 90, 194, 1.35, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 310, 194, 1.3, { skin: 'wheat', cloth: '#7a5ab0', crown: true, flip: true }]] },
+        en: 'In Hastināpura lived two royal brothers. The elder, Dhṛtarāṣṭra, was strong and wise, but he had been born blind. The younger was Pāṇḍu, whose name means "the pale one", for his skin was fair and light. A king must see his land and lead his army, so the elders, guided by grandfather Bhīṣma, made Pāṇḍu king. Pāṇḍu was a wonderful archer. Princess Kuntī chose him at her svayaṃvara, and Bhīṣma arranged for him to marry Princess Mādrī too. One day Pāṇḍu said, "Grandfather, I wish to make our Kuru kingdom great and safe. Let me ride out and win the lands around us."',
+        te: 'హస్తినాపురంలో ఇద్దరు రాజకుమారులు ఉండేవారు. పెద్దవాడు ధృతరాష్ట్రుడు బలవంతుడు, తెలివైనవాడు, కానీ పుట్టుకతోనే అంధుడు. చిన్నవాడు పాండురాజు. అతని శరీరం తెల్లగా ఉండటం వల్ల అతనికి \'పాండు\' అని పేరు వచ్చింది. రాజు తన దేశాన్ని చూస్తూ సైన్యాన్ని నడిపించాలి కాబట్టి, భీష్మ పితామహుడి సలహాతో పెద్దలు పాండురాజునే రాజుగా చేశారు. పాండురాజు గొప్ప విలుకాడు. కుంతీదేవి తన స్వయంవరంలో అతనినే వరించింది. భీష్ముడు మాద్రితో కూడా అతనికి పెళ్ళి జరిపించాడు. ఒక రోజు పాండురాజు అన్నాడు, "తాతగారూ, మన కురు రాజ్యాన్ని మరింత గొప్పగా, సురక్షితంగా చేయాలని ఉంది. నేను దిగ్విజయ యాత్రకు వెళ్తాను."',
+      },
+      {
+        scene: { bg: 'forest', props: [['chariot', 120, 196, 1.3], ['archer', 210, 198, 1.2, { skin: 'fair', cloth: '#f4ead2', crown: true }], ['horse', 300, 196, 1], ['elephant', 360, 196, 0.8], ['drum', 50, 196, 0.9]] },
+        en: 'With a great army of chariots, elephants, horses and soldiers, Pāṇḍu set out. Drums boomed and banners flew. First he went to the land of the Daśārṇas and won. Next he marched to Magadha, where proud King Dīrgha had troubled many other kings. Pāṇḍu defeated him in his own city. Then he went on to Videha and Kāśī, and to the lands of the Suhmas and the Puṇḍras, far to the east. Wherever he went, his arrows flew like a shower of rain. One by one the kings bowed and became friends of Hastināpura. They sent him gifts of gold, jewels, horses, elephants and cows.',
+        te: 'రథాలు, ఏనుగులు, గుర్రాలు, సైనికులతో కూడిన పెద్ద సైన్యంతో పాండురాజు బయలుదేరాడు. భేరీలు మోగాయి, జెండాలు ఎగిరాయి. మొదట దశార్ణ దేశానికి వెళ్ళి గెలిచాడు. తరువాత మగధకు వెళ్ళాడు. అక్కడి గర్విష్ఠి రాజు దీర్ఘుడు ఎంతో మంది రాజులను బాధపెట్టేవాడు. పాండురాజు అతని నగరంలోనే అతన్ని ఓడించాడు. ఆ తరువాత విదేహ, కాశీ దేశాలకు, తూర్పున దూరంగా ఉన్న సుహ్మ, పుండ్ర దేశాలకు వెళ్ళాడు. ఎక్కడికి వెళ్ళినా అతని బాణాలు వర్షంలా కురిశాయి. రాజులు ఒక్కొక్కరుగా తల వంచి హస్తినాపురానికి మిత్రులయ్యారు. బంగారం, రత్నాలు, గుర్రాలు, ఏనుగులు, ఆవులు కానుకలుగా పంపారు.',
+      },
+      {
+        scene: { bg: 'palace', props: [['cart', 70, 196, 1], ['jewel', 130, 194, 1], ['person', 200, 198, 1.3, { skin: 'fair', cloth: '#f4ead2', crown: true }], ['person', 270, 198, 1.3, { skin: 'wheat', cloth: '#7a5ab0', crown: true, flip: true }], ['person', 340, 198, 1.2, { female: true, skin: 'fair', cloth: '#f4f4f4', pallu: '#ddd', hair: '#ccc', flip: true }]] },
+        en: 'When Pāṇḍu came home, the whole city came out to cheer. Long lines of carts were piled high with treasure. But Pāṇḍu did not keep it for himself. He bowed to Bhīṣma, to his grandmother Satyavatī and to his mother Ambālikā, and laid the gifts at their feet. Then he went to his blind brother. "Brother, all this is yours too," he said. Dhṛtarāṣṭra was overjoyed. With that wealth he held great yajñas and gave many gifts to the poor and the learned. People said, "Pāṇḍu has made the name of the Kurus shine again, just like his grandfather Śantanu!" Some time later, Pāṇḍu went with Kuntī and Mādrī to rest in the forests of the Himālayas.',
+        te: 'పాండురాజు తిరిగి వచ్చినప్పుడు నగరమంతా ఎదురొచ్చి జయజయ ధ్వానాలు చేసింది. బండ్ల మీద బండ్లు నిండా సంపద వచ్చింది. కానీ పాండురాజు దాన్ని తన కోసం దాచుకోలేదు. భీష్ముడికి, నాయనమ్మ సత్యవతికి, తల్లి అంబాలికకు నమస్కరించి, కానుకలన్నీ వారి పాదాల దగ్గర ఉంచాడు. తరువాత అంధుడైన తన అన్న దగ్గరకు వెళ్ళాడు. "అన్నయ్యా, ఇదంతా నీది కూడా," అన్నాడు. ధృతరాష్ట్రుడు ఎంతో సంతోషించాడు. ఆ సంపదతో గొప్ప యజ్ఞాలు చేశాడు, పేదలకు, పండితులకు ఎన్నో దానాలు ఇచ్చాడు. "తాత శంతనుడి లాగే పాండురాజు కురువంశం పేరును మళ్ళీ వెలిగించాడు!" అని ప్రజలు చెప్పుకున్నారు. కొంతకాలం తరువాత పాండురాజు కుంతి, మాద్రిలతో కలిసి హిమాలయ అడవుల్లో విశ్రాంతిగా గడపడానికి వెళ్ళాడు.',
+      },
+    ],
+  },
+  {
+    id: 'rama-tells-bharata-not-to-blame-kaikeyi',
+    added: '2026-12-29',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Bharata', 'Kaikeyī', 'Sītā'],
+    title: { en: 'Rāma Tells Bharata Not to Blame Kaikeyī', te: 'కైకేయిని నిందించవద్దన్న రాముడు' },
+    moral: { en: 'Forgiving someone you love is braver than staying angry.', te: 'ప్రేమించినవారిని క్షమించడం కోపంగా ఉండటం కంటే గొప్ప ధైర్యం.' },
+    cover: { bg: 'ashram', props: [['person', 130, 196, 1.45, { skin: 'blue', cloth: '#b8864a', tilak: true }], ['person', 200, 198, 1.35, { skin: 'blue', cloth: '#c0392b', flip: true }], ['tree', 50, 190, 1], ['flowers', 260, 196, 1]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 70, 196, 1.3, { skin: 'blue', cloth: '#b8864a', tilak: true }], ['person', 140, 198, 1.2, { female: true, skin: 'fair', cloth: '#f4f4f4', pallu: '#e8c27a', flip: true }], ['person', 190, 198, 1.2, { female: true, skin: 'fair', cloth: '#f4f4f4', pallu: '#8ab0d0', flip: true }], ['person', 240, 198, 1.2, { female: true, skin: 'fair', cloth: '#f4f4f4', pallu: '#c0392b', flip: true }]] },
+        en: 'At Citrakūṭa, the three queens of Ayodhyā came to see Rāma in the forest. Rāma ran to meet them. He touched the feet of his own mother Kausalyā, of gentle Sumitrā — and of Kaikeyī too, with just as much love. Kaikeyī could not meet his eyes. It was because of her wish that Rāma had been sent away. But Bharata could not forgive his mother. Later, sitting with Rāma, he burst out, "Brother, my mother did a terrible thing! Because of her greed, Father is gone and you live in a hut. I am ashamed to be her son!" His face was red with anger.',
+        te: 'చిత్రకూటంలో అయోధ్య రాణులు ముగ్గురూ అడవిలో రాముడిని చూడటానికి వచ్చారు. రాముడు పరుగున వెళ్ళి వారిని ఎదుర్కొన్నాడు. తన తల్లి కౌసల్యకు, సాధుస్వభావం గల సుమిత్రకు, అంతే ప్రేమతో కైకేయికి కూడా పాదాభివందనం చేశాడు. కైకేయి రాముడి కళ్ళలోకి చూడలేకపోయింది. ఆమె కోరిక వల్లనే కదా రాముడు అడవికి వచ్చాడు! కానీ భరతుడు తన తల్లిని క్షమించలేకపోయాడు. తరువాత రాముడి దగ్గర కూర్చుని ఆవేశంగా అన్నాడు, "అన్నయ్యా, మా అమ్మ చాలా ఘోరమైన పని చేసింది! ఆమె ఆశ వల్ల నాన్నగారు మనకు దూరమయ్యారు, నువ్వు గుడిసెలో ఉంటున్నావు. ఆమె కొడుకునని చెప్పుకోవడానికే సిగ్గుగా ఉంది!" కోపంతో అతని ముఖం ఎర్రబడింది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 150, 196, 1.45, { skin: 'blue', cloth: '#b8864a', tilak: true, raise: true }], ['person', 230, 198, 1.35, { skin: 'blue', cloth: '#c0392b', flip: true }], ['fire', 300, 194, 0.7], ['tree', 360, 192, 1]] },
+        en: 'Rāma took Bharata\'s hands in his. "Do not speak like that, brother," he said softly. "When I was a little boy, Mother Kaikeyī loved me like her own son. Father had the right to send me to the forest, and she had the right to ask for her boons. Perhaps this was simply meant to happen — the way rain falls and the sun sets, without anyone to blame. If I am not angry, why should you be? Anger is like a burning coal. If you hold on to it, it burns your own hand." Bharata lowered his eyes. Slowly, his angry face grew calm.',
+        te: 'రాముడు భరతుడి చేతులు తన చేతుల్లోకి తీసుకున్నాడు. "తమ్ముడూ, అలా మాట్లాడకు," అన్నాడు మెల్లగా. "నేను చిన్నప్పుడు కైకమ్మ నన్ను సొంత కొడుకులా ప్రేమించింది. నన్ను అడవికి పంపే హక్కు నాన్నగారికి ఉంది. తన వరాలు అడిగే హక్కు అమ్మకూ ఉంది. వాన కురిసినట్టు, సూర్యుడు అస్తమించినట్టు — ఎవరి తప్పూ లేకుండా ఇది ఇలా జరగాలని ఉందేమో. నాకే కోపం లేనప్పుడు, నీకెందుకు కోపం? కోపం మండే నిప్పుకణం లాంటిది. దాన్ని పట్టుకుంటే మన చెయ్యే కాలుతుంది." భరతుడు తల దించుకున్నాడు. మెల్లగా అతని ముఖంలో కోపం తగ్గి ప్రశాంతత వచ్చింది.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 90, 196, 1.35, { skin: 'blue', cloth: '#b8864a', tilak: true }], ['person', 135, 198, 1.25, { female: true, skin: 'fair', cloth: '#e8a23a', pallu: '#c0392b' }], ['person', 205, 198, 1.3, { skin: 'blue', cloth: '#c0392b', flip: true }], ['sandals', 205, 124, 0.6], ['person', 265, 198, 1.2, { female: true, skin: 'fair', cloth: '#f4f4f4', pallu: '#c0392b', flip: true }]] },
+        en: 'When the time came for Bharata to go home with Rāma\'s sandals, Rāma hugged him and made one last request. "Look after Mother Kaikeyī. Never be angry with her. Sītā and I both ask this of you — promise me." Bharata\'s eyes filled with tears. "I promise, brother." Kaikeyī heard these words. She had thought Rāma would hate her, but instead he was protecting her! Her heart melted, and she wept quietly. Then the long procession turned back towards Ayodhyā. And for fourteen years Bharata cared for all three mothers — Kaikeyī too — just as Rāma had asked.',
+        te: 'రాముడి పాదుకలతో భరతుడు అయోధ్యకు తిరిగి వెళ్ళే సమయం వచ్చింది. రాముడు అతన్ని కౌగిలించుకుని చివరగా ఒక కోరిక కోరాడు. "కైకమ్మను జాగ్రత్తగా చూసుకో. ఎప్పుడూ ఆమె మీద కోపం చూపించకు. నేనూ, సీతా ఇద్దరమూ నిన్ను అడుగుతున్నాం — మాట ఇవ్వు." భరతుడి కళ్ళు నీళ్ళతో నిండిపోయాయి. "మాట ఇస్తున్నాను అన్నయ్యా." కైకేయి ఆ మాటలు విన్నది. రాముడు తనను ద్వేషిస్తాడని ఆమె అనుకుంది, కానీ ఆయన తనను కాపాడుతున్నాడు! ఆమె మనసు కరిగిపోయింది, మౌనంగా కన్నీళ్ళు పెట్టుకుంది. తరువాత ఆ పెద్ద ఊరేగింపు అయోధ్య వైపు తిరిగింది. పధ్నాలుగేళ్ళూ భరతుడు రాముడు చెప్పినట్టే ముగ్గురు తల్లులనూ — కైకేయిని కూడా — ప్రేమగా చూసుకున్నాడు.',
+      },
+    ],
+  },
 ];
