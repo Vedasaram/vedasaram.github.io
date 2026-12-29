@@ -76,6 +76,7 @@
     ['prabhavati', 'Prabhāvatī', 'ప్రభావతీగుప్త', 'Vākāṭaka queen-regent · daughter of Candragupta II', 'వాకాటక రాణి · రెండవ చంద్రగుప్తుని కూతురు', '📜', 'linear-gradient(160deg,#1a0a2a,#b07a5a)'],
     ['vemareddi', 'Vema Reddi', 'వేమారెడ్డి', 'Prolaya Vema · Reḍḍi king of Addanki · Erraṇa\'s patron', 'ప్రోలయ వేమారెడ్డి · అద్దంకి రెడ్డి రాజు · ఎఱ్ఱన పోషకుడు', '🌾', 'linear-gradient(160deg,#0a1a0a,#a08a3a)'],
     ['sambhaji', 'Sambhājī', 'ఛత్రపతి సంభాజీ', 'Chatrapati · Śivājī\'s son · 1680–1689', 'ఛత్రపతి · శివాజీ కొడుకు · 1680–1689', '🗡️', 'linear-gradient(160deg,#2a0606,#c0602a)'],
+    ['venkatapati', 'Veṅkaṭapati II', 'వెంకటపతి రాయలు', 'Last strong Vijayanagara emperor · Penukoṇḍa to Vellore', 'చివరి బలమైన విజయనగర చక్రవర్తి · పెనుగొండ నుండి వేలూరు దాకా', '🪷', 'linear-gradient(160deg,#0a1a2a,#c09a4a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js

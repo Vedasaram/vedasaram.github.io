@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Veṅkaṭapati Rāya II (venkatapati) — last strong Āravīḍu king of Vijayanagara (1586–1614); Penukoṇḍa, Candragiri and Vellore; wars with Golconda; the Nāyakas; Jesuits, Dutch and the Tirupati temple; the succession tragedy after him
 - [ ] Yādava Siṃhaṇa (singhana) — Seuṇa (Yādava) king of Devagiri (c. 1210–1246); wars with the Hoysaḷas, Kākatīyas and Caulukyas of Gujarat; the astronomer Cāṅgadeva; Śārṅgadeva's Saṅgītaratnākara; Devagiri at its height
 - [ ] Rāmacandra of Devagiri (ramachandradeva) — last independent Yādava king (c. 1271–1311); Hemādri's works; ʿAlāʾ al-Dīn Khaljī's raid of 1296; years as a tributary; told from Marathi, Sanskrit and Persian sources
 - [ ] Hammīra of Raṇthambhor (hammiradeva) — last Cauhān king of Raṇthambhor (1283–1301); Nayacandra's Hammīramahākāvya; the refugees he would not hand over; the siege by ʿAlāʾ al-Dīn Khaljī; Amīr Khusrau's account
@@ -126,3 +125,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Prabhāvatī Guptā (prabhavati) — 9 chapters — 2026-12-26
 - [x] Prolaya Vēma Reḍḍi (vemareddi) — 8 chapters — 2026-12-27
 - [x] Chatrapati Sambhājī (sambhaji) — 9 chapters — 2026-12-28
+- [x] Veṅkaṭapati Rāya II (venkatapati) — 8 chapters — 2026-12-29
