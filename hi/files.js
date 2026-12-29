@@ -336,4 +336,9 @@ window.HI_FILES = [
   'hi/sages/aurva.js',
   'hi/kings/marthandavarma.js',
   'hi/sages/kakshivan.js',
+  'hi/kings/rajarajanarendra.js',
+  'hi/sages/yavakrita.js',
+  'hi/kings/pulumavi.js',
+  'hi/sages/kardama.js',
+  'hi/kings/chennabhairadevi.js',
 ];
