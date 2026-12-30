@@ -48,11 +48,15 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Yādava Siṃhaṇa (singhana) — Seuṇa (Yādava) king of Devagiri (c. 1210–1246); wars with the Hoysaḷas, Kākatīyas and Caulukyas of Gujarat; the astronomer Cāṅgadeva; Śārṅgadeva's Saṅgītaratnākara; Devagiri at its height
 - [ ] Rāmacandra of Devagiri (ramachandradeva) — last independent Yādava king (c. 1271–1311); Hemādri's works; ʿAlāʾ al-Dīn Khaljī's raid of 1296; years as a tributary; told from Marathi, Sanskrit and Persian sources
 - [ ] Hammīra of Raṇthambhor (hammiradeva) — last Cauhān king of Raṇthambhor (1283–1301); Nayacandra's Hammīramahākāvya; the refugees he would not hand over; the siege by ʿAlāʾ al-Dīn Khaljī; Amīr Khusrau's account
 - [ ] Rāṇā Hammīr of Mewar (hammir) — recovery of Chitor after the siege of 1303 (c. 1326); the Sisodiyā line begins; bardic tales set against the inscriptions
 - [ ] Rājasiṃha of Mewar (rajsingh) — Mahārāṇā (1652–1680); the Rājsamand lake and its Sanskrit praśasti in stone; sheltering the image of Śrīnāthjī; the war with Aurangzeb over the jizya
+- [ ] Lakṣmīkarṇa Kalacuri (lakshmikarna) — Kalacuri king of Tripurī (c. 1041–1073); the Karṇameru temple at Vārāṇasī; wars with Bhoja of Dhārā, the Pālas and the Candellas; Kṛṣṇamiśra's Prabodhacandrodaya, set against his defeat by Kīrtivarman
+- [ ] Vākpati Muñja (munja) — Paramāra king of Dhārā (c. 973–995), uncle of Bhoja; poet and patron; wars with the Cālukya Tailapa II; his capture and death as told in the Prabandhacintāmaṇi, legend marked
+- [ ] Kṛṣṇa of Devagiri (yadavakrishna) — Siṃhaṇa's grandson (c. 1246–1261); wars with Gujarat, Mālava and the Hoysaḷas; Jalhaṇa's Sūktimuktāvalī; the Yādava court in its last strong years
+- [ ] Narasiṃha II Hoysaḷa (narasimha2h) — Hoysaḷa king (c. 1220–1235); march to help the Cōḷa king against the Pāṇḍyas and the Kāḍava Kopperuñjiṅga; the Yādava frontier in the north
+- [ ] Anavōta and Anapōta Nāyaka (recherla) — Recerla Velama kings of Rācakoṇḍa and Devarakoṇḍa (1300s); Siṃhabhūpāla's Sudhākara and Rasārṇavasudhākara; wars with the Bahmanīs, the Reḍḍis and Vijayanagara
 
 Add more when fewer than five remain: e.g. Puṣyamitra Śuṅga, Rudradāman's rival kings, Kumāragupta,
 Yaśodharman, Śaśāṅka, Mihira Bhoja, Dharmapāla, Amoghavarṣa I, Kṛṣṇa III, Vikramāditya VI, Hoysaḷa
@@ -126,3 +130,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Prolaya Vēma Reḍḍi (vemareddi) — 8 chapters — 2026-12-27
 - [x] Chatrapati Sambhājī (sambhaji) — 9 chapters — 2026-12-28
 - [x] Veṅkaṭapati Rāya II (venkatapati) — 8 chapters — 2026-12-29
+- [x] Siṃhaṇa (singhana) — 8 chapters — 2026-12-30
