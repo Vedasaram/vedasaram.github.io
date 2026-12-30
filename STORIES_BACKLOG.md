@@ -256,11 +256,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Jābāli's Clever Argument at Citrakūṭa (Rāmāyaṇa) — jabalis-clever-argument
 - [x] Pāṇḍu, the Conquering Prince (Mahābhārata) — pandu-the-conquering-prince
 - [x] Rāma Tells Bharata Not to Blame Kaikeyī (Rāmāyaṇa) — rama-tells-bharata-not-to-blame-kaikeyi
+- [x] Veda, the Patient Student (Mahābhārata) — veda-the-patient-student
+- [x] Jaṭāyu Offers to Guard Sītā (Rāmāyaṇa) — jatayu-offers-to-guard-sita
+- [x] The Honest Jackal and the Tiger King (Mahābhārata) — honest-jackal-and-the-tiger-king
 
 ## Next
-- [ ] Veda, the Patient Student of Dhaumya (Mahābhārata) — Veda, Dhaumya
-- [ ] Jaṭāyu Offers to Guard Sītā (Rāmāyaṇa) — Jaṭāyu, Rāma, Sītā
-- [ ] The Honest Jackal Who Served the Tiger King (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
 - [ ] Rāma Asks the Trees Where Sītā Has Gone (Rāmāyaṇa) — Rāma, Lakṣmaṇa
 - [ ] Bhīma Learns the Mace from Balarāma (Mahābhārata) — Bhīma, Balarāma, Duryodhana
 - [ ] The Rainy Season on Mount Prasravaṇa (Rāmāyaṇa) — Rāma, Lakṣmaṇa

@@ -6376,4 +6376,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'veda-the-patient-student',
+    added: '2026-12-30',
+    epic: 'Mahabharata',
+    chars: ['Veda', 'Dhaumya', 'Uttaṅka'],
+    title: { en: 'Veda, the Patient Student', te: 'ఓర్పుగల శిష్యుడు వేదుడు' },
+    moral: { en: 'Patience brings its reward, and remembering our own hardships makes us kind.', te: 'ఓర్పుకు తప్పక ఫలం దక్కుతుంది; మనం పడిన కష్టం గుర్తుంటే ఇతరుల మీద దయ పెరుగుతుంది.' },
+    cover: { bg: 'ashram', props: [['person', 110, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 185, 198, 1.2, { skin: 'wheat', cloth: '#e8d29a' }], ['logs', 250, 198, 0.7], ['sun', 50, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 100, 198, 1.4, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 180, 198, 1.2, { skin: 'wheat', cloth: '#e8d29a', flip: true }], ['tree', 250, 198, 1], ['cloud', 160, 45, 1]] },
+        en: 'Long ago, a great teacher named Āyoda Dhaumya ran a school in the forest. He had three famous students. Āruṇi lay down in a broken field wall to stop the water. Upamanyu went hungry while he looked after the cows. The third student was named Veda. One day Dhaumya called him. "Veda, my son, stay here in my home and serve me for a while. Do every task I give you, and good fortune will come to you." Veda folded his hands. "Yes, Guru," he said. He did not ask how long, and he did not ask why.',
+        te: 'చాలా కాలం క్రితం ఆయోద ధౌమ్యుడు అనే గొప్ప గురువు అడవిలో ఒక ఆశ్రమ పాఠశాల నడిపేవాడు. ఆయనకు ముగ్గురు ప్రసిద్ధ శిష్యులు ఉండేవారు. పొలం గట్టుకు గండి పడితే, నీళ్ళు పోకుండా అక్కడ అడ్డంగా పడుకున్నవాడు ఆరుణి. ఆవులను మేపుతూ ఆకలిని ఓర్చుకున్నవాడు ఉపమన్యుడు. మూడో శిష్యుడి పేరు వేదుడు. ఒక రోజు ధౌమ్యుడు అతన్ని పిలిచాడు. "నాయనా వేదా, కొంతకాలం ఇక్కడే మా ఇంట్లో ఉండి నాకు సేవ చెయ్యి. నేను చెప్పిన ప్రతి పనీ చెయ్యి. నీకు మేలు జరుగుతుంది." వేదుడు చేతులు జోడించాడు. "అలాగే గురువుగారూ," అన్నాడు. ఎంతకాలమో అడగలేదు, ఎందుకో అడగలేదు.',
+      },
+      {
+        scene: { bg: 'village', props: [['sun', 200, 50, 1], ['person', 130, 198, 1.2, { skin: 'wheat', cloth: '#e8d29a' }], ['plough', 195, 198, 1], ['cow', 275, 198, 1], ['logs', 40, 200, 0.6]] },
+        en: 'So Veda worked, day after day and year after year. He fetched water from the river and carried heavy bundles of firewood. He ploughed the fields and drove the bullock cart. Like a strong ox pulling a heavy load, he carried every burden his guru gave him. In summer the hot sun burned his back. In winter the cold wind made him shiver. Sometimes he was hungry, and sometimes thirsty. But not once did he grumble. "My guru knows what is good for me," he told himself. Then he smiled and went on working.',
+        te: 'అలా వేదుడు రోజుల తరబడి, ఏళ్ళ తరబడి పని చేశాడు. నది నుంచి నీళ్ళు తెచ్చాడు. బరువైన కట్టెల మోపులు మోశాడు. పొలం దున్నాడు, ఎద్దుల బండి తోలాడు. బరువైన బండిని లాగే బలమైన ఎద్దులాగా, గురువుగారు అప్పగించిన ప్రతి భారాన్నీ మోశాడు. ఎండాకాలంలో ఎండ అతని వీపును కాల్చేది. చలికాలంలో చల్లని గాలికి వణికిపోయేవాడు. ఒక్కోసారి ఆకలి, ఒక్కోసారి దాహం. అయినా ఒక్కసారి కూడా గొణగలేదు. "నాకు ఏది మంచో గురువుగారికి తెలుసు," అని తనకు తానే చెప్పుకునేవాడు. చిరునవ్వుతో మళ్ళీ పనిలోకి దిగేవాడు.',
+      },
+      {
+        scene: { bg: 'ashram', props: [['person', 80, 198, 1.35, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd', raise: true }], ['glow', 140, 198, 0.8], ['person', 140, 198, 1.2, { skin: 'wheat', cloth: '#e8d29a', flip: true }], ['person', 205, 198, 0.9, { cloth: '#3a6ab0' }], ['person', 235, 198, 0.85, { cloth: '#a83a3a' }], ['person', 265, 198, 0.9, { cloth: '#5a8a3a' }]] },
+        en: 'After many long years, Dhaumya called Veda and placed a hand on his head. "My son, your patience has pleased me. I bless you with all knowledge and every good thing." At that very moment, all the wisdom of the scriptures shone in Veda\'s mind. Later Veda became a teacher himself, with three students of his own. One of them was the brave Uttaṅka. But Veda never gave his students harsh tasks or harsh words. "I remember how hard it was," he would say kindly. "My students shall learn with joy."',
+        te: 'ఎన్నో ఏళ్ళు గడిచాక, ధౌమ్యుడు వేదుడిని దగ్గరకు పిలిచి అతని తల మీద చెయ్యి ఉంచాడు. "నాయనా, నీ ఓర్పు నాకు ఎంతో సంతోషం కలిగించింది. నీకు సకల విద్యలూ, సకల శుభాలూ కలుగుగాక!" ఆ క్షణంలోనే శాస్త్రాల జ్ఞానమంతా వేదుడి మనసులో వెలిగింది. తరువాత వేదుడు కూడా గురువు అయ్యాడు. ఆయనకు ముగ్గురు శిష్యులు ఉండేవారు. వాళ్ళలో ఒకడు ధైర్యవంతుడైన ఉదంకుడు. కానీ వేదుడు తన శిష్యులకు ఎప్పుడూ కష్టమైన పనులు చెప్పలేదు, కఠినంగా మాట్లాడలేదు. "ఆ కష్టం ఎలా ఉంటుందో నాకు గుర్తుంది," అని ప్రేమగా అనేవాడు. "నా శిష్యులు సంతోషంగా నేర్చుకోవాలి."',
+      },
+    ],
+  },
+  {
+    id: 'jatayu-offers-to-guard-sita',
+    added: '2026-12-30',
+    epic: 'Ramayana',
+    chars: ['Jaṭāyu', 'Rāma', 'Sītā', 'Lakṣmaṇa'],
+    title: { en: 'Jaṭāyu Offers to Guard Sītā', te: 'సీతమ్మకు కాపలా ఉంటానన్న జటాయువు' },
+    moral: { en: 'A true friend\'s love reaches even his friend\'s children.', te: 'నిజమైన స్నేహితుడి ప్రేమ స్నేహితుడి పిల్లల వరకూ చేరుతుంది.' },
+    cover: { bg: 'forest', props: [['eagle', 250, 95, 1.5], ['person', 110, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 165, 198, 1.3, { female: true, skin: 'fair', cloth: '#d9577a', pallu: '#f0c040' }], ['cloud', 70, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['tree', 300, 198, 1.5], ['eagle', 300, 110, 0.9], ['person', 70, 198, 1.25, { female: true, skin: 'fair', cloth: '#d9577a', pallu: '#f0c040' }], ['person', 125, 198, 1.35, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['archer', 175, 198, 1.3, { skin: 'fair', cloth: '#e0703a' }]] },
+        en: 'Rāma, Sītā and Lakṣmaṇa were walking through the forest towards Pañcavaṭī, where they planned to build a new home. Suddenly they saw an enormous bird sitting on a great tree. He was huge and strong, with a fierce curved beak. Lakṣmaṇa gripped his bow. "Brother, this might be a rākṣasa in disguise!" Rāma stepped forward calmly. "Who are you?" he asked. The great bird spoke in a deep, gentle voice. "Child, do not be afraid. I am a friend of your father, King Daśaratha."',
+        te: 'రాముడు, సీతాదేవి, లక్ష్మణుడు అడవి గుండా పంచవటి వైపు నడుస్తున్నారు. అక్కడ కొత్త ఇల్లు కట్టుకోవాలని వారి ఆలోచన. హఠాత్తుగా ఒక పెద్ద చెట్టు మీద కూర్చున్న ఒక మహా పక్షి వారికి కనిపించింది. అది ఎంతో భారీగా, బలంగా ఉంది. దాని వంకర ముక్కు చూస్తేనే భయం వేసేలా ఉంది. లక్ష్మణుడు విల్లు గట్టిగా పట్టుకున్నాడు. "అన్నయ్యా, ఇది మారువేషంలో ఉన్న రాక్షసుడేమో!" రాముడు ప్రశాంతంగా ముందుకు వచ్చాడు. "నువ్వు ఎవరు?" అని అడిగాడు. ఆ మహా పక్షి గంభీరమైన, మృదువైన గొంతుతో మాట్లాడింది. "నాయనా, భయపడకు. నేను మీ నాన్నగారు దశరథ మహారాజుకు స్నేహితుడిని."',
+      },
+      {
+        scene: { bg: 'forest', props: [['sun', 350, 45, 0.9], ['eagle', 250, 110, 1.4], ['person', 150, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true, raise: true }], ['person', 90, 198, 1.25, { female: true, skin: 'fair', cloth: '#d9577a', pallu: '#f0c040' }]] },
+        en: 'Then the bird told his story. "Long ago, the sage Kaśyapa and his wife Vinatā had two sons — Garuḍa, who carries Lord Viṣṇu, and Aruṇa, who drives the chariot of the Sun. I am Aruṇa\'s son. My name is Jaṭāyu, and my elder brother is Sampāti. Your father and I were dear friends for many years." Rāma\'s face lit up with joy. He bowed and embraced the old bird. "Tell me more about my father!" he asked again and again. And Jaṭāyu told him many stories of King Daśaratha.',
+        te: 'అప్పుడు ఆ పక్షి తన కథ చెప్పింది. "చాలా కాలం క్రితం కశ్యప మహర్షికి, ఆయన భార్య వినతకు ఇద్దరు కొడుకులు పుట్టారు — విష్ణుమూర్తిని మోసే గరుత్మంతుడు, సూర్యుడి రథాన్ని నడిపే అనూరుడు. నేను అనూరుడి కొడుకుని. నా పేరు జటాయువు. మా అన్నయ్య సంపాతి. మీ నాన్నగారూ నేనూ ఎన్నో ఏళ్ళుగా ప్రాణ స్నేహితులం." రాముడి ముఖం ఆనందంతో వెలిగిపోయింది. ఆయన ఆ ముసలి పక్షికి నమస్కరించి కౌగిలించుకున్నాడు. "మా నాన్నగారి గురించి ఇంకా చెప్పండి!" అని మళ్ళీ మళ్ళీ అడిగాడు. జటాయువు దశరథ మహారాజు కథలు ఎన్నో చెప్పాడు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['hut', 310, 198, 1], ['eagle', 300, 75, 1.1], ['person', 230, 198, 1.3, { female: true, skin: 'fair', cloth: '#d9577a', pallu: '#f0c040', flip: true }], ['person', 160, 198, 1.35, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['archer', 90, 198, 1.3, { skin: 'fair', cloth: '#e0703a' }]] },
+        en: '"Rāma," said Jaṭāyu, "this forest is full of dangers — wild beasts and wicked rākṣasas. When you and Lakṣmaṇa go out to fetch water or fruit, Sītā will be alone. Let me stay near you. I will watch over her as if she were my own daughter." Sītā smiled gratefully at the kind old bird. Rāma bowed. "Your friendship is a great gift to us." So they all went on to Pañcavaṭī together, and Jaṭāyu made his home nearby. Little did they know how bravely he would one day keep that promise.',
+        te: '"రామా," అన్నాడు జటాయువు, "ఈ అడవి నిండా ప్రమాదాలే — క్రూర మృగాలూ, దుష్ట రాక్షసులూ ఉన్నారు. నువ్వూ లక్ష్మణుడూ నీళ్ళకో, పండ్లకో బయటికి వెళ్ళినప్పుడు సీతమ్మ ఒంటరిగా ఉంటుంది. నన్ను మీ దగ్గరే ఉండనివ్వు. ఆమెను నా సొంత కూతురిలా కాపాడుకుంటాను." సీతాదేవి ఆ దయగల ముసలి పక్షి వైపు కృతజ్ఞతతో చిరునవ్వు నవ్వింది. రాముడు తల వంచి నమస్కరించాడు. "మీ స్నేహం మాకు గొప్ప వరం." అలా అందరూ కలిసి పంచవటికి వెళ్ళారు. జటాయువు దగ్గర్లోనే నివాసం ఏర్పరచుకున్నాడు. ఒక రోజు ఆ మాటను ఎంత ధైర్యంగా నిలబెట్టుకుంటాడో అప్పుడు వారికి తెలియదు.',
+      },
+    ],
+  },
+  {
+    id: 'honest-jackal-and-the-tiger-king',
+    added: '2026-12-30',
+    epic: 'Mahabharata',
+    chars: ['The Jackal', 'Bhīṣma', 'Yudhiṣṭhira'],
+    title: { en: 'The Honest Jackal and the Tiger King', te: 'నిజాయితీ గల నక్క, పులి రాజు' },
+    moral: { en: 'A wise leader checks the truth before he believes a tale.', te: 'తెలివైన నాయకుడు చాడీలు నమ్మే ముందు నిజం తెలుసుకుంటాడు.' },
+    cover: { bg: 'forest', props: [['tiger', 270, 196, 1.5, { crown: true, flip: true }], ['dog', 130, 196, 1.4], ['tree', 50, 198, 1], ['sun', 360, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'forest', props: [['tree', 200, 198, 1.3], ['berries', 200, 198, 0.8], ['dog', 120, 196, 1.3], ['dog', 45, 196, 1], ['dog', 330, 196, 1, { flip: true }]] },
+        en: 'Lying on his bed of arrows, Grandsire Bhīṣma told Yudhiṣṭhira a story about choosing good helpers. Long ago, in a deep forest, there lived a very unusual jackal. Other jackals hunted and ate meat, but this one ate only fruits that had fallen from the trees. He never told a lie and never hurt anyone. It is said that in an earlier life he had been a cruel king, and now he wished to live a good life. The other jackals laughed at him. "A jackal who eats fruit? How silly!" But he only smiled and went on his gentle way.',
+        te: 'అంపశయ్య మీద పడుకుని ఉన్న భీష్మ పితామహుడు, మంచి సహాయకులను ఎలా ఎంచుకోవాలో ధర్మరాజుకు ఒక కథ చెప్పాడు. చాలా కాలం క్రితం ఒక దట్టమైన అడవిలో ఒక విచిత్రమైన నక్క ఉండేది. మిగతా నక్కలన్నీ వేటాడి మాంసం తినేవి. కానీ ఈ నక్క మాత్రం చెట్ల నుంచి రాలిన పండ్లనే తినేది. ఎప్పుడూ అబద్ధం చెప్పేది కాదు, ఎవరికీ హాని చేసేది కాదు. పూర్వజన్మలో అది ఒక క్రూరమైన రాజు అనీ, ఈ జన్మలో మంచిగా బతకాలని అనుకుందనీ చెబుతారు. మిగతా నక్కలు దాన్ని చూసి నవ్వేవి. "పండ్లు తినే నక్కా? ఎంత వెర్రి!" కానీ అది చిరునవ్వు నవ్వి తన దారిన తాను వెళ్ళేది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['tiger', 270, 196, 1.5, { crown: true, flip: true }], ['dog', 140, 196, 1.4], ['cloud', 200, 45, 0.9]] },
+        en: 'The king of that forest was a mighty tiger. He heard about the honest jackal and came to see him. "Friend, I need a wise and truthful minister. Will you help me rule?" The jackal thought carefully. "I will, Your Majesty, on three conditions. I will always tell you the truth, even when it is hard to hear. You must never believe tales about me without checking them. And you must ask my advice in private." The tiger agreed. The jackal served him well, and soon the forest was ruled more wisely than ever. But the tiger\'s old servants grew jealous.',
+        te: 'ఆ అడవికి రాజు ఒక బలమైన పులి. నిజాయితీ గల నక్క గురించి విని, దాన్ని చూడడానికి వచ్చింది. "మిత్రమా, నాకు తెలివైన, నిజం చెప్పే మంత్రి కావాలి. రాజ్యం నడపడంలో నాకు సహాయం చేస్తావా?" నక్క బాగా ఆలోచించింది. "చేస్తాను మహారాజా, కానీ మూడు షరతులు. ఎంత చేదుగా ఉన్నా నేను మీకు ఎప్పుడూ నిజమే చెబుతాను. నా గురించి ఎవరేం చెప్పినా, పరీక్షించకుండా నమ్మకూడదు. నా సలహాను ఏకాంతంలోనే అడగాలి." పులి ఒప్పుకుంది. నక్క చక్కగా సేవ చేసింది. త్వరలోనే అడవిలో ఇంతకుముందు ఎన్నడూ లేనంత మంచి పాలన వచ్చింది. కానీ పులి పాత సేవకులకు అసూయ పుట్టింది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['cave', 60, 198, 0.8], ['dog', 140, 196, 1.3], ['tiger', 235, 196, 1.3, { crown: true, flip: true }], ['tiger', 350, 196, 1, { flip: true, color: '#d99a4a' }]] },
+        en: 'One night the jealous servants stole the tiger\'s dinner and hid it in the jackal\'s den. "Your minister is a thief, Your Majesty!" they cried. The food was found there, and the tiger roared with rage. "Punish him!" But the tiger\'s wise old mother stepped in. "Son, wait! He eats only fruit — why would he steal meat? Jealous folk often tell lies. Look closely before you judge." The tiger learned the truth and was ashamed. "Forgive me, friend. Please stay!" But the jackal said gently, "Trust, once broken, is hard to mend." He bowed and went away to spend his days quietly in prayer.',
+        te: 'ఒక రాత్రి అసూయపడిన సేవకులు పులి భోజనాన్ని దొంగిలించి, నక్క గుహలో దాచిపెట్టారు. "మహారాజా, మీ మంత్రి దొంగ!" అని అరిచారు. ఆ ఆహారం నక్క గుహలోనే దొరికింది. పులి కోపంతో గర్జించింది. "దాన్ని శిక్షించండి!" కానీ పులి తల్లి, తెలివైన ముసలి పులి, అడ్డు వచ్చింది. "బాబూ, ఆగు! అది పండ్లు మాత్రమే తింటుంది — మాంసం ఎందుకు దొంగిలిస్తుంది? అసూయపడేవాళ్ళు తరచూ అబద్ధాలు చెబుతారు. తీర్పు చెప్పే ముందు బాగా పరిశీలించు." పులి నిజం తెలుసుకుని సిగ్గుపడింది. "మిత్రమా, నన్ను క్షమించు. ఇక్కడే ఉండు!" కానీ నక్క మృదువుగా అంది, "ఒకసారి నమ్మకం విరిగితే మళ్ళీ అతకడం కష్టం." అది నమస్కరించి, ప్రశాంతంగా ప్రార్థనలో రోజులు గడపడానికి దూరంగా వెళ్ళిపోయింది.',
+      },
+    ],
+  },
 ];
