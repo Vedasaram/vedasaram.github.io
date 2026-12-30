@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Śatānanda (shatananda) — son of Gautama and Ahalyā, priest of Janaka at Mithilā, who asks after his mother and tells Rāma the whole story of Viśvāmitra (Vālmīki Rāmāyaṇa, Bāla); his place at Sītā's wedding.
 - [ ] Mahidāsa Aitareya (aitareya) — son of Itarā, seer of the Aitareya Brāhmaṇa, Āraṇyaka and Upaniṣad; “the Self alone was here in the beginning”; the man who lived a hundred and sixteen years by knowing the sacrifice as his own life (Chāndogya Upaniṣad 3.16).
 - [ ] Pañcaśikha (panchashikha) — Āsuri's pupil, called Kāpileya after the brāhmaṇī Kapilā who nursed him; his Sāṅkhya teaching to King Janadeva Janaka of Mithilā, who had a hundred teachers (MBh Śānti, Mokṣadharma); Janaka Dharmadhvaja's teacher in the Sulabhā dialogue; the line Kapila–Āsuri–Pañcaśikha in the Sāṅkhya Kārikā.
 - [ ] Apālā (apala) — the Ātreyī girl of Ṛgveda 8.91 who found soma by the river, pressed it with her teeth and offered it to Indra, and was healed of her skin disease; the later telling of the Bṛhaddevatā and the Brāhmaṇas.
@@ -142,3 +141,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Sulabhā (sulabha) — 10 chapters — 2026-12-27
 - [x] Utathya (utathya) — 10 chapters — 2026-12-28
 - [x] Kaca (kaca) — 9 chapters — 2026-12-29
+- [x] Śatānanda (shatananda) — 8 chapters — 2026-12-30
