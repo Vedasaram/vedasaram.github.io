@@ -83,19 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] story: mandapala-and-the-baby-birds
-- [ ] story: lakshmana-builds-the-hut-at-panchavati
-- [ ] story: four-brothers-ride-to-four-directions
-- [ ] story: agastya-vatapi-and-ilvala
-- [ ] story: vikarna-speaks-up
-- [ ] story: trijata-throws-his-staff
-- [ ] sages/naranarayana.js
-- [ ] kings/kapilendra.js
-- [ ] story: duryodhana-captured-by-the-gandharvas
-- [ ] story: bharata-rules-from-nandigrama
-- [ ] story: sukanya-and-the-old-sage-cyavana
-- [ ] sages/vishravas.js
-- [ ] kings/mangammal.js
 - [ ] sages/sharabhanga.js
 - [ ] kings/kulottunga.js
 - [ ] story: sugriva-sends-monkeys-to-four-corners
@@ -166,6 +153,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: uttankas-strange-drink-of-water
 - [ ] sages/utathya.js
 - [ ] kings/sambhaji.js
+- [ ] story: jabalis-clever-argument
+- [ ] story: pandu-the-conquering-prince
+- [ ] story: rama-tells-bharata-not-to-blame-kaikeyi
+- [ ] sages/kaca.js
+- [ ] kings/venkatapati.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -439,3 +431,16 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] kings/pulumavi.js — 2026-12-29
 - [x] sages/kardama.js — 2026-12-29
 - [x] kings/chennabhairadevi.js — 2026-12-29
+- [x] story: mandapala-and-the-baby-birds — 2026-12-30
+- [x] story: lakshmana-builds-the-hut-at-panchavati — 2026-12-30
+- [x] story: four-brothers-ride-to-four-directions — 2026-12-30
+- [x] story: agastya-vatapi-and-ilvala — 2026-12-30
+- [x] story: vikarna-speaks-up — 2026-12-30
+- [x] story: trijata-throws-his-staff — 2026-12-30
+- [x] sages/naranarayana.js — 2026-12-30
+- [x] kings/kapilendra.js — 2026-12-30
+- [x] story: duryodhana-captured-by-the-gandharvas — 2026-12-30
+- [x] story: bharata-rules-from-nandigrama — 2026-12-30
+- [x] story: sukanya-and-the-old-sage-cyavana — 2026-12-30
+- [x] sages/vishravas.js — 2026-12-30
+- [x] kings/mangammal.js — 2026-12-30
