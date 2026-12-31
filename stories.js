@@ -6454,4 +6454,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'rama-asks-the-trees-where-sita-has-gone',
+    added: '2026-12-31',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Lakṣmaṇa'],
+    title: { en: 'Rāma Asks the Trees Where Sītā Has Gone', te: 'సీతమ్మ ఎక్కడ అని చెట్లను అడిగిన రాముడు' },
+    moral: { en: 'When sorrow comes, a loving friend helps us keep going.', te: 'దుఃఖం వచ్చినప్పుడు, ప్రేమగల తోడు మనల్ని ముందుకు నడిపిస్తుంది.' },
+    cover: { bg: 'forest', props: [['tree', 70, 196, 1.2], ['person', 170, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true, raise: true }], ['person', 230, 198, 1.3, { skin: 'fair', cloth: '#e8a23a' }], ['deer', 330, 196, 1.1], ['cloud', 290, 45, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 120, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true, raise: true }], ['person', 185, 198, 1.3, { skin: 'fair', cloth: '#e8a23a' }], ['flowers', 260, 196, 1], ['cloud', 80, 45, 0.9]] },
+        en: 'Rāma hurried back through the forest of Pañcavaṭī with Lakṣmaṇa beside him. The golden deer had been a trick, and his heart was heavy with worry. "Sītā!" he called as they came near the little hut. But no one answered. The door stood open. Her flowers lay scattered on the ground, and her seat was empty. Rāma searched inside and outside, behind the bushes and down by the stream. "Lakṣmaṇa, where is she?" he cried. "Perhaps she has gone to pick fruit. Perhaps she is hiding to tease us." But deep inside, Rāma knew something was wrong.',
+        te: 'రాముడు లక్ష్మణుడితో కలిసి పంచవటి అడవి గుండా త్వరత్వరగా తిరిగి వచ్చాడు. ఆ బంగారు జింక ఒక మాయ. ఆయన మనసు ఆందోళనతో బరువెక్కింది. పర్ణశాల దగ్గరకు రాగానే "సీతా!" అని పిలిచాడు. కానీ ఎవరూ జవాబు ఇవ్వలేదు. తలుపు తెరిచే ఉంది. ఆమె కోసిన పూలు నేల మీద చెల్లాచెదురుగా పడి ఉన్నాయి. ఆమె కూర్చునే ఆసనం ఖాళీగా ఉంది. రాముడు లోపలా బయటా, పొదల వెనకా, వాగు దగ్గరా అంతా వెతికాడు. "లక్ష్మణా, సీత ఎక్కడ?" అని బాధగా అడిగాడు. "పండ్లు కోయడానికి వెళ్ళిందేమో. మనల్ని ఆటపట్టించడానికి దాక్కుందేమో." కానీ ఏదో జరగరానిది జరిగిందని రాముడి మనసుకు తెలుస్తూనే ఉంది.',
+      },
+      {
+        scene: { bg: 'forest', props: [['tree', 60, 196, 1.3], ['tree', 330, 196, 1.2], ['person', 150, 198, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true, raise: true }], ['deer', 250, 196, 1.1], ['flowers', 290, 198, 0.8]] },
+        en: 'Rāma went from tree to tree, his eyes full of tears. "O Kadamba tree, you were Sītā\'s friend. Have you seen her?" The tree only rustled its leaves. "O Aśoka tree, your name means \'without sorrow\'. Take away my sorrow — tell me where she is!" But the tree stood silent. He asked the tall Bilva and the flowering Karṇikāra. He even asked the river Godāvarī, but, it is said, the river was too frightened of Rāvaṇa to speak. Then Rāma saw the deer of the forest. They did not run away. Together they turned their heads and looked towards the south, again and again.',
+        te: 'రాముడు కన్నీళ్ళతో ఒక్కొక్క చెట్టు దగ్గరకూ వెళ్ళాడు. "ఓ కదంబ వృక్షమా, నువ్వు సీతకు స్నేహితుడివి కదా. ఆమెను చూశావా?" ఆ చెట్టు ఆకులు మాత్రమే కదిలించింది. "ఓ అశోక వృక్షమా, నీ పేరుకు అర్థం \'శోకం లేనిది\'. నా శోకాన్ని తీసేయి — ఆమె ఎక్కడుందో చెప్పు!" కానీ ఆ చెట్టు మౌనంగా నిలబడింది. ఎత్తైన మారేడు చెట్టునూ, పూలు పూసిన కర్ణికార చెట్టునూ అడిగాడు. గోదావరి నదిని కూడా అడిగాడు. కానీ రావణుడికి భయపడి నది మాట్లాడలేదని అంటారు. అప్పుడు రాముడికి అడవి జింకలు కనిపించాయి. అవి పారిపోలేదు. అన్నీ కలిసి మళ్ళీ మళ్ళీ దక్షిణం వైపు తలలు తిప్పి చూశాయి.',
+      },
+      {
+        scene: { bg: 'river', props: [['person', 130, 196, 1.4, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 190, 196, 1.3, { skin: 'fair', cloth: '#e8a23a', raise: true }], ['flowers', 260, 194, 0.9], ['eagle', 320, 80, 1], ['sun', 360, 45, 0.7]] },
+        en: 'Lakṣmaṇa put his hand on his brother\'s shoulder. "Brother, look! The deer are showing us the way. Do not lose heart. You are the bravest man in the world. Together we will find her." Rāma wiped his tears and stood tall again. Walking south, they found a trail of fallen flowers from Sītā\'s hair, then the marks of a great struggle on the ground. "Someone has carried her away," said Rāma firmly. "We will follow and bring her home." And so the two brothers set off on the long search that would lead them, step by step, all the way to Laṅkā.',
+        te: 'లక్ష్మణుడు అన్న భుజం మీద చెయ్యి వేశాడు. "అన్నయ్యా, చూడు! జింకలు మనకు దారి చూపిస్తున్నాయి. ధైర్యం కోల్పోకు. నువ్వు లోకంలోనే గొప్ప వీరుడివి. మనిద్దరం కలిసి వదినను వెతికి తెద్దాం." రాముడు కన్నీళ్ళు తుడుచుకుని మళ్ళీ నిటారుగా నిలబడ్డాడు. దక్షిణం వైపు నడుస్తుంటే, సీతాదేవి జడ నుంచి రాలిన పూలు దారి పొడవునా కనిపించాయి. ఆ తరువాత నేల మీద పెద్ద పోరాటం జరిగిన గుర్తులు కనిపించాయి. "ఎవరో ఆమెను ఎత్తుకుపోయారు," అన్నాడు రాముడు దృఢంగా. "మనం వెంబడించి ఆమెను ఇంటికి తీసుకొద్దాం." అలా ఇద్దరు అన్నదమ్ములు సుదీర్ఘ అన్వేషణ మొదలుపెట్టారు. ఆ దారే అడుగడుగునా వారిని లంక వరకూ తీసుకెళ్ళింది.',
+      },
+    ],
+  },
+  {
+    id: 'bhima-learns-the-mace-from-balarama',
+    added: '2026-12-31',
+    epic: 'Mahabharata',
+    chars: ['Bhīma', 'Balarāma', 'Duryodhana'],
+    title: { en: 'Bhīma Learns the Mace from Balarāma', te: 'బలరాముడి దగ్గర గదా విద్య నేర్చుకున్న భీముడు' },
+    moral: { en: 'Strength grows with practice, and greatness comes from playing fair.', te: 'సాధనతో బలం పెరుగుతుంది, న్యాయంగా ఆడితేనే గొప్పతనం వస్తుంది.' },
+    cover: { bg: 'forest', props: [['person', 200, 198, 1.5, { skin: 'fair', cloth: '#3a6ab0', crown: true }], ['person', 110, 198, 1.4, { cloth: '#a8392a', raise: true }], ['mace', 135, 150, 1], ['person', 300, 198, 1.4, { cloth: '#c9952a', crown: true }], ['mace', 322, 175, 0.9], ['sun', 360, 45, 0.7]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 90, 198, 1.3, { skin: 'wheat', cloth: '#f4ead2', beard: true, hair: '#ddd' }], ['person', 180, 198, 1.4, { cloth: '#a8392a' }], ['mace', 210, 196, 1.1], ['person', 260, 198, 1.3, { cloth: '#c9952a', crown: true }], ['mace', 285, 196, 1]] },
+        en: 'In Guru Droṇa\'s school, every prince chose a favourite weapon. Arjuna loved the bow. But two princes loved the heavy mace — Bhīma, the strongest of the Pāṇḍavas, and his cousin Duryodhana, the eldest of the Kauravas. They practised every morning, swinging their maces until the air whooshed. "Who is the better fighter?" the other boys wondered. Soon Droṇa said, "For the mace, there is a teacher even greater than me. Balarāma, the elder brother of Kṛṣṇa, is the finest mace-fighter on earth. Go and learn from him." So, it is said, both cousins went to study with mighty Balarāma.',
+        te: 'ద్రోణాచార్యుల ఆశ్రమంలో ప్రతి యువరాజూ తనకు ఇష్టమైన ఆయుధాన్ని ఎంచుకున్నాడు. అర్జునుడికి విల్లు అంటే ప్రాణం. కానీ ఇద్దరు యువరాజులకు బరువైన గద అంటే ఇష్టం — పాండవుల్లో బలశాలి అయిన భీముడు, కౌరవుల్లో పెద్దవాడైన దుర్యోధనుడు. గాలి ఝుమ్మని శబ్దం చేసేలా ప్రతి ఉదయం గదలు తిప్పుతూ సాధన చేసేవారు. "ఇద్దరిలో ఎవరు గొప్ప?" అని మిగతా పిల్లలు అనుకునేవారు. ఒక రోజు ద్రోణుడు అన్నాడు, "గదా యుద్ధానికి నాకంటే గొప్ప గురువు ఉన్నాడు. శ్రీకృష్ణుడి అన్న బలరాముడు భూమి మీదే మేటి గదా వీరుడు. ఆయన దగ్గర నేర్చుకోండి." అలా ఇద్దరు దాయాదులూ బలశాలి బలరాముడి దగ్గర శిష్యులుగా చేరారని అంటారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 200, 198, 1.5, { skin: 'fair', cloth: '#3a6ab0', crown: true, raise: true }], ['mace', 228, 140, 1], ['person', 100, 198, 1.3, { cloth: '#a8392a' }], ['person', 300, 198, 1.3, { cloth: '#c9952a', crown: true }], ['rock', 110, 140, 0.6]] },
+        en: 'Balarāma was tall and fair, dressed in blue, with a laugh like thunder. He watched the two boys swing. "Bhīma, you are as strong as an elephant," he said, "but you swing wildly. Duryodhana, you move lightly and cleverly, like a dancer. Each of you has something the other needs." He taught them how to step, how to turn, how to block a blow and how to save their breath. "Watch your feet, not just your mace!" he would shout. Bhīma practised until his arms ached. He even lifted rocks to grow stronger. Duryodhana practised the tricky turns again and again.',
+        te: 'బలరాముడు పొడవుగా, తెల్లగా, నీలి వస్త్రాలు ధరించి ఉండేవాడు. ఆయన నవ్వు ఉరుములా ఉండేది. ఇద్దరు పిల్లలు గదలు తిప్పడం చూశాడు. "భీమా, నువ్వు ఏనుగంత బలవంతుడివి," అన్నాడు, "కానీ ఇష్టం వచ్చినట్టు తిప్పుతున్నావు. దుర్యోధనా, నువ్వు నాట్యకారుడిలా తేలికగా, తెలివిగా కదులుతావు. ఒకరికి లేనిది మరొకరి దగ్గర ఉంది." అడుగులు ఎలా వేయాలో, ఎలా తిరగాలో, దెబ్బను ఎలా అడ్డుకోవాలో, ఊపిరిని ఎలా కాపాడుకోవాలో నేర్పించాడు. "గదనే కాదు, కాళ్ళనూ గమనించండి!" అని గట్టిగా అరిచేవాడు. చేతులు నొప్పి పెట్టే వరకూ భీముడు సాధన చేశాడు. బలం పెంచుకోవడానికి బండరాళ్ళు కూడా ఎత్తాడు. దుర్యోధనుడు కష్టమైన మలుపులను మళ్ళీ మళ్ళీ అభ్యాసం చేశాడు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 200, 198, 1.5, { skin: 'fair', cloth: '#3a6ab0', crown: true }], ['person', 110, 198, 1.4, { cloth: '#a8392a', raise: true }], ['mace', 134, 150, 1], ['person', 290, 198, 1.4, { cloth: '#c9952a', crown: true }], ['mace', 312, 175, 0.9], ['sun', 50, 45, 0.7]] },
+        en: 'One day Balarāma sat his students down. "Now hear the most important lesson. The mace is a noble weapon. A true mace-fighter never strikes below the waist. He never hits a man who has fallen or put down his weapon. Win fairly, or do not win at all." Both boys bowed and promised. Over the years, Bhīma became the strongest mace-fighter in the land, and Duryodhana the most skilful. Balarāma loved them both, and was proud of them both. And he never forgot the rule he had taught them — for he believed that a fair fight matters even more than who wins.',
+        te: 'ఒక రోజు బలరాముడు శిష్యులను కూర్చోబెట్టాడు. "ఇప్పుడు అన్నిటికంటే ముఖ్యమైన పాఠం వినండి. గద ఒక గౌరవమైన ఆయుధం. నిజమైన గదా వీరుడు ఎప్పుడూ నడుము కింద కొట్టడు. కింద పడిపోయినవాడినీ, ఆయుధం కింద పెట్టినవాడినీ ఎప్పుడూ కొట్టడు. న్యాయంగా గెలవండి, లేకపోతే గెలవనే వద్దు." ఇద్దరు పిల్లలూ నమస్కరించి మాట ఇచ్చారు. సంవత్సరాలు గడిచేసరికి భీముడు దేశంలోనే అత్యంత బలమైన గదా వీరుడయ్యాడు, దుర్యోధనుడు అత్యంత నేర్పరి అయ్యాడు. బలరాముడికి ఇద్దరూ ఇష్టమే, ఇద్దరినీ చూసి గర్వపడ్డాడు. తాను నేర్పిన ఆ నియమాన్ని ఆయన ఎప్పటికీ మరచిపోలేదు — ఎవరు గెలిచారన్నదానికంటే న్యాయంగా పోరాడడమే ముఖ్యమని ఆయన నమ్మకం.',
+      },
+    ],
+  },
+  {
+    id: 'the-rainy-season-on-mount-prasravana',
+    added: '2026-12-31',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Lakṣmaṇa'],
+    title: { en: 'The Rainy Season on Mount Prasravaṇa', te: 'ప్రస్రవణ పర్వతం మీద వర్షాకాలం' },
+    moral: { en: 'Every good thing has its right time — wait with patience and hope.', te: 'ప్రతి మంచి పనికీ ఒక సరైన సమయం ఉంటుంది — ఓర్పుతో, ఆశతో ఎదురుచూడాలి.' },
+    cover: { bg: 'mountain', props: [['cave', 300, 196, 1.2], ['rain', 120, 120, 1.3], ['person', 110, 198, 1.3, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 165, 198, 1.2, { skin: 'fair', cloth: '#e8a23a' }]] },
+    pages: [
+      {
+        scene: { bg: 'mountain', props: [['cave', 280, 196, 1.3], ['person', 120, 198, 1.3, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 175, 198, 1.2, { skin: 'fair', cloth: '#e8a23a', raise: true }], ['cloud', 70, 45, 1], ['cloud', 220, 35, 0.9]] },
+        en: 'Rāma had helped Sugrīva win back his kingdom of Kiṣkindhā. Now Sugrīva was king, and he promised to send his monkeys to search for Sītā. But dark clouds were gathering in the sky. "The rainy season is coming," said Rāma. "No army can march through flooded rivers and muddy forests. We must wait four months, until the rains are over." Rāma and Lakṣmaṇa climbed up Mount Prasravaṇa, near Kiṣkindhā. There they found a big, dry cave, with a stream running nearby and fruit trees all around. "This will be our home for now," said Lakṣmaṇa, sweeping it clean.',
+        te: 'రాముడు సుగ్రీవుడికి కిష్కింధ రాజ్యం తిరిగి దక్కేలా సహాయం చేశాడు. ఇప్పుడు సుగ్రీవుడు రాజయ్యాడు. సీతాదేవిని వెతకడానికి వానరులను పంపుతానని మాట ఇచ్చాడు. కానీ ఆకాశంలో నల్లని మబ్బులు కమ్ముకుంటున్నాయి. "వర్షాకాలం వస్తోంది," అన్నాడు రాముడు. "పొంగే నదులు, బురద అడవుల గుండా ఏ సైన్యమూ నడవలేదు. వానలు తగ్గే వరకూ నాలుగు నెలలు ఆగాలి." రాముడూ లక్ష్మణుడూ కిష్కింధ దగ్గరలోని ప్రస్రవణ పర్వతం ఎక్కారు. అక్కడ వాళ్ళకు పెద్ద, పొడిగా ఉన్న ఒక గుహ దొరికింది. పక్కనే ఒక వాగు ప్రవహిస్తోంది, చుట్టూ పండ్ల చెట్లు ఉన్నాయి. "ఇప్పటికి ఇదే మన ఇల్లు," అంటూ లక్ష్మణుడు గుహను శుభ్రంగా ఊడ్చాడు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['rain', 200, 110, 1.6], ['bird', 90, 196, 1.6, { color: '#2a5ab0', wing: '#3aa06a' }], ['elephant', 300, 198, 0.9], ['flowers', 170, 198, 1]] },
+        en: 'Then the rain came down — drip, drop, then a great rushing roar! Rāma sat at the mouth of the cave and watched. "Look, Lakṣmaṇa," he said. "The clouds are like huge grey elephants marching across the sky. The peacocks are spreading their tails and dancing for joy. Hear the frogs croaking all together, like young students chanting their lessons! The rivers are hurrying to meet the ocean, the way travellers hurry home." Green grass covered every rock, and wild flowers popped up everywhere. The whole world seemed to drink and grow. Even the hot earth sighed with relief.',
+        te: 'అప్పుడు వాన మొదలైంది — టప టప, ఆ తరువాత జోరుగా హోరున కురిసింది! రాముడు గుహ ముఖద్వారం దగ్గర కూర్చుని చూస్తున్నాడు. "చూడు లక్ష్మణా," అన్నాడు. "మబ్బులు ఆకాశంలో నడిచే పెద్ద బూడిద రంగు ఏనుగుల్లా ఉన్నాయి. నెమళ్ళు పురి విప్పి ఆనందంగా నాట్యం చేస్తున్నాయి. కప్పలన్నీ కలిసి బెకబెకమంటున్నాయి విను, పాఠాలు వల్లె వేసే చిన్న విద్యార్థుల్లా! ప్రయాణికులు ఇంటికి పరుగెత్తినట్టు నదులు సముద్రాన్ని కలవడానికి పరుగులు తీస్తున్నాయి." ప్రతి రాయి మీదా పచ్చని గడ్డి మొలిచింది. ఎక్కడ చూసినా అడవి పూలు విరిశాయి. లోకమంతా నీళ్ళు తాగి పెరుగుతున్నట్టు ఉంది. కాలిపోయిన నేల కూడా హాయిగా ఊపిరి పీల్చుకుంది.',
+      },
+      {
+        scene: { bg: 'mountain', props: [['cave', 300, 196, 1.2], ['sun', 340, 45, 0.9], ['person', 130, 198, 1.3, { skin: 'blue', cloth: '#f0c040', tilak: true }], ['person', 190, 198, 1.2, { skin: 'fair', cloth: '#e8a23a', raise: true }], ['lotus', 240, 200, 0.9], ['cloud', 60, 45, 0.7]] },
+        en: 'But as he watched the rain, Rāma grew quiet. "Everything is happy and together," he said softly. "Only Sītā is far away. Is she safe? Is she waiting for me?" Lakṣmaṇa sat close beside him. "Brother, do not be sad. The rains will not last forever. When they end, Sugrīva\'s army will search every corner of the earth. Use this time to rest and grow strong." Rāma smiled and held his brother\'s hand. Day after day they waited. At last the clouds melted away, the sky turned clear blue, and lotuses bloomed in the ponds. Autumn had come — the time to begin the search!',
+        te: 'కానీ వాన చూస్తూ ఉండగా రాముడు మౌనంగా అయిపోయాడు. "అన్నీ సంతోషంగా, కలిసి ఉన్నాయి," అన్నాడు మెల్లగా. "సీత మాత్రమే ఎక్కడో దూరంగా ఉంది. ఆమె క్షేమంగా ఉందా? నా కోసం ఎదురుచూస్తోందా?" లక్ష్మణుడు అన్న పక్కనే దగ్గరగా కూర్చున్నాడు. "అన్నయ్యా, బాధపడకు. ఈ వానలు ఎప్పటికీ ఉండవు. ఇవి తగ్గగానే సుగ్రీవుడి సైన్యం భూమి నలుమూలలా వెతుకుతుంది. ఈ సమయంలో విశ్రాంతి తీసుకుని బలం పుంజుకో." రాముడు చిరునవ్వు నవ్వి తమ్ముడి చెయ్యి పట్టుకున్నాడు. రోజు తరువాత రోజు ఎదురుచూశారు. చివరకు మబ్బులు కరిగిపోయాయి, ఆకాశం నిర్మలమైన నీలి రంగులోకి మారింది, చెరువుల్లో తామరలు విరిశాయి. శరదృతువు వచ్చింది — అన్వేషణ మొదలుపెట్టే సమయం వచ్చింది!',
+      },
+    ],
+  },
 ];

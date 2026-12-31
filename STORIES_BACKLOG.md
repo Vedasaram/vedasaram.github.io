@@ -259,11 +259,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Veda, the Patient Student (Mahābhārata) — veda-the-patient-student
 - [x] Jaṭāyu Offers to Guard Sītā (Rāmāyaṇa) — jatayu-offers-to-guard-sita
 - [x] The Honest Jackal and the Tiger King (Mahābhārata) — honest-jackal-and-the-tiger-king
+- [x] Rāma Asks the Trees Where Sītā Has Gone (Rāmāyaṇa) — rama-asks-the-trees-where-sita-has-gone
+- [x] Bhīma Learns the Mace from Balarāma (Mahābhārata) — bhima-learns-the-mace-from-balarama
+- [x] The Rainy Season on Mount Prasravaṇa (Rāmāyaṇa) — the-rainy-season-on-mount-prasravana
 
 ## Next
-- [ ] Rāma Asks the Trees Where Sītā Has Gone (Rāmāyaṇa) — Rāma, Lakṣmaṇa
-- [ ] Bhīma Learns the Mace from Balarāma (Mahābhārata) — Bhīma, Balarāma, Duryodhana
-- [ ] The Rainy Season on Mount Prasravaṇa (Rāmāyaṇa) — Rāma, Lakṣmaṇa
 - [ ] Yudhiṣṭhira Is Made Crown Prince (Mahābhārata) — Yudhiṣṭhira, Dhṛtarāṣṭra, Duryodhana
 - [ ] Hanumān Searches Laṅkā by Moonlight (Rāmāyaṇa) — Hanumān
 - [ ] Yudhiṣṭhira Learns the Secret of Dice from Bṛhadaśva (Mahābhārata) — Yudhiṣṭhira, Bṛhadaśva
