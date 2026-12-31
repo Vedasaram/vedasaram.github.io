@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Mahidāsa Aitareya (aitareya) — son of Itarā, seer of the Aitareya Brāhmaṇa, Āraṇyaka and Upaniṣad; “the Self alone was here in the beginning”; the man who lived a hundred and sixteen years by knowing the sacrifice as his own life (Chāndogya Upaniṣad 3.16).
 - [ ] Pañcaśikha (panchashikha) — Āsuri's pupil, called Kāpileya after the brāhmaṇī Kapilā who nursed him; his Sāṅkhya teaching to King Janadeva Janaka of Mithilā, who had a hundred teachers (MBh Śānti, Mokṣadharma); Janaka Dharmadhvaja's teacher in the Sulabhā dialogue; the line Kapila–Āsuri–Pañcaśikha in the Sāṅkhya Kārikā.
 - [ ] Apālā (apala) — the Ātreyī girl of Ṛgveda 8.91 who found soma by the river, pressed it with her teeth and offered it to Indra, and was healed of her skin disease; the later telling of the Bṛhaddevatā and the Brāhmaṇas.
 - [ ] Devāpi (devapi) — eldest son of King Pratīpa, passed over for the throne for his skin disease, who became a priest and brought rain for his brother Śantanu's drought (Ṛgveda 10.98; Nirukta; MBh Udyoga); his retreat to the forest.
@@ -142,3 +141,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Utathya (utathya) — 10 chapters — 2026-12-28
 - [x] Kaca (kaca) — 9 chapters — 2026-12-29
 - [x] Śatānanda (shatananda) — 8 chapters — 2026-12-30
+- [x] Mahidāsa Aitareya (aitareya) — 10 chapters — 2026-12-31
