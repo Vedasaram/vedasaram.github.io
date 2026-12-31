@@ -83,12 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] sages/sharabhanga.js
-- [ ] kings/kulottunga.js
-- [ ] story: sugriva-sends-monkeys-to-four-corners
-- [ ] story: upamanyu-and-the-twin-healers
-- [ ] story: sita-gives-hanuman-her-hair-jewel
-- [ ] sages/sutas.js
 - [ ] kings/bhaskaravarman.js
 - [ ] story: ruru-gives-half-his-life
 - [ ] story: nila-and-prahasta
@@ -158,6 +152,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: rama-tells-bharata-not-to-blame-kaikeyi
 - [ ] sages/kaca.js
 - [ ] kings/venkatapati.js
+- [ ] story: veda-the-patient-student
+- [ ] story: jatayu-offers-to-guard-sita
+- [ ] story: honest-jackal-and-the-tiger-king
+- [ ] sages/shatananda.js
+- [ ] kings/singhana.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -444,3 +443,9 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] story: sukanya-and-the-old-sage-cyavana — 2026-12-30
 - [x] sages/vishravas.js — 2026-12-30
 - [x] kings/mangammal.js — 2026-12-30
+- [x] sages/sharabhanga.js — 2026-12-31
+- [x] kings/kulottunga.js — 2026-12-31
+- [x] story: sugriva-sends-monkeys-to-four-corners — 2026-12-31
+- [x] story: upamanyu-and-the-twin-healers — 2026-12-31
+- [x] story: sita-gives-hanuman-her-hair-jewel — 2026-12-31
+- [x] sages/sutas.js — 2026-12-31

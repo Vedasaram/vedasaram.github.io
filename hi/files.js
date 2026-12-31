@@ -354,4 +354,10 @@ window.HI_FILES = [
   'hi/kings/kapilendra.js',
   'hi/sages/vishravas.js',
   'hi/kings/mangammal.js',
+  'hi/sages/sharabhanga.js',
+  'hi/kings/kulottunga.js',
+  'hi/sages/sutas.js',
+  'hi/stories/sugriva-sends-monkeys-to-four-corners.js',
+  'hi/stories/upamanyu-and-the-twin-healers.js',
+  'hi/stories/sita-gives-hanuman-her-hair-jewel.js',
 ];
