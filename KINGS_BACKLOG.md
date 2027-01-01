@@ -48,7 +48,6 @@ king's life, publishes it, and moves it to "Done" in the same commit.
 6. `node tools/check_kings.js` must print OK (and `node tools/check_sages.js` must still print OK).
 
 ## Next
-- [ ] Hammīra of Raṇthambhor (hammiradeva) — last Cauhān king of Raṇthambhor (1283–1301); Nayacandra's Hammīramahākāvya; the refugees he would not hand over; the siege by ʿAlāʾ al-Dīn Khaljī; Amīr Khusrau's account
 - [ ] Rāṇā Hammīr of Mewar (hammir) — recovery of Chitor after the siege of 1303 (c. 1326); the Sisodiyā line begins; bardic tales set against the inscriptions
 - [ ] Rājasiṃha of Mewar (rajsingh) — Mahārāṇā (1652–1680); the Rājsamand lake and its Sanskrit praśasti in stone; sheltering the image of Śrīnāthjī; the war with Aurangzeb over the jizya
 - [ ] Lakṣmīkarṇa Kalacuri (lakshmikarna) — Kalacuri king of Tripurī (c. 1041–1073); the Karṇameru temple at Vārāṇasī; wars with Bhoja of Dhārā, the Pālas and the Candellas; Kṛṣṇamiśra's Prabodhacandrodaya, set against his defeat by Kīrtivarman
@@ -131,3 +130,4 @@ Mahādajī Śinde, Ahilyābāī Holkar, Ranjīt Siṃh, Rāṇī Lakṣmībāī.
 - [x] Veṅkaṭapati Rāya II (venkatapati) — 8 chapters — 2026-12-29
 - [x] Siṃhaṇa (singhana) — 8 chapters — 2026-12-30
 - [x] Rāmacandra of Devagiri (ramachandradeva) — 8 chapters — 2026-12-31
+- [x] Hammīra of Raṇthambhor (hammiradeva) — 8 chapters — 2027-01-01
