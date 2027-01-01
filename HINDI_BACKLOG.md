@@ -83,15 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] kings/bhaskaravarman.js
-- [ ] story: ruru-gives-half-his-life
-- [ ] story: nila-and-prahasta
-- [ ] story: markandeya-and-the-banyan-leaf-baby
-- [ ] story: lakshmana-and-atikaya
-- [ ] story: shalya-joins-the-wrong-side
-- [ ] story: iravan-arjunas-brave-son
-- [ ] sages/ruru.js
-- [ ] kings/anantavarman.js
 - [ ] story: vibhishana-crowned-king-of-lanka
 - [ ] story: krishna-and-the-iron-statue-of-bhima
 - [ ] story: dasharatha-visits-from-heaven
@@ -157,6 +148,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: honest-jackal-and-the-tiger-king
 - [ ] sages/shatananda.js
 - [ ] kings/singhana.js
+- [ ] story: rama-asks-the-trees-where-sita-has-gone
+- [ ] story: bhima-learns-the-mace-from-balarama
+- [ ] story: the-rainy-season-on-mount-prasravana
+- [ ] sages/aitareya.js
+- [ ] kings/ramachandradeva.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -449,3 +445,12 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] story: upamanyu-and-the-twin-healers — 2026-12-31
 - [x] story: sita-gives-hanuman-her-hair-jewel — 2026-12-31
 - [x] sages/sutas.js — 2026-12-31
+- [x] kings/bhaskaravarman.js — 2027-01-01
+- [x] story: ruru-gives-half-his-life — 2027-01-01
+- [x] story: nila-and-prahasta — 2027-01-01
+- [x] story: markandeya-and-the-banyan-leaf-baby — 2027-01-01
+- [x] story: lakshmana-and-atikaya — 2027-01-01
+- [x] story: shalya-joins-the-wrong-side — 2027-01-01
+- [x] story: iravan-arjunas-brave-son — 2027-01-01
+- [x] sages/ruru.js — 2027-01-01
+- [x] kings/anantavarman.js — 2027-01-01

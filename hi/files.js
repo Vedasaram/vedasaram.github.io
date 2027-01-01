@@ -360,4 +360,13 @@ window.HI_FILES = [
   'hi/stories/sugriva-sends-monkeys-to-four-corners.js',
   'hi/stories/upamanyu-and-the-twin-healers.js',
   'hi/stories/sita-gives-hanuman-her-hair-jewel.js',
+  'hi/kings/bhaskaravarman.js',
+  'hi/sages/ruru.js',
+  'hi/kings/anantavarman.js',
+  'hi/stories/ruru-gives-half-his-life.js',
+  'hi/stories/nila-and-prahasta.js',
+  'hi/stories/markandeya-and-the-banyan-leaf-baby.js',
+  'hi/stories/lakshmana-and-atikaya.js',
+  'hi/stories/shalya-joins-the-wrong-side.js',
+  'hi/stories/iravan-arjunas-brave-son.js',
 ];
