@@ -97,6 +97,7 @@
     ['kaca', 'Kaca', 'కచుడు', 'Who won the secret of life from inside his guru', 'గురువు కడుపులో నుండి సంజీవని సాధించినవాడు', '🌕', 'linear-gradient(160deg,#0a1a3a,#c0a04a)'],
     ['shatananda', 'Śatānanda', 'శతానందుడు', 'Ahalyā’s son, Janaka’s priest, who told Rāma of Viśvāmitra', 'అహల్య కుమారుడు, జనకుని పురోహితుడు, రామునికి విశ్వామిత్ర చరిత్ర చెప్పినవాడు', '🙏', 'linear-gradient(160deg,#1a0e2a,#d0a04a)'],
     ['aitareya', 'Mahidāsa Aitareya', 'మహిదాస ఐతరేయుడు', 'Itarā’s son, seer of the Aitareya Upaniṣad — “consciousness is Brahman”', 'ఇతర కుమారుడు, ఐతరేయోపనిషత్ ద్రష్ట — “ప్రజ్ఞానం బ్రహ్మ”', '🌍', 'linear-gradient(160deg,#2a1a06,#8a6a2a)'],
+    ['panchashikha', 'Pañcaśikha', 'పంచశిఖుడు', 'Nursed by Kapilā, he set a king with a hundred teachers free', 'కపిల పాలు తాగి పెరిగి, వంద మంది గురువుల రాజుకు ముక్తి చూపిన సాంఖ్యాచార్యుడు', '🖐️', 'linear-gradient(160deg,#1a1430,#b08a5a)'],
   ];
   const SMETA = k => SAGES.find(x => x[0] === k) || SAGES[0];
   window.SAGE_META = SMETA;   // used by bookmarks.js

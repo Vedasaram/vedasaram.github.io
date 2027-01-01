@@ -42,11 +42,15 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Pañcaśikha (panchashikha) — Āsuri's pupil, called Kāpileya after the brāhmaṇī Kapilā who nursed him; his Sāṅkhya teaching to King Janadeva Janaka of Mithilā, who had a hundred teachers (MBh Śānti, Mokṣadharma); Janaka Dharmadhvaja's teacher in the Sulabhā dialogue; the line Kapila–Āsuri–Pañcaśikha in the Sāṅkhya Kārikā.
 - [ ] Apālā (apala) — the Ātreyī girl of Ṛgveda 8.91 who found soma by the river, pressed it with her teeth and offered it to Indra, and was healed of her skin disease; the later telling of the Bṛhaddevatā and the Brāhmaṇas.
 - [ ] Devāpi (devapi) — eldest son of King Pratīpa, passed over for the throne for his skin disease, who became a priest and brought rain for his brother Śantanu's drought (Ṛgveda 10.98; Nirukta; MBh Udyoga); his retreat to the forest.
 - [ ] Madhucchandas (madhucchandas) — Viśvāmitra's son, seer of the first hymns of the Ṛgveda (“agnim īḷe purohitam”); with his brothers who accepted Śunaḥśepa as their elder, and his father's curse on those who refused (Aitareya Brāhmaṇa).
 - [ ] Śakti (shakti) — Vasiṣṭha's eldest son, who refused to give way to King Kalmāṣapāda on a narrow path, cursed him, and was devoured by him; his unborn son Parāśara; Vasiṣṭha's grief (MBh Ādi; Viṣṇu Purāṇa).
+- [ ] Jaigīṣavya (jaigishavya) — the silent yogī who came as a guest to Asita Devala's āśrama at Ādityatīrtha and was found ahead of him in every world (MBh Śalya, Tīrthayātrā); his teaching on equanimity under praise and blame (MBh Śānti); later Purāṇic tellings of him as a yogī of Kāśī.
+- [ ] Sanatsujāta (sanatsujata) — the ever-youthful son of Brahmā whom Vidura summons for the sleepless Dhṛtarāṣṭra on the night before the peace embassy; his teaching that heedlessness is death (MBh Udyoga, Sanatsujātīya); Śaṅkara's commentary on it.
+- [ ] Ghoṣā (ghosha) — Kakṣīvat's daughter, who grew old unmarried in her father's house because of a skin disease, praised the Aśvins in Ṛgveda 10.39–40, and was healed and married; the Bṛhaddevatā's telling.
+- [ ] Bṛhadaśva (brihadashva) — the sage who visited the grieving Pāṇḍavas in the Kāmyaka forest, told Yudhiṣṭhira the whole story of Nala and Damayantī, and taught him the secret of dice (MBh Vana, Nalopākhyāna).
+- [ ] Lopāmudrā (lopamudra) — the princess Agastya shaped for himself and asked of the king of Vidarbha; her condition of wealth before their union, the visits to Śrutarvan, Bradhnāśva and Trasadasyu, and Ilvala (MBh Vana); her dialogue with Agastya in Ṛgveda 1.179.
 
 Add more when fewer than five remain: e.g. Pulastya, Kaṇva, Uttaṅka, Dhaumya, Lomaśa, Māṇḍavya,
 Śuka, Jaimini, Vālakhilyas, the four Kumāras, Upamanyu, Āruṇi, Sāndīpani, Garga, Śāṇḍilya, Cyavana.
@@ -142,3 +146,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Kaca (kaca) — 9 chapters — 2026-12-29
 - [x] Śatānanda (shatananda) — 8 chapters — 2026-12-30
 - [x] Mahidāsa Aitareya (aitareya) — 10 chapters — 2026-12-31
+- [x] Pañcaśikha (panchashikha) — 8 chapters — 2027-01-01
