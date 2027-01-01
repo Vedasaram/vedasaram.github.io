@@ -6532,4 +6532,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'yudhishthira-made-crown-prince',
+    added: '2027-01-01',
+    epic: 'Mahabharata',
+    chars: ['Yudhiṣṭhira', 'Dhṛtarāṣṭra', 'Duryodhana'],
+    title: { en: 'Yudhiṣṭhira Is Made Crown Prince', te: 'యువరాజైన ధర్మరాజు' },
+    moral: { en: 'A gentle, honest leader wins hearts that no sword can win.', te: 'ఏ కత్తీ గెలవలేని హృదయాలను మంచితనం, నిజాయితీ గెలుస్తాయి.' },
+    cover: { bg: 'court', props: [['throne', 200, 192, 1.1], ['person', 200, 176, 1.2, { crown: true, cloth: '#f0c040', tilak: true }], ['person', 95, 198, 1.2, { cloth: '#3a6ab0' }], ['person', 305, 198, 1.2, { beard: true, cloth: '#f4ead2' }]] },
+    pages: [
+      {
+        scene: { bg: 'court', props: [['throne', 120, 192, 1], ['person', 120, 176, 1.1, { crown: true, beard: true, cloth: '#7a5ab0' }], ['person', 270, 198, 1.3, { cloth: '#f0c040', tilak: true }], ['crown', 270, 112, 0.9]] },
+        en: 'The Pāṇḍava and Kaurava princes had finished their lessons with Guru Droṇa. Now they were young men. In the great hall of Hastināpura, King Dhṛtarāṣṭra, who could not see, sat on his throne and thought hard. "The kingdom needs a yuvarāja — a crown prince who will help me rule," he said. The elders talked it over. "Yudhiṣṭhira is the eldest of all the princes," they said. "He is patient and steady. He never tells a lie, and he is kind even to those who are rude to him." The king agreed. One bright morning the conch shells sounded, and Yudhiṣṭhira, son of Pāṇḍu, was crowned crown prince of the Kuru kingdom.',
+        te: 'పాండవులూ కౌరవులూ ద్రోణాచార్యుల దగ్గర విద్యలన్నీ నేర్చుకున్నారు. ఇప్పుడు వాళ్ళు పెద్దవాళ్ళయ్యారు. హస్తినాపురం నిండు సభలో, చూపు లేని ధృతరాష్ట్ర మహారాజు సింహాసనం మీద కూర్చుని ఆలోచిస్తున్నాడు. "రాజ్యపాలనలో నాకు సాయం చేయడానికి ఒక యువరాజు కావాలి," అన్నాడు. పెద్దలంతా కలిసి మాట్లాడుకున్నారు. "రాకుమారులందరిలో పెద్దవాడు ధర్మరాజు. అతనికి ఓర్పు ఎక్కువ, మనసు నిలకడగా ఉంటుంది. అతను ఎప్పుడూ అబద్ధం ఆడడు. తనతో కటువుగా మాట్లాడేవాళ్ళ మీద కూడా దయ చూపిస్తాడు," అన్నారు. రాజు ఒప్పుకున్నాడు. ఒక చక్కని ఉదయం శంఖాలు మోగాయి. పాండురాజు కుమారుడైన ధర్మరాజుకు కురు రాజ్యానికి యువరాజుగా పట్టాభిషేకం జరిగింది.',
+      },
+      {
+        scene: { bg: 'village', props: [['person', 200, 198, 1.3, { crown: true, cloth: '#f0c040', tilak: true, raise: true }], ['person', 125, 198, 1.1, { female: true, cloth: '#4f9d4f', pallu: '#c9952a' }], ['person', 270, 198, 1, { cloth: '#a8622a' }], ['cow', 345, 200, 0.8]] },
+        en: 'Yudhiṣṭhira ruled like a kind elder brother to everyone. He listened to farmers and merchants, to old grandmothers and little children. He never gave a judgement without first hearing both sides. Meanwhile his brothers grew famous too. Bhīma learned to fight with the mace from Balarāma himself. Arjuna became the finest archer in the land. Together the brothers rode out and brought the neighbouring kingdoms under the Kuru flag, sending treasure home to Hastināpura. In the market squares people began to whisper. "Prince Yudhiṣṭhira is as good as his father Pāṇḍu was — maybe even better!" "Our old king cannot see. Why not make Yudhiṣṭhira king right now?"',
+        te: 'ధర్మరాజు అందరికీ దయగల అన్నయ్యలా పాలించాడు. రైతుల మాటా, వ్యాపారుల మాటా, ముసలమ్మల మాటా, చిన్నపిల్లల మాటా కూడా శ్రద్ధగా విన్నాడు. ఇద్దరి వైపూ విన్న తరువాతే తీర్పు చెప్పేవాడు. ఇంతలో అతని తమ్ముళ్ళకూ గొప్ప పేరు వచ్చింది. భీముడు స్వయంగా బలరాముడి దగ్గర గదాయుద్ధం నేర్చుకున్నాడు. అర్జునుడు దేశంలోనే గొప్ప విలుకాడయ్యాడు. అన్నదమ్ములు కలిసి బయలుదేరి చుట్టుపక్కల రాజ్యాలను కురు జెండా కిందకు తెచ్చారు, హస్తినాపురానికి సంపద పంపారు. సంతల్లో, వీధుల్లో ప్రజలు గుసగుసలాడుకోసాగారు. "ధర్మరాజు తన తండ్రి పాండురాజంత మంచివాడు — ఇంకా మంచివాడేమో!" "మన పెద్ద రాజుగారికి చూపు లేదు. ధర్మరాజునే ఇప్పుడే రాజును చేయొచ్చు కదా?"',
+      },
+      {
+        scene: { bg: 'palace', props: [['person', 140, 198, 1.3, { crown: true, cloth: '#6a5a9a', raise: true }], ['throne', 260, 194, 1], ['person', 260, 178, 1.1, { crown: true, beard: true, cloth: '#7a5ab0' }], ['bird', 60, 120, 1, { color: '#8a6a4a', wing: '#b08a6a' }], ['bird', 340, 110, 0.9, { color: '#8a6a4a', wing: '#b08a6a' }]] },
+        en: 'The whispers flew through the city like sparrows, and soon they reached Duryodhana. His face turned dark. He hurried to his father. "Father, do you hear what the people are saying? They want Yudhiṣṭhira as king! Then his sons will rule after him, and we Kauravas will have nothing. We will have to ask them for every little thing!" Dhṛtarāṣṭra sat silent. He loved his son dearly, and a worried fear crept into his heart. Yudhiṣṭhira knew nothing of this. He went on doing his duty with a calm smile. But a small seed of jealousy had been planted in the palace — and, as we shall see, it would soon grow into a dangerous plot.',
+        te: 'ఈ గుసగుసలు పిచ్చుకల్లా ఊరంతా ఎగిరి, త్వరలోనే దుర్యోధనుడి చెవిన పడ్డాయి. అతని ముఖం నల్లబడింది. వెంటనే తండ్రి దగ్గరకు పరుగెత్తాడు. "నాన్నగారూ, ప్రజలు ఏమంటున్నారో విన్నారా? ధర్మరాజును రాజుగా కోరుకుంటున్నారు! అతని తరువాత అతని కొడుకులే ఏలుతారు. మనం కౌరవులం ఏమీ లేనివాళ్ళమైపోతాం. ప్రతి చిన్న దానికీ వాళ్ళను అడుక్కోవాల్సి వస్తుంది!" ధృతరాష్ట్రుడు ఏమీ మాట్లాడలేదు. కొడుకంటే అతనికి ఎంతో ప్రేమ. అతని మనసులోకి భయం మెల్లగా చొరబడింది. ధర్మరాజుకు ఇదేమీ తెలియదు. అతను ప్రశాంతంగా నవ్వుతూ తన పని తాను చేసుకుపోతున్నాడు. కానీ ఆ రాజభవనంలో అసూయ అనే చిన్న విత్తనం నాటుకుంది — అది త్వరలోనే ఒక ప్రమాదకరమైన కుట్రగా ఎదగబోతోంది.',
+      },
+    ],
+  },
+  {
+    id: 'hanuman-searches-lanka-by-moonlight',
+    added: '2027-01-01',
+    epic: 'Ramayana',
+    chars: ['Hanumān', 'Rāvaṇa', 'Mandodarī'],
+    title: { en: 'Hanumān Searches Laṅkā by Moonlight', te: 'వెన్నెలలో లంకను వెతికిన హనుమంతుడు' },
+    moral: { en: 'When hope seems lost, keep looking — courage and patience find the way.', te: 'ఆశ పోయిందనిపించినా వెతకడం ఆపకు — ధైర్యం, ఓర్పు దారి చూపిస్తాయి.' },
+    cover: { bg: 'night', props: [['fullMoon', 325, 95, 1.2], ['lanka', 210, 192, 1.8], ['monkey', 95, 196, 0.8, { color: '#d9772a' }]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['fullMoon', 60, 75, 1.1], ['lanka', 240, 192, 1.6], ['monkey', 130, 190, 0.6, { color: '#d9772a' }], ['demon', 355, 198, 0.6, { color: '#6a5a9a' }]] },
+        en: 'Hanumān had crossed the ocean and got past Laṅkinī, the guardian of the gate. Now he was inside Laṅkā. "No one must see me," he thought. So he made himself small — as small as a cat! Just then the full moon rose over the sea, pouring silver light on every roof, as if to help him. What a city it was! Golden towers, crystal windows, gardens full of flowers. From the houses came music and laughter. Some rākṣasas were singing, some were chanting prayers, and some were sharpening their swords. Guards with spears marched through the streets. Tiny Hanumān crept from rooftop to rooftop, peeping into every window, looking for one face — Sītā\'s.',
+        te: 'హనుమంతుడు సముద్రం దాటి, లంక ద్వారాన్ని కాపలా కాసే లంకిణిని దాటుకుని లోపలికి వచ్చాడు. "నన్ను ఎవరూ చూడకూడదు," అనుకున్నాడు. అందుకే పిల్లి అంత చిన్నగా అయిపోయాడు! సరిగ్గా అప్పుడే సముద్రం మీద పున్నమి చంద్రుడు ఉదయించాడు. తనకు సాయం చేయడానికే అన్నట్టు ప్రతి మేడ మీదా వెండి వెన్నెల కురిపించాడు. ఆ నగరం ఎంత అందంగా ఉందో! బంగారు గోపురాలు, స్ఫటికపు కిటికీలు, పూలతో నిండిన తోటలు. ఇళ్ళలోంచి సంగీతం, నవ్వులు వినిపిస్తున్నాయి. కొందరు రాక్షసులు పాటలు పాడుతున్నారు, కొందరు మంత్రాలు చదువుతున్నారు, కొందరు కత్తులకు పదును పెడుతున్నారు. ఈటెలు పట్టిన కాపలావాళ్ళు వీధుల్లో తిరుగుతున్నారు. బుల్లి హనుమంతుడు ఒక మేడ మీంచి మరో మేడ మీదకు దూకుతూ, ప్రతి కిటికీలోకీ తొంగి చూస్తూ, ఒకే ఒక ముఖం కోసం వెతికాడు — సీతమ్మ ముఖం కోసం.',
+      },
+      {
+        scene: { bg: 'palace', props: [['lying', 120, 202, 1.1, { crown: true, color: '#4a4a7a', cloth: '#f0c040' }], ['lying', 295, 202, 1, { skin: 'fair', cloth: '#e84a8a' }], ['monkey', 212, 172, 0.6, { color: '#d9772a' }]] },
+        en: 'At last Hanumān reached the biggest palace of all — Rāvaṇa\'s own. In its courtyard stood the Puṣpaka, a flying chariot that shone like a jewelled cloud. Inside, in a hall bright with lamps, Rāvaṇa lay fast asleep on a golden bed, breathing heavily like a great snake. Nearby, on a bed of her own, slept a lovely queen wearing shining jewels. Hanumān\'s heart leapt. "That must be Sītā!" he thought. He clapped his hands, kissed his own tail, and jumped about with joy. Then he stopped. "No," he told himself. "Mother Sītā is far from Rāma. She would never sleep happily, wear jewels, or rest in Rāvaṇa\'s palace. This is someone else." It was Queen Mandodarī.',
+        te: 'చివరకు హనుమంతుడు అన్నిటికంటే పెద్ద భవనానికి చేరుకున్నాడు — అది రావణుడి సొంత భవనం. దాని ఆవరణలో పుష్పక విమానం ఉంది. అది రత్నాలు పొదిగిన మబ్బులా మెరిసిపోతోంది. లోపల, దీపాలతో వెలిగిపోతున్న ఒక మందిరంలో, బంగారు మంచం మీద రావణుడు గాఢంగా నిద్రపోతున్నాడు. పెద్ద పాములా బుసలు కొడుతూ ఊపిరి తీస్తున్నాడు. దగ్గర్లోనే వేరే మంచం మీద, మెరిసే నగలు పెట్టుకున్న ఒక అందమైన రాణి నిద్రపోతోంది. హనుమంతుడి గుండె ఎగిరి గంతేసింది. "ఈమే సీతమ్మ!" అనుకున్నాడు. చప్పట్లు కొట్టాడు, తన తోకను ముద్దుపెట్టుకున్నాడు, ఆనందంతో ఎగిరెగిరి దూకాడు. అంతలోనే ఆగిపోయాడు. "కాదు," అనుకున్నాడు. "సీతమ్మ రాముడికి దూరంగా ఉంది. ఆమె ఇలా హాయిగా నిద్రపోదు, నగలు పెట్టుకోదు, రావణుడి భవనంలో విశ్రాంతి తీసుకోదు. ఈమె వేరెవరో." ఆమె మండోదరి రాణి.',
+      },
+      {
+        scene: { bg: 'night', props: [['fullMoon', 340, 65, 1], ['lanka', 80, 192, 1], ['tree', 250, 198, 1.1], ['tree', 330, 200, 0.9], ['monkey', 170, 180, 0.7, { color: '#d9772a' }]] },
+        en: 'Hanumān searched on. He looked in the kitchens, the dancing halls, the weapon rooms, the stables and the flower gardens. He looked under arches and behind pillars. But Sītā was nowhere. He sat down on a high wall, tired and sad. "What shall I tell Rāma? That I crossed the sea and failed?" For a moment he felt like giving up. Then he took a deep breath. "No! Losing heart brings nothing. Courage brings everything. I will search every corner again." He folded his hands and bowed to Rāma, to Lakṣmaṇa and to Mother Sītā. When he looked up, he saw a dark, quiet garden full of Aśoka trees that he had not yet searched. "There!" he whispered, and leapt.',
+        te: 'హనుమంతుడు వెతకడం ఆపలేదు. వంటశాలలూ, నాట్యశాలలూ, ఆయుధ గదులూ, గుర్రపు శాలలూ, పూలతోటలూ — అన్నీ చూశాడు. తోరణాల కిందా, స్తంభాల వెనకా వెతికాడు. కానీ సీతమ్మ ఎక్కడా కనిపించలేదు. అలసిపోయి, బాధగా ఒక ఎత్తైన గోడ మీద కూర్చున్నాడు. "రాముడికి ఏం చెప్పను? సముద్రం దాటి వచ్చి కూడా ఓడిపోయానని చెప్పనా?" ఒక్క క్షణం అంతా వదిలేద్దామనిపించింది. అంతలోనే గట్టిగా ఊపిరి పీల్చుకున్నాడు. "వద్దు! నిరాశ వల్ల ఏమీ రాదు. ధైర్యంగా ఉంటేనే అన్నీ సాధ్యమవుతాయి. ప్రతి మూలా మళ్ళీ వెతుకుతాను." చేతులు జోడించి రాముడికీ, లక్ష్మణుడికీ, సీతమ్మకూ నమస్కరించాడు. తల ఎత్తి చూడగానే, తను ఇంకా వెతకని ఒక చీకటి, నిశ్శబ్దమైన తోట కనిపించింది. అది అశోక వృక్షాలతో నిండి ఉంది. "అదిగో!" అని గుసగుసలాడి, అటువైపు ఎగిరాడు.',
+      },
+    ],
+  },
+  {
+    id: 'yudhishthira-learns-the-secret-of-dice',
+    added: '2027-01-01',
+    epic: 'Mahabharata',
+    chars: ['Yudhiṣṭhira', 'Bṛhadaśva'],
+    title: { en: 'Yudhiṣṭhira Learns the Secret of Dice from Bṛhadaśva', te: 'బృహదశ్వుడి దగ్గర పాచికల రహస్యం నేర్చుకున్న ధర్మరాజు' },
+    moral: { en: 'Everyone has hard days; learn from your mistakes and hold on to hope.', te: 'కష్టాలు అందరికీ వస్తాయి; తప్పుల నుంచి నేర్చుకుని ఆశను వదలకు.' },
+    cover: { bg: 'ashram', props: [['person', 150, 198, 1.3, { beard: true, cloth: '#f4ead2' }], ['dice', 205, 206, 0.9], ['person', 255, 198, 1.3, { cloth: '#f0c040', tilak: true }], ['sun', 60, 50, 0.9]] },
+    pages: [
+      {
+        scene: { bg: 'ashram', props: [['person', 100, 198, 1.3, { beard: true, cloth: '#f4ead2' }], ['berries', 150, 202, 0.8], ['person', 200, 198, 1.2, { cloth: '#f0c040', tilak: true, raise: true }], ['person', 262, 198, 1.1, { female: true, cloth: '#c0392b', pallu: '#f0c040' }]] },
+        en: 'The Pāṇḍavas were living in the forest after losing everything in the game of dice. Arjuna had gone far away to the mountains to win divine weapons, and his brothers missed him every day. One day a great sage named Bṛhadaśva came to their hut. Yudhiṣṭhira washed his feet and offered him fruit. Then, with a heavy heart, he said, "Holy one, I was tricked in a game of dice. I lost my kingdom, and my brothers and Draupadī suffer because of me. Tell me — has there ever been a king more unlucky than I am?" Bṛhadaśva smiled kindly. "Yes, there has. Listen, and I will tell you about King Nala."',
+        te: 'జూదంలో అన్నీ పోగొట్టుకున్న పాండవులు అడవిలో నివసిస్తున్నారు. దివ్యాస్త్రాలు సంపాదించడానికి అర్జునుడు దూరంగా కొండలకు వెళ్ళాడు. అన్నదమ్ములు రోజూ అతన్ని తలుచుకుంటున్నారు. ఒక రోజు బృహదశ్వుడు అనే గొప్ప మహర్షి వాళ్ళ పర్ణశాలకు వచ్చాడు. ధర్మరాజు ఆయన కాళ్ళు కడిగి, పండ్లు సమర్పించాడు. తరువాత బరువెక్కిన మనసుతో ఇలా అన్నాడు: "స్వామీ, మోసపు జూదంలో నేను ఓడిపోయాను. రాజ్యం పోగొట్టుకున్నాను. నా వల్లే నా తమ్ముళ్ళూ, ద్రౌపదీ కష్టాలు పడుతున్నారు. చెప్పండి — నాకంటే దురదృష్టవంతుడైన రాజు ఎవరైనా ఉన్నారా?" బృహదశ్వుడు దయగా నవ్వాడు. "ఉన్నాడు నాయనా. విను, నల మహారాజు కథ చెబుతాను."',
+      },
+      {
+        scene: { bg: 'forest', props: [['chariot', 110, 198, 1.1], ['horse', 205, 198, 1], ['person', 310, 198, 1.2, { female: true, cloth: '#e84a8a', pallu: '#f0c040' }], ['tree', 370, 200, 0.8]] },
+        en: 'So the sage told the long, wonderful story of Nala and his brave queen Damayantī. Nala was a good king, but he too lost his kingdom in a game of dice, played against his own brother. He wandered in the forest, lost and alone, and for years he lived in disguise, working as a charioteer. Damayantī never stopped searching for him. Then Nala made a friend, King Ṛtuparṇa, who knew the secret science of dice. Nala taught him the secret of horses, and Ṛtuparṇa taught Nala the secret of dice. In the end Nala found Damayantī again, played his brother once more — and won back his whole kingdom! "You see," said Bṛhadaśva, "dark days do end."',
+        te: 'అప్పుడు మహర్షి నలుడి, అతని ధైర్యవంతురాలైన భార్య దమయంతి పెద్ద, అద్భుతమైన కథ చెప్పాడు. నలుడు మంచి రాజు. కానీ అతను కూడా తన సొంత తమ్ముడితో జూదం ఆడి రాజ్యం పోగొట్టుకున్నాడు. దారి తెలియక ఒంటరిగా అడవుల్లో తిరిగాడు. ఏళ్ళ తరబడి మారువేషంలో రథసారథిగా పని చేస్తూ బతికాడు. దమయంతి అతని కోసం వెతకడం ఎప్పుడూ ఆపలేదు. తరువాత నలుడికి ఋతుపర్ణ మహారాజుతో స్నేహం కలిగింది. ఆ రాజుకు పాచికల రహస్య విద్య తెలుసు. నలుడు అతనికి గుర్రాల రహస్యం నేర్పాడు, ఋతుపర్ణుడు నలుడికి పాచికల రహస్యం నేర్పాడు. చివరకు నలుడు మళ్ళీ దమయంతిని కలుసుకున్నాడు. తమ్ముడితో మళ్ళీ ఆడి తన రాజ్యమంతా తిరిగి గెలుచుకున్నాడు! "చూశావా," అన్నాడు బృహదశ్వుడు, "చీకటి రోజులు ఎప్పటికైనా ముగుస్తాయి."',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 130, 198, 1.3, { beard: true, cloth: '#f4ead2', raise: true }], ['dice', 200, 206, 1], ['person', 270, 198, 1.3, { cloth: '#f0c040', tilak: true }], ['sun', 350, 50, 0.9]] },
+        en: 'Yudhiṣṭhira listened with shining eyes, and his sad heart felt lighter. Bhīma, Nakula, Sahadeva and Draupadī smiled too. Then Yudhiṣṭhira folded his hands. "Holy one, one more worry troubles me. What if someone calls me to play dice again one day? I do not want to be fooled a second time. Will you teach me the secret of dice, as Ṛtuparṇa taught Nala?" "Gladly," said the sage. He sat beside Yudhiṣṭhira and taught him the heart of the game — how the dice fall and how to see through a trick. Then he blessed the brothers and went on his way to bathe in holy waters. Yudhiṣṭhira bowed. He had learned a new skill — and, even better, found fresh hope.',
+        te: 'ధర్మరాజు మెరిసే కళ్ళతో కథంతా విన్నాడు. బాధగా ఉన్న అతని మనసు తేలికపడింది. భీముడూ, నకుల సహదేవులూ, ద్రౌపదీ కూడా చిరునవ్వు నవ్వారు. అప్పుడు ధర్మరాజు చేతులు జోడించాడు. "స్వామీ, నన్ను ఇంకొక దిగులు బాధపెడుతోంది. ఎప్పుడైనా ఎవరైనా మళ్ళీ జూదానికి పిలిస్తే? రెండోసారి మోసపోవడం నాకు ఇష్టం లేదు. ఋతుపర్ణుడు నలుడికి నేర్పినట్టే నాకూ పాచికల రహస్యం నేర్పుతారా?" "తప్పకుండా," అన్నాడు మహర్షి. ధర్మరాజు పక్కన కూర్చుని ఆటలోని అసలు మర్మం నేర్పాడు — పాచికలు ఎలా పడతాయో, మోసాన్ని ఎలా పసిగట్టాలో చెప్పాడు. తరువాత అన్నదమ్ములను ఆశీర్వదించి, పుణ్యతీర్థంలో స్నానం చేయడానికి వెళ్ళిపోయాడు. ధర్మరాజు నమస్కరించాడు. అతనికి ఒక కొత్త విద్య వచ్చింది — అంతకంటే గొప్పగా, కొత్త ఆశ కలిగింది.',
+      },
+    ],
+  },
 ];

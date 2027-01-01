@@ -262,11 +262,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Rāma Asks the Trees Where Sītā Has Gone (Rāmāyaṇa) — rama-asks-the-trees-where-sita-has-gone
 - [x] Bhīma Learns the Mace from Balarāma (Mahābhārata) — bhima-learns-the-mace-from-balarama
 - [x] The Rainy Season on Mount Prasravaṇa (Rāmāyaṇa) — the-rainy-season-on-mount-prasravana
+- [x] Yudhiṣṭhira Is Made Crown Prince (Mahābhārata) — yudhishthira-made-crown-prince
+- [x] Hanumān Searches Laṅkā by Moonlight (Rāmāyaṇa) — hanuman-searches-lanka-by-moonlight
+- [x] Yudhiṣṭhira Learns the Secret of Dice from Bṛhadaśva (Mahābhārata) — yudhishthira-learns-the-secret-of-dice
 
 ## Next
-- [ ] Yudhiṣṭhira Is Made Crown Prince (Mahābhārata) — Yudhiṣṭhira, Dhṛtarāṣṭra, Duryodhana
-- [ ] Hanumān Searches Laṅkā by Moonlight (Rāmāyaṇa) — Hanumān
-- [ ] Yudhiṣṭhira Learns the Secret of Dice from Bṛhadaśva (Mahābhārata) — Yudhiṣṭhira, Bṛhadaśva
 - [ ] How Kārtikeya Was Born — Viśvāmitra's Story by the River (Rāmāyaṇa) — Viśvāmitra, Rāma, Kārtikeya
 - [ ] Draupadī's Five Little Sons (Mahābhārata) — Draupadī, Subhadrā, Prativindhya
 - [ ] Rāma Sends Rāvaṇa Home to Rest (Rāmāyaṇa) — Rāma, Rāvaṇa
@@ -285,3 +285,33 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [ ] Dhṛṣṭadyumna Learns Archery from Droṇa (Mahābhārata) — Dhṛṣṭadyumna, Droṇa
 - [ ] The Golden Sītā at Rāma's Great Sacrifice (Rāmāyaṇa) — Rāma, Vālmīki, Lava, Kuśa
 - [ ] Vyāsa's Wondrous Night by the Gaṅgā (Mahābhārata) — Vyāsa, Gāndhārī, Kuntī, Dhṛtarāṣṭra
+- [ ] Kaikasī and Her Three Sons (Rāmāyaṇa) — Kaikasī, Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa
+- [ ] Yuyutsu Crosses Over to the Pāṇḍavas (Mahābhārata) — Yuyutsu, Yudhiṣṭhira
+- [ ] How Hanumān Forgot His Powers (Rāmāyaṇa) — Hanumān, Vāyu
+- [ ] Citrāṅgadā, the Warrior Princess of Maṇipura (Mahābhārata) — Citrāṅgadā, Arjuna
+- [ ] How Far Can You Jump? The Monkeys on the Shore (Rāmāyaṇa) — Aṅgada, Jāmbavān, Hanumān
+- [ ] Sātyaki, Arjuna's Loyal Student (Mahābhārata) — Sātyaki, Arjuna, Kṛṣṇa
+- [ ] Kausalyā Blesses Rāma for the Forest (Rāmāyaṇa) — Kausalyā, Rāma
+- [ ] Arjuna Keeps His Word About the Weapon Room (Mahābhārata) — Arjuna, Yudhiṣṭhira
+- [ ] Rāvaṇa Fights Yama (Rāmāyaṇa) — Rāvaṇa, Yama, Nārada
+- [ ] Sunda and Upasunda, the Brothers Who Quarrelled (Mahābhārata) — Nārada, Sunda, Upasunda
+- [ ] Agastya Teaches Rāma the Sun Hymn (Rāmāyaṇa) — Agastya, Rāma
+- [ ] Bhīma Wrestles Jīmūta at Virāṭa's Festival (Mahābhārata) — Bhīma, Virāṭa
+- [ ] Mātali Brings Indra's Chariot to Rāma (Rāmāyaṇa) — Mātali, Rāma
+- [ ] King Virāṭa Discovers Who His Guests Were (Mahābhārata) — Virāṭa, Yudhiṣṭhira, Uttara
+- [ ] Suṣeṇa the Monkey Healer (Rāmāyaṇa) — Suṣeṇa, Lakṣmaṇa, Hanumān
+- [ ] Kṛṣṇa Lifts His Discus for Arjuna's Sake (Mahābhārata) — Kṛṣṇa, Bhīṣma, Arjuna
+- [ ] Viśvāmitra's Sister Who Became a River (Rāmāyaṇa) — Viśvāmitra, Rāma
+- [ ] Arjuna Learns Music and Dance from Citrasena (Mahābhārata) — Arjuna, Citrasena
+- [ ] Ayodhyā Lights Lamps for Rāma's Return (Rāmāyaṇa) — Rāma, Sītā, Bharata
+- [ ] Why the Reeds Bend in the Flood (Mahābhārata) — Bhīṣma, Yudhiṣṭhira
+- [ ] Rāma Says Goodbye to His Monkey and Bear Friends (Rāmāyaṇa) — Rāma, Sugrīva, Jāmbavān
+- [ ] Balarāma's Pilgrimage Along the Sarasvatī (Mahābhārata) — Balarāma
+- [ ] Time Comes to Visit Rāma (Rāmāyaṇa) — Rāma, Lakṣmaṇa, Durvāsā
+- [ ] Vidura's Story of the Man and the Drop of Honey (Mahābhārata) — Vidura, Dhṛtarāṣṭra
+- [ ] Rāma Sees Laṅkā from Mount Suvela (Rāmāyaṇa) — Rāma, Vibhīṣaṇa, Sugrīva
+- [ ] Gāndhārī Begs Duryodhana to Make Peace (Mahābhārata) — Gāndhārī, Duryodhana
+- [ ] Rāma and Lakṣmaṇa at Lake Pampā (Rāmāyaṇa) — Rāma, Lakṣmaṇa
+- [ ] King Uparicara Vasu and the Crystal Chariot (Mahābhārata) — Uparicara Vasu, Indra
+- [ ] Sītā's Wedding Gifts from King Janaka (Rāmāyaṇa) — Janaka, Sītā
+- [ ] The Lapwing Chicks Under the Elephant's Bell (Mahābhārata) — Kṛṣṇa, Arjuna

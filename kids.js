@@ -772,6 +772,7 @@
   const PROPS = {
     sun: () => `<circle cx="0" cy="-30" r="18" fill="#ffcf3f"/><g stroke="#ffcf3f" stroke-width="3">${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<line x1="${Math.cos(a * Math.PI / 180) * 24}" y1="${-30 + Math.sin(a * Math.PI / 180) * 24}" x2="${Math.cos(a * Math.PI / 180) * 31}" y2="${-30 + Math.sin(a * Math.PI / 180) * 31}"/>`).join('')}</g>`,
     moon: () => `<path d="M8 -50 A22 22 0 1 0 8 -6 A17 17 0 1 1 8 -50Z" fill="#fff4c2"/>`,
+    fullMoon: () => `<circle cx="0" cy="-30" r="30" fill="#fff4c2" opacity=".25"/><circle cx="0" cy="-30" r="20" fill="#fff4c2"/><g fill="#e8dca0"><circle cx="-6" cy="-34" r="4"/><circle cx="7" cy="-24" r="3"/><circle cx="5" cy="-38" r="2"/></g>`, // round full moon with a soft glow
     cloud: () => `<g fill="#fff" opacity=".95"><circle cx="-16" cy="-14" r="12"/><circle cx="0" cy="-20" r="15"/><circle cx="17" cy="-13" r="11"/><rect x="-28" y="-14" width="56" height="12" rx="6"/></g>`,
     tree: () => `<rect x="-6" y="-46" width="12" height="46" fill="#7a5230"/><circle cx="0" cy="-62" r="26" fill="#4f9d4f"/><circle cx="-20" cy="-50" r="18" fill="#5aab58"/><circle cx="20" cy="-50" r="18" fill="#5aab58"/>`,
     bareTree: () => `<path d="M-7 0 L-5 -60 L5 -60 L7 0Z" fill="#8a7a6a"/><g stroke="#8a7a6a" stroke-width="5" stroke-linecap="round" fill="none"><path d="M0 -56 L-30 -88"/><path d="M0 -58 L28 -92"/><path d="M-16 -72 L-36 -70"/><path d="M14 -74 L34 -76"/><path d="M0 -60 L2 -100"/></g><ellipse cx="0" cy="-36" rx="4" ry="6" fill="#3a2a1a"/>`,
