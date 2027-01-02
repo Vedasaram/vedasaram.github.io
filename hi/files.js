@@ -369,4 +369,12 @@ window.HI_FILES = [
   'hi/stories/lakshmana-and-atikaya.js',
   'hi/stories/shalya-joins-the-wrong-side.js',
   'hi/stories/iravan-arjunas-brave-son.js',
+  'hi/kings/narasimhadeva.js',
+  'hi/sages/shunahshepa.js',
+  'hi/stories/vibhishana-crowned-king-of-lanka.js',
+  'hi/stories/krishna-and-the-iron-statue-of-bhima.js',
+  'hi/stories/dasharatha-visits-from-heaven.js',
+  'hi/stories/arjuna-and-the-brahmins-lost-babies.js',
+  'hi/stories/indra-brings-the-monkeys-back.js',
+  'hi/stories/the-elders-go-to-the-forest.js',
 ];

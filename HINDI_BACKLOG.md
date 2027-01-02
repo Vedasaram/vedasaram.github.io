@@ -83,14 +83,6 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
    Bump the CACHE version in sw.js by one. Commit "Hindi: <items>" and push.
 
 ## Next
-- [ ] story: vibhishana-crowned-king-of-lanka
-- [ ] story: krishna-and-the-iron-statue-of-bhima
-- [ ] story: dasharatha-visits-from-heaven
-- [ ] sages/shunahshepa.js
-- [ ] kings/narasimhadeva.js
-- [ ] story: arjuna-and-the-brahmins-lost-babies
-- [ ] story: indra-brings-the-monkeys-back
-- [ ] story: the-elders-go-to-the-forest
 - [ ] sages/maitreya.js
 - [ ] kings/velunachiyar.js
 - [ ] story: young-devavrata-stops-the-ganga
@@ -153,6 +145,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [ ] story: the-rainy-season-on-mount-prasravana
 - [ ] sages/aitareya.js
 - [ ] kings/ramachandradeva.js
+- [ ] story: yudhishthira-made-crown-prince
+- [ ] story: hanuman-searches-lanka-by-moonlight
+- [ ] story: yudhishthira-learns-the-secret-of-dice
+- [ ] sages/panchashikha.js
+- [ ] kings/hammiradeva.js
 
 ## Done
 - [x] Hindi framework (hi/hi.js, hi/ui.js, tools) — 2026-11-12
@@ -454,3 +451,11 @@ Kids Corner screens (`K()/KHI()` in kids.js), via `TT(en, te, hi)` in index.html
 - [x] story: iravan-arjunas-brave-son — 2027-01-01
 - [x] sages/ruru.js — 2027-01-01
 - [x] kings/anantavarman.js — 2027-01-01
+- [x] story: vibhishana-crowned-king-of-lanka — 2027-01-02
+- [x] story: krishna-and-the-iron-statue-of-bhima — 2027-01-02
+- [x] story: dasharatha-visits-from-heaven — 2027-01-02
+- [x] sages/shunahshepa.js — 2027-01-02
+- [x] kings/narasimhadeva.js — 2027-01-02
+- [x] story: arjuna-and-the-brahmins-lost-babies — 2027-01-02
+- [x] story: indra-brings-the-monkeys-back — 2027-01-02
+- [x] story: the-elders-go-to-the-forest — 2027-01-02
