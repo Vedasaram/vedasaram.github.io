@@ -6610,4 +6610,82 @@ window.KIDS_STORIES = [
       },
     ],
   },
+  {
+    id: 'how-kartikeya-was-born',
+    added: '2027-01-02',
+    epic: 'Ramayana',
+    chars: ['Viśvāmitra', 'Rāma', 'Lakṣmaṇa', 'Kārtikeya', 'Śiva', 'Pārvatī', 'Agni', 'Gaṅgā'],
+    title: { en: 'How Kārtikeya Was Born — Viśvāmitra\'s Story by the River', te: 'కుమారస్వామి పుట్టుక — గంగ ఒడ్డున విశ్వామిత్రుడు చెప్పిన కథ' },
+    moral: { en: 'A great gift often passes through many loving hands before it shines.', te: 'గొప్ప వరం ఎన్నో ప్రేమగల చేతుల మీదుగా వచ్చి వెలుగుతుంది.' },
+    cover: { bg: 'river', props: [['kailasa', 330, 180, 0.9], ['glow', 210, 198, 1], ['basket', 210, 198, 1.2], ['person', 90, 198, 1.3, { beard: true, hair: '#ddd', cloth: '#f4ead2' }], ['sun', 50, 50, 0.8]] },
+    pages: [
+      {
+        scene: { bg: 'night', props: [['moon', 350, 70, 1], ['person', 120, 198, 1.35, { beard: true, hair: '#ddd', cloth: '#f4ead2' }], ['fire', 200, 198, 1], ['person', 265, 198, 1.15, { skin: 'blue', cloth: '#f0c040' }], ['person', 305, 198, 1.1, { cloth: '#e8a23a' }]] },
+        en: 'On the way to Mithilā, the sage Viśvāmitra stopped for the night on the bank of the holy river Gaṅgā. The young princes Rāma and Lakṣmaṇa sat beside him near a little fire. The river sparkled in the moonlight. "Gurudeva," said Rāma, "please tell us a story about this river." Viśvāmitra smiled. "Then listen," he said. "Long, long ago, the gods were in trouble. Strong demons kept attacking them, and they had no brave leader for their army. They went to Lord Brahmā for help. Brahmā said, \'Only a son born from the shining power of Lord Śiva and Pārvatī can lead you to victory.\'"',
+        te: 'మిథిలకు వెళ్ళే దారిలో, విశ్వామిత్ర మహర్షి పవిత్రమైన గంగానది ఒడ్డున ఆ రాత్రి విశ్రమించాడు. యువరాజులు రాముడు, లక్ష్మణుడు చిన్న మంట దగ్గర ఆయన పక్కన కూర్చున్నారు. వెన్నెలలో నది మెరిసిపోతోంది. "గురుదేవా," అన్నాడు రాముడు, "ఈ నది గురించి మాకు ఒక కథ చెప్పండి." విశ్వామిత్రుడు చిరునవ్వు నవ్వాడు. "అయితే వినండి," అన్నాడు. "చాలా చాలా కాలం క్రితం దేవతలకు పెద్ద కష్టం వచ్చింది. బలమైన రాక్షసులు వారి మీద దాడి చేస్తూనే ఉన్నారు. వారి సైన్యాన్ని నడిపించే ధైర్యవంతుడైన నాయకుడు లేడు. వారు సహాయం కోసం బ్రహ్మదేవుడి దగ్గరకు వెళ్ళారు. \'శివపార్వతుల దివ్య తేజస్సు నుంచి పుట్టే కుమారుడు మాత్రమే మిమ్మల్ని గెలిపించగలడు,\' అన్నాడు బ్రహ్మ."',
+      },
+      {
+        scene: { bg: 'river', props: [['kailasa', 70, 172, 0.85], ['fire', 165, 196, 1.2], ['glow', 280, 196, 1.1], ['basket', 280, 196, 1.1], ['flowers', 350, 200, 1], ['cloud', 220, 45, 0.9]] },
+        en: '"Lord Śiva\'s power was as bright and hot as a thousand suns," Viśvāmitra went on. "No one could hold it for long. First Agni, the god of fire, carried it carefully. But even Agni began to feel the heat! So he took it to Mother Gaṅgā. The cool river held the glowing power in her waters for a while. Then she gently laid it down among the tall reeds at the foot of the Himālaya mountains. And there, in that quiet reed forest, a beautiful baby boy appeared! He shone like the rising sun. The reeds, the trees and even the hills around him turned golden in his light."',
+        te: '"శివుడి తేజస్సు వెయ్యి సూర్యుల్లా వెలుగుతూ, వేడిగా ఉంది," అని విశ్వామిత్రుడు కొనసాగించాడు. "దాన్ని ఎవరూ ఎక్కువసేపు పట్టుకోలేకపోయారు. మొదట అగ్నిదేవుడు దాన్ని జాగ్రత్తగా మోశాడు. కానీ అగ్నిదేవుడికి కూడా వేడి తట్టుకోలేనంతగా అయింది! అందుకే ఆయన దాన్ని గంగాదేవి దగ్గరకు తీసుకెళ్ళాడు. చల్లని గంగ ఆ వెలుగును కొంతసేపు తన నీటిలో దాచుకుంది. తరువాత హిమాలయ పర్వతాల పాదాల దగ్గర ఎత్తైన రెల్లు పొదల మధ్య మెల్లగా ఉంచింది. ఆ నిశ్శబ్దమైన రెల్లు వనంలో ఒక అందమైన పసిబాలుడు కనిపించాడు! అతను ఉదయించే సూర్యుడిలా మెరిసిపోతున్నాడు. అతని వెలుగులో రెల్లు, చెట్లు, కొండలు కూడా బంగారు రంగులోకి మారిపోయాయి."',
+      },
+      {
+        scene: { bg: 'night', props: [['fullMoon', 200, 70, 0.8], ['person', 70, 198, 1.1, { female: true, pallu: '#f08aa8', cloth: '#7a5ab0' }], ['person', 125, 198, 1.1, { female: true, pallu: '#ffcf3f', cloth: '#3a6ab0' }], ['glow', 200, 198, 0.9], ['basket', 200, 198, 1.2], ['person', 275, 198, 1.1, { female: true, pallu: '#f2a33a', cloth: '#a83a3a' }], ['person', 330, 198, 1.1, { female: true, pallu: '#8a8ac0', cloth: '#4f9d4f' }]] },
+        en: '"Just then, the six star-mothers called the Kṛttikās came down from the sky. \'He is so lovely! I will feed him!\' said one. \'No, I will!\' said another. \'Me too!\' said all six. And do you know what the clever baby did? He grew six little faces, so he could drink milk from all six mothers at once! Because the Kṛttikās cared for him, he was named Kārtikeya. Soon he grew into a strong, shining young hero. The gods made him the commander of their army, and he led them to victory." Rāma and Lakṣmaṇa listened with wide eyes. Then they bowed to the Gaṅgā and fell asleep under the stars.',
+        te: '"అదే సమయంలో కృత్తికలు అనే ఆరుగురు నక్షత్ర మాతలు ఆకాశం నుంచి దిగి వచ్చారు. \'ఎంత ముద్దుగా ఉన్నాడో! నేను పాలు పడతాను!\' అంది ఒకరు. \'కాదు, నేను పడతాను!\' అంది మరొకరు. \'నేనూ!\' అన్నారు ఆరుగురూ. ఆ తెలివైన బాబు ఏం చేశాడో తెలుసా? ఆరు చిన్ని ముఖాలు తెచ్చుకున్నాడు! అలా ఆరుగురు తల్లుల దగ్గరా ఒకేసారి పాలు తాగాడు! కృత్తికలు పెంచారు కాబట్టి అతనికి కార్తికేయుడు అని పేరు వచ్చింది. ఆరు ముఖాలు ఉన్నందుకు షణ్ముఖుడు అని కూడా పిలుస్తారు. త్వరలోనే అతను బలమైన, తేజస్వి అయిన వీరుడిగా ఎదిగాడు. దేవతలు అతన్ని తమ సేనాధిపతిని చేశారు. అతను వారిని విజయం వైపు నడిపించాడు." రాముడు, లక్ష్మణుడు కళ్ళు పెద్దవి చేసుకుని విన్నారు. తరువాత గంగమ్మకు నమస్కరించి నక్షత్రాల కింద నిద్రపోయారు.',
+      },
+    ],
+  },
+  {
+    id: 'draupadis-five-little-sons',
+    added: '2027-01-02',
+    epic: 'Mahabharata',
+    chars: ['Draupadī', 'Subhadrā', 'Prativindhya', 'Abhimanyu', 'Arjuna', 'Kṛṣṇa'],
+    title: { en: 'Draupadī\'s Five Little Sons', te: 'ద్రౌపది ఐదుగురు చిన్నారి కొడుకులు' },
+    moral: { en: 'Love that cares for another\'s child as its own makes a family strong.', te: 'పరాయి పిల్లల్ని కూడా సొంత పిల్లల్లా చూసే ప్రేమే కుటుంబానికి బలం.' },
+    cover: { bg: 'palace', props: [['person', 90, 198, 1.4, { female: true, cloth: '#7a5ab0', pallu: '#c0392b' }], ['person', 150, 198, 0.78, { cloth: '#f0c040' }], ['person', 190, 198, 0.74, { cloth: '#a83a3a' }], ['person', 230, 198, 0.7, { cloth: '#3a6ab0' }], ['person', 268, 198, 0.66, { cloth: '#4f9d4f' }], ['person', 304, 198, 0.62, { cloth: '#e8a23a' }]] },
+    pages: [
+      {
+        scene: { bg: 'palace', props: [['person', 100, 198, 1.35, { cloth: '#f0c040', crown: true }], ['person', 160, 198, 1.35, { female: true, cloth: '#7a5ab0', pallu: '#c0392b' }], ['basket', 240, 196, 1.1], ['flowers', 320, 198, 1.1], ['sun', 350, 45, 0.8]] },
+        en: 'In the shining new city of Indraprastha, the Pāṇḍavas ruled happily with Queen Draupadī. Then came a time of great joy. One by one, a year apart, Draupadī had five baby boys — one for each of the five brothers. Yudhiṣṭhira\'s son was named Prativindhya, steady like the Vindhya mountains. Bhīma\'s son was Sutasoma, born after Bhīma had made a thousand holy offerings. Arjuna\'s son was Śrutakarmā, born just as his father came home from famous deeds. Nakula\'s son was Śatānīka, named after a great king of their family. Sahadeva\'s son was Śrutasena. The palace rang with laughter and little feet!',
+        te: 'కొత్తగా కట్టిన మెరిసే ఇంద్రప్రస్థ నగరంలో పాండవులు ద్రౌపదితో కలిసి సంతోషంగా పరిపాలిస్తున్నారు. అప్పుడు ఒక గొప్ప ఆనంద సమయం వచ్చింది. ఏడాదికి ఒకరు చొప్పున ద్రౌపదికి ఐదుగురు మగపిల్లలు పుట్టారు — ఐదుగురు అన్నదమ్ములకూ ఒక్కొక్కరు. ధర్మరాజు కొడుకు పేరు ప్రతివింధ్యుడు — వింధ్య పర్వతంలా స్థిరంగా ఉండేవాడు. భీముడి కొడుకు సుతసోముడు — భీముడు వెయ్యి యజ్ఞాలు చేసిన తరువాత పుట్టాడు. అర్జునుడి కొడుకు శ్రుతకర్ముడు — తండ్రి గొప్ప పనులు చేసి ఇంటికి తిరిగి వచ్చినప్పుడు పుట్టాడు. నకులుడి కొడుకు శతానీకుడు — వంశంలోని ఒక గొప్ప రాజు పేరు పెట్టారు. సహదేవుడి కొడుకు శ్రుతసేనుడు. చిన్నారి అడుగుల సందడితో, నవ్వులతో రాజభవనం మారుమోగిపోయింది!',
+      },
+      {
+        scene: { bg: 'forest', props: [['archer', 70, 198, 1.3, { cloth: '#3a6ab0' }], ['person', 150, 198, 0.78, { cloth: '#f0c040' }], ['person', 185, 198, 0.74, { cloth: '#a83a3a' }], ['person', 220, 198, 0.72, { cloth: '#e8a23a' }], ['bow', 250, 198, 0.6], ['targetTree', 325, 196, 1.2], ['cloud', 200, 40, 0.9]] },
+        en: 'The family priest, Dhaumya, gave the boys their names and taught them the Vedas. When they grew a little older, their uncle Arjuna taught them archery. "Stand straight. Breathe slowly. Look only at the target," he told them, just as Droṇa had once taught him. The five boys had a cousin to play with, too — Abhimanyu, the son of Arjuna and Subhadrā. Subhadrā loved Draupadī\'s sons as if they were her very own. She fed them sweets, listened to their stories and hugged them when they fell. The six boys raced, wrestled and shot arrows together from morning till night.',
+        te: 'కుటుంబ పురోహితుడైన ధౌమ్యుడు పిల్లలకు నామకరణం చేశాడు, వేదాలు నేర్పాడు. కొంచెం పెద్దయ్యాక అర్జునుడు వారికి విలువిద్య నేర్పాడు. "నిటారుగా నిలబడండి. నెమ్మదిగా ఊపిరి తీసుకోండి. గురి మీద మాత్రమే చూడండి," అని చెప్పాడు — ఒకప్పుడు ద్రోణుడు తనకు నేర్పినట్టే. ఈ ఐదుగురికీ ఆడుకోవడానికి ఒక తమ్ముడు కూడా ఉన్నాడు — అర్జునుడు, సుభద్రల కొడుకు అభిమన్యుడు. సుభద్ర ద్రౌపది కొడుకుల్ని తన సొంత బిడ్డల్లాగే ప్రేమించింది. వారికి మిఠాయిలు పెట్టేది, వారి కబుర్లు వినేది, కింద పడితే దగ్గరకు తీసుకుని హత్తుకునేది. ఆరుగురు పిల్లలూ పొద్దున నుంచి రాత్రి వరకు కలిసి పరుగెత్తారు, కుస్తీ పట్టారు, బాణాలు వేశారు.',
+      },
+      {
+        scene: { bg: 'forest', props: [['person', 140, 198, 1.35, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['person', 230, 198, 1.3, { female: true, cloth: '#7a5ab0', pallu: '#c0392b' }], ['tree', 330, 196, 1.1], ['sun', 60, 45, 0.8]] },
+        en: 'Then sad days came. After the dice game, the Pāṇḍavas and Draupadī had to live in the forest for many years. It is told that the boys first went to their grandfather Drupada, and later to Dvārakā, where Subhadrā and Abhimanyu were. One day Kṛṣṇa came to visit Draupadī in the Kāmyaka forest. "Do not worry about your sons, dear sister," he said kindly. "They are good and brave. They love their lessons. Subhadrā watches over them like a mother, and Abhimanyu and my son Pradyumna teach them to ride chariots and use weapons." Draupadī\'s eyes filled with happy tears. Far away, her five little sons were safe and loved.',
+        te: 'తరువాత కష్టకాలం వచ్చింది. జూదం తరువాత పాండవులు, ద్రౌపది చాలా ఏళ్ళు అడవిలో ఉండాల్సి వచ్చింది. పిల్లలు మొదట తాతగారైన ద్రుపదుడి దగ్గరకు, తరువాత సుభద్ర, అభిమన్యుడు ఉన్న ద్వారకకు వెళ్ళారని చెబుతారు. ఒక రోజు శ్రీకృష్ణుడు కామ్యక వనంలో ద్రౌపదిని చూడడానికి వచ్చాడు. "చెల్లీ, నీ కొడుకుల గురించి దిగులు పడకు," అని ప్రేమగా అన్నాడు. "వాళ్ళు మంచివాళ్ళు, ధైర్యవంతులు. చదువంటే వాళ్ళకు ఎంతో ఇష్టం. సుభద్ర వాళ్ళను తల్లిలా చూసుకుంటోంది. అభిమన్యుడు, నా కొడుకు ప్రద్యుమ్నుడు వాళ్ళకు రథం నడపడం, ఆయుధాలు వాడడం నేర్పుతున్నారు." ద్రౌపది కళ్ళు ఆనంద బాష్పాలతో నిండిపోయాయి. దూరంగా ఉన్నా, ఆమె ఐదుగురు చిన్నారి కొడుకులు క్షేమంగా, ప్రేమగా పెరుగుతున్నారు.',
+      },
+    ],
+  },
+  {
+    id: 'rama-sends-ravana-home-to-rest',
+    added: '2027-01-02',
+    epic: 'Ramayana',
+    chars: ['Rāma', 'Rāvaṇa', 'Hanumān', 'Lakṣmaṇa'],
+    title: { en: 'Rāma Sends Rāvaṇa Home to Rest', te: 'రావణుడిని "ఇంటికి వెళ్ళి విశ్రాంతి తీసుకో" అన్న రాముడు' },
+    moral: { en: 'True strength is fair and kind, even to an enemy.', te: 'నిజమైన బలం శత్రువు పట్ల కూడా న్యాయంగా, దయగా ఉంటుంది.' },
+    cover: { bg: 'shore', props: [['lanka', 375, 130, 0.55], ['person', 110, 198, 1.45, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['bow', 140, 196, 1], ['ravana', 260, 198, 0.9, { flip: true }]] },
+    pages: [
+      {
+        scene: { bg: 'shore', props: [['lanka', 375, 130, 0.55], ['chariot', 280, 198, 1.3], ['ravana', 240, 198, 0.9, { flip: true }], ['monkey', 110, 198, 1.5, { color: '#d9772a' }], ['person', 60, 198, 1.2, { cloth: '#e8a23a' }]] },
+        en: 'The great battle of Laṅkā had raged for many days. One by one, Rāvaṇa\'s mighty generals had fallen. At last the ten-headed king himself rode out in his shining chariot, roaring with anger. His arrows flew like a storm. Hanumān leapt in front of him. "You cannot frighten us, Rāvaṇa!" Brave Lakṣmaṇa fought him too, arrow for arrow, until a powerful weapon struck him and he fell down in a faint. Rāvaṇa tried to carry Lakṣmaṇa away, but he could not even lift him. Yet loving Hanumān picked him up as easily as a flower and carried him to Rāma. Soon Lakṣmaṇa opened his eyes again.',
+        te: 'లంకలో మహా యుద్ధం చాలా రోజులుగా జరుగుతోంది. రావణుడి గొప్ప సేనాపతులు ఒక్కొక్కరుగా నేలకూలారు. చివరకు పది తలల రాజు స్వయంగా తన మెరిసే రథం ఎక్కి, కోపంతో గర్జిస్తూ యుద్ధానికి వచ్చాడు. అతని బాణాలు తుఫానులా దూసుకొచ్చాయి. హనుమంతుడు అతని ముందుకు దూకాడు. "రావణా, నువ్వు మమ్మల్ని భయపెట్టలేవు!" ధైర్యవంతుడైన లక్ష్మణుడు కూడా బాణానికి బాణంతో పోరాడాడు. కానీ ఒక శక్తివంతమైన ఆయుధం తగిలి స్పృహ తప్పి పడిపోయాడు. రావణుడు లక్ష్మణుడిని ఎత్తుకుపోవాలని చూశాడు, కానీ కనీసం కదల్చలేకపోయాడు. ప్రేమగల హనుమంతుడు మాత్రం అతన్ని పువ్వులా తేలికగా ఎత్తుకుని రాముడి దగ్గరకు తీసుకెళ్ళాడు. కాసేపటికే లక్ష్మణుడు మళ్ళీ కళ్ళు తెరిచాడు.',
+      },
+      {
+        scene: { bg: 'shore', props: [['person', 110, 122, 1.1, { skin: 'blue', cloth: '#f0c040', crown: true }], ['monkey', 110, 198, 1.7, { color: '#d9772a' }], ['arrow', 200, 110, 1.1], ['chariot', 300, 198, 1.2], ['ravana', 270, 198, 0.9, { flip: true }]] },
+        en: 'Now Rāma\'s eyes blazed. He stepped forward to fight Rāvaṇa himself. "My Lord," said Hanumān, "Rāvaṇa rides a chariot, and you stand on the ground. Please climb onto my shoulders!" So Rāma sat on Hanumān\'s strong shoulders and lifted his bow. Twang! Twang! Twang! His arrows flew faster than eyes could follow. One arrow broke Rāvaṇa\'s chariot to pieces. Another knocked the great bow from his hands. Another struck the golden crown from his head, and it rolled away in the dust. Suddenly, the mighty king of Laṅkā stood alone on the battlefield — no chariot, no bow, no crown.',
+        te: 'అప్పుడు రాముడి కళ్ళు ఎర్రబడ్డాయి. రావణుడితో తానే పోరాడడానికి ముందుకు వచ్చాడు. "స్వామీ," అన్నాడు హనుమంతుడు, "రావణుడు రథం మీద ఉన్నాడు, మీరు నేల మీద ఉన్నారు. దయచేసి నా భుజాల మీద ఎక్కండి!" రాముడు హనుమంతుడి బలమైన భుజాల మీద కూర్చుని విల్లు ఎత్తాడు. టంగ్! టంగ్! టంగ్! కన్ను మూసి తెరిచేలోగా బాణాలు దూసుకెళ్ళాయి. ఒక బాణం రావణుడి రథాన్ని ముక్కలు ముక్కలు చేసింది. ఇంకొకటి అతని చేతిలోని పెద్ద విల్లును పడగొట్టింది. మరొకటి అతని తల మీది బంగారు కిరీటాన్ని కొట్టింది — అది దుమ్ములో దొర్లిపోయింది. ఒక్కసారిగా లంకా రాజు యుద్ధభూమిలో ఒంటరిగా నిలబడ్డాడు — రథమూ లేదు, విల్లూ లేదు, కిరీటమూ లేదు.',
+      },
+      {
+        scene: { bg: 'shore', props: [['lanka', 375, 130, 0.55], ['person', 110, 198, 1.45, { skin: 'blue', cloth: '#f0c040', crown: true, tilak: true }], ['bow', 140, 196, 1], ['crown', 200, 198, 0.8], ['ravana', 260, 198, 0.9]] },
+        en: 'Rāma could have ended the war right then. But he lowered his bow. "Rāvaṇa," he said calmly, "you have fought hard today, and you are tired. A true warrior never strikes someone who has no weapon. Go home to Laṅkā and rest. Come back tomorrow with a new chariot and a new bow. Then you will see my strength." Rāvaṇa could not say a word. The proud king who had frightened the whole world turned around and walked slowly back to his city, his head bowed low. In the sky, the gods whispered in wonder. Even in the middle of a battle, Rāma had stayed fair and kind.',
+        te: 'రాముడు ఆ క్షణంలోనే యుద్ధం ముగించగలడు. కానీ ఆయన విల్లు కిందకు దించాడు. "రావణా," అని ప్రశాంతంగా అన్నాడు, "ఈ రోజు నువ్వు బాగా పోరాడావు, అలసిపోయావు. నిజమైన వీరుడు ఆయుధం లేనివాడిని ఎప్పుడూ కొట్టడు. లంకకు వెళ్ళి విశ్రాంతి తీసుకో. రేపు కొత్త రథం, కొత్త విల్లుతో తిరిగి రా. అప్పుడు నా బలం చూస్తావు." రావణుడు ఒక్క మాట కూడా మాట్లాడలేకపోయాడు. ప్రపంచాన్నంతా భయపెట్టిన ఆ గర్విష్ఠి రాజు వెనక్కి తిరిగి, తల దించుకుని నెమ్మదిగా తన నగరానికి నడిచి వెళ్ళాడు. ఆకాశంలో దేవతలు ఆశ్చర్యంగా చెప్పుకున్నారు — యుద్ధం మధ్యలో కూడా రాముడు న్యాయంగా, దయగా ఉన్నాడు!',
+      },
+    ],
+  },
 ];

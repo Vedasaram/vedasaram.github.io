@@ -265,11 +265,11 @@ original wording (never copied from any book, comic or website). Fill in `chars`
 - [x] Yudhiṣṭhira Is Made Crown Prince (Mahābhārata) — yudhishthira-made-crown-prince
 - [x] Hanumān Searches Laṅkā by Moonlight (Rāmāyaṇa) — hanuman-searches-lanka-by-moonlight
 - [x] Yudhiṣṭhira Learns the Secret of Dice from Bṛhadaśva (Mahābhārata) — yudhishthira-learns-the-secret-of-dice
+- [x] How Kārtikeya Was Born — Viśvāmitra's Story by the River (Rāmāyaṇa) — how-kartikeya-was-born
+- [x] Draupadī's Five Little Sons (Mahābhārata) — draupadis-five-little-sons
+- [x] Rāma Sends Rāvaṇa Home to Rest (Rāmāyaṇa) — rama-sends-ravana-home-to-rest
 
 ## Next
-- [ ] How Kārtikeya Was Born — Viśvāmitra's Story by the River (Rāmāyaṇa) — Viśvāmitra, Rāma, Kārtikeya
-- [ ] Draupadī's Five Little Sons (Mahābhārata) — Draupadī, Subhadrā, Prativindhya
-- [ ] Rāma Sends Rāvaṇa Home to Rest (Rāmāyaṇa) — Rāma, Rāvaṇa
 - [ ] Bṛhannalā Teaches Princess Uttarā to Dance (Mahābhārata) — Arjuna, Uttarā
 - [ ] Sītā Asks Hanumān to Forgive the Guards (Rāmāyaṇa) — Sītā, Hanumān
 - [ ] Kṛṣṇa Tells Karṇa the Secret of His Birth (Mahābhārata) — Kṛṣṇa, Karṇa
