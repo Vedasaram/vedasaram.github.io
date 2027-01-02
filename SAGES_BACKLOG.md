@@ -42,7 +42,6 @@ The Great Sages tile (`sages.js`, one file per sage in `sages/`). A daily schedu
 
 ## Next
 
-- [ ] Apālā (apala) — the Ātreyī girl of Ṛgveda 8.91 who found soma by the river, pressed it with her teeth and offered it to Indra, and was healed of her skin disease; the later telling of the Bṛhaddevatā and the Brāhmaṇas.
 - [ ] Devāpi (devapi) — eldest son of King Pratīpa, passed over for the throne for his skin disease, who became a priest and brought rain for his brother Śantanu's drought (Ṛgveda 10.98; Nirukta; MBh Udyoga); his retreat to the forest.
 - [ ] Madhucchandas (madhucchandas) — Viśvāmitra's son, seer of the first hymns of the Ṛgveda (“agnim īḷe purohitam”); with his brothers who accepted Śunaḥśepa as their elder, and his father's curse on those who refused (Aitareya Brāhmaṇa).
 - [ ] Śakti (shakti) — Vasiṣṭha's eldest son, who refused to give way to King Kalmāṣapāda on a narrow path, cursed him, and was devoured by him; his unborn son Parāśara; Vasiṣṭha's grief (MBh Ādi; Viṣṇu Purāṇa).
@@ -147,3 +146,4 @@ icon, gradient) — add it at the end of the list.
 - [x] Śatānanda (shatananda) — 8 chapters — 2026-12-30
 - [x] Mahidāsa Aitareya (aitareya) — 10 chapters — 2026-12-31
 - [x] Pañcaśikha (panchashikha) — 8 chapters — 2027-01-01
+- [x] Apālā Ātreyī (apala) — 8 chapters — 2027-01-02
