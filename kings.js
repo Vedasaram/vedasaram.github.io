@@ -80,6 +80,7 @@
     ['singhana', 'Siṃhaṇa', 'యాదవ సింఘణుడు', 'Yādava king of Devagiri · c. 1210–1246', 'దేవగిరి యాదవ రాజు · సు. 1210–1246', '🎼', 'linear-gradient(160deg,#1a0a1a,#b0703a)'],
     ['ramachandradeva', 'Rāmacandra', 'దేవగిరి రామచంద్రుడు', 'Last free Yādava king of Devagiri · c. 1271–1311', 'దేవగిరి చివరి స్వతంత్ర యాదవ రాజు · సు. 1271–1311', '🏰', 'linear-gradient(160deg,#0a1a1a,#a0703a)'],
     ['hammiradeva', 'Hammīra', 'హమ్మీరుడు', 'Last Cauhān of Raṇthambhor · 1283–1301', 'రణథంభోర్ చివరి చౌహాన్ · 1283–1301', '🤝', 'linear-gradient(160deg,#1a0606,#a0502a)'],
+    ['hammir', 'Rāṇā Hammīr', 'రాణా హమ్మీర్', 'Won back Chittor · first Sisodiyā Rāṇā · c. 1326', 'చిత్తోడ్‌ను తిరిగి గెలిచాడు · తొలి సిసోదియా రాణా · సు. 1326', '🦁', 'linear-gradient(160deg,#1a0a06,#c0802a)'],
   ];
   const SMETA = k => KINGS.find(x => x[0] === k) || KINGS[0];
   window.KING_META = SMETA;   // used by bookmarks.js
